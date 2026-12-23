@@ -19,7 +19,10 @@
 - **Tools.** Open-source only.
 - **Builder.** The principal, working with AI agents. The specification must
   be buildable without an engineering team.
-- **Open.** Timeline, research budget, and computing available.
+- **Time.** Six hours from 2026-12-23 for the research and recommendation.
+- **Coverage.** All questions, with most effort on the six that most shape
+  the specification: Q1, Q2, Q3, Q5, Q7, Q10.
+- **Computing.** Laptop for testing; cloud for full runs.
 
 ## Candidate questions (draft, for the principal's edits and approval)
 
