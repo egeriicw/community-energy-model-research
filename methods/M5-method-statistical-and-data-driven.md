@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M5-method-statistical-and-data-driven.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -510,3 +510,132 @@ All accessed 2026-12-23. Method and results sections were read, not every page.
 
 Background by ID: Q1, Q3, Q5 (including their Check sections); M6 for the
 measured-load method.
+
+## Check
+
+Independent check, 2026-12-23. Nothing above was edited except the
+`Check status` line. **[C]** marks my own calculation.
+
+**Verdict: passed with corrections.** The equations, the hand arithmetic, the
+source figures and almost every DC figure hold. Four things need correcting: the
+ward test is not a geographic hold-out; the headline group error is a typical case
+only; the assessor-only error is misattributed; and the type average is a weaker
+default than row 5 implies.
+
+**Claims checked:** about 95 of 105 (approximate).
+
+- **Sources:** S1–S3 and S7–S18, S20 were opened and the figures cited were found
+  in the text. S4's version and licence match its repository. S5, S6 and S19 were
+  downloaded again (33,659 and 21,077 records, as stated).
+- **DC tests:** all scripts in `analysis/M5-tests/` were rerun on fresh data. Every
+  figure in the change-point tables, the worked building, the size test, the ward
+  test, the concentration figures and proposal step 7 reproduced to rounding. The
+  one exception is the assessor-only group columns (problem 5).
+- **Arithmetic:** the Maine ratio, January by hand, the 2.76 million kBtu building,
+  the RECS reconciliation and the downscaling example all reproduce.
+- **Not checked:** figures cited from Q1 and Q3 were matched to those files, not to
+  their sources; "a few days" and "one to two weeks" are judgments; M6 and the
+  Brattle point were not reopened.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "Two harder tests: Wards, not random groups … −16% to +8%"; row 12, "geographic hold-outs" | [A], `c2.py` | Not a hold-out. Buildings were split at random, so the model trained on others in the same ward, and ward was itself an input. A true test (leave each ward out, no ward input, wastewater plant removed) gives −10% to +13% for gradient boosting and **−8% to +20% for the type average** [C] | Changes a figure |
+| 2 | Answer: "falling to about 5–8% for a random group of 50" | [A] | This is the *median* error. The study's own table gives 14–21% as the bad case (one group in ten is worse). The Answer and "By scale" omit it | Changes a figure |
+| 3 | "24% (32% with assessor data only)" and "the assessor-only row is the honest one" | [A], `c2.py` | Reads as if the loss came from weaker attributes. On the same buildings, assessor attributes with *reported* floor area give 25%, the same as reported attributes (25%). The rise to 32% appears only when assessor *floor area* replaces reported area [C]. The study's rows also cover different buildings (2,677 against 1,981), which the text does not caution about | Changes the lesson: floor area is the problem, not attributes |
+| 4 | Row 5: "Type-average EUI as default … near-equal group accuracy" | [A], S20 | Near-equal only for random groups. Leaving out whole areas, the type average is worse (table below), and the study's own size test has it 21% too high for small buildings against −2% for regression. S20 is partial precedent: DC used type EUIs from buildings of 50,000+ sq ft, but took small commercial buildings and homes from national data | Changes a model choice |
+| 5 | Assessor-only groups of 50 and 200: "8% / 21%", "5% / 23%" | [A] | My rerun gave 7% / 20% and 5% / 16%. The bad case at 200 is unstable because a few very large buildings dominate it | Minor |
+| 6 | "One real DC building" | [A], `e.py` | Not a random pick. The script chose it for R² 0.955–0.975, 12–25% heating and cooling shares, and a next-year error under 12%. The "+1.5%" is the annual total; month by month the error was 8.3%, no better than reusing last year (8.0%). Say it is a well-behaved example | Minor, but it teaches |
+| 7 | "Scripts were not saved in the repository" | — | They are, in `analysis/M5-tests/`. `c.py` and `c2.py` overlap | Minor |
+| 8 | "Linear regression" in the DC table | [A] | The script uses ridge regression (a penalized form) | Minor |
+| 9 | Proposal step 2 pools 2022–2024; step 8 holds out 2024 | — | Contradictory as written. Test on 2022–2023 first, then refit on all three years | Minor |
+| 10 | Emulators: "ResStock (2,300 Illinois homes)"; "about 95% faster" | S17 | The residential model covers single-family detached homes only. Reported savings are 93% and 96%. They exclude the cost of the training simulations, which the study should say | Minor |
+| 11 | RECS gap "shared by squared uncertainty" | S10 | Right for independent end uses. EIA also uses correlations between end uses and keeps each result above zero. Anyone copying the step needs both | Minor |
+| 12 | Maine elasticities | S1 | From the paper's *variable*-elasticity model, evaluated at Maine's price level; the equation shown is the constant-elasticity one. The study does not say that −0.36 is the instrumental-variables estimate and −0.14 is least squares | Minor |
+
+### Reasoning weaknesses
+
+- **"Median fit error 5%" is in-sample and generous.** Up to five quantities (base,
+  two slopes, two base temperatures) are tuned on 12 points. Adjusted R² counts
+  only the three coefficients, not the temperature search. The study warns that
+  fit is not forecast, but the Answer leads with the fit. Lead with 10–12%.
+- **Row 1 cites a single uncorroborated preprint** [S12]. The study's own data is
+  better support: reusing last year's bills missed the median building by 12–13%
+  month by month, against 24% for its annual total from attributes.
+- **R² of 0.46 against 0.76 [S12] is not like for like:** the two models used
+  different sets of buildings. The preprint also makes this comparison.
+- **"No evidence" [S14] is not evidence of equality.** The authors blame few
+  validation studies and inconsistent reporting. "Statistical models can match
+  physics on accuracy" is stronger than the source.
+- **Reporting bias is named but not sized.** All tests are on benchmarked buildings.
+- **Illustrative numbers** are labelled, and none is used as evidence.
+
+### Six-part standard
+
+Sections 2 and 4 meet it. The others are thinner:
+
+- **Worked example with numbers missing:** sections 5, 6 and 7 (6 and 7 quote
+  results, not a calculation).
+- **"What it takes" missing:** sections 3, 5, 6, 7 and 8.
+- **"Cannot do" missing or only implied:** sections 3, 4, 5, 6 and 7.
+
+### New evidence
+
+**1. "New question 1" is answered: fitting several years removes the cold-January
+error [C].** 2,238 buildings, electricity, each predicting 2024:
+
+| Fitted on | January 2024, summed | Annual total | Median building, monthly |
+|---|---|---|---|
+| 2023 only | +15.7% | +2.5% | 11.5% |
+| 2022 only | +0.1% | +1.6% | 11.4% |
+| **2022 and 2023** | **+1.4%** | **+1.3%** | **9.3%** |
+
+Row 3 moves from judgment to supported by one DC test. The 2022-only result shows
+that a cold January in the training data is what fixes January; pooling is what
+improves single buildings.
+
+**2. True geographic hold-out [C].** Whole areas left out, no location input,
+wastewater plant removed, areas with 20 or more buildings:
+
+| Area | Type average: median / 90th percentile | Gradient boosting: median / 90th percentile | Random groups of the same size, median |
+|---|---|---|---|
+| Ward (9 groups, one of them "no ward") | 8% / 17% | 4% / 10% | 3% |
+| Zip code (22 groups, median 111 buildings) | 8% / 21% | 6% / 22% | 4% |
+
+This confirms the study's warning that random groups flatter the methods. Real
+areas miss by roughly 1.5 to 3 times as much. Both use reported floor area, so
+errors with assessor area would be larger.
+
+My two scripts are not in the repository; the settings above are enough to rebuild
+them.
+
+**3. Sources the study could not open.** Robinson et al. 2017, Kontokosta and Tull
+2017, and the SynCity paper: no full text was reachable here (hosts blocked). A
+search extract of Robinson et al. reports R² 0.82 on *total* energy and predictions
+"on average within a factor of 2". That is a lead only, but it fits the study's
+warning about R² on totals. `methods/M5a-syncity-paper.md` appeared during this
+check; I did not review it. Swan and Ugursal, Howard et al. and the California
+appliance study were not pursued.
+
+### What the synthesis may rely on
+
+- The change-point procedure, and the DC results: 10–12% monthly error a year ahead,
+  a citywide split of about 81 / 6 / 13, and single-building splits that move by 8
+  points at the median.
+- Fit on several years that include a cold winter.
+- Attributes explain about 40% of variation between DC buildings; a single building
+  misses by about a quarter with a good floor area and a third with assessor area.
+- Large-building averages overstate small buildings (21% in total for 10,000–50,000
+  sq ft, mostly 25,000–50,000).
+- Use measured data for reporting buildings; model the largest individually.
+
+### What it must not rely on
+
+- "5–8%" as a neighborhood error. Use about 6–8% typical and 20% or more in a bad
+  case for a zip-code-sized area, before floor-area error.
+- The ward figures as evidence of performance on unseen areas.
+- Type average as the default. The evidence favors a model that includes size, with
+  the type average as the cross-check.
+- Any accuracy claim for homes, federal buildings, or buildings under 25,000 sq ft.
+- Matching simulated shapes by monthly signature: still untested.
