@@ -1,37 +1,47 @@
 # Research agenda
 
-**Status: draft — not approved.** Nothing below is settled; the scope
-questions come first.
+**Status: scope set; questions in draft — not approved.**
 
-## Scope to settle with the principal
+## Scope (set by the principal, 2026-12-23)
 
-- **Purpose.** What decision or deliverable will the model serve (for
-  example: decarbonization planning, electrification load impacts on the
-  grid, program design and targeting, rate or bill impacts, resilience)?
-- **Community.** Which place or kind of place, and at what scale
-  (neighborhood, city, utility territory)?
-- **Sectors.** Residential only, or commercial, multifamily, institutional?
-- **Resolution.** Individual buildings, archetypes, or aggregate? Annual,
-  hourly, or sub-hourly?
-- **End product.** A method and tool recommendation, a working model, or
-  both?
-- **Constraints.** Budget, timeline, data access, open-source requirement.
+- **Purpose.** A community energy model that serves: decarbonization
+  planning; grid load impacts of electrification; program design and
+  targeting; resilience; a community virtual power plant (VPP); a community
+  microgrid; and bill impact analysis arising from regulatory proceedings.
+- **Scale.** Neighborhood and city-wide.
+- **Sectors.** Residential, multifamily, commercial, and institutional.
+- **End product.** A method and tool recommendation, and a specification
+  for a working model.
+- **Place.** A transferable method for any US community, with Washington,
+  DC as the test case.
+- **Data.** Public data, aggregated utility data, and grid data (feeder
+  maps, hosting capacity, substation load). No customer-level interval data.
+- **Tools.** Open-source only.
+- **Builder.** The principal, working with AI agents. The specification must
+  be buildable without an engineering team.
+- **Open.** Timeline, research budget, and computing available.
 
-## Candidate questions (for discussion)
+## Candidate questions (draft, for the principal's edits and approval)
 
 | ID | Question | Priority | Status |
 |---|---|---|---|
-| Q1 | What modelling approaches exist for community-scale building energy (top-down, bottom-up physics-based archetypes, data-driven, hybrid), and what is each fit for? | | draft |
-| Q2 | Which tools and platforms are available (for example ResStock, ComStock, URBANopt, CityBES, UMI, CEA), and how do they compare on inputs, outputs, cost, and skill needed? | | draft |
-| Q3 | What data characterizes a building stock (assessor and parcel records, footprints, LiDAR, census and housing surveys, benchmarking data, energy audits), and what are its gaps and quality problems? | | draft |
-| Q4 | How are building archetypes or segments defined, and how many are needed for a given purpose? | | draft |
-| Q5 | How are models calibrated and validated against measured consumption (utility billing, AMI, benchmarking), and what accuracy is achievable? | | draft |
-| Q6 | How are measures and scenarios (efficiency, electrification, solar, storage, demand flexibility) represented, including adoption over time? | | draft |
-| Q7 | How do building-level results connect to grid, emissions, cost, and equity outputs? | | draft |
-| Q8 | What have comparable communities done, at what cost and effort, and what went wrong? | | draft |
-| Q9 | What does it take to build and maintain such a model (skills, computing, data agreements, governance, updating)? | | draft |
+| Q1 | What modelling approaches exist for community-scale building energy (top-down, bottom-up physics-based archetypes, data-driven, hybrid), and which fit a model that must serve planning, VPP, microgrid, and bill-impact uses at once? | | draft |
+| Q2 | Which open-source tools and platforms are available (for example ResStock, ComStock, URBANopt, OpenStudio/EnergyPlus, CityBES, CEA, OCHRE, REopt, OpenDSS), how do they compare on inputs, outputs, resolution, skill and computing needed, and can one person with AI agents run them? | | draft |
+| Q3 | What public data characterizes a building stock across the four sectors (assessor and parcel records, footprints, LiDAR, census and housing surveys, benchmarking disclosures), and what are its gaps and quality problems? Test case: what DC publishes. | | draft |
+| Q4 | How are building archetypes or segments defined and assigned to real buildings, and how many are needed at neighborhood versus city scale? | | draft |
+| Q5 | How can a model be calibrated and validated without customer-level interval data, using aggregated utility data, benchmarking data, and feeder or substation load, and what accuracy is achievable at each scale? | | draft |
+| Q6 | How are measures and scenarios (efficiency, electrification, solar, storage, electric vehicles, demand flexibility) represented, including adoption over time? | | draft |
+| Q7 | What does a community VPP require of the model (hourly or sub-hourly flexible load and distributed resource dispatch, aggregation, program and market rules), and which open tools provide it? | | draft |
+| Q8 | What does community microgrid analysis require (critical loads, islanding, sizing of generation and storage, resilience value), and which open tools provide it? | | draft |
+| Q9 | How are building loads mapped to feeders and substations, and what can be done with public hosting-capacity and feeder data alone? | | draft |
+| Q10 | How is bill impact analysis done for regulatory proceedings (customer-class and segment load shapes, tariff engines, rate design and cost-shift tests), and what must the model produce to support it? Test case: Pepco DC tariffs and DC Public Service Commission proceedings. | | draft |
+| Q11 | How do building-level results roll up to emissions, cost, and equity outputs? | | draft |
+| Q12 | What have comparable communities and utilities built, at what cost and effort, and what went wrong? | | draft |
+| Q13 | What architecture, data model, and upkeep does a working model need so that one person with AI agents can build, run, and update it? | | draft |
 
 ## Decisions log
 
 | Date | Decision |
 |---|---|
+| 2026-12-23 | Purpose, scale, sectors, and end product set. |
+| 2026-12-23 | Method to be general with Washington, DC as test case; public, aggregated utility, and grid data only; open-source tools only; built by the principal with AI agents. |
