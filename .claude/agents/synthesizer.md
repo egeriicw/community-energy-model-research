@@ -1,6 +1,7 @@
 ---
 name: synthesizer
 description: Builds a cross-question synthesis from checked findings. Use after source-checker has passed the findings for a round.
+model: opus
 tools: Read, Write, Glob, Grep
 ---
 

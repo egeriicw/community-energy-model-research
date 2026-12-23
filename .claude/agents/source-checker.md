@@ -1,6 +1,7 @@
 ---
 name: source-checker
 description: Independently verifies a findings file against its cited sources. Use on every finding before synthesis.
+model: opus
 tools: Read, Write, Glob, Grep, WebSearch, WebFetch
 ---
 

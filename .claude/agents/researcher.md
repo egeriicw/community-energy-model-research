@@ -1,6 +1,7 @@
 ---
 name: researcher
 description: Researches one approved question from prompts/ and writes findings/<ID>.md. Launch one per approved prompt, in parallel.
+model: opus
 tools: Read, Write, Glob, Grep, WebSearch, WebFetch
 ---
 

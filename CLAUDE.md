@@ -31,6 +31,8 @@ supplies such material, keep it out of the repo and say so.
 6. **Spend where it decides the answer.** Use the cheapest agent that meets
    the standard. Ask the principal for anything they can supply faster than
    the team can find it.
+8. **All agents run on Opus.** Set by the principal on 2026-12-23. Pass
+   the Opus model explicitly when launching any agent.
 7. **State the limits.** Say plainly when a question needs a human expert,
    licensed data, or a tool run that desk research cannot replace.
 
