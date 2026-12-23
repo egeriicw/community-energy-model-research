@@ -1,6 +1,6 @@
 # M7 — Method deep dive: hybrid models, reweighting, and calibration
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M7-method-hybrid-and-calibration.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

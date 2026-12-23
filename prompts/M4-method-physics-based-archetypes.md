@@ -1,6 +1,6 @@
 # M4 — Method deep dive: physics-based archetype models
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M4-method-physics-based-archetypes.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

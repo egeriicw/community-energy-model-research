@@ -1,6 +1,6 @@
 # M1 — End-to-end method guide
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M1-end-to-end-method-guide.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

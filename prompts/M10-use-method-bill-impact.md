@@ -1,6 +1,6 @@
 # M10 — Use-specific method: bill impact analysis
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M10-use-method-bill-impact.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

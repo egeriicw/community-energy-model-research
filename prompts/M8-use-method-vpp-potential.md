@@ -1,6 +1,6 @@
 # M8 — Use-specific method: VPP potential studies
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M8-use-method-vpp-potential.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

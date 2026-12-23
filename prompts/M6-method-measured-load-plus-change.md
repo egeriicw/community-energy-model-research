@@ -1,6 +1,6 @@
 # M6 — Method deep dive: measured load plus modelled change
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M6-method-measured-load-plus-change.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

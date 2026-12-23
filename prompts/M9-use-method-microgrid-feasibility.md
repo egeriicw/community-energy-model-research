@@ -1,6 +1,6 @@
 # M9 — Use-specific method: community microgrid feasibility
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Agent:** researcher
 **Output:** `methods/M9-use-method-microgrid-feasibility.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`
