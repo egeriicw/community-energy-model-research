@@ -1,195 +1,251 @@
 # Community energy model: method and tool recommendation
 
-**Date:** 2026-12-23 · **Status:** second draft, for the principal's approval
-**Basis:** findings Q1–Q13 and Q5a, and method studies M1–M11, each as corrected by its Check.
-**Labels:** a source ID in brackets means a checked source backs the claim. *Judgment* means reasoned, not demonstrated. *Unchecked* means a first-challenge calculation nobody has verified ([RT1], `synthesis/red-team-1.md`).
+**Date:** 2026-12-23 · **Status:** third draft, for the principal's approval
+**Basis:** findings Q1–Q13 and Q5a, method studies M1–M11, each as corrected by its Check. "Spec" is `synthesis/model-specification.md`.
+**Labels:** a source ID means checked evidence. *Rerun* = the second reviewer's calculation, reproduced here. *New* = calculated for this draft, **not yet checked** (`analysis/synthesis-3/`). *Judgment* = reasoned, not demonstrated.
 
 ## Recommendation
 
-Build **one shared library of load profiles, building stock and tariffs, with four separate tools on top**: grid, virtual power plant (VPP), microgrid and bills. Inside it, let the best evidence lead each layer:
+Build **one shared library of building stock, load profiles and tariffs, with separate tools on top**: grid, virtual power plant (VPP), microgrid, bills and targeting. **Measured data leads. Synthetic profiles fill only what is not measured.**
 
-- **Measured load is the base** for grid results wherever a curve exists. The model adds only the change.
-- **Metered benchmarking sets the energy level** of large commercial, apartment and institutional buildings.
-- **ResStock and ComStock profiles supply** hourly shape, end uses, home bills and the effect of upgrades.
+1. **Start now** with the tool that reproduces Pepco's filed bills.
+2. **Then build a lighter version 1 (1A)**: city planning and large-building targeting, from benchmarking, a size-adjusted regression and a calculated heat pump load.
+3. **Decide after that** whether the full version (1B), which matches library homes to local ones, is worth its cost.
 
-Start with a bill tool that reproduces Pepco's filings, and with settling how many homes the residential total covers. Then build city planning. Treat it as a screening and planning model: city energy is *fitted* to published sales, not independently confirmed, and no neighborhood hourly result can be validated with public data.
+Treat it as a planning and screening model. City energy is *fitted* to sales, not confirmed. **No neighborhood kW is released**, because no public data can test it.
 
-This is judgment. No precedent was found for one model serving all four uses, or for one person building one [Q1, Q12].
+This is judgment. No precedent was found for one model serving all these uses, or one person building one [Q1, Q12].
 
 ## Why this design
 
-### 1. Each layer uses the evidence that is strongest for it
+### 1. Each layer uses its strongest evidence
 
-| Option | What it does best | Why it is not enough alone |
+| Option | Best at | Not enough alone because |
 |---|---|---|
-| **A. Measured load plus change** | Starts from real load. Brattle used it on 676 of Pepco's 827 DC feeders [M6] | Shows no customers, so no bills or targeting. Brattle reports no model-versus-meter error [Q5] |
-| **B. Library weighted to local buildings** | Gives customers, end uses and upgrades | Matching on public traits is untested against meters [Q4]. Monthly data cannot confirm hours [M7] |
-| **C. Benchmarking-led statistics** | Real monthly energy for about 2,600 large DC buildings [Q3] | No hours, no unbuilt measures, almost nothing under 25,000 sq ft or for single homes [M5, Q3] |
-| **D. Four unconnected tools** | Each ships and is defended alone | Four versions of stock, tariffs and scenarios would drift apart (judgment) |
-| **Recommended: shared library, separable tools** | A for grid, C for large-building energy, B for shape, homes and change | More joins to get right; its consistency benefit is untested [Q12] |
+| **A. Measured load plus change** | Real load; Brattle used it on 676 of Pepco's 827 DC feeders [M6] | No customers, so no bills or targeting |
+| **B. Library matched to local buildings** | Customers, end uses, upgrades | Matching is untested against meters [Q4] |
+| **C. Benchmarking statistics** | Monthly electricity for about 2,600 large buildings [Q3] | No hours; almost nothing under 25,000 sq ft or for houses [M5] |
+| **D. Unconnected tools** | Each ships alone | Stock and tariffs drift apart (judgment) |
+| **Recommended** | A for grid, C for energy level, B for shape and change | More joins to get right |
 
-SynCity, a peer-reviewed New York City model, is precedent for joining C and B. It estimated annual energy statistically, then fitted building shapes to the city's hourly curve, missing held-out hours by 6.4%. Its weights are not unique, and nothing below city level was tested hourly [M5a]. We would use its fit as a cross-check, not as the main method.
+SynCity (New York City) joined C and B, missing held-out hours by 6.4%. It fitted only 1,000 hours of the year and tested nothing hourly below city level [M5a].
 
-**What would change the choice.** If only grid planning matters and Pepco's feeder data arrives, use A alone. If matching fails its test, fall back to A plus C plus the filed-bill tool. If only one use is wanted, build that tool alone.
+**What would change the choice.** If only grid planning matters and Pepco's feeder data arrives, use A alone. If only one use is wanted, build that tool alone.
 
-### 2. A public hourly check now exists, but only for the whole city
+### 2. Measured data has two roles
 
-Pepco posts hourly DC load for three classes (residential, small, large) from March 2020, without a login. Annual residential totals sit within 1–3% of federal (EIA) sales for 2021–2025 [Q5a].
+It **calibrates** the synthetic model and **replaces** it wherever a measurement exists.
 
-- **It can test** the city's hourly shape and each class's summer and winter peaks.
-- **It cannot test** a neighborhood, a rate schedule or an end use.
-- **Cautions.** It is a settlement estimate, not confirmed as metered. EIA and Pepco's page both rest on Pepco's records, so agreement is not independent proof. Reuse terms are unread [Q5a]. This document therefore repeats none of its load figures.
+- **Order of preference.** Annual and monthly energy: the building's own record, then a regression, then the library. Hours: a meter or feeder, then Pepco's class curve (city only), then the library.
+- **Size bias.** Large-building averages overstate smaller buildings by about 21%. A regression including size removes nearly all of it. On zip codes it never saw, it typically misses by 6–8%, and by 21–22% in a bad case [M5].
+- **No double counting.** Measured energy is subtracted from the city total first; the synthetic part is fitted to the remainder.
+- **Hold-out.** Data used to calibrate or replace is never also the test. Results are tested on places left out and on 2025 records nobody has analyzed yet.
+- **Provenance.** Every figure is flagged measured, calibrated synthetic or uncalibrated synthetic.
 
-### 3. The gap in the residential total is mostly a count of homes
+**Blind spot.** Benchmarked commercial buildings cover about 45% of non-residential electricity (new). The rest has no building-level evidence, including federal buildings, which do not report, and those under 25,000 sq ft.
 
-The library shows 2.94 TWh for DC homes; EIA shows 2.59 for 2018. Per home they nearly agree: 9,205 against 9,426 kWh. The library simply holds about 45,000 more dwellings than EIA has customers [M7]. Separately, Pepco's monthly filing runs 10–14% below EIA. Most of the gap is in load served by other suppliers, and master-metered apartments are the best candidate for the home part (inference) [Q5a].
+### 3. The residential gap is mostly energy per home, not a count of homes
 
-So the first build step is to **settle the unit count, with a pass/fail test**. Fitting energy before that would hide a counting error inside the weights. Gas needs the same discipline: the first draft never calibrated it, and an unchecked comparison puts the library well below EIA gas sales [RT1].
+**This reverses the last draft and corrects the second challenge.** The library shows 2.94 TWh for DC homes; EIA shows 2.59 for 2018 [M7]. EIA's customer count leaves out about 54,000 master-metered apartments, but its sales include their energy. Pepco's rate filing gives the count (new):
 
-### 4. Peaks stay uncertain, and we can say by how much only in part
-
-| Source of error | Size | Read it as |
+| 2018 | Dwellings | kWh each |
 |---|---|---|
-| Monthly fit, weights that follow building traits | About ±3% on the city home peak [M7] | Checker's own test, against the library only |
-| Monthly fit, worst case an optimizer can build | −16% to +43% [M7] | Mathematical extremes, not a range to quote |
-| 100 sampled homes, winter peak | −18% to +35% [M4] | Sampling only |
-| Homes across Baltimore's utility area, after calibration | +10% summer, +22% winter [Q1] | One nearby territory, not DC |
-| DC commercial types, peak shape | 5% to 56% [Q5] | 2021 model, by type, partly in-sample |
-| ComStock weather | Only half of DC floor area was simulated on Washington's weather file [M4] | Commercial peaks need correction or a check against Pepco's curve |
-| Weather year | 22 of 31 years were colder than 2024 [M11] | 2024 is too mild for winter planning |
+| Library (31,738 of them vacant) | 319,665 | 9,205 |
+| Pepco individual customers plus master-metered apartments | 328,049 | 7,902 |
 
-Brattle's 10°F "one-in-ten" morning also looks too mild. About one year in three reached it, and a true one-in-ten is nearer 6°F, by the checker's count of NOAA records [M11].
+The counts differ by 3%. The library uses about **16% more per home**. To match 2025 homes, the library must be cut by about a quarter, in every season (new). That scaling is a correction, not evidence that the model works. The table needs an independent check before anyone relies on it.
 
-### 5. Bills split into a part that can be filed and a part that cannot
+### 4. Tests must be able to fail
 
-**Filing-grade.** The rate arithmetic reproduces Pepco's filed distribution bills to the cent for Schedule R and one demand class [Q10]. Class targets, proof of revenue and the usage ladder need no building model [M10].
+"Same as last year" predicts 2025 city sales within 2% (rerun), so matching city sales proves nothing. Each test now has a simple rival to beat:
 
-**Illustrative.** Who pays more or less. Even with filed customers and block totals matched exactly, the share of homes paying more can lie anywhere from 35% to 90% under plausible usage limits (checker's test) [M10]. Pepco's bill-frequency table is the only request found that would narrow this. Without it we can claim bills at stated usage levels, class revenue and break-even usage, but no winners and losers.
+| Test | Trial result | Unlocks |
+|---|---|---|
+| Electricity of zip codes left out of the fit (gas not yet tried) | Regression misses by 6% on average; type averages 9%, raw library 10% (new). It can pass | Neighborhood annual and monthly energy, benchmarked building types only |
+| City seasonal peaks on Pepco's class curve | Weather model beats copying last year for homes in winter; not for homes in summer or for commercial (new) | City hourly results, by class and season |
+| Matched homes against plain averages | Not yet run | Version 1B |
+| Neighborhood hours | **No public test exists** | Nothing |
 
-## What the model supports, by use and scale
+Trials used data already seen, so they are not passes. The locked data decides: 2025 benchmarking now, and Pepco's hourly page after winter 2026–27 and summer 2027. Until then, city hourly results are labelled "trial only".
 
-| Use | Scale | Supports | Confidence | What would raise it |
-|---|---|---|---|---|
-| **Planning** | City | Annual and monthly energy and emissions change, by sector | Medium; level is fitted | Settled unit count; gas fit; held-back year |
-| | Neighborhood | Annual change per home and in total. **No kW** until matching passes | Low | Local load data; more matched samples |
-| **Grid** | City | Hourly change on Pepco's class curve, by season and cold-weather case | Medium-low | Pepco's answers on classes; colder-year load |
-| | Substation, feeder | Nothing yet | None | Pepco's hourly load, ratings and link tables |
-| **VPP** | City | One-hour home shed; low, middle and high enrollment | Low; borrowed rates | DC program results; device tests |
-| | Neighborhood | Share of eligible homes only | Low | Feeder peak hours |
-| **Microgrid** | City | A list of sites worth a look | Low | Owner contact; metered data |
-| | One metered site | Early feasibility: size, cost, survival odds | Medium-low | Interval data; interconnection answer |
-| **Bills** | Class | Distribution bill at any usage; class revenue | High for tested schedules | Supply, rider and gas tests |
-| | Neighborhood, distributions | Illustrative only | Low | Bill-frequency table |
+### 5. Peaks and winters stay uncertain
 
-**Coverage, stated plainly**
+- A hundred sampled homes miss the winter peak by −18% to +35% [M4], or ±28% over the whole year [Q4]. Both are sampling error only.
+- DC commercial peak shapes were off by 5% to 56%, by building type [Q5]. Only 8 of 93 commercial groups have enough models on Washington weather to support a peak (rerun).
+- Washington reached 8°F in 2018. Pepco's hourly page, which starts in 2020, includes 9°F and 10°F days (new). A one-in-ten winter is nearer 6°F [M11], beyond the evidence.
+- Pepco's page nets out customer solar and probably excludes losses [Q5a]. Both are now handled.
 
-- Homes are about 24% of DC's electricity (calculated from 2023 sales [Q5]). A homes-only case is not city planning, so version 1 must include commercial buildings.
-- The published home heat pump fits 63% of DC's sample homes, and 49% of those in buildings of five or more units [Q13]. The rest need a calculated heat pump load, labelled as such.
-- **Apartments are the weakest sector.** They are 54% of modelled homes [Q3]. Common-area load is in neither library [Q4], and central systems fall outside OCHRE, the home-device simulator, which is not ready for DC homes [Q2].
-- ComStock covers about 63% of commercial floor area nationally. Universities, laboratories and worship are missing [Q3, Q4]. We model them from their own benchmarking, or leave them visible in the residual.
-- ResStock 2025 has no air-source heat pump plus envelope package, and no flexible load for newly electrified homes [Q6].
+### 6. Bills split into what can be filed and what cannot
 
-**VPP.** Enrollment moves kW more than any device assumption, and moves dollars about as much as the capacity price [M8]. DC's primary cost test is societal; total resource cost is secondary [Q11]. PJM's minimum is 100 kW, with its new aggregation route opening in February 2028 [Q7].
+**Filing-grade.** The arithmetic reproduces Pepco's filed distribution bills to the cent for Schedule R and one demand class [Q10].
 
-**Microgrid.** Screen law and interconnection before sizing. In DC a microgrid serving several customers is a public utility and needs a certificate. The campus class means one customer behind one meter [Q8]. There is no accepted dollar value for resilience, so report hours survived and a break-even value [M9].
+**Illustrative.** Who pays more or less. In one invented rate change, filed totals alone left the share of homes paying more anywhere from 35% to 90% [M10]. That range is not a general finding; each case needs its own. Only Pepco's bill-frequency table would narrow it.
+
+## Two ways to build version 1
+
+Days are the principal's time and are judgment.
+
+| | **1A: lite (recommended first)** | **1B: full (added to 1A)** |
+|---|---|---|
+| How | Benchmarking, regression, assessor data, Brattle's published equipment shares, calculated heat pump, class curve | Library homes matched to each neighborhood, published upgrades, repeated sampling |
+| Can claim | City energy and emissions change by sector; neighborhood annual energy, tested for large buildings only; which large buildings to target; city heating load by hour | Adds home hours by end use, savings by housing type, and the base for VPP and bill spreads |
+| Cannot claim | Home end uses; who saves | Neighborhood kW |
+| Effort | 10–15 days | 12–22 more |
+
+The District planned its own city strategy with an Excel model of floor area and energy intensity [Q12]. Simulated change is not shown to be better than calculated change [M2].
+
+## What the model supports
+
+| Use | Scale | Supports | Confidence |
+|---|---|---|---|
+| **Planning** | City, level | Energy by sector | Medium: fitted |
+| | City, change | Electrification and efficiency effects | **Low:** depends on gas use, heating mix and heat pump performance |
+| | Neighborhood | Annual only | Low; medium-low for benchmarked types |
+| **Targeting** | Large buildings | Ranked list by excess use | Medium-low until tested |
+| | Homes, by tract | Where eligible homes are likely, not who saves | Low; untestable |
+| **Grid** | City | Hourly change on the class curve | Low until locked seasons are tested |
+| | Feeder | Nothing until Pepco's data arrives | None |
+| **VPP** | City | One-hour shed; three enrollment levels | Low |
+| **Microgrid** | City | List of sites worth a look | Low |
+| | One metered site | Early feasibility: size, cost, survival | Medium-low |
+| **Bills** | Class | Distribution bill at any usage | High for tested schedules |
+| | Spread | Illustrative | Low |
+
+**Coverage.** Homes are about 24% of DC electricity [Q5], so version 1 includes commercial buildings. District heating serves about 20% of modelled commercial floor area (rerun) and is now its own fuel. The library explains only 35% of commercial gas sales (rerun); the rest is reported as unexplained, not scaled. The published home heat pump fits 63% of DC sample homes [Q13]; the commercial one, 78% of floor area (rerun).
+
+**VPP.** In DC the order is local peak shaving, then PJM demand response, then PJM's aggregation route from February 2028 [Q7]. In one New York winter-2040 study, enrollment moved kW more than any device assumption [M8]. The societal cost test is withdrawn until avoided costs and program costs are supplied.
+
+**Microgrid.** Screen law and interconnection first: serving several customers makes a DC microgrid a public utility [Q8]. Default pass mark: critical load survives 72 hours from 95% of start times, over several weather years (judgment; DC hub guidance plans for 72 hours [Q8]).
+
+**Wider resilience is out of the first versions**: homes in a heat or cold outage, hubs, neighborhood need. The library reports load, not indoor temperature. This narrows your stated purpose and needs your agreement.
 
 **Neighborhood warning, to print on every result:** *Do not use this to decide whether your street's equipment is adequate.*
 
-**Other cities.** The method transfers; DC's data does not. DC reports to EIA as a state, so its city sales are free. Elsewhere the utility must supply city totals. Monthly building data and hourly class curves are also rare. ComStock 2025 releases overstate weights in 27 states, though not in DC [M4].
+**Other cities.** The method transfers; DC's free city sales, monthly building data and hourly curves mostly do not. ComStock 2025 releases overstate 27 states, not DC [M4].
 
-**Who can defend it.** The principal can present it as screening. A contested filing also needs a rates expert, and network claims need a power engineer (judgment).
+**Who can defend it.** The principal, as screening. A contested filing also needs a rates expert; network claims need a power engineer (judgment).
 
 ## Decisions for the principal
 
-All defaults are judgment.
+| # | Decision | Default | Why | Depends on |
+|---|---|---|---|---|
+| 1 | One model or shared library? | **Shared library, separate tools** | Uses need different bases | Wanting more than one use |
+| 2 | Lite or full version 1? | **1A, then decide** | Cheaper; its tests look passable | Need for home hours |
+| 3 | Which first? | **Filed bills, then 1A** | Already reproduces filings | Live proceedings |
+| 4 | Which year? | **2025 buildings, 2018 weather** | Clients ask about today | Unit-count check |
+| 5 | What is a neighborhood? | **Joined tracts: 1,000+ dwellings, 20+ benchmarked buildings** | Matches the scale tested | Your clients' areas |
+| 6 | What may its report show? | **Annual only; no kW** | Nothing tests kW | Pepco feeder data |
+| 7 | Leave wider resilience out for now? | **Yes** | No suitable tool yet | Client demand |
+| 8 | Electrify commercial buildings in version 1? | **Yes** | 76% of electricity is not homes | Boiler assumptions |
+| 9 | Use Pepco's hourly page? | **Internally; publish nothing new** | Terms unread | Exelon's terms; Pepco |
+| 10 | Keep this repository public? | **Make it private until reviewed** | It names a regulator's error, criticizes Brattle, holds derived Pepco figures and shows our data strategy | Your openness goals |
+| 11 | How much effort? | **Bills plus 1A: 18–30 days**, with a stop after each. Through all four uses, 57–97; everything, 80–142 | Asserted, not evidenced; could double | Budget |
+| 12 | Outside reviewers? | **Rates expert, power engineer, DC counsel**, as each use nears a client | Limits above | Budget |
 
-| # | Decision | Recommended default | Depends on |
+## Data requests, ranked
+
+| Rank | Who | Exactly what | Unlocks |
 |---|---|---|---|
-| 1 | One model, or a shared library with separate tools? | **Shared library, separate tools** | Whether you need more than one use |
-| 2 | Which year and which totals? | **Today's buildings (2025) under the library's 2018 weather**, fitted to EIA electricity and gas sales, weather-adjusted from 2022–2025. Pepco's filing as a sensitivity | Unit-count result; Pepco's explanation |
-| 3 | Which use first? | **Filed-bill tool, then city planning** | Any live proceeding or client need |
-| 4 | Does version 1 electrify commercial buildings? | **Yes**, with coverage printed | How many DC models each ComStock package covers |
-| 5 | What may a neighborhood report show? | **Annual change only, no kW**, until matching passes | Your tolerance for being misread |
-| 6 | May we use and publish results from Pepco's hourly page? | **Use for internal testing; publish no figures** until terms are read | Exelon's terms or Pepco's consent. The public Q5a finding already holds derived figures, so decide this soon |
-| 7 | Which test places? | **Two:** a neighborhood on radial feeders, and a one-customer, one-meter microgrid site | An owner who will share meter data |
-| 8 | How much effort, and which outside reviewers? | **Stop and review after 15 working days**; hire a rates expert, a power engineer and DC counsel as each use nears a client | Budget. All day counts are asserted, not evidenced [Q13] |
+| 1 | Pepco | Hourly load by feeder and substation (2024, earlier if held; at least eight radial groups), ratings, transfers, customers by class, solar, building-to-feeder table, permission to publish | Every neighborhood hourly result, and its only test |
+| 2 | Pepco | Bills by kWh band and season; by kW and load factor | Who pays more [M10] |
+| 3 | Pepco | Master-metered apartment counts and definition; whether vacant homes keep accounts; class definitions, losses and reuse terms for the hourly page | Unit count; public use of the hourly test |
+| 4 | DOEE, Architecture 2030 | Zero Cities DC building file; Roadmap building types; Clean Energy DC workbook; audits | Second stock count; heating equipment [M3a, Q12] |
+| 5 | GSA, universities, district plants | Annual energy and steam by building | The commercial blind spot |
+| 6 | A site owner | Meter data, critical services, one-line diagram | First microgrid study [Q8] |
+| 7 | PSC staff | Avoided-cost inputs; the CO2 error below | Cost tests [Q11] |
 
-## Data requests only the principal can make
-
-| Rank | Ask | Unlocks |
-|---|---|---|
-| 1 | **Pepco:** bill-frequency table (bills by kWh band and season; by kW and load factor) | Any claim about who pays more [M10] |
-| 2 | **Pepco:** 2024 hourly load by feeder and substation, earlier years if held, ratings, transfers, customers by class, feeder-to-substation and building-to-feeder tables, permission to publish | Everything below city level. Only 2024 is documented to exist [M6] |
-| 3 | **Pepco:** class and profile definitions on the supplier page, reuse terms, treatment of master-metered apartments, why its filing is below EIA | Unit count; public use of the hourly check [Q5a] |
-| 4 | **DOEE and Architecture 2030:** the Zero Cities DC building file, the Roadmap's building types and maps, the Clean Energy DC workbook, audit records | A second stock count; equipment evidence [M3a, Q12] |
-| 5 | **A site owner:** meter data, critical services, one-line diagram | The first microgrid study [Q8] |
-| 6 | **PSC staff:** the CO2 error noted below; pilot status | Safe benefit-cost work [Q11] |
-
-If Pepco says no, city planning, class bills, a metered-site microgrid and a rough VPP screen still stand. Feeder results and bill distributions do not.
+If Pepco refuses, city planning, targeting, class bills and one-site microgrids still stand.
 
 ## Risks and open questions
 
-- **Matching fails.** The specification sets a fail condition and a fallback.
-- **The heating-fuel mix is wrong.** Low gas with high winter electricity would point there. Every heat pump result depends on it.
-- **Brattle's numbers get over-used.** Its "52%" growth does not fit its own 2.3% a year; use 3,040–3,210 MW as the 2040 range [M11]. Its 2024 peak is about 15% above the page's city peak, and losses explain under half of that [Q5a].
+- **Heating mix or heat pump performance is wrong.** Every electrification result depends on both. No commercial boiler-replacement efficiency source was found.
+- **Legal.** Using a page offered "for informational" purposes with unread terms [Q5a], or presenting microgrid sizing without a licensed engineer, may create liability (judgment). Ask counsel.
+- **Brattle over-used.** Use 3,040–3,210 MW as its 2040 range [M11], and compare growth, not level.
 - **Rates change.** The Court of Appeals vacated the rate order; current rates are provisional [Q10].
-- **AI-written code looks right and is not.** Tests compare with outside figures the agents cannot edit.
-- **Open:** the unit count; commercial heat pump coverage in DC; common-area load; DC's replacement rate; the final microgrid rule; whether ResStock 2026, now arriving without documentation [Q2], should replace 2025.
-
-## What changed since the first draft, and why
-
-| First draft | Now | Why |
-|---|---|---|
-| One adjusted load feeds every use | Shared library; four separable tools | Uses already needed different bases [RT1] |
-| "City totals with confidence" | "Fitted, not confirmed" | The test was circular [RT1] |
-| No local hourly check | City check exists | Pepco's hourly page [Q5a] |
-| Library may use too much power | Library may count too many homes | M7 Check |
-| Benchmarking checks intensity | Benchmarking sets the level | Better evidence than library level [M5] |
-| Homes-only heat pumps | Commercial and calculated states added | Homes are about 24% of load |
-| Bill distributions as an output | Illustrative until Pepco's table arrives | M10 Check |
-| 2018 buildings | 2025 buildings, 2018 weather | Clients ask about today |
-
-## Appendix: side matters and exclusions
-
-- **PSC benefit-cost workbook (draft 20250218.03).** Its priced CO2 rates for 2025–2029 are wrong, understating avoided CO2 value by 41–68% in those years and about 34% over 2026–2035. The pasting cause is an inference; whether the PSC knows is not established [Q11-workbook-verification]. Do not use it in a filing without raising this.
-- **Excluded:** M3b (Zero Cities webinar), status unchecked. All other findings passed with corrections.
-- **Not relied on:** 829 MW as a DC home peak [M7]; the VPP study's 500-home example [M8]; the Roadmap's 3,650 MW [M2]; Oak View as a mixed-use precedent [Q2].
-
-The build is in `synthesis/model-specification.md`.
+- **AI-written code looks right and is not.** Reference values sit where agents cannot edit them.
+- **PSC workbook.** Its 2025–2029 CO2 rates are wrong, understating avoided CO2 value by 41–68% in those years [Q11-workbook-verification]. Do not file with it.
+- **Excluded:** M3b (unchecked).
 
 ## Response to the first challenge
 
-"Spec" is the specification; "Rec" is this file.
-
-| # | Response | Where addressed |
+| # | Response | Where |
 |---|---|---|
-| 1 | Accepted. The claim is withdrawn; held-back data and hourly shape are the tests. Full independence is **not closable** with public data, since both sources rest on Pepco's records | Rec 2–3; Spec 6 |
-| 2 | Accepted | Rec, Coverage; Spec 5.7, 9 |
-| 3 | Accepted, and overtaken: Pepco's page is better than the E-12 charts | Rec 2; Spec 5.2, 6 |
-| 4 | Accepted. **Not closable** without Pepco's table | Rec 5; Spec 7.4 |
-| 5 | Accepted. Both are weighed; the design is reframed around them | Rec 1 |
-| 6 | Accepted | Rec, Other cities; Spec 3.3 |
-| 7 | Accepted. Effort remains asserted | Decisions 2, 3, 8 |
-| 8 | Accepted. EIA gas series added with tests. The 0.71 and 0.35 ratios stay unchecked | Spec 5.5, 6 |
-| 9 | Accepted, by a different route: fit today's stock directly, so no 2018-to-today step is needed | Spec 5.1, 5.5 |
-| 10 | Accepted. Hourly rule, geography and uses set | Spec 5.6 |
-| 11 | Accepted. Bands, limits, solver and pass rules given; all are judgment | Spec 5.3–5.5 |
-| 12 | Accepted. A carry-over rule is set and run both ways | Spec 5.7 |
-| 13 | Accepted | Spec 5.4 |
-| 14 | Partly. Filed kWh, customers and blocks are constraints; billed kW is a test only, because the demand spread cannot be fitted. Filed totals are a forecast | Spec 5.8, 7.4 |
-| 15 | Accepted | Spec 7.4 |
-| 16 | Accepted. The method is judgment and gives illustrative results only | Spec 5.8 |
-| 17 | Accepted. Campuses come from benchmarking in version 1; custom models come later | Spec 5.6, 9 |
-| 18 | Accepted. The rule is dropped; each tool names its base | Spec 2 |
-| 19 | Accepted. Tests are tied to a release; 2025.3 is the DC default | Spec 3.1, 5.3 |
+| 1 | Accepted; redone. City sales no longer count as a test | Rec 4; Spec 6 |
+| 2 | Accepted | Coverage; Spec 5.6 |
+| 3 | Accepted; E-12 restored for 2018 | Spec 5.2 |
+| 4 | Accepted; bound recomputed per case. Needs Pepco's table | Rec 6; Spec 7.4 |
+| 5 | Accepted | Rec 1 |
+| 6 | Accepted | Spec 3.3 |
+| 7 | Accepted; totals shown | Decision 11 |
+| 8 | Accepted; both gas ratios rerun and printed | Spec 5.3 |
+| 9 | Accepted | Spec 5.3 |
+| 10 | Accepted; solar and weather fixed | Spec 5.4 |
+| 11 | Accepted; neighborhood defined | Spec Terms, 5.5 |
+| 12 | Accepted | Spec 5.6 |
+| 13 | Accepted; gates redesigned | Spec 6 |
+| 14 | Partly; billed kW is a test only | Spec 5.7 |
+| 15 | Partly; two cost-shift tests are out until inputs arrive | Spec 7.4 |
+| 16 | Accepted | Spec 5.7 |
+| 17 | Accepted | Spec 5.4 |
+| 18 | Accepted | Spec 2 |
+| 19 | Accepted | Spec 3.1 |
 | 20 | Accepted | Spec 7.3 |
-| 21 | Accepted, except workplace and fleet charging, left out | Spec 5.7, 11 |
-| 22 | Accepted. Effective sample size and a borrowed-share limit | Spec 5.4, 8 |
-| 23 | Accepted. All rows restored | Spec 8 |
-| 24 | Accepted. Listed as a required input | Spec 3.2, 7.4 |
-| 25 | Accepted. A targeting table is added | Spec 7.5 |
-| 26 | Accepted | Rec, Risks; Spec 12 |
-| 27 | Accepted. Exception: a metered site with the owner's consent | Spec 1, 7.3 |
-| 28 | Accepted. Each test is labelled E (evidence) or J (judgment) and has a number or a defined output | Spec 5–7 |
-| 29 | Accepted. Like-for-like years used; the gap is mostly dwelling count | Rec 3 |
-| 30 | Accepted | Appendix |
+| 21 | Accepted, except workplace and fleet charging | Spec 5.6, 11 |
+| 22 | Accepted; rowhouse limit stated | Spec 5.5 |
+| 23 | Accepted | Spec 8 |
+| 24 | Accepted; dated sources given | Spec 3.2 |
+| 25 | Accepted; now has version and test | Spec 7.5, 9 |
+| 26 | Accepted | Spec 12 |
+| 27 | Accepted | Spec 1 |
+| 28 | Accepted; pass marks and labels completed | Spec 6, 7.3 |
+| 29 | Accepted; answer now reversed | Rec 3 |
+| 30 | Accepted | Risks |
+
+## Response to the second challenge
+
+Every reviewer calculation relied on was rerun and reproduced.
+
+| # | Response | Where |
+|---|---|---|
+| 1 | Accepted. No test releases neighborhood kW | Rec 4; Spec 6 |
+| 2 | Partly. Vacancy figures reproduce, but the gap is use per home, not vacancy | Rec 3; Spec 5.1 |
+| 3 | Accepted; made the default | Two ways; Spec 9 |
+| 4 | Accepted | Spec 7.5, 9 |
+| 5 | Accepted; narrowing put to you | Decision 7; Spec 1 |
+| 6 | Accepted; no longer a gate | Spec 6 |
+| 7 | Accepted; report only | Spec 6 |
+| 8 | Accepted; must beat last year's bills | Spec 6, G3 |
+| 9 | Accepted | Spec 5.6, G7 |
+| 10 | Accepted; allowance fitted elsewhere, tested on other places | Spec 6, G4 |
+| 11 | Accepted; colder days also found | Spec 5.2 |
+| 12 | Accepted | Spec 5.2 |
+| 13 | Accepted | Spec 5.2, 7.1 |
+| 14 | Accepted | Spec 5.5 |
+| 15 | Accepted | Spec 5.4 |
+| 16 | Accepted | Spec 5.4 |
+| 17 | Partly. Rooftop units have a source; boilers and plants only an assumption | Spec 5.6 |
+| 18 | Accepted | Spec 5.3 |
+| 19 | Accepted; not scaled | Spec 5.3 |
+| 20 | Accepted | Rec 6; Spec 7.4 |
+| 21 | Accepted; claim removed | Rec 3 |
+| 22 | Accepted; claim and level figures removed. Test errors in percent remain | Rec 4 |
+| 23 | Accepted | VPP |
+| 24 | Accepted | Spec 7.2 |
+| 25 | Accepted; test withdrawn | Spec 7.2 |
+| 26 | Accepted | Spec 7.3 |
+| 27 | Accepted | Spec 7.3 |
+| 28 | Accepted | Spec 4 |
+| 29 | Accepted | Decision 5; Spec Terms |
+| 30 | Accepted; still untried | Spec 5.5, 10 |
+| 31 | Accepted | Spec 9 |
+| 32 | Accepted | Rec 2; Spec 5.4 |
+| 33 | Accepted | Supports table |
+| 34 | Accepted | Decision 11 |
+| 35 | Accepted | Decision 10 |
+| 36 | Accepted | Risks |
+| 37 | Accepted | Spec 5.7, 7.2 |
+| 38 | Accepted | Spec 5.2 |
+| 39 | Accepted | Rec 1; Spec 6 |
+| 40 | Accepted; both explained | Rec 5; Spec 8 |
+| 41 | Partly. Supply-rate dates sourced; tariff sheets not yet pulled; census host blocked here | Spec 3.2 |
+| 42 | Accepted; closed | Coverage; Spec 5.6 |

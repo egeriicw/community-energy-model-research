@@ -1,52 +1,109 @@
 # Community energy model: specification
 
-**Date:** 2026-12-23 · **Status:** second draft, for the principal's approval. Read with `synthesis/recommendation.md`.
+**Date:** 2026-12-23 · **Status:** third draft, for the principal's approval
 **Basis:** checked findings Q1–Q13, Q5a and method studies M1–M11, as corrected by their Checks. M3b is excluded (unchecked).
-**Labels:** **E** = rests on checked evidence, cited. **J** = judgment. **U** = unchecked figure from the first challenge [RT1, `synthesis/red-team-1.md`]. An uncited design detail is J. Every numeric threshold carries a label.
+**Labels:** **E** = checked evidence. **C** = a checker's own calculation. **N** = calculated for this revision, unchecked (`analysis/synthesis-3/`). **RT2** = the second reviewer's calculation, rerun here and reproduced. **J** = judgment, as is any uncited design detail.
 
 **Terms**
 
 | Term | Meaning |
 |---|---|
-| Library | Published ResStock (homes) and ComStock (commercial) load profiles |
+| Library | ResStock (homes) and ComStock (commercial) load profiles |
 | State | A profile's condition: baseline, one published upgrade, or a calculated heat pump |
-| Effective sample | `(Σw)² ÷ Σw²` over *unique* library profiles; the real sample size once weights are uneven |
+| Effective sample | `(Σw)² ÷ Σw²` over *unique* library profiles |
 | Class curve | Pepco's hourly settlement estimate for residential, small and large classes |
+| Billed units | Schedule R customers plus master-metered apartments (Schedule MMA, billed per dwelling) |
+| Neighborhood | Adjoining census tracts with at least 1,000 dwellings and 20 benchmarked buildings (J; see 8). Smaller areas are merged |
 | Residual | Control total minus modelled load |
-| Snapback | Extra load just after a flexibility event |
 
 ## 1. Purpose and non-goals
 
 **Purpose.** Let one consultant with AI agents and open tools answer planning, grid, VPP, microgrid, bill and targeting questions for a US city and its neighborhoods. DC is the test case.
 
 **Non-goals**
-- Results for a named building, customer or address [Q4, Q11]. *One exception:* a metered site whose owner consents.
-- Feeder or transformer overload findings without measured load and ratings [Q9].
+- Results for a named building, customer or address [Q4, Q11]. *Exceptions:* a metered site whose owner consents, and already-published energy.
+- Feeder or transformer findings without measured load and ratings [Q9].
 - Customer settlement, real-time control, firm capacity offers to PJM, or microgrid engineering design [Q7, Q8].
-- Adoption forecasts (scenarios are "what if" [Q6]) or a new simulation engine.
+- Adoption forecasts (scenarios are "what if" [Q6]).
+- **Wider resilience, in the first versions:** indoor temperatures in an outage, hub catchments, neighborhood need. The library reports load, not survivable conditions, and OCHRE is not ready for DC homes [Q2]. Only a metered site is served (7.3).
 
 ## 2. Architecture
 
 ```
-Sources → registry → stock + unit count → match library → reconcile → shared tables
-Benchmarking sets large-building level ↗        Sales, gas, class curves ↗
-Shared tables + scenarios + tariffs → GRID | VPP | MICROGRID | BILLS | TARGETING
+Sources → registry → stock → MEASURED LAYER ─┐
+                      └→ calibrated synthetic ┴→ shared tables → GRID | VPP | MICROGRID | BILLS | TARGETING
 ```
 
-Tools share tables, never each other's code. Each can run and be reviewed alone. **They do not share one base load.** Each names its own:
+Tools share tables, not code. Each names its own base load:
 
 | Tool | Base load |
 |---|---|
-| Grid, city | Class curve. Pepco substation or feeder load replaces it on arrival |
-| VPP | Published flexibility runs, weighted; compared with the class curve |
+| Grid, city | Class curve. Substation or feeder load replaces it on arrival |
+| VPP | Published flexibility runs, compared with the class curve |
 | Microgrid | The site's own meter or bills |
 | Bills, filing-grade | Filed usage levels; no building load |
 | Bills, illustrative | Weighted library homes |
-| Planning and targeting | Reconciled stock model |
+| Planning, targeting | Measured buildings plus calibrated synthetic |
 
-Files are Parquet, queried with DuckDB, on a laptop; twelve home states reduce to an estimated 5.5 GB. Cloud is for custom simulation only, capped at $500 a round (J) [Q13].
+**Stack:** a laptop; cloud only for custom simulation, capped at $500 a round (J) [Q13]. Parquet, Python, DuckDB, GeoPandas, SciPy, scikit-learn, Snakemake, pytest, Quarto. Pin `nlr-pysam` 8.0.0, REopt.jl 1.1.0 with HiGHS, OpenDSSDirect.py 0.9.4 [Q2]. REopt.jl is untried here.
 
-**Stack:** Python, DuckDB, GeoPandas, SciPy (or `empirical_calibration`), Snakemake, pytest, Quarto. Pin `nlr-pysam` 8.0.0, REopt.jl 1.1.0 with HiGHS, OpenDSSDirect.py 0.9.4 [Q2]. REopt.jl has not been run in this programme.
+### 2.1 Design principle: measured data has two roles
+
+Set by the principal. Large-building energy and grid load (1) **calibrate** the synthetic model and (2) **replace** synthetic data wherever a measurement exists. Synthetic profiles fill only the rest.
+
+**Order of precedence.** Use the first source available.
+
+| Quantity | First | Second | Third | Last |
+|---|---|---|---|---|
+| Annual energy, building | Its screened benchmarking record | Its record from another year, weather-adjusted | Size regression × floor area | Library intensity |
+| Monthly energy, building | Its measured months | Gaps filled by its own weather fit (5.4) | Annual × the type's fitted base, heating and cooling | Library months |
+| Hourly shape, building | Owner's interval meter | Library shape scaled to measured months | Library shape scaled to regression | Library shape |
+| Hourly shape, group | Feeder or substation load | Class curve (city only) | Sum of buildings | – |
+| Peak, group | Feeder or substation load | Class curve (city only) | Sum of building *hours*, with range; never added peaks | – |
+| Homes, energy | None measured by home | Class sales ÷ billed units | – | Library |
+
+### 2.2 Carrying calibration to unmeasured buildings
+
+1. For each measured building and fuel, fit base, heating and cooling (5.4).
+2. Regress log energy intensity on type, log floor area, type × log area, vintage and fuel, with a penalty (ridge). Use no location input. Correct the back-transform by type so that measured energy is recovered.
+3. **Handle size.** Large-building averages overstate buildings of 10,000–50,000 sq ft by 21%; a regression with size errs by −2% (E [M5]). On 2024 data the figures were +17% and −6%, and the raw library +12% (N). Never carry a type average across sizes.
+4. **Below 10,000 sq ft there is no measurement.** Hold size at 10,000, flag the record "extrapolated", and show the library value as the other end of the range.
+5. Pool types with fewer than 15 measured buildings (J).
+6. Apply the predicted base, heating and cooling to the library shape.
+7. Assessor floor area raises the typical single-building miss from about a quarter to a third [M5]. Run both areas where both exist.
+
+**Expected error, zip-code-sized area:** 6–8% typically, 21–22% in a bad case, before floor-area error, for benchmarked types only (E [M5]). Federal buildings, houses and buildings under 25,000 sq ft have no accuracy evidence [M5].
+
+### 2.3 No double counting
+
+For each class, fuel and month: `control total = Σ measured + Σ synthetic (unmeasured only) + residual`.
+
+- Every building carries one ID and one source per quantity. When a measurement arrives, its synthetic record is **deleted**, not adjusted.
+- Subtract measured energy from the control total *first*. Weight and calibrate the library to the remainder.
+- Bring both sides to one weather year first.
+- A campus parent record replaces its children, never adds to them.
+- An apartment building's benchmarked total includes tenants. Assign it to billing classes by filed shares, or test residential and non-residential as one sum.
+- Measured grid load *replaces* the sum of buildings, which then only divide it up.
+
+**Test (J):** replace any one synthetic building with a measurement and refit. The city total must not move by more than 0.1%, and the building must appear once.
+
+### 2.4 Hold-out rule
+
+Data used to calibrate or replace is never also the test. The locked set is recorded *before any fit* and opened once per release.
+
+| Measured data | Calibrates | Locked for testing |
+|---|---|---|
+| Benchmarking | 2022–2024 | **Time:** all 2025 records. **Place:** each zip code is predicted with its own buildings left out of the fit. **Building:** a random 10%, left out of the fit and scored one by one |
+| Class curve | 2022, 2023, 2025; 2026 to November | **Time:** winter 2026–27 and summer 2027 |
+| EIA sales | Three years before the test year | The test year, rolling |
+| Feeder load, if supplied | Three of every four feeder groups | **Place:** one group in four. **Time:** one winter and one summer month everywhere |
+| Pepco filings | Customers, kWh, blocks | Billed kW and load factors |
+
+**Already spent.** The trials in section 6 used 2022–2024 benchmarking and the class curve to February 2026. They are *not* passes. The 2025 records were counted, not analyzed.
+
+After results are recorded, refit on everything and release. Measured records, *including* locked ones, then replace synthetic ones. The recorded error describes unmeasured buildings only. Next year's data replaces an opened set.
+
+**Provenance.** Every output record carries, separately for annual, monthly, hourly and peak: **M** measured, **C** calibrated synthetic, or **U** uncalibrated synthetic. A benchmarked office is M for energy, C for hours. Totals print kWh shares.
 
 ## 3. Inputs
 
@@ -54,44 +111,42 @@ Files are Parquet, queried with DuckDB, on a laptop; twelve home states reduce t
 
 | Source | Use | Access and cautions |
 |---|---|---|
-| ResStock 2025.1 | Homes | OEDI data lake, folder `2025/resstock_amy2018_release_1`. DC: 1,259 homes, 319,665 dwellings, 2.94 TWh [Q2]. Weather year 2018 |
-| ComStock 2025.3 (DC default, J) | Commercial shapes | Same data lake. DC: 1,662 unique models [Q4]; about 6.16 TWh (U). Release 2026.1 (1,680 models, 6.86 TWh) likely overstates school heating and cooling, and lacks humidification in many large offices [Q2, Q13]. Run it as a comparison |
+| ResStock 2025.1 | Homes | OEDI data lake, `2025/resstock_amy2018_release_1`. DC: 1,259 homes, 319,665 dwellings, 2.94 TWh [Q2], of which 31,738 dwellings are vacant (RT2) |
+| ComStock 2025.3 (DC default, J) | Commercial shapes | Same data lake. DC: 1,662 unique models [Q4]; 6.16 TWh (first review's figure, rerun). Release 2026.1 (6.86 TWh) likely overstates school heating and cooling [Q2, Q13] |
 
-Rules:
-- Never use the library's bill columns [Q2].
-- A ComStock weight is a **count of buildings**, not floor area [M4].
-- Accept an upgrade only if the upgrade's *metadata* lists the sample. The heat pump folder holds 1,259 files, but only 797 homes were changed [Q13].
+- Never use the library's bill columns [Q2]. Use *total* columns, not net of solar.
+- A ComStock weight counts **buildings**, not floor area [M4].
+- Accept an upgrade only if its *metadata* lists the sample: the heat pump folder holds 1,259 files, but 797 homes changed [Q13].
 - Keep 15-minute totals plus heating, cooling and water heating; keep other end uses hourly [Q13].
 
 ### 3.2 DC sources
 
 | Source | Fills | Access and cautions |
 |---|---|---|
-| Assessor tables (CAMA), tax extract | Use, area, vintage; heating type for homes only | DC GIS services, `maps2.dcgis.dc.gov`, `Property_and_Land_WebMercator` layers 23–25, 53. Commercial area is zero in 7% of records [Q3] |
-| Unique Building Identifier layer | Joins | `Facility_and_Structure_WebMercator` layer 17; 185,695 rows. Exact match: 96% of residential, 57% of commercial records, no condominium units [Q3] |
-| Energy benchmarking | Monthly electricity (about 2,600 buildings) and gas (about 2,100), from 2018 | `Environment_Energy_WebMercator` layer 45. Self-reported; campuses are single records [Q3] |
+| Assessor tables (CAMA), tax extract | Use, area, vintage; heating type for homes only | `maps2.dcgis.dc.gov`, `Property_and_Land_WebMercator` layers 23–25, 53. Commercial area is zero in 7% of records [Q3] |
+| Unique Building Identifier layer | Joins | `Facility_and_Structure_WebMercator` layer 17. Exact match: 96% of residential, 57% of commercial records, no condominium units [Q3] |
+| Energy benchmarking | Monthly electricity (about 2,600 buildings) and gas (about 2,100), from 2018; owner of record | `Environment_Energy_WebMercator` layer 45. Self-reported [Q3] |
 | GSA, campus, hospital, affordable housing, District layers | Institutional and critical sites | DC Open Data [Q3] |
-| EIA-861M | Monthly electricity sales, customers | `eia.gov/electricity/data/eia861m`. Final DC data seen for 2018 and 2022–2025 [Q5] |
-| EIA DC gas, residential and commercial | Monthly gas | `N3010DC2` and `N3020DC2` files [RT1]; verify on download |
-| Pepco class curves and profiles | Hourly test and city base | `supplierrt.pepcoholdings.com`, `SalesWithoutUFE.aspx` and `ProfileData.aspx`. **Keep raw data out of the repository.** Reuse terms unread [Q5a] |
-| Pepco rate case (FC1176) and tariff | Rates, ladder, class totals, sample bills | Totals are a forecast. Transcribe; OpenEI's copy lags [Q10] |
-| Supply (FC1017-2026-E-1116) and 2022–2023 supply and rider rates | Total bills | The filed total-bill exhibit uses the *older* rates [Q10] |
-| Washington Gas FC1180-2025-G-258 | Gas rates, class therms | Untested [Q10] |
-| Exhibit E-11 | Feeder peak hours | U; verify first |
-| NOAA daily records, station USW00013743 | Cold-weather cases | Free download [M11] |
+| EIA-861M; EIA gas `N3010DC2`, `N3020DC2` | Monthly sales and customers | [Q5]; gas files opened and rerun (N) |
+| Pepco class curves and profiles | Hourly base and test | `supplierrt.pepcoholdings.com`. **Keep raw data out of the repository.** Terms unread [Q5a] |
+| Pepco rate case FC1176: tariff; Exhibits E-11, E-12, E-13; **K-1, Tables 10.1a–b** | Rates, ladder; feeder peak hours; 2017–2021 class charts; load factors; **customers and kWh by schedule, 2017–2026** | Same filing as [Q10, S6]. Years after 2022 are forecasts |
+| Older supply and rider rates | Filed *total* bills | FC1176 compliance filing, Attachment F, p. 1 [Q10, S2] lists each rate's effective date, 2000–2023; pull those tariff sheets |
+| Current supply FC1017-2026-E-1116; Washington Gas FC1180-2025-G-258 | Current total bills; gas rates | Untested [Q10] |
+| PSC renewable system list | Existing solar | 312.7 MW, less 72.7 MW community solar and thermal systems [Q6] |
+| NOAA daily records, station USW00013743 | Weather | Free download [M11] |
+| Census vehicles-available and heating-fuel tables | Vehicle ownership; fuel margins | Host blocked here |
 | Cambium, eGRID, AVERT | Emissions | Store local copies [Q11] |
 
 ### 3.3 Any other US community
 
 | Need | DC's advantage | Elsewhere |
 |---|---|---|
-| City sales | DC reports as a state | Ask the utility for city totals by class. Without them, report per-building results only |
-| Large-building energy | Monthly law since 2018 | Annual disclosure, or national intensities by type, flagged |
+| City sales | DC reports as a state | Utility totals by class, or per-building results only |
+| Large-building energy | Monthly since 2018 | Annual disclosure: 2.1–2.4 work annually. None: all flagged U |
 | Hourly check | Pepco page | Utility class profiles if posted; otherwise no hourly claims |
-| Stock | Near-complete assessor | Assessor, then Overture footprints, then census [Q3] |
-| ComStock weights | Not affected | 2025 releases overstate 27 states; use another release there [M4] |
+| ComStock weights | Not affected | 2025 releases overstate 27 states [M4] |
 
-Keep ODbL-licensed layers separable [Q3]. Use one configuration folder per jurisdiction.
+Keep ODbL-licensed layers separable [Q3].
 
 ## 4. Data model
 
@@ -100,213 +155,175 @@ Units sit in field names. Timestamps are interval-ending, local standard time, w
 | Table | Key | Main fields |
 |---|---|---|
 | `source` | source_id, snapshot_date | URL, checksum, licence, confidentiality class |
-| `parcel`, `building`, `building_parcel` | own IDs; UBID, tax lot | use, area_sqft, year_built, stories, tract, heat type, units; source and confidence per field |
+| `geography` | area_id, version | type, boundary, member tracts |
+| `parcel`, `building`, `building_parcel` | own IDs; UBID, tax lot | use, area_sqft, year_built, tract, fuels (including district heat), units; source per field |
 | `unit_count` | geography, definition, year | dwellings, vacant, master_metered, billed_customers |
-| `building_energy`, `building_fit` | building_id, fuel, month | kWh or therms, flags; base, slopes, balance points, error |
-| `profile` | release, sample_id, state_id | traits, base weight, weather station, **upgrade_applies**, contradictory_setpoint |
-| `load` | profile key, timestamp | kWh by end use and fuel |
-| `weight` | run_id, draw, group_id, profile key | weight, donor area |
-| `control_total` | geography, class, fuel, month, source_id | value; basis: actual, forecast, weather-adjusted |
-| `class_curve` | utility, class, timestamp | kWh, quality flag (restricted store) |
-| `factor`, `residual` | run_id, class, end use, month; run_id, class, fuel, timestamp | value, at_limit; kWh, method |
-| `state`, `scenario_share` | state_id; scenario, year, segment, area | package, method (published, calculated), cost; share |
-| `overlay`, `growth` | overlay_id, timestamp; scenario, year, class | kW per unit, units; new and removed units and area |
-| `measured_load`, `grid_node`, `grid_assignment` | node_id, date | kW, transfers; parent, rating, radial or network; method, confidence |
-| `account_group` | account_group_id | schedule, accounts, discount and supplier status, payer |
-| `tariff`, `class_determinant` | jurisdiction, fuel, schedule, version | charges, blocks, riders, dates, legal status; customers, kWh by block, kW, basis |
-| `program_rule`, `enrollment`, `event` | program, version; segment; event_id | limits, prices; shares; start, length, target peak |
-| `site`, `critical_load` | site_id; tier, end use | owner, customers, meters, crossings, power sales; share |
-| `emission_factor` | region, year, hour, metric, scenario, gas | value, source |
-| `result`, `run` | run_id, use, area, metric | low, mid, high, effective sample, borrowed share, label; version, inputs, seed, tests |
+| `measured` | building or node, quantity, fuel, period | value, screen result |
+| `source_choice` | building or group, quantity, run_id | chosen source, **provenance M/C/U**, extrapolated |
+| `lock` | set_id, member | seed, date drawn, date opened |
+| `building_fit`, `transfer_model` | building_id, fuel; run_id, fuel, component | base, slopes, balance points; coefficients |
+| `weather` | station, year, hour | temperature, irradiance |
+| `profile`, `load` | release, sample_id, state_id (+ timestamp) | traits, weight, weather station, upgrade_applies; kWh by end use and fuel |
+| `weight` | run_id, draw, area_id, profile key | weight, donor area |
+| `control_total` | geography, class, fuel, month, source_id | value; actual, forecast or weather-adjusted |
+| `class_curve` | utility, class, timestamp, **weather_case, solar_basis** | kWh, quality flag (restricted store) |
+| `factor` | run_id, class, **fuel**, end use, month | value, at_limit |
+| `residual` | run_id, class, fuel, timestamp | kWh, method |
+| `state`, `scenario_share` | state_id; scenario, year, segment, area | package, method, cost; share |
+| `cop_curve`, `device` | equipment, temperature; device, season, hour | COP, capacity; kW, source |
+| `overlay`, `growth` | overlay_id, timestamp; scenario, year, class | kW per unit; units and area |
+| `grid_node`, `grid_assignment` | node_id, date | parent, rating, radial or network; confidence |
+| `account_group`, `tariff`, `class_determinant` | group; schedule, version | accounts, discount and supplier status; charges, dates, legal status; customers, kWh by block |
+| `program_rule`, `enrollment`, `event` | program, version; segment; event_id | limits, prices; shares; start, length |
+| `avoided_cost`, `emission_factor` | region, year, hour, component | value, source |
+| `site`, `critical_load`, `outage` | site_id; tier; case | owner, meters; share; start, length, frequency |
+| `result`, `run` | run_id, use, area, metric, **scenario, year, weather_case** | low, mid, high, effective sample, shares M/C/U, label; version, seed, tests |
 
 ## 5. Processing steps
 
 ### 5.1 Stock and unit count (first)
 
-**Inputs:** assessor, UBID layer, condominium lots, census, EIA customers, Pepco determinants.
+1. Snapshot and check each source.
+2. Join by tax lot; then lot history; then address; then nearest footprint. Record the method. Remove structures under 40 m².
+3. Set dwelling units from condominium records, then commercial-table units, then address units.
+4. Choose floor area by preferring the source that agrees with footprint × stories. Never drop a building for area mismatch [Q3].
+5. Date the stock end-2025.
 
-1. Snapshot each source. Check rows, units and duplicates.
-2. Join by tax lot; then lot history; then address; then nearest footprint. Record the method.
-3. Flag outbuildings and structures under 40 m² for removal.
-4. Set dwelling units from condominium records, then commercial-table units, then address units.
-5. Choose floor area by preferring the source that agrees with footprint × stories. Never drop a building for area mismatch [Q3].
-6. Set the stock date to end-2025. Keep `year_built` so a 2018 stock can be cut for a back-cast.
-7. **Settle the unit count.** Complete this identity for 2018 and 2025:
-   `dwellings − vacant − units behind a master meter = individually billed customers`
+**Residential reconciliation, 2018 (N).** EIA's customer count leaves out master-metered apartments, but its sales include them: Schedules R and MMA together make 96–104% of EIA residential kWh in 2017–2022.
 
-The library holds about 45,000 more dwellings than EIA had customers in 2018 [M7]. Pepco's 2026 forecast bills master-metered apartments for about 51,000 a month [Q10; my arithmetic], and Q10 infers these are apartments, not buildings. A lead to test, not an answer.
+| Line | Dwellings | Source |
+|---|---|---|
+| Library, occupied | 287,927 | ResStock metadata |
+| Library, vacant | 31,738 | same |
+| **Library, all** | **319,665** | [Q2] |
+| Schedule R customers | 273,633 | Exhibit K-1, Table 10.1b |
+| Master-metered apartments | 54,416 | same |
+| **Billed units** | **328,049** | sum |
+| Library against billed units | −2.6% (occupied only, **−12.2%**) | |
 
-| Test | Pass mark |
-|---|---|
-| Commercial floor area joined to a building | ≥ 90% (J); start is 57% of records on exact text [Q3] |
-| Unit identity closes, 2018 and 2025 | Within 3% (J) |
-| kWh per unit, library against EIA, on the *same* definition | Within 5% (J); 2.3% on unlike definitions [M7] |
+Per dwelling, the library uses 9,205 kWh (9,912 if occupied). EIA sales ÷ billed units gives 7,902. The library is **16% high per dwelling**, 14% in total.
 
-**If it fails:** publish both counts; report per-dwelling results and shapes only; no city home MW.
+So the "extra 45,000 dwellings" are no counting error. **The library uses too much per home.** The second reviewer's occupied-home shortfall reproduces (−14% with their 2026 count, −15% with 2018's). It closes only if vacant homes keep an account: an assumption to put to Pepco.
 
-### 5.2 Clean and weather-align the class curves
+By 2025 there were about 376,500 billed units (EIA customers plus forecast MMA units), 18% above the library. Take dwelling counts from the assessor, not library weights. At 2018 weather, today's homes need about 0.76 of library use, and 0.67 to 0.80 in every month (N), so the gap is in everyday use as well as heating.
 
-1. Remove 2024 from fitting unless its faults are repaired: 15 bad hours, 7 December and 16 January [Q5a]. Avoid 2021 non-residential and 2022 profiles.
-2. Fill and flag the lost autumn hour.
-3. Fit each class: `kWh(h) = hour-of-week effect + piecewise temperature response × day part + 24-hour lagged temperature + holiday`.
-4. Fit on 2023, predict 2025, and record the error. Then refit on both.
-5. Predict the class curve for 2018 weather. This puts the library and the curve on one weather year.
+| Test | Pass mark | A wrong model |
+|---|---|---|
+| Commercial floor area joined to a building | ≥ 90% (J) | Exact joins alone: 57% of records [Q3] |
+| Stock dwellings against billed units, 2025 | Within 5% (J) | Raw library count fails (−15%) |
 
-**Pass:** 2025 predicted top-10-day peak within 7% and annual energy within 3% (J). If it fails, the curve cannot judge the model.
+**If it fails:** publish both counts; give results per dwelling only.
 
-### 5.3 Library import and segments
+### 5.2 Prepare the class curves
 
-**Homes key (J, informed by [Q4]):** type (detached, attached, 2–4 units, 5+ units) × heating (electric, fuel) × area (under 750, 750–1,249, 1,250–1,999, 2,000+ sq ft) × vintage (before 1950, 1950–1979, 1980 on). DC's homes leave many of these 96 cells nearly empty, so use margins (5.4), not cells [M7]. **Vintage is required:** without it one group's peak was 22% too high [Q4].
+1. Convert prevailing clock time to standard time. Flag the lost autumn hour.
+2. **Years.** Use 2022, 2023, 2025 and 2026. Leave out 2024 unless repaired, 2021 non-residential, and 2022 *profiles* [Q5a].
+3. **Solar.** The curve is net of customer solar [Q5a]. Build existing output hour by hour (PySAM, dated capacities) and add it back for temperature fits and any comparison with the library. Future load subtracts only *new* solar from the net curve.
+4. **Losses.** The page probably excludes them [Q5a]. Multiply by 1.057 (homes) or 1.062 (other) before comparing with a system peak; factors from the PSC guide [Q11], assigned to classes by assumption. This closes under half of the gap to Brattle's 2024 peak [Q5a], so compare *growth*, not level.
+5. Fit per customer: `kWh(h) = hour-of-week + piecewise temperature × day part + 24-hour lag + holiday`.
+6. Predict 2018 weather, so library and curve share a year.
 
-**Commercial key:** building type × heating fuel × size (under 25,000; 25,000–99,999; 100,000+ sq ft).
+**How cold is the evidence?** 2018 reached 8°F (RT2). The page holds a 9°F day (24 December 2022) and a 10°F day (24 January 2026) (N), leaving 2018 about 1°F beyond the data. A 6°F case extrapolates: label it. Fitted without days under 15°F, the city peak on ten such days was missed by +4% on average, from −6% to +17% (N).
 
-**Test:** counts and annual energy match the chosen release exactly after rounding (E for ResStock 2025.1 and ComStock 2026.1 [Q2]). For 2025.3, verify 6.16 TWh independently before locking it.
+**Colder cross-check.** Exhibit E-12 charts 2018 for Schedule R: about 550 MW in winter and 560 MW in summer, read by eye. It excludes master-metered apartments (inference from its energy). Scaled to equal annual energy, the raw library is about 16% high in winter and 2% low in summer (N). Advisory only: the chart shows undated hourly maxima.
 
-### 5.4 Match and weight homes
+### 5.3 Reconcile electricity and gas
 
-For each neighborhood:
+1. **Control total.** Regress monthly sales on days and degree days with a half-month billing lag; evaluate at 2018 weather. Subtract measured buildings (2.3).
+2. Library weights set **counts only**. Reweighting for energy, within limits, missed the worst month by 8.8–9.5% [M7].
+3. Fit factors by class, fuel, month and *base, heating and cooling*, each within 0.5–2.0 (limits E, NREL precedent [M7]). Homes need a base factor: heating and cooling cuts cannot absorb the gap in 5.1. Precedents conflict on correcting other end uses [M7]; print both ways.
+4. A **negative** residual means the model is too high: fix it [M7].
+5. **Heating mix.** ResStock's 44% electric share [Q3] and Brattle's 41% are not independent: Brattle drew on ResStock. Test against benchmarked apartments' gas patterns and the two Pepco home profiles. Carry low and high mixes unless these agree within 5 points (J).
+6. **Gas.** Library gas is 0.71 of EIA sales for homes and **0.35 for commercial** (rerun, N). Commercial would need a factor of about 2.9, beyond the 2.0 limit. So do not scale it. Set it from benchmarked gas through 2.2, report the rest as "unexplained gas", and claim savings only for the modelled part.
+7. **District heat** is a separate fuel. It serves about 20% of ComStock's DC floor area (RT2), yet only 12 benchmarking records report steam or hot water in 2024 (N). "No gas" never means "electric". Check GSA and campus buildings by hand. Run two cases: electrify the building, or the plant.
 
-1. Build target margins: type × heating, area band, vintage band, total dwellings. Where fuel is unknown, use probabilities from the census and heat type.
-2. Take all DC homes as donors, with base weight `d`.
-3. Solve for weights nearest to `d`: minimize `Σ [w ln(w/d) − w + d]` subject to the margins and `0.2 ≤ w/d ≤ 5` (J). With limits, `w = d · min(5, max(0.2, exp(x·λ)))`; re-solve `λ` after each clip [M7].
-4. **If it does not solve, or the effective sample is under 100,** relax in this order and log each step: (a) merge neighboring area bands; (b) add Maryland and Virginia homes on the same or a neighboring weather station; (c) merge neighborhoods. Never drop type, heating or vintage.
-5. Bootstrap donors 50 times and re-solve. Store every draw.
-6. Force neighborhoods to add to the city with the tilt in M7, then check both sets of margins.
+This is **bookkeeping, not proof**: totals match because they are fitted.
 
-DC, Maryland and Virginia hold only 811 pre-1950 rowhouses in all [Q13], so some neighborhoods will never reach 1,000.
-
-| Diagnostic | Pass | Caution | Basis |
-|---|---|---|---|
-| Margin error | ≤ 1% | – | J |
-| Effective sample, whole group *and* each segment over 20% of homes | ≥ 1,000 | 100–999 | NREL count rule [Q2] applied to effective size: J |
-| Borrowed from outside DC | ≤ 25% | above, labelled | J |
-
-**Matching fails, as a method, if any of these holds (J unless noted):**
-- F1. The unit count fails (5.1).
-- F2. On held-back benchmarked *apartment* buildings, matched profiles predict annual energy worse than a simple type average does. (Across all types, that average missed ward totals by 8% typically and 17% in the bad case: E [M5].) Houses have no such test.
-- F3. City home top-10-day peak misses the weather-aligned curve by over 25% in either season, at equal annual energy.
-- F4. Modelled home energy exceeds the control total by over 5% after the unit count is settled.
-- F5. Monthly factors sit at a limit in three or more months.
-
-**Then:** withdraw neighborhood home loads, bill distributions and home VPP potential. Keep the class curve plus change, the benchmarking layer, filed bills and single metered sites.
-
-**Limit.** Nothing public tests a neighborhood's hours, so passing does not validate one.
-
-### 5.5 Reconcile electricity and gas
-
-**Control total for today's stock.** Following the form NREL chose [M7], regress monthly sales on degree days and evaluate at 2018 weather. NREL used ten years; we start with 2022–2025, because that is what was inspected. Allow a half-month billing lag.
-
-1. Use weights for **counts only**. Do not reweight to chase energy: within limits, that still missed the worst month by 8.8–9.5% [M7].
-2. Fit and publish heating and cooling factors by month, class and fuel, each within 0.5–2.0 (limits E, NREL precedent [M7]). Flag any outside 0.8–1.25 (J).
-3. Leave other end uses unchanged. Precedents conflict here [M7]; run EIA's "spread by uncertainty" as a sensitivity.
-4. A **negative** residual means the model is too high: fix it, never absorb it [M7].
-5. Repeat for gas, using EIA series, benchmarked gas and the utility's filed therms.
-6. **Test the heating mix.** Compare modelled electric-heat share with the census; with Brattle's 41% (resistance plus heat pump) [Q6]; and with the share implied by Pepco's two home profiles. ResStock says 44% [Q3].
-
-| Test | Pass mark |
-|---|---|
-| Held-out 2025 electricity by class (fit on 2022–2024) | Annual ≤ 5%, monthly error ≤ 15% (J) |
-| 2018 back-cast: 2018 stock, actual 2018 sales | Annual ≤ 7% (J) |
-| Residential gas, annual | ≤ 10% (J). Unchecked start: 29% low (U) |
-| Commercial gas, annual | ≤ 20% (J); otherwise claim savings only for benchmarked buildings |
-| Electric-heat share | Sources within 5 points (J); otherwise run low and high mixes throughout |
-
-Passing means *fitted*. Only the held-out year and back-cast are tests, and neither is independent of Pepco's records.
-
-### 5.6 Large, commercial and institutional buildings, and the residual
+### 5.4 Large, commercial and institutional buildings
 
 1. **Screen** benchmarking: zeros, extreme intensity, incomplete status, parent records.
-2. **Fit** each building and fuel: `monthly use = base + heat slope × HDD(T₁) + cool slope × CDD(T₂)`, on at least two years including a cold winter. Test on 2024, then refit.
-3. **Benchmarked buildings keep their own level.** Model the largest individually: 10% of buildings use half the benchmarked electricity [M5].
-4. **Unbenchmarked:** intensity regression on type, size, vintage and fuel, times area. Type averages run 21% too high for small buildings [M5]; keep them as a cross-check.
-5. **Shape:** average at least seven ComStock models per cell (E [M7]). If short, merge size, then fuel; never type. Scale base, heating and cooling separately to the fit. That split moves about 8 points per building [M5], so run it at both ends.
-6. **Weather:** use only models simulated on Washington National weather for any peak. Only half of DC's floor area is [M4]. Where a cell has fewer than seven, use the others for annual shape and flag its peak.
-7. **Campuses, worship, laboratories:** benchmarked level with the nearest ComStock type's shape, labelled "borrowed shape". Without benchmarking, leave them in the residual.
-8. **Apartments:** compare the whole-building meter with matched dwellings; the difference estimates common-area load. Apply its median per unit elsewhere (J).
-9. **Residual by hour:** class curve minus modelled load, at 2018 weather. With no curve, spread it flat, then in proportion to modelled load, as two cases. It enters city totals, peaks and emissions. It never enters neighborhoods, sites or bills. Hold it constant in scenarios; also run it growing with its class.
+2. **Fit** `monthly use = base + heat slope × HDD(T₁) + cool slope × CDD(T₂)`, on at least two years including a cold winter.
+3. Measured buildings keep their own level: 10% of them use half the benchmarked electricity [M5].
+4. Unmeasured buildings: 2.2.
+5. **Shape and weather.** Peaks may use only models simulated on Washington National weather, at least seven per cell (NREL's weighting floor [M7], unproven for peaks). Only **8 of 93** cells qualify, holding 77% of floor area (RT2): large offices (three fuels), large hotels (two), medium offices (two), small electric offices. Other types get no peak.
+6. **Campuses, worship, laboratories:** benchmarked level, nearest type's shape, flagged "borrowed shape". Without benchmarking, leave them in the residual.
+7. **Apartments:** use the whole-building regression from 2.2. It includes common areas, which neither library does [Q4].
+8. **Residual by hour:** class curve (solar added back) minus modelled load, with non-qualifying cells carried as flat monthly energy so that other cities' weather does not enter. It is a diagnostic inside the measured city curve, never for neighborhoods, sites or bills. In scenarios hold it constant, and also grow it with its class.
 
-| Test | Pass mark |
-|---|---|
-| Next-year monthly error, median building | ≤ 12% electricity, ≤ 24% gas (E [M5]) |
-| Annual energy by ward, wards left out | ≤ 10% typical, ≤ 20% bad case (J; study found 8% and 17%) |
-| Non-residential residual | ≤ 15% of class sales (J); above, label city commercial results "partial" |
-| City non-residential top-10-day peak against curve | ≤ 15% each season (J) |
+**Blind spot, to print.** Benchmarked non-apartment buildings cover about 45% of non-residential electricity (N). The rest has no building-level evidence, including federal buildings and those under 25,000 sq ft.
 
-### 5.7 Scenario engine
+### 5.5 Match and weight homes (version 1B only)
 
-`Load = Σ states (units in state × state load) + residual + overlays + growth`. Mix states by share; **never add separate measure savings** [Q6].
+**Key (J, informed by [Q4]):** type (4) × heating (electric, fuel) × area (under 750, 750–1,249, 1,250–1,999, 2,000+ sq ft) × vintage (before 1950, 1950–1979, 1980 on), used as margins, not cells [M7]. Without vintage one group's peak was 22% too high [Q4].
 
-**States**
+1. Build target margins by neighborhood. Unknown fuel: use census probabilities.
+2. Take all DC homes as donors, base weight `d`. Minimize `Σ [w ln(w/d) − w + d]` subject to the margins and `0.2 ≤ w/d ≤ 5` (J). `w = d · min(5, max(0.2, exp(x·λ)))`; re-solve `λ` after each clip [M7].
+3. If it does not solve, or the effective sample is under 100, relax in order: merge area bands; add Maryland and Virginia homes on nearby weather stations; merge neighborhoods. Never drop type, heating or vintage.
+4. Bootstrap donors 50 times.
+5. Tilt neighborhoods to the city total: run once, on artificial groups with one control [M7]; **untried with limits or several controls**. Test it on the hand-made city first.
+
+**What cannot be reached.** At 25% borrowed weight, DC's 307 attached homes give an effective sample of at most about 546, and its 210 pre-1950 rowhouses about 373 (RT2). Rowhouse areas **cannot** reach NREL's 1,000 for peaks [Q2]. For annual results the floor is 100 (J), always printed.
+
+### 5.6 Scenario engine
+
+`Load = Σ states (units × state load) + residual + overlays + growth`. Mix states by share; **never add separate measure savings** [Q6].
 
 | State | Homes | Commercial and institutional |
 |---|---|---|
-| Baseline | Matched profiles | 5.6 |
-| Published | Ducted heat pump (797 of 1,259 homes); heat pump water heater (1,256) [Q13] | ComStock heat pump packages; count eligible DC models from metadata first |
-| **Calculated** | Homes with no published state | Any building with a gas fit, including campuses and central systems |
-| Later | Heat pump plus envelope; flexible new heat pumps (custom runs) | Same |
+| Published (1B) | Ducted heat pump (797 of 1,259 homes); heat pump water heater (1,256) [Q13] | ComStock heat pump package, upgrade 55: 1,393 of 1,662 DC models, 78% of floor area (RT2) |
+| **Calculated** | All homes in 1A; the uncovered in 1B | Any building with gas or district heat |
 
-**Calculated heat pump [M2, M6, M11]:**
-1. Useful heat = gas heating × existing efficiency, or resistance kWh, by hour from the baseline shape.
-2. Heat pump output = the lesser of need and capacity at that temperature.
-3. kWh = output ÷ COP(temperature), plus backup for the shortfall, plus fans.
-4. Compute by building type, *then* average. Averaging first understates backup [M11].
-5. Run four equipment cases: cold-climate sized to heat load; standard sized to cooling with resistance backup; hybrid; heat pump with envelope [M11]. Use a field COP penalty of 17–30% (J) [M11].
+**Calculated heat pump [M2, M6, M11]**
+1. Useful heat = gas heating × existing efficiency, or resistance kWh, by hour.
+2. Output = the lesser of need and capacity at that temperature. kWh = output ÷ COP(temperature), plus backup, plus fans.
+3. Compute by type, *then* average; averaging first understates backup [M11].
+4. Home equipment cases: cold-climate sized to heat; standard with resistance backup; hybrid; with envelope [M11].
+5. **Commercial equipment.** Packaged and rooftop units: COP by temperature derived from paired ComStock baseline and upgrade-55 runs. Boilers and district plants: *no COP source was found*; assume 2.0 to 3.0.
+6. **Field penalty.** A 17–30% COP cut (J) [M11] raises compressor kWh by 20–43%. Apply it as a sensitivity to published *and* calculated states alike. **Turn it off for the test.**
 
-The evidence does not show simulated change to be better than this calculation [M2]. **Test:** on the 797 homes with both, the group peak agrees within 15% (J).
+A new heat pump takes the *gas* heating factor if it replaces gas, the electric one if it replaces resistance [M7]. Rerun with factors at 1.
 
-**Factors in upgraded states (J).** Base and cooling factors carry over. A new heat pump takes the *gas* heating factor if it replaces gas, and the electric factor if it replaces resistance [M7]. Rerun with all factors at 1; report both.
+**Overlays (v2):** rooftop solar (PySAM); home vehicles (ResStock runs diluted by census ownership [Q6]; three charging cases [M11]); storage.
 
-**Overlays**
+**Adoption and growth.** Stock turnover with stated low, middle and high sales shares; DC's replacement cap is unknown [Q6]. Below 90% adoption, cluster by housing type and tenure; near 90%, an even spread is acceptable [M2, M6]. List new buildings separately.
 
-| Overlay | Source |
-|---|---|
-| Rooftop solar | PySAM; PSC system list, less thermal and community systems [Q6] |
-| Home vehicles | ResStock vehicle runs diluted by ownership [Q6]; arrival, managed and finish-by-morning cases [M11] |
-| Storage | REopt or PySAM dispatch |
+### 5.7 From buildings to billed customers (v2)
 
-**Adoption.** Stock turnover with stated sales shares, low, middle and high. DC's replacement cap is unknown [Q6]. Below 90% adoption, cluster by housing type and tenure; near 90%, even spread is acceptable [M2, M6].
+1. Mark each apartment building master-metered or not, using a probability that meets the filed unit count.
+2. Give an individually metered dwelling one Schedule R account; a commercial building one account unless records show tenants.
+3. Assign commercial schedules from modelled 30-minute demand [Q10].
+4. Adjust weights to filed customers, seasonal kWh and block kWh. **Do not fit to kW.**
+5. Set discount status in three groups. Enrollment sources range from 17,000 to 26,000 [M10]; run both.
 
-**Growth is its own input.** Pepco expects 48% more residential customers by 2040 [Q6]. List new buildings separately, at current-code intensity (J).
+**Pass:** customers and kWh within 1% (J). Load factors within 0.10 (J) of filed-sample medians: 0.49 GS LV, 0.56 MGT LV, 0.57 GT LV, 0.72 GT 3A (C [Q10]; 50 customer-months each). **Always illustrative** until the bill-frequency table arrives.
 
-**Tests:** units in = units out; coverage printed by sector.
+## 6. Acceptance gates
 
-### 5.8 From buildings to billed customers
+The model must beat a naive rival on locked data. *Trial* shows that real data can both pass and fail the gate.
 
-1. Mark each apartment building master-metered or not. If unknown, use a probability that meets the filed master-metered count.
-2. Give an individually metered dwelling one Schedule R account.
-3. Give a commercial building one account, unless records show tenants; then split by floor area.
-4. Assign the commercial schedule from modelled 30-minute demand (25, 100 and 1,000 kW steps) [Q10]. Voltage is unknown; assign by filed shares.
-5. Adjust weights to filed customers, seasonal kWh and block kWh.
-6. Compare billed kW and load factor. **Do not fit to kW.**
-7. Set discount status in three groups: enrolled, eligible but not enrolled, not eligible. Sources put enrollment anywhere from 17,000 to 26,000 [M10]; run both.
-8. Set supplier status by class share. Suppliers serve 83% of non-residential energy, at unknown prices [Q10]; default-service rates are a proxy.
+| Gate | Test and rival | Trial (N unless noted) | Unlocks; if it fails |
+|---|---|---|---|
+| **G1 Place and time** | 2025 zip-code totals by fuel, annual and monthly, from a fit on earlier years without that zip. Mean absolute error below *each* of: citywide average, type average, unweighted library. The 90% bootstrap interval of each gain excludes zero | Electricity, 2023→2024, 22 zips. Rivals: 16%, 9%, 10%. Size regression 6.1%: passes. Gas untried | Neighborhood annual and monthly energy, benchmarked types. Fail: reporting buildings only |
+| **G2 Size** | Train at 50,000+ sq ft, predict 10,000–50,000. Bias within 10% (J) | Type average +17% and library +12% fail; regression −6% passes | Use on small buildings. Fail: flag U |
+| **G3 Next year** | Median building's monthly error below reusing last year's bills | Electricity: pooled fit 9.3% against 11.6% passes; one-year fit, 11.6%, fails. Gas: 24.3% against 26.7% ([M5]; pooled fit is C) | Weather adjustment. Fail: use last year's bills |
+| **G4 Matched apartments** | After one common-area allowance per unit, fitted on other zips, matched homes beat average apartment intensity on left-out zips | Rivals: 14% (average), 12% (library average). Regression 8.8%. Matching untried | Matched apartments (1B). Fail: withdraw matching; keep regression |
+| **G5 Class-curve weather** | Top-10-day peak in the locked seasons, at equal energy. Beat copying the last year; within 10% (J) | Fit 2022–2023. Homes, winter: −8% against −20% (2025), −3% against −6% (early 2026): passes. Homes in summer, and non-residential in 2025: **no gain over copying** | Weather-shifted city curves, by class and season. Fail: use observed years as they are. Until the locked seasons arrive, label results "trial only" |
+| **G6 City home shape** | On the top-10-day peak, weighted homes at least halve the *unweighted* library's winter error, and stay within 10% in summer (J). Run on 2025; repeat in the locked seasons | Untried. Unweighted, 2018: +16% winter, −2% summer against E-12 | City home hours by end use. Fail: use the unweighted library, labelled U |
+| **G7 Heat pump** | On the 797 homes with both, penalty off: group winter peak within 15% (J) and closer than a constant COP of 3.0 | Untried | Calculated states |
+| **G8 Feeder groups** | Held-back groups and months: peak within 15% (J) and better than the class curve scaled by customers | Needs Pepco data | Feeder-group kW |
+| **G9 Arithmetic** | Zero-change scenario returns the base; units in = units out; replacement test (2.3); filed bills to the cent (7.4) | Bills pass (E) | Every release |
 
-**Pass:** customers and kWh within 1% by schedule, season and block (J). Load factors within 0.10 of filed-sample medians: 0.49 GS LV, 0.56 MGT LV, 0.57 GT LV, 0.72 GT 3A (medians E [Q10]; tolerance J). **Status: illustrative always**, until the bill-frequency table arrives.
+**Withdraw matching** if G4 or G6 fails, if the stock-dwelling test (5.1) fails, or if home factors sit at a limit in three or more months (J). What remains is v1A, filed bills and metered sites.
 
-## 6. Calibration and validation plan
+**No gate releases neighborhood hours.** Nothing public tests them, so neighborhood kW is withheld. At most it leaves as "unvalidated, with stated range", never for equipment decisions. **What would validate it:** one year of hourly load for at least eight radial feeder groups, customers by class on each, transfers, and existing solar. Then run G8.
 
-| Data | Role | Held back |
-|---|---|---|
-| EIA electricity and gas | Calibrate level | 2025, then refit; 2018 back-cast |
-| Benchmarking | Set building level | 20% of buildings; each ward in turn; 2024 |
-| Class curves | **Test first.** Only after results are recorded may they set the residual | 2025 for the weather fit |
-| Substation peaks and accounts | Compare in summer only; not simultaneous [Q9] | All |
-| Exhibit E-11 | Peak-hour timing, once verified (U) | All |
-| Feeder load, if supplied | Grid base | One winter and one summer month |
+**City annual sales is not a gate.** Repeating last year misses 2025 by 1.8% (homes) and 0.6% (other), so the earlier 5% mark proved nothing (RT2). Over 2013–2025 without 2020–2021, weather-adjusted repetition missed the median month by 7.5% (homes) and 4.9% (other); degree-day regression by 6.8% and 5.2% (N). Use the better by class as the control total.
 
-**Measures.** Report separately, by season: annual energy, monthly error, top-10-day peak, peak hour, daily minimum [Q5].
+**The 2018 back-cast is a report, not a gate.** Today's use at 2018 weather is 10.4% below actual 2018 non-residential sales and 11.4% below per home (RT2). Use per building changed, so a correct model would fail. Report it as "change since 2018".
 
-**Class-curve test** at equal annual energy (J; the nearest home evidence is +10% summer, +22% winter in Baltimore [Q1]). Peak error up to 15% and peak hour within 2: pass, "city shape tested". From 15 to 25%: print the error beside results. Above 25%: fail (F3).
+**Measures.** Report by season: monthly error, top-10-day peak, peak hour, daily minimum [Q5]. Exhibit E-11's feeder peak hours test *timing* only.
 
-The small and large classes are undefined [Q5a], so test non-residential as one sum first. Run with and without master-metered apartments.
-
-**SynCity-style cross-check [M5a].** Fit each class curve as a bounded mix (0.5–2.0 × floor-area share) of library type shapes.
-- Fit homes, small and large separately; use full years; hold out one year.
-- Report both seasonal peaks. Add no temperature terms: the shapes carry them.
-- Refit on resampled weeks; do not interpret any share that moves more than 25% (J).
-- Large gaps from floor-area shares show where stock or shapes may be wrong. The fit never replaces measured building energy.
-
-**Circularity rule.** A figure used to fit is never reported as evidence of accuracy.
+**Cross-check [M5a].** Fit each class curve as a mix of library type shapes, over full years with one held out. SynCity's 6.4% covered 1,000 hours only.
 
 ## 7. Use modules
 
@@ -314,51 +331,47 @@ The small and large classes are undefined [Q5a], so test non-residential as one 
 
 `Future(h) = [Base(h) − replaced electric heat(h)] × growth + new load(h) − new solar(h) ± flexibility(h)`
 
-1. **Base:** 2025 class curve (city), or substation and feeder-group load on arrival.
+1. **Base:** 2025 class curve, net of existing solar; or substation and feeder-group load on arrival.
 2. **Existing electric heat:** estimate twice, from equipment counts and from the temperature fit; report the gap [M6].
-3. **Weather:** apply one weather year to base and change; report each season's peak and hour. Winter cases at 16, 13, 10 and 6°F, using the class fit (extrapolated below observed cold; say so). 6°F is the checker's one-in-ten estimate [M11].
-4. **On Pepco data:** group feeders that exchange load. Brattle reduced 299 to 44 groups [Q9]. Assign downtown network buildings to a substation or network group, never one feeder. Never use solar hosting capacity as load headroom [Q9].
-5. Run OpenDSS only on a real network model, or a SHIFT one labelled synthetic.
+3. **Weather:** one weather year for base and change. Winter cases at 16, 13, 10 and 6°F. 6°F is the checker's one-in-ten estimate [M11] and extrapolates.
+4. **On Pepco data:** group feeders that exchange load [Q9]. Assign downtown network buildings to a substation, never one feeder. Solar hosting capacity is not load headroom [Q9].
 
-**Tests:** a zero-change scenario returns the base exactly. Compare with Brattle's 2040 peak of 3,040–3,210 MW [M11]; explain differences, do not tune to it.
+**Comparison, not a test:** Brattle's 2040 range, 3,040–3,210 MW [M11], includes vehicles and losses. Compare heating growth in v1 and totals only in v2, after losses.
 
-### 7.2 VPP
+### 7.2 VPP (v2)
 
 `kW(h) = homes × eligible × enrolled × delivered × kW per device(h)`
 
-1. **Home cooling and heating:** ResStock upgrades 24–28, vehicles 22–23, minus baseline, on event days only. Shed runs last **one hour**; claim nothing longer [Q13].
-2. **Flag** the 34% of DC homes the model holds at one temperature because their setpoints conflict [M4].
-3. **Water heaters and batteries:** borrowed per-device values, labelled [Q7].
-4. **Commercial:** ComStock shed measures, scheduled on the *grid* peak and derated [Q7]. The derating is open.
-5. **Enrollment cases for heating control:** 5, 12.5 and 25% (Brattle's assumptions [Q7]). Pepco's 23,887 active cooling devices are a floor, about 7.5% of customers, not an achievable rate [M8].
-6. **Payback:** return 40% of cooling energy, 100% of heating and 118% of battery discharge [M8]. Fail an event design that makes a new peak.
-7. **Report** system and local peaks separately. Count distribution value only for a named constraint, capped at the overload [M8].
-8. **Dollars:** societal test first; total resource and utility tests beside it. Carry PJM's falling capacity credit, 91% in 2028 to 75% in 2036 [M8].
-9. **Rules file:** 100 kW minimum; components to 5 MW; one pricing node, with a limited exception; February 2028 start [Q7].
+1. **Homes:** ResStock upgrades 24–28 and 22–23, minus baseline, on event days only. Shed runs last **one hour**; claim nothing longer [Q13]. Flag the 34% of DC homes held at one temperature [M4].
+2. **Water heaters, batteries:** borrowed per-device values, labelled [Q7]. **Commercial:** ComStock shed measures, on the *grid* peak, derated; the derating is open [Q7].
+3. **Enrollment:** 5, 12.5 and 25% for heating control (Brattle's assumptions [Q7]).
+4. **Payback:** 40% of cooling energy, 100% of heating, 118% of battery discharge [M8]. Fail an event design that makes a new peak.
+5. **Rules file, in DC's order of use [Q7]:**
 
-**Tests:** reproduce DC upgrade-26 averages, −0.94 kW July and −0.39 kW January for attached homes (E [Q7]). Below about 1,000 enrolled homes, add random draws [M8]. **Not used:** OCHRE (window error, no central systems) [Q2].
-
-### 7.3 Microgrid
-
-**City list (screen).** Must pass: one customer, one meter; monthly energy known. Then tier, without scores:
-
-| Tier | Test |
+| Route | Rules to encode |
 |---|---|
-| A | Serves a critical need (hospital, shelter, affordable housing, District facility); usable roof; owner contact |
-| B | Critical need; one item missing |
-| C | Everything else |
+| Local peak shaving (first) | No DC tariff yet: event limits are user inputs. Report shed at feeder and grid peaks |
+| PJM demand response (open now) | Capacity credit 92% for 2027/28. Interval-meter rule for homes is before FERC |
+| PJM aggregation (energy, 1 February 2028) | 100 kW minimum; components to 5 MW; one pricing node, with a limited exception; hourly kWh per account, or a representative sample for homes without interval meters; no telemetry below 10 MW if energy-only |
+
+6. **Dollars.** Report revenue at stated PJM prices only. **The societal and total resource tests are withdrawn** until three inputs are in hand: hourly avoided costs (the 2023 DC value-of-DER study behind the PSC guide [Q11]), program costs, and DC measure costs [Q11, unverified].
+
+**Check:** upgrade-26 averages of −0.94 kW (July) and −0.39 kW (January) for attached homes (C [Q7]: a quick look over all days, not event days). Below about 1,000 enrolled homes, add random draws [M8].
+
+### 7.3 Microgrid (v2)
+
+**City list (screen).** Must pass: one customer, one meter; monthly energy known. Tier A: serves a critical need (hospital, shelter, affordable housing, District facility) *and* roof solar at 40% of footprint (ComStock's convention [Q6]) covers at least 25% of annual use (J). Tier B: critical need only. Tier C: the rest. Name public-record owners.
 
 **One site, in this order [M9]:**
-1. **Legal and grid gate.** Record customers, meters, street crossings and power sales. Several customers mean utility status and a certificate; a sale of power also triggers a public-interest finding [Q8]. Ask Pepco about interconnection. Stop if blocked.
-2. **Load.** Metered hourly data, or monthly bills with library shape (screening only).
-3. **Critical load.** Named services by tier. A flat fraction is for screening only.
-4. **Size** with REopt.jl, forcing survival through `min_resil_time_steps` [Q8]. REopt sees buildings as one point, which is optimistic for several.
-5. **Test** the design from all 8,760 starting hours. Add failing starts and resize until it passes.
-6. **Four cases:** bills only; first tier; first two tiers; first two plus a generator.
-7. **Report** survival at 24, 72 and 96 hours by season, with and without equipment failure, and with critical load 10 and 25% higher.
-8. **Value.** Recompute bills in PySAM. Keep resilience out of net value. Report the break-even value, with outage frequency stated. REopt counts its outage cost every year, so scale it. Its $1/kWh default is a placeholder [M9]. Do not use ICE values beyond 24 hours.
+1. **Legal and grid gate.** Several customers mean utility status and a certificate; a sale of power also triggers a public-interest finding [Q8]. Ask Pepco about interconnection.
+2. **Load.** Metered hourly data, or monthly bills with library shape (screening only). Name critical services by tier.
+3. **Size** with REopt.jl, forcing survival through `min_resil_time_steps` [Q8]. It treats buildings as one point, which is optimistic.
+4. **Test** from all 8,760 starting hours in **at least five weather years, including 2018 and 2022**, plus a storm case with three days of low sun (J).
+5. **Pass mark**, set by the owner; default (J): critical load served for **72 hours from at least 95% of starting hours in each season**. DC hub guidance plans for up to 72 hours [Q8]. If it fails, add failing starts and resize.
+6. **Report** 24, 72 and 96 hours, with equipment failure, and with critical load 10 and 25% higher. Always show a generator-only case: in California diesel alone lasted 40 hours [M9].
+7. **Value.** Recompute bills in PySAM. Report a break-even value with outage frequency; keep resilience out of net value. Ignore REopt's $1/kWh placeholder [M9].
 
-**Test:** no battery and no solar gives zero survival; energy balances each hour within 0.1% (J). **Stop at early feasibility;** an engineer takes over.
+**Test:** no battery, no solar **and no generator** gives zero survival; energy balances each hour within 0.1% (J). Stop at early feasibility: **a licensed engineer takes over.**
 
 ### 7.4 Bills
 
@@ -370,53 +383,48 @@ The small and large classes are undefined [Q5a], so test non-residential as one 
 | Schedule R 2026 revenue | $152,002,093 (E [Q10]) |
 | 2025 ladder at 614 kWh | $24.64 → $32.16 (E [M10]) |
 | MGT LV, 400 kW × 400 hours | $11,606.59 (E [Q10]) |
-| Filed *total* bill | To the cent, using 2022–2023 supply and rider rates (E data, untested) |
+| Filed *total* bill | To the cent, at the rates dated in Attachment F (untested) |
 
-Never mix forecast and actual totals. Build riders as their own dated layer, including the two underground charges and three-period supply [Q10]. Keep a rollback case, because rates are provisional. Until supply, riders and gas pass, title every output "distribution charge change", never "bill impact".
+Never mix forecast and actual totals. Build riders as a dated layer, with both underground charges and three-period supply [Q10]. Keep a rollback case. Until supply, riders and gas pass, title outputs "distribution charge change", never "bill impact".
 
-**Illustrative.** Weighted homes from 5.4 and 5.8.
-- Show median, quartiles and share paying more, always beside the 35–90% bound [M10]. Add tenant utility allowances for affordable housing.
-- For electrified homes include gas savings and the gas customer charge, but only if water heating and cooking also switch [M10].
-- Split Schedule R from master-metered apartments: they earned −3.86% and +9.09% in the 2021 test year [M10].
+**Illustrative (v2).** Median and share paying more, beside a bound **recomputed for the rate change in question** with the checker's method: filed customers and blocks held exact, usage 100–2,000 kWh, seasons within a factor of two. For homes leaving gas, credit the gas customer charge only if water heating and cooking also switch [M10].
 
-**Cost-shift tests.** Class rate of return and relative return, from filings (filing-grade). Bill Alignment Test with at least two ways of splitting fixed cost (illustrative).
+**Cost-shift tests.** Class rate of return comes from filings. The Bill Alignment Test needs marginal costs, and tenant utility allowances need the housing authority's schedule: both are out until supplied.
 
-**May claim without Pepco's table:** bills at stated usage, class revenue, break-even kWh. **May not claim:** how many customers win or lose.
+**Without Pepco's table** we never claim how many customers win or lose.
 
 ### 7.5 Targeting, emissions and equity
 
-**Targeting table**, by tract and housing type: eligible homes, coverage, annual kWh and therm change, energy burden, tenure. Income is modelled; never report by address [Q11].
+**Targeting, large buildings (1A).** Rank reporting buildings by measured use above the size regression. **Gate:** the list drawn from 2022–2024 must hold more of 2025's excess kWh than an equal-length list of the largest buildings (untried). **Targeting, homes (1A):** tract table of housing type, vintage, heat type, tenure and modelled energy burden (LEAD). It shows where eligible homes are likely, not who would save. Untestable publicly: label U. No home addresses [Q11].
 
-**Emissions**
+**Emissions** (never mix the first two rows in one total [Q11])
 
 | Use | Factor |
 |---|---|
 | Inventory | Annual average, eGRID RFC East |
-| Lasting load change | Long-run marginal, hourly (Cambium 2024 mid-case as general default) |
+| Lasting load change | Long-run marginal, hourly (Cambium 2024 mid-case) |
 | DC regulatory case | Cambium 95%-by-2050 case, by year |
 | NOx, SO2 | AVERT |
 
-Never mix the first two in one total [Q11]. For very large changes show a scenario range [Q11]. **Test:** reproduce the mid-case averages of 257 (average) and 289 (marginal) kg/MWh (E [Q11]).
-
-**Benefit-cost:** societal test at 2%, with $160/t CO2e (2023$) and the EPA-based series as settings. Never test against the PSC workbook: its 2025–2029 CO2 rates are wrong [Q11-workbook-verification]. DC measure costs are unverified [Q11].
+**Test:** reproduce mid-case averages of 257 (average) and 289 (marginal) kg/MWh (E [Q11]). Never use the PSC workbook's 2025–2029 CO2 rates [Q11-workbook-verification].
 
 ## 8. Accuracy and uncertainty reporting
 
-Every result prints low, middle, high, effective sample, borrowed share, coverage and one label: *tested*, *fitted*, *borrowed* or *illustrative*. List error sources separately. **Do not add them into one number:** neighborhood model error is unknown. As a warning, a model trained on interval data still missed hourly load for 2,500 homes by 28.8% [Q1].
+Every result prints low, middle, high, effective sample, shares M/C/U and one label: *measured*, *tested*, *fitted*, *borrowed*, *illustrative* or *unvalidated*. **Never add error sources into one number.**
 
-| Use | Target | Basis |
+| Use | What may be stated | Basis |
 |---|---|---|
-| City energy by class; top-10-day peak | 5%, held-out year; 15% | J |
-| Neighborhood annual change | Range from draws; no target | Open |
-| Neighborhood kW | None until matching passes; then a range from 100 effective samples | J |
-| Feeder-group peak, with data | 15%, held-back months | J |
-| VPP | Low to high cases; no target | Open |
-| Microgrid | Survival within 5 points under load +10%; otherwise resize | J |
-| Filed bills | To the cent | E |
+| Neighborhood annual energy, benchmarked types | 6–8% typical, 21–22% bad case | E [M5]; for areas with 20+ such buildings |
+| Neighborhood annual energy, houses | Fitted to the city only; no local error known | – |
+| Neighborhood annual *change* | Range from heating mix, COP, floor area | J |
+| City hourly | G5 and G6 results, by class and season | N |
+| Neighborhood kW | None, or "unvalidated, with stated range" | – |
 
-**Home peak, sampling error only, 95% of draws [Q4]:** 100 samples ±28%; 200, ±21%; 1,000, ±9%. These were equal-weight draws, so read them against the *effective* sample.
+**Why this neighborhood size.** Accuracy was measured on zip codes with 20 or more benchmarked buildings [M5]; smaller areas have not earned that figure. DC's eight wards are too few to separate good models from naive ones (N): report them, but do not gate on them.
 
-**Commercial peak shape, 2021 ComStock against Pepco meters, equal energy [Q5].** In-sample, by type; not a city error.
+**Home peak, sampling error only, 95% of draws [Q4]:** 100 samples ±28%; 200, ±21%; 1,000, ±9%. M4's winter-only draw at 100 gave −18% to +35%.
+
+**Commercial peak shape, 2021 ComStock against Pepco meters, equal energy [Q5].** In-sample, by type. *Size* errors differ: hospitals were 47% and 45% too low.
 
 | Type | Summer | Winter | Type | Summer | Winter |
 |---|---|---|---|---|---|
@@ -429,66 +437,57 @@ Every result prints low, middle, high, effective sample, borrowed share, coverag
 
 *Few samples.
 
-No evidence supports a commercial sample rule for peaks. Use seven models per cell as a floor, and print this table.
-
 ## 9. Build order
 
-Days are the principal's, asserted, and could double; they regroup Q13's estimates with allowances for added work. NREL estimated about 12 months for a lab-led team [Q12].
+Principal's days, asserted (J); they could double.
 
-| Version | Contents | May claim | Days (J) | Exit test |
+| Version | Contents | May claim | Days | Exit |
 |---|---|---|---|---|
-| **v0** | Registry; tariff engine and filed ladder; library import; class-curve cleaning; **unit count** from area totals | Class bills at stated usage | 8–15 | Filed bills to the cent; unit identity and 5.2 decided. **Principal reviews: go or stop** |
-| **v1** | Stock; benchmarking layer; matching; electricity and gas fit; published *and calculated* heat pumps for all sectors; emissions; city class curve plus change | City planning by sector; neighborhood annual change; no kW | 20–35 | 5.4 fail conditions clear, or fallback adopted in writing |
-| **v2** | VPP screen; vehicles, solar; one microgrid site and city list; supply, riders, gas bills; illustrative distributions | One-hour VPP range; site early feasibility; total bills at stated usage | 27–45 | Module tests in 7 pass |
-| **Pepco add-on** | Feeder and substation base | Feeder-group results | 8–15 | Held-back months within 15% |
-| **Later** | Custom packages; flexible new heat pumps; central apartment systems; detailed campus models | Fuller electrification | 15–30 | 100-model pilot matches the published baseline |
+| **v0** | Registry; tariff engine, filed ladder; locked sets drawn; class-curve cleaning | Class distribution bills at stated usage | 8–15 | Bills to the cent; G5 trial rerun. **Principal reviews** |
+| **v1A (lite)** | Stock; measured layer; size regression; unweighted library shapes; gas and district heat; Brattle's published equipment shares; calculated heat pump; emissions; large-building targeting | City planning by sector; neighborhood annual energy and change; city hourly *heating* change on the class curve | 10–15 | G1–G3, G7 (reads the published runs for the 797 homes only), 5.1. **Principal reviews: is 1B needed?** |
+| **v1B (full)** | Matched homes; published states; end uses | Adds home hours by end use, housing-type savings; base for VPP and bill spread | 12–22 | G4, G6, or fallback in writing |
+| **v2** | VPP; vehicles, solar; site and city list; supply, riders, gas bills; illustrative spread | One-hour VPP range; site feasibility; total bills at stated usage | 27–45 | Section 7 tests |
+| **Pepco add-on** | Feeder and substation base | Feeder-group kW | 8–15 | G8 |
+| **Later** | Custom packages; central apartment systems; outage temperatures | Fuller electrification and resilience | 15–30 | 100-model pilot matches the baseline |
 
-**Coverage by version.** ● covered; ◐ partial or labelled; ○ not covered.
+v0–v1A: 18–30 days. Through v2: 57–97. Everything: 80–142.
 
-| Sector | City planning | Grid (city) | VPP | Microgrid | Bills |
-|---|---|---|---|---|---|
-| Single-family homes | ● v1 | ● v1 | ◐ v2 | ○ | ● class v0; ◐ spread v2 |
-| Apartments (weakest) | ◐ v1 | ◐ v1 | ◐ v2, in-unit only | ◐ v2, metered site | ◐ v2 |
-| Commercial | ● v1 where ComStock has the type | ● v1 | ◐ v2: offices, schools, warehouses | ◐ v2, metered site | ◐ v2, demand illustrative |
-| Institutional | ◐ v1, borrowed shape | ◐ v1 | ○ | ◐ v2, metered site | ○ |
+● covered; ◐ partial or labelled; ○ not covered.
 
-**Controls on AI-written code [Q13]**
-- The principal enters reference values from sources, in a file agents cannot edit.
-- Write each table contract before its code. Transcribe tariffs twice, independently. A fresh agent reviews contract and output only.
-- Pin software and seeds. A second person reruns before any filing. Restricted data stays out of hosted AI unless its terms allow it.
+| Sector | City planning | Targeting | Grid (city) | VPP | Microgrid | Bills |
+|---|---|---|---|---|---|---|
+| Single-family homes | ● 1A | ◐ 1A | ◐ 1A heat; ● v2 | ◐ v2 | ○ | ● class v0; ◐ spread v2 |
+| Apartments | ◐ 1A | ● 1A large | ◐ | ◐ v2, in-unit | ◐ v2 | ◐ v2 |
+| Commercial | ● 1A | ● 1A large | ◐ 1A heat; ● v2 | ◐ v2 | ◐ v2 | ◐ v2 |
+| Institutional | ◐ 1A | ◐ 1A if reporting | ◐ | ○ | ◐ v2 | ○ |
+| Federal | ◐ stock only | ○ | in the curve | ○ | ○ | ○ |
 
-**Drop first:** synthetic networks; custom simulation; demand-charge spreads; cost tests. **Never drop:** registry, unit count, sample counts, filed-bill test, run record.
+**Controls on AI-written code [Q13].** Reference values and the lock table sit in a file agents cannot edit. Transcribe tariffs twice. A fresh agent reviews. Pin software and seeds. A second person reruns before any filing. Keep restricted data out of hosted AI unless terms allow.
+
+**Drop first:** 1B. **Never drop:** registry, locks, provenance flags.
 
 ## 10. DC test cases
-
-These add to the tests in sections 5–7.
 
 | # | Case | Expected result |
 |---|---|---|
 | 1 | Heat pump import | 797 homes changed, not 1,259 |
-| 2 | One rowhouse and one apartment neighborhood on radial feeders | Effective sample, borrowing and annual change; **no kW** |
-| 3 | Ten largest benchmarked buildings, 2024 held out | Median monthly error ≤ 12% |
-| 4 | Full electrification, 2040, all sectors | Compared with Brattle; differences explained |
-| 5 | Hand-made 10-home, 3-month city | Matches a spreadsheet the agents did not write |
-| 6 | Second city, using only its jurisdiction folder | Runs after v2; gaps listed |
+| 2 | One rowhouse and one apartment neighborhood | Annual change, shares M/C/U; **no kW** |
+| 3 | Hand-made 10-home, 3-month city: two areas, three controls, limits, one measured building | Weights, tilt, factors and replacement match a spreadsheet the agents did not write |
+| 4 | A deliberately wrong model (type averages; all homes electric) | **Fails** G1 and G2; shows a gas mismatch |
+| 5 | Second city, after v2 | Runs from its jurisdiction folder; gaps listed |
 
 ## 11. Deliberately left out
 
-- **Tools:** CEA (no US data), UMI (needs commercial software), CityBES (no public code found), CAIRO (private code) [Q2]; DER-CAM and MDT (not confirmed open) [Q8]; dGen and Scout [Q6]. URBANopt is optional; it cannot read outside profiles [Q2].
-- **Loads:** workplace and fleet charging; transit; data centers as a modelled type. They stay in the residual or measured base.
-- **Methods:** hourly machine learning (needs interval data); tuning building inputs (the library's are fixed); feedback from bills to adoption.
-- **Data:** raw Pepco supplier data and restricted material never enter the public repository.
+- **Tools:** CEA (no US data), UMI (commercial software), CityBES (no public code found), CAIRO (private) [Q2]; DER-CAM and MDT (not confirmed open) [Q8]; dGen and Scout [Q6].
+- **Loads:** workplace and fleet charging; transit; data centers as a type. They stay in the measured base.
+- **Methods:** hourly machine learning (needs interval data); tuning building inputs.
 
 ## 12. Open questions
 
 | # | Question | Closes with |
 |---|---|---|
-| 1 | What are the extra 45,000 dwellings? | 5.1; Pepco |
+| 1 | Why does the library use about 16% more per home than was billed in 2018? | A check of 5.1; Pepco's MMA unit definition |
 | 2 | May class-curve results be published? | Exelon terms; Pepco |
-| 3 | How far can donors be borrowed? | Repeat Q4's test on nearby states |
-| 4 | How many DC models does each ComStock heat pump package cover? | Metadata count, start of v1 |
-| 5 | Is DC's modelled gas really this low? | Verify U figures; 5.5 |
-| 6 | Does a 2023–2025 temperature fit hold at 6°F? | A colder year; Pepco history |
-| 7 | What does the final microgrid rule say? | Docket RM48-2022-01; counsel |
-| 8 | Move to ResStock 2026? | Wait for its documentation; run side by side |
-| 9 | Are the J thresholds right? | Revise once, after v1 and before any client use |
+| 3 | Why is library gas so low in commercial buildings? | District plants; benchmarked gas |
+| 4 | What is the final microgrid rule? | Docket RM48-2022-01; counsel |
+| 5 | Are the J thresholds right? | Revise once, before any locked set is opened |
