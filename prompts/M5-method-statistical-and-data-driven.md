@@ -1,6 +1,6 @@
 # M5 — Method deep dive: statistical and data-driven models
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Agent:** researcher
 **Output:** `methods/M5-method-statistical-and-data-driven.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

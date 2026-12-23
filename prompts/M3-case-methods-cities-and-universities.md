@@ -1,6 +1,6 @@
 # M3 — How named studies did it: city and university models
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Agent:** researcher
 **Output:** `methods/M3-case-methods-cities-and-universities.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

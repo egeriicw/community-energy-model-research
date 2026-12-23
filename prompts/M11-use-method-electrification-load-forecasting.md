@@ -1,6 +1,6 @@
 # M11 — Use-specific method: electrification load forecasting and grid impact
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Agent:** researcher
 **Output:** `methods/M11-use-method-electrification-load-forecasting.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

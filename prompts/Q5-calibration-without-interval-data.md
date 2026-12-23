@@ -1,6 +1,6 @@
 # Q5 — Calibration and validation without customer interval data
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q5.md`

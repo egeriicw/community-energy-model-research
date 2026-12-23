@@ -1,6 +1,6 @@
 # Q10 — Bill impact analysis for regulatory proceedings
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q10.md`

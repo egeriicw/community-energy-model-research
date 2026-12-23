@@ -1,6 +1,6 @@
 # Q2 — Open-source tools
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q2.md`

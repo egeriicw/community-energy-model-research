@@ -1,6 +1,6 @@
 # M2 — How named studies did it: laboratories, consultancies, and DC
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Agent:** researcher
 **Output:** `methods/M2-case-methods-labs-and-consultancies.md`
 **Read first:** `prompts/_common.md`, `prompts/_methods-common.md`

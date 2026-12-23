@@ -1,6 +1,6 @@
 # Q11 — Emissions, cost, and equity outputs
 
-**Status:** running (approved 2026-12-23)
+**Status:** done (checked: passed with corrections)
 **Priority:** second round
 **Agent:** researcher
 **Output:** `findings/Q11.md`
