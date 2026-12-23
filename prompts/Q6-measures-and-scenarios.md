@@ -1,6 +1,6 @@
 # Q6 — Measures, scenarios, and adoption
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** second round
 **Agent:** researcher
 **Output:** `findings/Q6.md`

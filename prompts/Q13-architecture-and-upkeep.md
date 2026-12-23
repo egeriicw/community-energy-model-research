@@ -1,6 +1,6 @@
 # Q13 — Architecture and upkeep
 
-**Status:** draft
+**Status:** approved 2026-12-23 (runs after Q1–Q12 are checked)
 **Priority:** last — runs after Q1–Q12 findings are checked
 **Agent:** researcher
 **Output:** `findings/Q13.md`

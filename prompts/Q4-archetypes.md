@@ -1,6 +1,6 @@
 # Q4 — Archetypes and segmentation
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** second round
 **Agent:** researcher
 **Output:** `findings/Q4.md`

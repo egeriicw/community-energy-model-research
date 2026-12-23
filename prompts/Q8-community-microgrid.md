@@ -1,6 +1,6 @@
 # Q8 — Community microgrid requirements
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** second round
 **Agent:** researcher
 **Output:** `findings/Q8.md`
