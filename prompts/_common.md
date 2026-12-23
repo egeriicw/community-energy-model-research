@@ -29,6 +29,12 @@ data, tools, and builder. The constraints that most often decide an answer:
   state, and city agency publications, data portals, and regulatory
   filings; and repositories' code, READMEs, documentation, issues, and
   discussions (issues often show what breaks in practice).
+- **Non-profit organizations are included**, named by the principal:
+  building-electrification groups (for example the Building
+  Electrification Institute and the Building Decarbonization Coalition),
+  the Urban Sustainability Directors Network (USDN), and Architecture 2030.
+  Look also at similar bodies (for example Institute for Market
+  Transformation, New Buildings Institute, RMI, ACEEE, C40).
 - **YouTube and other videos are accepted** (for example tool tutorials,
   webinars, conference talks, commission hearings). Cite the title,
   channel, date, URL, and the timestamp of the point relied on. If you
