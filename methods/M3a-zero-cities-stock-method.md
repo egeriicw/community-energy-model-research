@@ -2,7 +2,7 @@
 
 **Supplements:** `methods/M3-case-methods-cities-and-universities.md`, section 4a
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -244,3 +244,84 @@ All on 2026-12-23, using `curl` through the session proxy. WebFetch was not used
 | S6 | Clean Energy D.C. Omnibus Act (policy entry) | Architecture 2030 | Non-profit web page | 2018-11-28 | https://www.achieving-zero.org/dc-omnibus-act/ | 2026-12-23 |
 | S7 | Zero Cities Project report | USDN and partners | Non-profit report | c. 2020 | https://www.usdn.org/uploads/cms/documents/rm_zero_cities_project_report_r3.pdf | 2026-12-23 |
 | S8 | Achieving Zero home page (Zero Tool description) | Architecture 2030 | Non-profit web page | n.d. | https://www.achieving-zero.org/ | 2026-12-23 |
+
+## Check
+
+Independent check, 2026-12-23. Nothing above was edited except the `Check status` line. **[C]** marks my own calculation.
+
+**Verdict: passed with corrections.** The method is described accurately, and every DC figure matches the site. The conflict between DC's charts is real, but the study draws too broad a conclusion from it: the evidence points to one outlying number, the grid factor bar. The corrections table is right as far as it goes, but incomplete.
+
+**Claims checked:** all load-bearing claims.
+
+- **Opened:** S1 (all text, all 13 slides), S2 (all text, all 10 charts), S3–S6, S8, and the relevant passages of S7 (pp. 1, 4, 7, 8). Page dates and the media count (130 reported, 116 listed, all images) were confirmed from the site's own data feed.
+- **DC figures:** 2,856 and 117,027 buildings, 2.4%, 71%, 75%, both fuel splits, floor area shares, grid mix, and the 0.134 bar all match.
+- **Arithmetic:** the sample-city table, the 2050 ratios, the DC shares (74 / 23 / 2), the implied factor (0.099), and its range (0.095–0.104) all reproduce [C]. Grand Rapids reproduces; San Francisco (37 / 63 against 28 / 72 published) and Cambridge (70 / 29 / 1 against 66 / 33 / 1) miss, as stated.
+- **Not checked:** the seven other site pages, the newbuildings.org search, and the 2050 chart readings beyond a visual comparison, which they pass. The comparison rows on Clean Energy DC were not reopened. There is no script; I rebuilt the sums from the text.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | Answer: "use none of these charts as calibration targets", because the emissions split conflicts with the other figures; and "the charts conflict" | S2 | The conflict involves four numbers only: fuel shares, emissions shares, gas factor, and grid factor. It says nothing against the building counts, floor area shares, or the 71%. The advice still stands, but for other reasons: the figures are undated, have no method note, and may be modelled. Those should be the stated reasons | Changes the reasoning, not the advice |
+| 2 | "Different factor versions between charts are a likely cause, but unconfirmed" | S2; EIA | The study did not test which figure is off. DC's own grid mix chart helps (see New evidence): it implies about 0.104, which reproduces the published split. The 0.134 bar is the likely outlier. **Do not reuse 0.134 (0.46 t/MWh) as DC's factor** | Changes a figure's use |
+| 3 | "71% of *modelled* building energy"; "the 71% is modelled" | S2 | The energy charts carry no such label. The "Modeled results" note is on the two emissions donut charts. The study itself says it is unknown whether DC's metered benchmarking data was used. Say "71% of building energy, basis not stated" | Changes a label |
+| 4 | M5 error of "27% per building and 5% for random groups of 50 (M5, unchecked)" | M5 | Out of date and incomplete. M5 is now checked, passed with corrections. The 5% is a median; one group in ten is worse than 15%. Random groups flatter the method: leaving out whole wards gave −8% to +20%, and the median ward missed by 8%. All use reported floor area, so assessor area would do worse | Changes a figure |
+| 5 | The guide leaves open "how mixed-use buildings are split" | S1, Glossary | It does not. A building takes the use with the largest floor area share, as the study's own step 3 says. The real point is a limit: secondary uses are ignored | Minor |
+| 6 | Grid factor of the sample city | S1, slide 5 | Omits the slide's note: "Emission factor provided by utility (not calculated through aggregation using EPA emissions factors)". Factors can therefore come from a different source than the grid mix shown beside them. This is a possible cause of the DC conflict | Minor, but useful |
+| 7 | "the guide's gas factor", 0.053 | S2 | It is printed on the data page, not in the guide. The worked example cites it correctly | Minor |
+| 8 | Sample projection, "2017" | S1, slides 11–13 | The trend charts start in 2017, but the bars by type are labelled 2016. The base year is ambiguous. Belongs in the list of template errors | Minor |
+
+### The corrections table, line by line
+
+| Row | Finding |
+|---|---|
+| M1, Gaps and Check: guide unreachable | **Right.** Also applies to the next M1 gap ("it does not describe how"), which the table does not list |
+| M1, Check: "may hold a prior DC stock analysis" | **Right.** Charts only |
+| M3, 4a: "Not known" | **Right**, and properly limited: the general rule is known, DC's is not |
+| M3, Verdict: "Not testable" | **Right on "simpler"**, which now rests on the published steps |
+| M3, Check: must not rely on | **Right**, with the DC limit kept |
+| Q12, Check: DC assessment | **Right.** USDN says each building, projected to 2050. The per-building DC file is not public |
+
+**Missing from the table:**
+- **M3:** the confidence note and "Substitutions" (guide on a refused host); the Gaps row asking to allow `achieving-zero.org`; and the Check's "still refused" lines.
+- **Q12, Check:** "refused, so the DC data itself was not seen", and the follow-up to open the site. Done; keep only the DOEE request.
+- **`reading-list.md`, item 73:** "Guide not opened (site blocked)" is out of date.
+- **Q4, Check:** says the Architecture 2030 page "describes no archetype method". Still true of that page; it can now point here.
+
+### Reasoning weaknesses
+
+- **Reproducing the sample city proves little.** Emissions were rebuilt from the published energy and fuel shares. This confirms step 6 only. Steps 1–5, where the error enters, are untested. The study half says so ("tests the sums").
+- **"DC was not among the three" dashboard cities** holds as of the report, about 2020. Later work would not show.
+- **"The least demanding method in the series"** is an unlabelled judgment.
+
+### Six-part standard
+
+Purpose, steps, worked example, limits, and what it takes are present. **Thin:** where error enters. There is no step-by-step account, only the M5 comparison and a remark on deleted rows. Fuel splits and demolition rates get no error discussion. **Time** is not stated by the source, and the study says so.
+
+### New evidence
+
+**DC's grid mix supports the emissions split, not the grid factor bar [C].** EIA gives US average rates of 2.31 lb CO₂ per kWh for coal and 0.96 for gas in 2023 (https://www.eia.gov/tools/faqs/faq.php?id=74).
+
+- DC mix: 0.18 × 2.31 + 0.38 × 0.96 = 0.78 lb/kWh, or about **0.104 t/MMBtu** (0.35 t/MWh).
+- Resulting emissions shares: **69% / 28% / 3%**, against 68% / 29% / 3% published. The 0.134 bar gives 74% / 23% / 2%.
+
+*Limits:* national 2023 rates applied to an undated mix; small sources ignored; CO₂ only. This shows which figure is likely the outlier, not why. A bar taken from a different source or region would explain it.
+
+**Oil factor confirmed.** EIA lists 74.14 kg CO₂ per MMBtu for distillate (https://www.eia.gov/environment/emissions/co2_vol_mass.php). The study's 0.074, marked as from memory, is right.
+
+**Still closed:** `zerotool.org`, `portfoliomanager.energystar.gov`, and `drive.google.com` were refused. `zero-tool.org` did not resolve.
+
+### What the synthesis may rely on
+
+- The method's steps and orders of preference.
+- That the guide describes no calibration and reports no error.
+- DC: 2,856 buildings over 20,000 sq ft, 2.4% of buildings, 71% of building energy, as an undated published figure of unstated basis.
+- That DC's building file, totals, and projection are not on the site. The DOEE request stands.
+
+### What it must not rely on
+
+- 0.134 t/MMBtu (0.46 t/MWh) as DC's grid factor.
+- That all DC charts are unsound because two of them conflict.
+- That DC's 71% is known to be modelled, or known to be metered.
+- 5% as this method's expected error for a neighborhood.
+- The sample-city match as evidence that the method is accurate.
