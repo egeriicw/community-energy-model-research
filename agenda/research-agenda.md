@@ -48,3 +48,6 @@
 |---|---|
 | 2026-12-23 | Purpose, scale, sectors, and end product set. |
 | 2026-12-23 | Method to be general with Washington, DC as test case; public, aggregated utility, and grid data only; open-source tools only; built by the principal with AI agents. |
+| 2026-12-23 | Six hours maximum; all thirteen questions, the six most consequential first; laptop for testing, cloud ultimately. All agents run on Opus. |
+| 2026-12-23 | Methodology studies M1–M11 approved and run; all checked. |
+| 2026-12-23 | **Measured data has two roles** (principal's direction): large-building annual energy (benchmarking) and measured grid load are used (1) to calibrate the synthetic model, and (2) to replace synthetic data wherever measured data is available. Synthetic profiles fill what is not measured. |
