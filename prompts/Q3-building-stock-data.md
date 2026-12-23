@@ -1,6 +1,6 @@
 # Q3 — Building stock data
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q3.md`

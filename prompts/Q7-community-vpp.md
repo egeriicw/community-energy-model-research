@@ -1,6 +1,6 @@
 # Q7 — Community virtual power plant requirements
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q7.md`

@@ -1,6 +1,6 @@
 # Q1 — Modelling approaches
 
-**Status:** draft
+**Status:** running (approved 2026-12-23)
 **Priority:** first round
 **Agent:** researcher
 **Output:** `findings/Q1.md`
