@@ -29,9 +29,14 @@ data, tools, and builder. The constraints that most often decide an answer:
   state, and city agency publications, data portals, and regulatory
   filings; and repositories' code, READMEs, documentation, issues, and
   discussions (issues often show what breaks in practice).
+- **YouTube and other videos are accepted** (for example tool tutorials,
+  webinars, conference talks, commission hearings). Cite the title,
+  channel, date, URL, and the timestamp of the point relied on. If you
+  could not open the video or its transcript, say so and treat what you
+  know of it as a lead, not as evidence.
 - In the Sources table, add the source type (peer-reviewed, laboratory or
   agency, government, industry, conference, blog, independent analysis,
-  GitHub repository, tool documentation, regulatory filing). Weigh a claim by its source: a blog or
+  GitHub repository, video, tool documentation, regulatory filing). Weigh a claim by its source: a blog or
   vendor claim that decides an answer needs a second source or a label
   saying it is uncorroborated.
 

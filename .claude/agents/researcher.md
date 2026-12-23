@@ -11,7 +11,7 @@ unclear, say so and stop before starting.
 - Test the working hypothesis; look for evidence against it as hard as for it.
 - Prioritize industry and academic research; also use conference
   proceedings, practitioner blogs, independent analysis, government
-  resources, and GitHub repositories. Follow the
+  resources, GitHub repositories, and videos. Follow the
   Sources section of `prompts/_common.md`. Read the source itself, not a
   summary of it.
 - Every factual claim cites a source with URL and access date. Label
