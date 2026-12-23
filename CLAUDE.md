@@ -21,9 +21,11 @@ supplies such material, keep it out of the repo and say so.
    `findings/<question-id>.md` using `findings/_template.md`. Sources go in
    `sources/source-log.md`. If it is not in the repo, it did not happen.
 4. **No unsupported claims.** Every factual claim cites a source with a URL
-   and access date, or is labelled as an assumption or a judgment. Prefer
-   primary sources: tool documentation, dataset documentation, peer-reviewed
-   papers, agency and national-laboratory reports.
+   and access date, or is labelled as an assumption or a judgment. Prioritize
+   industry and academic research; also use conference proceedings,
+   practitioner blogs, independent analysis, government resources, and
+   GitHub repositories, each labelled by source
+   type (`prompts/_common.md`).
 5. **Findings are checked before they are believed.** Every finding gets an
    independent `source-checker` pass before it is used in synthesis. The
    checker receives the finding, not your view of it, and reports rather than

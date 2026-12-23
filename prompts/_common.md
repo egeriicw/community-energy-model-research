@@ -16,6 +16,25 @@ data, tools, and builder. The constraints that most often decide an answer:
   Service Commission) is the test case.
 - One model must serve planning, VPP, microgrid, and bill-impact uses.
 
+## Sources (set by the principal, 2026-12-23)
+- **Prioritize industry and academic research**: peer-reviewed papers,
+  national-laboratory and agency research, utility, consultancy, and
+  industry-body studies (for example Brattle, RMI, E3, EPRI, ACEEE, SEPA,
+  RAP).
+- **Also use** conference proceedings (for example ACEEE Summer Study,
+  IBPSA Building Simulation and SimBuild, ASHRAE, IEEE PES, CIRED),
+  practitioner blogs, and independent analysis. These often hold the
+  practical lessons that formal reports leave out.
+- **Government resources and GitHub repositories are included**: federal,
+  state, and city agency publications, data portals, and regulatory
+  filings; and repositories' code, READMEs, documentation, issues, and
+  discussions (issues often show what breaks in practice).
+- In the Sources table, add the source type (peer-reviewed, laboratory or
+  agency, government, industry, conference, blog, independent analysis,
+  GitHub repository, tool documentation, regulatory filing). Weigh a claim by its source: a blog or
+  vendor claim that decides an answer needs a second source or a label
+  saying it is uncorroborated.
+
 ## Standard
 - Follow `.claude/agents/researcher.md`.
 - Write your findings to the output path in your prompt, using
