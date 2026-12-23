@@ -2,7 +2,7 @@
 
 **Prompt:** prompts/M8-use-method-vpp-potential.md
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -352,3 +352,78 @@ The gap matters: New York has about 5% of eligible A/C customers enrolled today 
 | S22 | Achieving Reliable Coordination of Residential Plug-in Electric Vehicle Charging: A Pilot Study, arXiv 2112.04559v4 | Alexeenko and Bitar | Feb 2023 | Preprint | https://arxiv.org/pdf/2112.04559 | 2026-12-23 |
 
 Findings cited: Q7 (including its Check section).
+
+## Check
+**Checked:** 2026-12-23, by an independent source-checker.
+
+**Verdict:** passed with corrections. The ten-step sequence is a fair account of how these studies work, and participation as the largest driver of kW is supported by the New York study. The Answer's contrast between kW and dollars is not: the same New York study tested dollars too, and participation came first there as well.
+
+**Claims checked:** about 85 of 100 factual claims (approximate count), including every figure in the Answer, Steps 1–9, the evidence tables and the error table. 19 of the 22 sources were downloaded again and read. S9, S10 and S11 now return a browser challenge page, so they were checked against the researcher's saved copies.
+Not checked: the full text of S20 beyond its treatment of cost tests; the PJM rules taken from Q7; the "what it takes" times (labelled judgment).
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "That holds for **kW**. For **dollars**, the avoided capacity price can matter more than enrolment [S7]"; "In New York, cost inputs barely moved *potential*" | S5, Figure 7 (p. 12) and p. 13 | Material omission. S5 also tests net benefits in dollars: participation −46% / +54%, capacity cost −44% / +45%, per-device impact −39% / +34%. It says net benefits "are most sensitive to participation assumptions". The vendor-funded S7 finds the reverse for bills, and its enrolment and capacity ranges are its own. The evidence is split: **for dollars, participation and capacity price are about equally important** | Changes the answer |
+| 2 | Step 5: "Report at least the first two tests [S20]" (utility and societal) | Order No. 21938, in Q11; PSC model page [C1] | Not the DC rule. The PSC uses the societal test as primary and the **total resource cost** test as secondary (Q11 gives a 2% societal discount rate). S20's own main advice, to build a jurisdiction-specific test, is also missing. For DC, report societal and total resource cost; add the utility test for comparison | Changes a method choice |
+| 3 | "roughly $43, $69 and $99/kW-year (my division)" | S1, Table 4 | $41.40 million ÷ 400 MW is **$103.5**, not $99. The other two are right | Changes a figure |
+| 4 | "Control group … Used in Sacramento [S8]" | S8, pp. 64–66 | A control group of 413 was assembled but **left out of the impact model**, because its load did not change between years. The impacts are a before-and-after regression on volunteers. The source also warns that a matched group does not remove volunteer bias | Changes a method example |
+| 5 | Distribution value: "Spread over the *local* peak hours", beside New York's $50–220 | S4, p. 10 | New York spread it over the top 50 hours of **utility system** load, not local peaks. Using local hours is sound advice, but it is the study's own and should be labelled so | Misattributed method |
+| 6 | Baseline error "26–48% for volatile ones with solar, storage and EVs [S17]" | S17, Tables 4 and 5 | 26–48% is the volatile group *without* the EV-charging programme. The EV group was worse: **53–61%** adjusted and 59–68% unadjusted, which is what that programme used | Changes a figure |
+| 7 | Observed-programs table; "The gap matters" | S11, p. 16; S3; S1 | The table leaves out the best results in its own sources: Xcel Energy has **over half of eligible** customers in A/C control, and Midwest cooperatives exceed 25% of eligible for water heating. Without them, 18–34% assumptions look less attainable than the evidence says | Changes the reading |
+| 8 | "Unmanaged charging raised the median weekday peak 15%" | S22, pp. 10, 14, 16 | True of the first phase. In the second phase the median rise was 6%. In the time-of-use simulation the *median* load stayed below the baseline peak; the midnight spike exceeded it only on some days. It covers 34 EV owners | Overstated |
+| 9 | "−44% to +59%" with no year or season | S5, Figure 5 | This is statewide **winter 2040**, under full decarbonization policy. It is not evidence for a community VPP today | Missing qualifier |
+| 10 | DC "about 7.5% of residential customers", offered as a benchmark | S14 | The arithmetic is right (23,887 ÷ 317,842). But Pepco has **stopped recruiting**, 37,923 had enrolled, and the denominator includes homes that cannot take part. It is a floor of active customers, not an achievable rate | Missing qualifier |
+| 11 | "In a typical-weather year it fell from 1.58 kW … to 1.23" | S8, Appendix F | This is the *hottest day* of a typical summer (106°F), not an average event. The 0.55 kW rebound is from the same modelled day. The average over actual events was 0.83 kW | Minor |
+| 12 | Opt-out rate "5.3%" beside the thermostat-only impacts | S8, Table 16 | 5.3% covers all direct-control groups, including those on critical-peak pricing. Thermostat-only is 4.9% (this check's calculation) | Minor |
+| 13 | Thermostats credited 25% "because local and system peaks often differ" | S6, p. 23 | That explains the 50%. Thermostats were halved again because they delivered half as many hours of relief as batteries | Minor |
+| 14 | Pepco DC: "Events aimed at each feeder's own peak" | S13, pp. 25–26 | True of heating control only. EV shifting uses a fixed profile set to system peak hours | Minor |
+| 15 | $75,000 start-up cost used once | S4, p. 20 | The source says **per program**, and adds a software contract of $50,000–400,000 a year per utility. The example has four or five programs | Understates the cost |
+
+### Worked example, recalculated
+Everything was recomputed. These reproduce: summer technical potential (394 kW), all six achievable totals, the ±25% test (34–56 kW), the payback figures (97 and 128 kW), 35 kW accredited, $4,200, $1,100–5,000, $13,000, $6,300, $10,700, 6.6 kW (15%) and 1.5%.
+
+- **Small slips:** winter technical potential is 240 kW, not 241. The A/C line is 50 kW, not 49.
+- **It skips steps it teaches.** There is no measure-by-measure screen (Step 5), no overlap adjustment (Step 6), and no hourly load or peak recomputed after dispatch (Step 7). It credits the full 45 kW shed, although Step 7 says the credit is old peak minus new peak.
+- **The cost failure depends on the portfolio.** Dropping summer-only A/C, which Step 5 would do, cuts cost to about $8,900. Benefits are $5,300–9,100. At the top distribution value the case then narrowly passes before start-up cost. "Fails … with or without start-up cost" holds only for the unscreened portfolio.
+- **Mixed years.** 75% matches PJM's demand response rating for 2036, but $119 is the 2028/29 price. PJM's 2028/29 rating is 91%, which gives about $5,100, not $4,200. The example does not say where its 75% comes from.
+- **Batteries dominate the risk as well as the kW.** They account for about 65% of the enrolment variance (this check's calculation).
+
+### Illustrative numbers used as evidence
+- "A small community program may not pass so easily, **as the example shows**." Every neighborhood input is invented, so the example shows only that it *can* fail.
+- The Answer's statement that fixed program cost matters at neighborhood scale rests on the same example and one state-level cost assumption. It is reasonable, but it is judgment. The Confidence section says so; the Answer does not.
+
+### Reasoning weaknesses
+- **The ranking of drivers reflects the ranges chosen.** The study says this for kW. The same is true of its own example: enrolment is varied by about −53% / +68%, and device kW by only ±25%.
+- **The participation and impact ranges overlap.** S5's low impact case includes higher opt-outs, which this study counts as delivery.
+- **The thermostat check does not prove its point.** 352 MW against 204 MW is unexplained, as the study admits. In the same table, EVs (79 MW) and batteries (26 MW) equal enrolled devices × maximum kW with no reduction. RMI's 48–49% factors [S12] are the better evidence.
+- **The simple accreditation rule needs a reference peak.** S6 measured against the larger of the actual and planning peak. Without that, mild years give a falsely low share.
+- **New York's incentive curve is old.** It rests on 2013 Colorado research and a 2018 Bonneville study [S4]. This supports choice 7.
+
+### Against the six-part standard
+All six parts are present. The weak one is the worked example, for the skipped steps above.
+
+### New evidence from newly reachable sources
+- **DOE Liftoff report:** still blocked (`liftoff.energy.gov` refused; the energy.gov copies tried returned "not found"). The gap stands.
+- **PSC benefit-cost model page [C1]:** confirms the societal test as primary and total resource cost as secondary, for Pepco and Washington Gas programs. The page gives no discount rate.
+- **From S6, not used by the study:** a survey of ten traditional thermostat programs averages 0.90 kW over two hours. The vendor's lighter-touch events give 0.58 kW. Both are vendor-reported.
+
+### What the synthesis may rely on
+- The ten steps, and enrolment kept separate from device physics with its denominator stated.
+- Participation as the largest driver of **kW** in one full state study (New York, winter 2040), and roughly level with capacity price for **dollars**.
+- Payback energy and a new-peak test; separate system and local peaks; distribution value only for a named constraint, capped at the overload.
+- The New York, Real Reliability, RMI and Pepco DC input values as *assumptions*, with the corrections above.
+
+### What it must not rely on
+- That capacity price outranks enrolment for dollars as a general finding.
+- The utility and societal pair as sufficient for DC.
+- $99/kW-year for gas; 26–48% as the baseline error for EV groups; Sacramento as a control-group result.
+- The 500-home example as evidence that a neighborhood VPP is uneconomic, or any of its kW and dollar figures.
+- 7.5% as DC's achievable enrolment.
+
+### Sources added by this check
+
+| # | Title | URL | Accessed |
+|---|---|---|---|
+| C1 | Benefit-Cost Analysis Model (DC PSC; read through a summarizing fetch tool) | https://dcpsc.org/Clean-Energy/Initiatives/BCA-Model.aspx | 2026-12-23 |

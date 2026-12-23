@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M11-use-method-electrification-load-forecasting.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -453,3 +453,117 @@ to cover. S16 is also the source for the UK trial it reports.
 | S17 | Debunking the Myths of Hybrid Heat Pumps (ACEEE Summer Study) | Landman et al., E3 | 2024 | Conference | https://www.aceee.org/wp-content/uploads/ssb2024/20240722163133624_dbffa54e-2033-4535-bbcc-ffa2bbbaa7cb.pdf | 2026-12-23 |
 | S18 | New York's Grid Flexibility Potential, Vol. I: Summary Report | Brattle | 2025 | Industry | https://www.brattle.com/wp-content/uploads/2025/02/New-Yorks-Grid-Flexibility-Potential-Volume-I-Summary-Report.pdf | 2026-12-23 |
 | S19 | Electrification Futures Study: Scenarios of Electric Technology Adoption and Power Consumption for the United States | Mai et al., NREL | 2018 | Laboratory | https://docs.nlr.gov/docs/fy18osti/71500.pdf | 2026-12-23 |
+
+## Check
+
+**Checker:** independent source-checker, 2026-12-23. **Verdict: passed with
+corrections.** The nine steps, the hypothesis, and both flags on Brattle's 2025
+study hold. Three things need correcting before use: 10°F is not a 1-in-10
+morning for DC in the weather records; the 30% field shortfall is overstated
+as used; and the average-home shortcut understates backup heat.
+
+**Claims checked:** the figures in the Answer, steps 1 to 9, the study table
+and both cautions, by targeted search of 19 of the 20 sources (S1 to
+S15 and S17 to S19, counting S9 and S9b separately). Sources were not read
+cover to cover. The worked example and the emissions example were
+recomputed in full. **Not checked:** S16 (Berkeley Lab refused every download),
+so the UK trial (4 kW against 1.7 kW), the 59% median and the 0.20 kW Vermont
+figure are unverified here. The New York and national study cells on heat pump
+method were only partly checked.
+
+### The two flags on Brattle's 2025 Pepco study
+
+**(a) Mild weather year: holds, and is stronger than the study says.**
+
+- Brattle's appendix (p. 14) says Pepco's 90/10 year means 10°F and 101°F, that
+  2024 reached 16°F and 103°F at Reagan National, and that 2024 "corresponded
+  reasonably closely to various 90/10 year metrics". Page 25 confirms 16°F was
+  "the coldest modeled hour". The summer side does meet Pepco's 90/10 value.
+- PJM's Pepco page (report p. 21) lists "Avg Winter Min Temp 13.0", under
+  "Weather - Annual Average 1994-2024". The weather station is Reagan National.
+  PJM does not define the term.
+- NOAA daily records for that station settle the open question. The mean annual
+  minimum for 1994–2024 is 12.8°F and the median 14.0°F. **22 of the 31 years
+  were colder than 2024.** 2024 also had fewer heating degree days than 29 of
+  the 31 years.
+- **The 10°F figure is doubtful too.** 11 of the 31 years reached 10°F or lower,
+  so it is nearer 1-in-3. The 90th-percentile cold year is about 6°F. Brattle
+  dates its 10°F to 6 February 1996; NOAA shows 5°F the day before. Hourly and
+  daily-minimum readings can differ by a degree or two, which does not close
+  this gap.
+- **The effect on Brattle's peak is less certain than the flag implies.**
+  Brattle spreads annual heat need over days in proportion to degree days. In
+  mild 2024 the coldest day held 1.33% of the year's degree days, against a
+  median of 1.20%. If the annual heat need reflects a normal year, this offsets
+  part or all of the mild day for heat need, though not for heat pump
+  efficiency or the measured base load. The report does not make clear which it
+  reflects. "May reflect a milder than average winter" is fair; no
+  size should be attached to it.
+
+**(b) Growth figures: holds, and the report's own chart sides with 2.3%.**
+
+- Summary report p. 18 gives +1,097 MW, "52% growth relative to 2024", and "2.3%
+  per year through 2040". Over 16 years 52% is 2.65% a year; 2.3% gives 44%.
+- The baseline does reconcile: 557 MW is 26%, or 1.45% a year, shown as 1.5%.
+- Measured from the chart on that page, the 2040 full-electrification line ends
+  near **3,070 MW**, not the 3,207 MW that 52% implies. The baseline line ends
+  near 2,665 MW, matching its text. The electrification increment is therefore
+  about 405 MW on the chart and 540 MW in the text.
+- No reading of the dates fixes it: 52% at 2.3% needs about 18 years. The cause
+  is not stated. Ask Brattle or Pepco. Until then use 3,040–3,210 MW as a range.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "a 90/10 year, which over 30 years means a 10°F minimum"; model choice 2, "Test 10°F, 13°F and 16°F" | S1; NOAA | Brattle is reported correctly, but station records put the 1-in-10 minimum near 6°F. The proposed test range omits the 1-in-10 case. | Changes a model choice: add about 6°F, or run the actual years |
+| 2 | "30% below the rated value"; choice 7, "COP 30% lower" | S12 | The source calls the rating comparison rough. Against a climate-adjusted expectation, New York sites were **17%** lower. The 30% is measured against a rated seasonal value, not a COP-by-temperature curve, so applying it to such a curve is not supported. | Changes a figure: use 17% to 30%, labelled judgment |
+| 3 | "Average-home physics … Apply no further factor" | Reasoning | *min(Q, K)* is not linear. Averaging homes first hides backup use in homes whose heat pump is too small. My test on case A, with heat loss varying by 30% (standard deviation) around the same mean and all units 3 tons, raises mean backup from 0.47 to about 1.2 kW and heating from 4.0 to about 4.4 kW. | Changes the method: run steps 1–4 by home type, then average |
+| 4 | "raised the range of peaks … from 16–20 GW to 33–57 GW" (Answer) | S10 | Figures are right, but they are **residential-sector** peaks in a 2050 medium scenario of mixed sizing, not whole-grid peaks. The same applies to 3.0 and 10.9 GW. | Minor; misleading as worded |
+| 5 | New England, ACEEE row: 33.5 GW explained by event, resistance switch and no envelope work | S7 | Omits that 28.1% of commercial heat is met by electric boilers, which the authors say may overstate load. | Minor |
+| 6 | "Cold can change energy per mile by up to 50%" | S14 | The body says 50% at temperature extremes; the summary says "50%–100% in very cold temperatures". | Changes a figure |
+| 7 | "Sanity check: case A at 17°F gives 3.0 kW … close to the 2.77 kW" | S12 | Compares a single hour with a three-day average, from 12 whole-home sites (9 in Massachusetts), not all 43. | Minor |
+| 8 | DOEE row: "temperature not found" | S3 | The base load is the 2019 winter and summer peak day, scaled by Pepco's forecast. The source also contradicts itself: one section says no substation zone turns winter-peaking, another says fourteen do. | Minor; adds detail |
+| 9 | National study row: weather "2012, by county degree days" | S19 | Hourly shapes use 2012 weather. Degree days only share out annual energy by place. | Minor |
+| 10 | S11 and S13 dated "n.d." | S11, S13 | S11 is version 4, 8 August 2025; S13 is November 2024. | Minor |
+
+### Arithmetic
+
+Every number in the worked example reproduces, at all three temperatures,
+as do the sensitivities, the emissions example, 7 kWh per vehicle, 2.65%,
+3,210 and 3,040 MW, and the 21% and 10% scaling. One label needs care: 6,680 kW assumes COP alone falls 30%. If capacity falls 30%
+as well, case A reaches about 7,430 kW, close to case B.
+
+### Reasoning weaknesses
+
+- **Backup size in DC.** The largest effect comes from New England. Brattle puts
+  the cold-climate advantage at only "roughly a 20% improvement in efficiency"
+  at 16°F. The example's 45% gap is illustrative and rests on assumed 1.5-ton
+  sizing; it is not evidence for DC. The text labels it correctly.
+- **"Supported" on choice 5** covers the form of the calculation, not its
+  accuracy. As the study says, no one has tested such a forecast.
+- **ResStock's curve is used at maximum speed.** At 13°F and above, case A runs
+  at part load, where the same source gives a higher COP. Case A is slightly
+  overstated there.
+- **Six-part standard:** met, except that the purpose is implied rather than
+  stated, and "What it takes" gives effort bands, not time.
+
+### New evidence
+
+- NOAA daily station records, Reagan National (USW00013743):
+  https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_station/USW00013743.csv.gz .
+  Free, reachable, and enough for step 1's daily temperature percentiles.
+  Annual minimum and percentile figures above are my calculation from this file.
+- 2018, the proxy year in Brattle's 2021 study, reached 8°F. That is a further
+  reason the 2021 and 2025 results are not on the same weather basis.
+- The blocked hosts named in Gaps were not retried.
+
+### What the synthesis may rely on
+
+- **May:** the nine steps; both flags as stated here; running many weather
+  years; adding only the modelled change to measured load; modelling heat need,
+  capacity, COP and backup separately; seasonal ratings.
+- **Must not:** treat 10°F as DC's 1-in-10 minimum; quote a corrected Brattle
+  peak; use 3,210 MW or 3,040 MW alone as a control total; apply a flat 30% COP
+  cut as measured fact; cite example kW as DC evidence; rely on S16 figures
+  without opening the source.

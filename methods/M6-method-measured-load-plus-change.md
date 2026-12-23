@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M6-method-measured-load-plus-change.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -511,3 +511,97 @@ S7, counted from the start of the file.
 | S16 | The Demand-Side Grid (dsgrid) Model Documentation (executive summary read) | NREL | 2018 | Laboratory | https://docs.nlr.gov/docs/fy18osti/71492.pdf |
 
 Findings cited by ID: Q5, Q9, Q10 (including their Check sections).
+
+## Check
+**Checker:** independent source-checker, 2026-12-23.
+
+**Verdict:** passed with corrections. The method, its steps, its limits, and
+the combination with a profile library are sound and match the two main method
+documents. Correction 2 in the Answer is not supported as written. It rests on
+an invented example whose inputs conflict with Brattle's own tables, and with
+those tables the 1 MW gap shrinks and changes sign.
+
+**Claims checked:** about 60 of about 75 (approximate count). They include
+nearly every figure cited to S1–S4, S6, S7, S10, S13, S14, and S16, and all
+arithmetic. S1, S2, S4–S8, S10, S11, S13, S14, and S15 were downloaded again
+and searched at the cited points. S1 and S2 were read through the method and
+results sections. S3, S9, S12, and S16 were refused today, so they were checked
+in the copies the researcher had saved. Not checked: the Q5, Q9, and Q10
+cross-references beyond Q9's Check, and whether a backcast exists beyond one
+catalogue search.
+
+**Arithmetic:** the winter and summer examples reproduce to within 0.01 MW
+(double-count case 10.64 MW; summer 6.91 MW). The 12%, 17%, 5,800 kWh, and
+1.3 kW figures also reproduce. All inputs are illustrative, as labelled. The
+study does not mention a script.
+
+### Problems
+
+| Claim | Source | What is wrong | Severity |
+|---|---|---|---|
+| "The weakest step is often… how much electric heating is already in the measured load. In our example, two reasonable ways… differ by about 1 MW" | Worked example; S2, Tables 2 and 4 | An invented example is used as evidence, and "often" has no source. Method A gives every home 3.0 kW of useful heat. Brattle's tables do not: useful heat is about 1,550 kWh a year per resistance home, 5,000 per heat-pump home, and 8,800 per gas home. Rerun with Brattle's per-customer heat (4,000 degree-days, flat within the day), method A gives about 2.1 MW, not 3.48. That is **below** the 2.50 MW fit (1.9–2.3 MW for 4,400–3,600 degree-days). Applying Brattle's ratios to the study's own 3.0 and 20 kW gives 1.5 MW | Changes the answer (point 2) |
+| "This feeder has less electric heat than the city average" | Worked example | Follows only from the uniform 3.0 kW and 20 kW inputs. With Brattle's intensities the reading reverses. A teaching example should use share **and** heat per customer by equipment type | Changes the example's lesson |
+| "If it is not added back, solar is counted twice when future solar is subtracted" | Step 2 | True only if **total** future solar is subtracted. Subtracting only **new** solar from net load double counts nothing. The other reasons to add it back still hold: the temperature fit, growth scaling, and outage checks | Misleading as teaching |
+| "Half the growth comes from the ordinary forecast, not the modelled end uses" | S1, pp. 16–18; S2, Table 2 | Two qualifications are missing. (a) The no-electrification case holds the 2024 fuel mix while homes grow 48%, so it includes more electric heating (resistance homes rise from 82,600 to 118,000). (b) The 540 MW compares annual peaks as the system moves from summer- to winter-peaking, so it is not a like-for-like end-use share | Overstated |
+| One point a year of growth error "can exceed every shape error in the table" | Error table | The table gives no percentage for profile bias, and its diversity row (4.0 against 1.7 kW) is far larger than 17% | Unsupported |
+| Growth forecasts missed by −1.7 to +2.7 points a year | S14, Table 5 | Figures are correct. Not stated: the period spans the 2008–09 recession, and actual peaks were not weather-normalized | Weakens its use as a typical error |
+| "Nearly every DC feeder" | S2, pp. 15–16 | Brattle modelled 676 of the 827 feeders operating in 2024 (82%). The 72 Metro feeders got only Pepco's growth; the rest were dropped or had no data | Changes a figure |
+| "Items 1, 4, 8, and 9 were given to Brattle… so they exist" | S2, pp. 14–15 | For item 1, only **2024** hourly load is documented. Earlier years, including the 2018 data the library match needs, are not shown to exist | Changes the data request's certainty |
+| "If Brattle's shape is flat… its morning peak would be understated by a similar margin" | S10 | The 1.37 ratio applies to the heat-pump component, not the feeder peak. British homes often heat overnight; transfer to DC is untested | Overstated |
+| "The part that rises with cold is… electric heat" | Method B | Gas-furnace fans, pumps, and longer lighting hours also rise in winter. Heat-pump load is not a straight line in temperature because COP falls, so reading a line fitted at 16–20°F at 10°F will tend to run low where heat pumps are common | Omitted caveat |
+| Added cooling cited to S8 "§4" | S8 | It is in §3.4 | Minor |
+| Slope "rose from 0.25 to 0.39" | S6 | Correct, but the paper gives no units, and the link to heat pumps is the authors' inference | Minor |
+
+### Reasoning weaknesses
+- **The core equation has no efficiency term**, though step 9 applies one.
+- **The example skips growth**, which the text calls half the story, and also
+  transfers and commercial hot water.
+- **Order of steps.** The summer example normalizes net load and then adds
+  solar back, the reverse of the procedure's steps 2 and 3.
+- **The residual is carried forward unchanged.** The combined equation does not
+  say whether it grows or responds to weather. If it holds missed electric heat,
+  replacing that heat would not remove it. This needs a stated rule.
+
+### Six-part standard
+Met. The weakest part is error evidence: no published size for the finished
+forecast, solar add-back, allocation, or winter heat split. The study says so,
+except that solar and allocation are marked only in the table.
+
+### New evidence
+- **Brattle's Figure 7 (S2, p. 20) bears on New Question 1.** It was not used.
+  Read by eye and pixel count for Substation 7 on the 2040 winter peak day,
+  residential electrification runs at about 72 MW overnight and about 90 MW at
+  8 a.m. That band includes water heating (which has a morning peak) and EVs. It
+  is consistent with heat spread nearly flat within the day, as the study
+  suspected, but does not prove it.
+- **Existing solar.** The same figure shows a small separate solar band at
+  midday in the scenario with no added solar, which suggests solar was tracked
+  separately. The appendix also says the 2024 base "captures" distributed
+  resources (p. 14). The question to Brattle stands.
+- **A second DC case was missed.** DOEE's Strategic Electrification Roadmap
+  (2023), named in S1 (p. 28), starts from 2019 hourly substation load, grows it
+  at Pepco's rate, and adds modelled building and EV load. Its building modelling
+  used EnergyPlus. It then allocates the addition to 371 feeders **in proportion
+  to existing feeder load**, a rule missing from the step 7 table. So the method
+  has been used in DC both with and without simulation. Checked in a saved copy;
+  URL from M11:
+  https://doee.dc.gov/sites/default/files/dc/sites/ddoe/page_content/attachments/Strategic%20Electrification%20Roadmap-reducedsize.pdf
+- **Gaps still closed:** `www.mass.gov` and `docs.cpuc.ca.gov` still refuse
+  access. A possible lead on the Fort Collins feeder work, Berkeley Lab slides at
+  https://www.osti.gov/servlets/purl/2349454, returned an empty file. Not read.
+
+### What the synthesis may rely on
+- The ten-step procedure, and Brattle's and Berkeley Lab's versions of it.
+- Removing existing electric heat explicitly, and reporting two estimates.
+- Hourly shapes, not added peaks; matching weather years; feeder-group or
+  substation reporting.
+- Diversity figures from S10 and S13, as British and Flemish evidence.
+- Measured load as the grid layer over a profile library, as a judgment.
+
+### What it must not rely on
+- The 1 MW gap, or any worked-example number, as evidence of error size.
+- "Weakest step is often existing electric heat" as a finding. It is a
+  plausible judgment.
+- "Half the growth is not modelled end uses" without the two qualifications.
+- Pepco holding 2018 or other earlier hourly feeder data.
+- Any stated accuracy for a finished feeder forecast: none was found.

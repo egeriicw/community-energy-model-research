@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M1-end-to-end-method-guide.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -408,3 +408,75 @@ Read in the sections relied on, not cover to cover. Accessed 2026-12-23. Most we
 | S20 | Zero Cities Project: Reflections on a three-year project | USDN, Architecture 2030, New Buildings Institute and others | Non-profit | 2020 | https://www.usdn.org/uploads/cms/documents/rm_zero_cities_project_report_r3.pdf |
 
 USDN's Zero Cities page (https://www.usdn.org/projects/zero-cities-project.html) is the source for the existence of the Architecture 2030 guide.
+
+## Check
+
+**Checker:** independent, 2026-12-23. Sources reopened from the cited URLs unless stated.
+
+- **Verdict:** passed with corrections. The nine steps, the core equations, and nearly every quoted figure hold. Three things need correcting before a reader relies on them: the Answer's claim about where *most* error sits, two results in the worked miniature, and the account of what Brattle skipped.
+- **Claims checked:** about 60 of 70 sourced figures and statements.
+  - Eighteen of the 20 sources were opened again (S1–S3, S6–S20).
+  - S4 (its PDF still returns empty) and S5 (host returned 403) were checked only lightly, against text copies saved by the researcher.
+  - Figures cited to Q1, Q3, Q4, and Q5 were compared with those files, not rerun. So the ±28% / ±14% sampling figures, the 22% vintage figure, and the 57% match rate are **unreproduced here**.
+  - Not checked: effort ratings (labelled judgment); page and section numbers, except S15's.
+- **Worked miniature:** rerun with `analysis/M1-tests/mini2.py`, which is identical to the copy in temporary storage. **Every printed result reproduces**, including both hand calculations (1.81 kW and 4.4 kW). The text still sends readers to the temporary copy; the kept copy is the one in `analysis/`.
+- **Checker's own reruns** (problems 3 and 4) reuse that script with three changes: heat demand × heating factor, minus calibrated fan load, and different acceptance limits. The script is only in temporary storage (`/tmp/claude-0/s/105343616819/scratchpad/check-M1/sens.py`).
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "Published evidence **does put most** *annual* error in characterization … and **most** *hourly* error in load generation" (Answer) | S13, S16, S17 | No source apportions error between steps, as the study's own Confidence and Gaps sections say. The annual half rests on one uncalibrated tool in one city (S16), which names type and year the major sources of *bias*. The hourly half rests on one residential substation (S13). S17 finds "no single key attribute" governs accuracy. Supportable wording: "the few cases read point to…" | **Changes the answer** (its strength, not its direction) |
+| 2 | "Summer stays the higher peak in all four cases" (step 9) | Miniature | True only against the *modelled* summer peak of 436 kW. The miniature's own held-out reading is 405 kW. The all-convert winter peak is 410 kW, and the high case's upper bound is also 410. Against the measured value the finding flips or is too close to call. The example breaks its own rule by reporting model error and then ignoring it in the conclusion | **Changes the example's conclusion** |
+| 3 | Added heat-pump load: 91 / 75 / 60 / 44 kW; 24 and 81 kW in step 9 | Miniature | (a) The heating calibration factor is applied to existing electric heat but not to the heat demand of the gas homes being converted, although the same library supplies both. (b) Removed furnace-fan load is not subtracted, although step 8's formula says *changed − baseline*. Applying both gives about 89 / 58 / 39 / 24 kW, so the versions differ almost four-fold, not two-fold. The step 9 averages become about 21 and 69 kW. Whether the heating factor should carry over is a real modelling choice; the text does not mention it | **Changes figures**; the lesson gets stronger |
+| 4 | "I accept versions with all factors between 0.8 and 1.25" | Miniature; choice 7 | This judgment limit decides the result. It discards 39% of draws, including every one with two or three electric walk-ups, after saying the meters cannot choose between them. With NREL's wider 0.5–2.0 limit, all draws pass and the all-convert range widens from 71–94 to 46–93 kW. The published ranges depend on an unsupported threshold and do not say so | **Changes figures** |
+| 5 | "Brattle skipped steps 2–6 by starting from measured feeder load" | S15, pp. 4–20 | Overstated. Brattle used customer counts by feeder (step 2) and estimated the existing fuel and equipment mix from federal surveys (step 3). It then applied end-use shapes to the counts (steps 5–6). What it skipped was a building-level inventory and simulated *baseline*. It also gave every feeder the **system-average** equipment mix, dropped 54 feeders, and modelled 299 others as 44 groups. These limits matter for local results and are not mentioned | Changes a statement; relevant to choice 10 |
+| 6 | Portland table, with "19.7%" and "2.6%" as the end point | S13 | The figures are right, but they are errors on the *calibration* year. The paper also tested 2023 with no further tuning: hourly CV(RMSE) 20.9%, monthly 4.0%, bias −0.22%, heatwave daily-peak error 2.0%. This is a good published example of the held-out test step 7 asks for, and it was omitted | Omission |
+| 7 | "Correcting it moved the measured-to-simulated slope from 0.71 to 1.0" | S16 | The figures are right. But the correction was one national-average ratio applied to all buildings after simulation, and the paper calls it crude. The slope of 1.0 hides offsetting errors: 2.63 for residential, 0.38 for medical, 0.91 for office. R² was 0.069. It is not evidence that conditioned area was *fixed* | Misleading as shown |
+| 8 | Quote: tuning can give "the right answer for the wrong reason" [S14] | S14 | The source limits this to tuning inputs "without a basis in observed data". It also says *output* scaling avoids that problem, because it makes no claim about cause. The study ranks output scaling last without reporting this. NREL scaled **only** heating and cooling, judging other end uses too underdetermined; the miniature also scales base load | Partial reading |
+| 9 | "In Chicago, citywide annual bias was 10.9% while CV(RMSE) … was 51%" | S18 | The 10.9% is *before* outlier removal; the 51% appears to be *after*. The matching bias is 1.1%, which is not given | Changes a figure |
+| 10 | "at least 1,000 samples: about 15% uncertainty or less" | S14 | Correct, but the test was on ResStock (homes). The text does not say so, and it should not be read as a commercial standard | Minor |
+| 11 | "Eight-fold smaller discrepancy when correlations were kept" | S9 | This measures how well sampled *envelope inputs* matched a Flemish dataset, not energy error. It is reported second-hand from a review | Minor |
+
+### Reasoning weaknesses
+
+- **Nine steps are a synthesis.** "High" confidence is fair for the content of the steps, less so for one fixed order. ResStock samples a joint distribution of traits directly and has no separate segmentation step. The mapping table's "3–6" hides that.
+- **The perfect fit is built in.** Three factors are fitted to three seasonal totals, so any stock will match exactly. The text should say this. It is the reason the meters cannot choose, and real monthly data with more points would discriminate somewhat better.
+- **Backup heat is missing from step 8.** The heat-pump formula uses COP alone. Resistance backup in cold hours can drive the winter peak. Brattle models it below freezing [S15].
+- **The high case needs explaining.** It converts 60% of gas homes, yet the stated turnover replaces only 50% of equipment in ten years. It implies early replacement.
+- **The weighting equation is not demonstrated for homes.** The miniature draws one sample per dwelling, so every weight is 1. The central formula appears only in a separate one-line illustration.
+- **Illustrative used as evidence:** mostly well labelled, and the choices table does not cite the miniature. The exception is New question 1, where invented numbers are used to suggest that a fuel survey "may be worth more than better simulation". Treat that as a hypothesis.
+
+### Six-part standard
+
+| Part | Met? |
+|---|---|
+| Purpose | Yes |
+| Steps with operations | Yes |
+| Worked example | Yes, subject to problems 2–4. It cannot be followed fully by hand, because hour factors and commercial inputs appear only in the script |
+| Where error enters, with evidence | Mostly. Nothing on step 1; steps 7 and 8 are openly unsized |
+| What it cannot do | Yes |
+| What it takes | Partly. **Time** is missing from the table; the only duration is NREL's whole-project estimate |
+
+The file is over the 2,000–3,500-word target, even allowing for tables.
+
+### New evidence from newly reachable sources
+
+- **Architecture 2030 guide: still not reachable.** architecture2030.org now opens (https://www.architecture2030.org/achieving-zero/). It describes Achieving Zero as a "how-to" framework, and **lists Washington, DC among the eleven Zero Cities** with a building stock analysis. The method and data pages it links to are on achieving-zero.org, which is still blocked. USDN's page links them directly: https://achieving-zero.org/zero-cities-project/project-methodology/ and https://achieving-zero.org/zero-cities-project/data/. Open these by browser: they may hold a prior DC stock analysis, not only a method.
+- **Reinhart and Cerezo Davila; Ang et al.:** records and abstracts open at MIT (https://dspace.mit.edu/handle/1721.1/122031 and https://dspace.mit.edu/handle/1721.1/134618), but the full texts sit on a blocked host. From the abstracts only: the first covers input organization, model generation and execution, then validation, which is consistent with steps 2–7. The second offers a consolidated workflow and a "minimum viable" model for each use, including buildings-to-grid. That makes it the most relevant unread paper for a model serving several uses.
+- **Still blocked:** URBANopt documentation, CityBES, and IEA Annex 70.
+
+### What the synthesis may rely on
+
+- The nine steps and their operations, as a practical synthesis.
+- Local-to-sampled weighting [S7]; conditional probabilities for unknown traits [S8]; de-duplication [S7].
+- The Portland step-by-step results, together with the 2023 held-out results [S13].
+- NREL's input-uncertainty ranges, 0.5–2.0 scaling limits, and project durations [S1, S14].
+- The qualitative lesson that several stocks can fit the same meters and give different scenario answers.
+
+### What it must not rely on
+
+- That "most" error has been shown to sit in any step.
+- Any number from the miniature as evidence, or its "summer stays the higher peak" line.
+- The 0.8–1.25 acceptance limit as anything but an untested judgment.
+- Brattle as a precedent for skipping stock and equipment characterization.

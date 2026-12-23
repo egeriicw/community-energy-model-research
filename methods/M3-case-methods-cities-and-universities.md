@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M3-case-methods-cities-and-universities.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -355,3 +355,70 @@ Findings cited: Q4 (including its Check), Q9.
 | Do not publish single-building results | Oak Ridge's own advice | Supported |
 | Skip custom geometry and shading for the city run; reconsider for microgrid sites and rooftop solar | Shade moved savings by a median 12.5% in dense San Francisco | Judgment |
 | Request hourly load for a few substations from Pepco | Portland calibrated at that level | Supported as valuable; availability open |
+
+## Check
+
+Independent check, 2026-12-23. This section overrides the body where they differ.
+
+**Verdict: passed with corrections.** The case steps and printed figures are largely accurate. Two statements in the Answer are too broad, one verdict line is contradicted by a source the study cites, and one Boston test result was missed.
+
+**Claims checked.** All 17 sources, and every figure in the case sections except three. S1–S3 and S6–S17 were downloaded afresh. Berkeley Lab's site returned "too many requests" (429) for S4 and S5, so those were read from the researcher's saved copies. Not checkable: MIT's 76 archetypes, Boston's comparison with survey averages, and the TABULA chapter on measured consumption; the study labels all three as search extracts.
+
+**Arithmetic.** Everything reproduces: 565 core-hours; 7,520 runs; +20% and −13%; 3,434 kWh; Lorimer's 2.6% and −3.8% to +5.3%; 158 thousand tons; the Clean Energy DC example. The study kept no scripts, but none of its sums needed one.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "Every case with a good published fit used meters" (Verdict) | S10, Table 1 | S10 reports aggregate tests of AutoBEM: average total energy error of 2.3% across five cities, and a mean bias of 10.9% for Chicago (1.1% after outliers were removed). It describes no calibration for either. The study cites S10 but omits this. Aggregate fit without calibration looks possible; building-level fit does not. The Chicago figure has its own caveats (see Q12's Check) | Changes a verdict line |
+| 2 | "All five cases take the same four facts about each building … and let a template supply the rest" (Answer) | S3, S8, S13; study's own table | True of Boston, San Francisco, and the 2022 Chattanooga test. The utility model took type and age from meter load shape. Clean Energy DC used only type and floor area, with no template. The Cambridge Housing Model used surveyed homes | Changes the Answer's opening |
+| 3 | "The published fixes came from meters" (Answer) | S1 | Chattanooga's 2022 slope fix (0.71 to 1.0) used *national survey shares* of conditioned area. Meters only tested it. This is a public-data correction, which is good news for us | Changes the Answer |
+| 4 | Boston: "Corrected to: nothing found"; test is "survey comparison (lead)"; "not a calibration" | S7, Table 2 | The review the study cites lists the 2016 Boston paper: calibration "bespoke", external validation, annual error 5–94% in aggregate and 5–20% for single buildings. The review does not explain the ranges | Changes a table row |
+| 5 | Portland: "Meters were not matched to individual homes" | S5 | The paper contradicts itself. Its method says meters "were mapped to each building by the location proximity, and aggregated at substation level"; its limitations say they were not mapped to specific homes. Calibration at substation level is not in doubt | Minor |
+| 6 | "Each meter goes to the nearest building by coordinates" | S2, S3 | Neither paper states a nearest-building rule; they say GPS coordinates can be used to map meters. The 24% is meters needing coordinate correction *or* proper registration, not "mislocated" | Minor |
+| 7 | Conditioned-area correction "fixed the overall slope" | S1 | Only the pooled slope. Residential is still 2.63 and warehouse 11.6. The paper does not say whether its by-type slopes are before or after correction; the study's table should say so | Minor, but misleading |
+| 8 | "Printed sensitivity 0.05%" | S9 | Impossible as printed: with about 20 commercial buildings in 100, one hit is about 5%. Probably 0.05 as a fraction (my inference). Also omitted: a random forest on the same data found 78.9% of commercial buildings but had lower overall accuracy (62%) | Minor |
+| 9 | Lorimer step 1: "Fit a regression on metered survey homes" | S14 | Omits a step a learner needs: 1996-survey meter readings were first rescaled to 2008 using household electricity *bills*. The regression used 2,002 homes, unweighted. The 5% filter reduces electric heating; it does not exclude it | Minor |
+| 10 | Shading: savings overstated by a median 12.5% | S4 | Applies only to the package of all five measures, which includes new windows. The 5th–95th percentile range is 0.8% to 41.8% | Minor |
+| 11 | "Individual results will not match real consumption" | S4 | The paper says "would not *exactly* match" | Minor |
+| 12 | Cambridge: 18% with "eight plus customization" | MIT record 1721.1/100355 | The 18% is the fourth version, which also adds probability distributions for unknown inputs | Minor |
+
+### Reasoning weaknesses
+
+- **Shading advice runs against its evidence.** The last table cites the 12.5% effect as the basis for *skipping* shade. The authors conclude shade is "very important", especially for retrofits. Skipping may be a fair cost choice, but the evidence argues against it.
+- **"Hold measured segments fixed" is overstated.** Benchmarked intensity × assessor area is not measured energy. It carries floor-area error and extends intensity from reporting buildings to the whole type. Give each segment an uncertainty and spread the gap accordingly; treat none as error-free.
+- **Floor-area correction may double count.** S1's correction applies to *simulated* energy that assumed fully conditioned space. It should not be applied to benchmarked intensities, or to a library that already models unconditioned space. The last table does not say this.
+- **The older-homes finding needs its caveats.** It rests on 22 volunteer homes, and gas use was regression-adjusted to 2011 weather, not simply metered. The standard error is ±1,650 kWh, so the gap is about two standard errors. In support, the authors report the same pattern in national data (NEED).
+- **The R² of 0.069 has non-model causes too.** The sample kept near-zero meters and compared all-electric models with buildings that may burn gas. It shows poor building-level prediction *with these inputs*, not a ceiling for the method.
+- **S10's −32% can mislead.** S1 says the models *over*-predicted before correction. S10's sign is therefore probably measured relative to simulated (my inference). Do not read it as under-prediction.
+- **Illustrative numbers** are labelled and none is used as evidence. The true-up advice rests only on the invented example, and is marked "judgment".
+
+### Six-part standard
+
+Purpose, steps, worked examples, and error sources are present for most cases. **Missing:** what each case takes in skill and time (cost is noted as unpublished), and a "cannot do / common misuse" entry for Boston, San Francisco, and the UK cases. Boston, Zero Cities, and TABULA remain outlines, as the study says.
+
+### New evidence from newly reachable sources
+
+- **Boston test ranges:** problem 4. https://discovery.ucl.ac.uk/10162701/
+- **Uncalibrated aggregate tests of AutoBEM:** problem 1. https://www.osti.gov/servlets/purl/3740812
+- **Still closed.** The MIT thesis record opens, but its PDF redirects to a refused host (`cf003.cdn.4science.cloud`). `achieving-zero.org` is still refused.
+- **Zero Cities:** USDN's page links a "project-methodology" page and a "data" page on `achieving-zero.org`. It also says a webinar (Session 3) showed a do-it-yourself stock method and tool with Minneapolis. Allowing that one host is the best next step. New Buildings Institute's project page covers codes only. https://www.usdn.org/projects/zero-cities-project.html
+
+### What the synthesis may rely on
+
+- Chattanooga: R² 0.069 for uncalibrated building-level annual electricity, and the authors' advice to read results in aggregate.
+- Portland: 14.3% hourly and 7.1% daily mean difference in a held-out year, at substation level, after tuning to meters.
+- Clean Energy DC's method as described: local intensity × floor area, then trued up. Annual only; the true-up rule is unknown.
+- UK evidence that oldest homes are over-predicted: direction only.
+- Lorimer as a precedent for testing against public small-area totals.
+- Error should be reported by segment, not only in total.
+
+### What it must not rely on
+
+- That a good aggregate fit requires meter calibration, or that every fix came from meters.
+- That all cases share one input recipe.
+- "Boston was never calibrated or tested."
+- The 12.5% shading figure as support for leaving shade out.
+- Benchmarked segments as error-free in a true-up.
+- Any size of savings discount for DC rowhouses.
+- Any statement of how Zero Cities assigned energy to buildings.

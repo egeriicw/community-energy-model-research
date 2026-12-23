@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M2-case-methods-labs-and-consultancies.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 
@@ -302,3 +302,109 @@ None of the five forecasts adoption. Every one sets it by scenario.
 | S14 | An Assessment of Electrification Impacts on the Pepco DC System | Brattle, for Pepco | Aug 2021 | Consultancy | https://www.brattle.com/wp-content/uploads/2021/09/An-Assessment-of-Electrification-Impacts-on-the-Pepco-DC-System.pdf | 2026-12-23 |
 
 Earlier findings cited: Q1 (Check), Q6 (Check), Q12 (Check).
+
+## Check
+
+Independent check, 2026-12-23. Nothing above was edited except the
+`Check status` line.
+
+**Verdict: passed with corrections.** The five reconstructions are largely
+faithful, every quoted figure but one label is right, and all worked arithmetic
+reproduces. But the Answer's closing recommendation is judgment presented as
+evidence, one summary claim about adoption is wrong, and Brattle's stated reason
+for its "weakest step" is left out.
+
+**Claims checked:** about 80 of about 90, including every figure in the worked
+examples, the Case 1 error table, and the Brattle results. All 14 sources were
+opened (S4 from its GitHub repository). **Not checked:** the "not found" cost
+statements, beyond the sources cited; the $300,000 grant offer, which rests on
+Q12; and the statement that no feeder results table was published.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "the evidence points to the Roadmap's hybrid, with Brattle's temperature-dependent heating step" (Answer) | S6, S7 | No evidence here shows that simulating typologies improves the added change. The Roadmap had no hourly data, says its hourly output "should not be used for predictive purposes", and is not tested. The study itself notes Brattle did this work with no simulation. The evidence supports *measured load plus change*; the choice of simulation for the change is judgment. | **Changes the answer** (last sentence only) |
+| 2 | "None of the five forecasts adoption. Every one sets it by scenario"; repeated in table row 7 | S11, p. 12–13; S10, Table 11 | Wrong for LA100 rooftop solar. It was projected with a customer-adoption model (dGen) giving a probability of adoption by premise, then placed in five random patterns for the grid runs. True for building equipment only. | **Changes a finding** |
+| 3 | The uniform equipment split is Brattle's "weakest step"; Brattle treats unlike feeders alike | S6, p. 18 | Brattle's reason is omitted: near 100% adoption, "all locations begin to converge". So the 2040 *stock* is little affected at 90%. The weakness falls on the 2024 split, hence the size of the *increment* on each feeder, and on any partial-adoption case. Q6 (Check) and M6 both record this reason. | **Changes the reading** of row 4 and new question 2 |
+| 4 | `kW(hour) = … × hour's share ÷ COP` given as Brattle's 2025 method [S6] | S6, p. 18–19; S14, p. 32 | The 2025 appendix describes only the daily HDD share and the hourly COP. It gives no within-day heating shape or source. The hour's share is documented in the **2021** study (Delmarva Power gas data and EPRI shapes). The formula is a reasonable reconstruction, not a quotation. | Label as inferred |
+| 5 | LA100: "Causes included identical schedules and misaligned weekdays" | S10, p. 132–133 | Misread. Those were faults found and **fixed** during validation. The 5% excess that remains has no stated cause, and the authors call the different peak day "still unclear". | **Changes a finding** |
+| 6 | "State residential sales: slope … 1.32 to 1.05" | S1, p. 343 | The slope is for sales **by utility**. For states the report gives R² (0.92 to 0.99), not this slope. | Changes a label |
+| 7 | New question 4, "Is monthly DC electricity sales data now available"; "no DC data" as the reason the correction cannot be reused | Q5 (Check) | Already answered: EIA's current monthly file (861M) has DC sales. The quotation from S1 is accurate, but a DC degree-day correction can now be built. The published factors still exclude DC. | **Closes a question** |
+| 8 | Roadmap step 7 reads as measured load carried down to feeders | S7, p. 44, 60–64 | Only the substation work starts from measured 2019 load. The feeder step uses Pepco's **forecast** summer feeder peaks, extended to 2032, with winter peaks inferred from past winter-to-summer ratios. The 371 are a screened subset; Metro, single-customer, and sub-transmission feeders were excluded. | Omission; matters if the recipe is copied |
+| 9 | Clean Energy DC: "Apply policies as percentages … retrofits saving 40% on 2% of stock" | S8, p. 217, 223 | For existing buildings the size of the effort was set to show the "scale of action required" to reach the target, and is described as "equivalent to" 40% on 2% of *private* stock. It works backward from the goal; it is not a policy-impact estimate. | Misleading if learned as written |
+| 10 | EUIs filled from "national and nearby-state survey data" | S8, p. 219 | Not for single-family homes, the type used in the worked example. Their EUI came from "a previous iteration of the Plan". IMT [S9] says a federal survey, so the origin is unclear. | Minor |
+| 11 | "Adding all types gives 66,521" | S8, Table A2 | The types sum to 65,259. The rest is 1,262 for DC Water and the federal heating plant, added directly. | Minor |
+| 12 | "418 individual feeders" from 2024 readings | S6, p. 15–16 | 377 had 2024 data. The other 41 were added through transfers and planned builds to 2034. | Minor |
+| 13 | Brattle's steps cover heat and vehicles only; flexibility list | S6, p. 19, 24 | Water heating is missing (90% heat pumps, a fixed daily shape, constant COP of 3.33 for homes and 3.90 for commercial). So is rooftop solar as a flexibility measure. | Omission |
+| 14 | "Commercial gas was not calibrated [S1]" | S4 | True, but the statement is in S4, which adds that ComStock is known to underestimate gas. That matters for DC, where gas use sets the heat to be electrified. | Wrong citation; understated |
+| 15 | LA100's two references "differ by about 7%" | S10 | 7.1% of the larger figure, 7.7% of the smaller. State the base. | Minor |
+
+### Worked examples and calculations
+
+Rerun in Python. All reproduce: Case 1 (0.0653%, 359 models, 242 homes, about
+87,000); Case 2 (0.45 MMBtu, 6.6 kWh, 3.3 and 2.2 kW); Case 3 (6 MW); Case 4
+(9,588; 0.5%); Case 5 (1,329 MW; +5%; −2%). The 1.7 ratio also holds (Brattle's
+figures imply a 2024 peak of 2,110–2,142 MW).
+
+The Case 2 example can be better grounded. Brattle gives a COP of 2.34 at 16°F
+for cold-climate units, about 20% better than standard units with backup [S6,
+p. 25]. That implies about 1.95 for the standard unit, close to the
+illustrative 2.0. The illustrative 3.0 matches the Roadmap's seasonal figure.
+
+### Reasoning weaknesses
+
+- **The 3,650 MW figure does not test the increment.** It is a *summer* peak
+  from the same models that produce the *winter* heating increment. It shows the
+  totals should not be used; it does not show the increment is sound. "An error
+  in the baseline largely cancels" holds for non-heating load only. An error in
+  heat demand passes straight into the increment.
+- **"Constant COP" is inferred.** The Roadmap says the "average seasonal heating
+  COP becomes 3.0". It does not say whether the simulation varied COP by hour.
+  The Answer and the table state it as fact.
+- **"Simulated peaks can miss by 10–45%"** rests on three figures from two of
+  four residential utility comparisons, for a national model. It is not a range
+  for a locally calibrated model or for commercial buildings.
+- **"Holds by construction"** covers a feeder's 2024 total. The base actually
+  used is 2024 load grown 26% by forecast before any electrification is added,
+  and that growth is itself unverified.
+- **The two DC studies are more comparable than stated.** Brattle compares them
+  directly [S5, p. 28]: both find winter headroom, and the substations the
+  Roadmap flagged for 2032 are among those Brattle finds overloaded by 2040.
+  This is weak corroboration, not independent proof. The study omits it.
+- **Illustrative numbers** are labelled. Row 3, "arithmetic above", leans on
+  one as support; the Brattle COP figures above are the better basis.
+
+### Six-part standard
+
+Met in form for all five cases. Two parts are thin. *How practitioners check for
+error* is covered well only for Cases 1 and 5. *What it takes* gives little on
+skill and almost nothing on time for Cases 3 and 4.
+
+### New evidence from newly reachable sources
+
+- **Roadmap's calibration method (listed gap).** The journal paper was not
+  opened. The lead author's MIT thesis record is reachable:
+  https://dspace.mit.edu/handle/1721.1/123574. Only the abstract could be read;
+  the file host is blocked. It describes surrogate calibration for campus
+  buildings, tested at one university. Treat as a lead.
+- **DC critique of Brattle 2025.** One further search found none. The PSC docket
+  itself remains unsearched.
+
+### What the synthesis may rely on
+
+- The step-by-step reconstructions, read with problems 3 to 5, 8, 9, and 13.
+- All Brattle result figures and the Case 1 error figures, with the label in
+  problem 6 corrected.
+- Measured load plus modelled change as the base method where load exists.
+- Weather-dependent COP for peak work.
+- That closure to a city total is not validation.
+
+### What it must not rely on
+
+- That evidence favours simulated typologies over a simpler service-demand
+  calculation for the added change.
+- That no study forecast adoption of any technology.
+- That Brattle's uniform shares are a flaw at 90% adoption, without its reason.
+- That DC lacks monthly sales data.
+- The stated causes of LA100's remaining peak error.

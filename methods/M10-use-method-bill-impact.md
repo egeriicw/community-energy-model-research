@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M10-use-method-bill-impact.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 Bill impact analysis is the last link in a rate case. The commission sets the revenue requirement, divides it among customer classes, and turns each class's share into rates using billing determinants (the forecast customers, kWh and kW that rates are multiplied by). Bills are then computed twice, at present and proposed rates, and compared.
@@ -278,3 +278,77 @@ All accessed 2026-12-23. Earlier findings cited by ID: Q5, Q10 (their Check sect
 |---|---|---|
 | L1 | Pennsylvania PUC document on billing analysis and bill-frequency distributions | https://www.puc.pa.gov/pcdocs/1073852.pdf |
 | L2 | Illinois Administrative Code, Title 83, Part 285 (bill-frequency data) | https://ilga.gov/ftp/JCAR/AdminCode/083/083002850H51350R.html |
+
+## Check
+Independent source check, 2026-12-23.
+
+**Verdict:** passed with corrections. The chain is right, its figures match the filings, and every number in the worked example reproduces. Two corrections matter for our model: matching block totals does not pin down who wins and loses, and the revenue-allocation step explains the wrong percentage.
+
+**Claims checked:** about 75 of 85, including every figure in Parts 1, 3 and 4. All 17 cited sources were opened. S1 is scanned, so I read printed pages 13, 16–18, 25–26 and 28–30 as images. S15 refused my download; I read the researcher's saved copy.
+
+**Not checked:** L1 and L2 (hosts blocked, still leads); parts of S3's exhibits D-1 and D-3; the DOE map of errors behind S14; Switchbox's code (read, not run); some Q5 and Q10 figures, taken from their Check sections.
+
+**Calculations rerun.** The study does not say it kept a script. I found the researcher's working script in the session scratch folder and ran it. It reproduces the segment bills, percentages, burdens, 666 kWh break-even, RAD credit change ($58,919), reconciliation table, $151,991,913 and heat pump costs. I checked its inputs against S2, S5 and S7. The script should be kept in `analysis/M10-tests/`.
+
+### Problems
+
+| Claim | Source | What is wrong | Severity |
+|---|---|---|---|
+| "Calibrate weights to customers and kWh **by block and season**… Supported for block-rate classes (arithmetic)" | Part 4; my test | Overstated. Within this example, scaling only customers and kWh misses class revenue by 0.26% and moves no segment's result by more than $0.23 a month. And matching all five totals does not fix the answer: see the test below | Changes a model choice: "useful, not sufficient" |
+| "Totals tie but blocks do not: about 5% per block in my illustration", listed under "Where error enters" | Part 4 | The 5% comes from invented starting weights. It is not evidence of error size | Changes how the figure may be used |
+| "2.3 × 9.38% = 21.58%", then Schedule R's target | S2, Att. D, pp. 2, 5, 10 | 21.58% is not Schedule R's increase. It is a step based on a **$51.3 million** shortfall in the 2021 test year, used only to derive each class's **share** (42.69%). That share is then applied to the approved increase, after direct assignments. The actual 2025 increase is **32.85%**. The text gives both percentages without connecting them | Misleads a reader learning Step 3 |
+| "Hold something back… such as the small public sample of customer bills" | S3, Ex. E-13 | Too small. Schedule R has 50 bills: 10 in each of five months. The ten for July 2021 (mean 12,185 kWh) are implausible, which leaves 40. No housing type or income is given | Changes a procedure step |
+| "Residential was −3.86%" | S2, Att. D, p. 2 | This is Schedule R only. Master-metered apartments (Schedule MMA) earned **+9.09%**. Figures are for the 2021 test year | Changes a reading; matters in an apartment-heavy city |
+| Net change if the home "leaves gas": +$76 and +$24 a year | S7, Att. A | The 625-therm average covers all gas uses. The example treats 600 therms as heating only and adds no electricity for water heating or cooking, yet credits the full gas customer charge. A home that leaves gas must electrify those uses too | Understates cost; the omission is not listed |
+| Revenue requirement formula, then "*Output:* … $99,683,000" | S1, p. 26; S2, Att. D, p. 5 | The formula gives the **total** requirement ($648,955,873 for 2025). The $99.7 million is the increase over present revenue | Clarity |
+| Time-varying rate = period cost ÷ period kWh | S3, Bonikowski, pp. 45–46 | Omits a step. Pepco first scales the period costs by allocated class revenue ÷ test-period revenue in the cost study. Without it the rates do not recover the class target | Method step missing |
+| ResStock "up to about 30% above reported sales for some utilities with many multifamily homes" | S8 | The table shows one such utility, Con Edison (+29%, 81% multifamily). Rhode Island (41% multifamily) was +7.5%. New York and Rhode Island only | Narrows the evidence |
+| "about 12%" forecast error | Q10 Check | Drops Q10's caveat that class definitions and billing timing may differ | Minor |
+| "RMI had to correct several by hand" | S9 | The detailed example is one utility, Xcel Minnesota | Minor |
+| The adjustment amplifies impacts "for large customers" | S11, p. 110 | The witness says "customers in the District" | Minor |
+
+### Reasoning weaknesses
+**Block totals leave the answer open.** I kept the filed customers and four block totals exact and let the mix of customers vary. Under the study's own rate change:
+
+| Customers allowed | Share who could pay more |
+|---|---|
+| Any monthly use from 0 to 3,000 kWh in each season | 0.5% to 99.6% |
+| 100 to 2,000 kWh, with summer and winter use within a factor of two | 35% to 90% |
+
+These are mathematical extremes, not likely values. They ignore the discount credit. But they show that the shape of the usage distribution comes from the housing sample, not the filing. The study says totals constrain the spread "weakly"; this shows how weakly. A bill-frequency table is therefore the most valuable single request.
+
+- **Some agreement is built in.** The segments were searched for a mix that fits, as the study partly discloses. Step 7's near-exact revenue match is therefore no test of the method.
+- **"65% of customers pay more" is illustrative.** It must not be quoted as a DC finding.
+- **One jurisdiction and one vacated order** support the "accepted method". The manuals support the general chain; the 2.3 multiplier and effective-rate baseline are Pepco practice.
+
+**Six-part standard:** met. The weak part is effort: no time estimate, which the study admits.
+
+### The Pepco supplier page
+**Not opened.** The page is not on www.pepco.com. It is on a separate host, `supplierrt.pepcoholdings.com`, which this session's network blocks. The www.pepco.com supplier addresses I tried return only an empty page shell without their content.
+
+A web search independently lists the page under the title "Supplier Relations – Pepco Holdings", with menu items for Pepco profile data and "Sales Without UFE" (unaccounted-for energy). So the page exists. What it publishes is still known only from [Switchbox's note](https://github.com/switchbox-data/rate-design-platform/blob/main/context/code/data/phi_sales_without_ufe.md) and its download code:
+
+- **Address:** https://supplierrt.pepcoholdings.com/login/suppliersupport/SalesWithoutUFE.aspx, no login.
+- **Content:** kWh for each hour, one row per day and service type, for Pepco DC, Pepco Maryland and two Delmarva areas.
+- **Classes:** three only: RESIDENTIAL, SMALL, LARGE. **Not rate schedules**, and no published definitions. It cannot separate Schedule R from MMA, or MGT LV from GT LV.
+- **Period:** 1 March 2020 to a few days before download.
+- **Quality:** net of customer solar; the repeated autumn hour is missing; recent days may be revised.
+- **Coverage, 2024:** the DC total is 98% of federal reported sales. The DC residential series was not compared separately. Maryland non-residential shows only 56%, unexplained.
+- **Terms:** offered "AS IS", for information, in response to COVID-19. It could be withdrawn.
+- **Also there:** average load profiles per customer by class, back to at least 2019.
+
+**To close this:** allow `supplierrt.pepcoholdings.com` in the network settings, or have someone open the page and save the DC table.
+
+### What the synthesis may rely on
+- The chain, the Schedule R arithmetic, the proof of revenue and the usage ladder.
+- The worked example as teaching arithmetic.
+- The case-record positions in Part 6, and the Bill Alignment Test example.
+- Both reconciliation factors as Switchbox practice.
+- Separate treatment of enrolled and eligible discount households.
+
+### What it must not rely on
+- Block calibration as enough to identify winners and losers.
+- The 5% block error, the 65% share, or the +$76 and +$24 as evidence about DC.
+- 21.58% as Schedule R's increase.
+- The public bill sample as a residential validation set.
+- The supplier page as confirmed, or as a source of load by rate schedule.
