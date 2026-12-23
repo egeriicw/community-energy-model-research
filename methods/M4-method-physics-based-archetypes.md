@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M4-method-physics-based-archetypes.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 Citations: **[S#]** = source opened for this question. **[Q#]** = that findings
 file, as corrected by its Check section. **[T#]** = my own calculation on
@@ -523,3 +523,113 @@ All accessed 2026-12-23.
 | 8 | Treat DC air leakage as a known weak input, and show results at a tight and a leaky value | Judgment |
 | 9 | Use simplified thermal models only for dispatch and flexibility, after a comparison with EnergyPlus on DC homes | Judgment; accuracy open |
 | 10 | Quote measured peak errors (10% summer and 22% winter for Baltimore), not the 3–9% input-uncertainty range | Supported |
+
+## Check
+
+Independent check, 2026-12-23.
+
+**Verdict: passed with corrections.** The seven steps, the equations, and the
+worked example are right, and the DC calculations reproduce. Three things must
+be corrected before anyone learns or builds from this text: the ComStock weight
+definition, the assumption that ComStock's 2018 profiles share one local
+weather year, and the account of simulation emulators.
+
+**Claims checked:** about 75 of 85 (approximate). All 16 sources were opened;
+S11 is still abstract only. Not checked: [Q#] citations beyond Q2 and Q4, the
+"under a minute" download time, and items labelled judgment, except for
+reasoning.
+
+### What was rerun
+
+The study says nothing about scripts, and none is in `analysis/`. We rebuilt the calculations from the
+public files with our own code, except that our input ranking follows the
+researcher's grouping of inputs, found in working files.
+
+| Item | Result |
+|---|---|
+| T1 sample facts and the draw | **Reproduced**: 1,265 homes; weight 252.3; all five probabilities; 208 homes in the area; 36 expected, 37 found |
+| T2 sampling error | **Reproduced** within about 3 points for 50 or more homes, and 14 points at 10. For 100 homes, winter peak: −20% to +33% (study: −18% to +35%) |
+| T2 coincidence and rowhouses | **Reproduced**: 0.41; 155 homes; 10.7 kW against 4.0 kW |
+| T3 weather | **Reproduced** exactly, but fragile (problem 5) |
+| T4 input ranking | **Reproduced** in order; variance explained 73–83% |
+| Worked example and hand checks | **Reproduced**: 2.53 GWh, 0.69 MW, 25 kBtu/hour, 9 hours, 60°F |
+| "Not computed" cell | Attached houses contribute **254 MW** in the hour of the DC summer peak |
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | ComStock weight: "Floor area of the real buildings each model stands for" | S5 | **Wrong as a definition.** The weight is a *count* of real buildings: real floor area ÷ model floor area, then scaled to national totals. In the DC file, weight 5.09 × 5,500 ft² = 27,979 ft². Putting a floor area into the study's own formula (weight × load) would overstate load thousands of times | **Changes the method taught** |
+| 2 | "Use one AMY year for the whole area"; choice 6, "Use actual weather years for all grid, VPP, microgrid… work", Supported; choice 1, borrow ComStock profiles, "Supported for the mechanics" | ComStock 2025 R3 reference, section 3.4.3 | Since 2024 Release 2, ComStock reuses models across a region **without regard to weather**. NREL calls this a "key regression": local peaks "will have unaligned weather files", with subfeeder work the main use harmed. We tested the DC file: **only 50% of floor area was simulated on the Washington National weather file**; the rest spans 56 others, as far as Georgia. "AMY 2018" does not give aligned weather for DC commercial buildings | **Changes the answer** for neighborhood, feeder, and microgrid commercial peaks |
+| 3 | Emulator "reached 14.8% hourly error", 11.2% in peak time, 7.5% in peak size | S14 | These are the **commercial** results. The same paper's **residential** case had 50% hourly error, average daily peak time wrong by up to 3.2 hours, and peak size by up to 22%. The authors call it "relatively poor". The study omits it | **Changes the answer** for residential emulators |
+| 4 | Air-leakage weakness: "tests on detached houses" | S3, Infiltration file | True, but half the story. The same file says the values for homes built **before 1940 and in the 1940s are copied from 1950s homes**. These are 47% of DC's sample, and the worked example is one. The DC rowhouse leakage input rests on neither the right type nor the right age | Changes a finding (strengthens choice 8) |
+| 5 | "Which weather year is used changes the peak far more than the annual total": 0.6% against 6.7% | T3 | Rests on one hour in each of two years. Averaged over the ten highest winter days, the gap is **1.5%** (summer 4.2%). The 0.6% also hides offsetting shifts: cooling −13%, electric heating +11%, gas heating +10%. "10 hours of the day apart" is not robust: in AMY, 6 a.m. on Jan 5 is within 1% of the peak. S8 supports the principle; T3 is weak support | Changes a headline figure |
+| 6 | "The best evidence that inputs matter more than the engine" is the Baltimore record | S1, 5.1.2 | It does not test this. The changes included model physics (for example, masonry walls), as the study's own "model corrections" says. No engine was varied | Overstated |
+| 7 | "Quote measured peak errors (10%… 22%… for Baltimore)", Supported; "the better guide" | S1, 5.1.2 | One utility territory, an older ResStock version, average daily profiles, and different weather years before and after. S1 assumes about ±10% uncertainty in the utility data. In the same comparison, PG&E's summer error stayed at 45%. Not an accuracy figure for DC or for the 2024 release | Overstated: judgment |
+| 8 | "Such repairs are normal" (heating setpoint above cooling setpoint) | S2; our count | It affects **34% of DC sample homes, 37% of occupied ones**. All of them are held at one averaged temperature all year. This matters for any thermostat-based flexibility estimate | Understated |
+| 9 | Input table and choice 2, effort on "floor area, building type… Supported by T4" | T4, S1 | Building type is recommended but missing from the table (third or fourth in our rerun). So is insulation: attic insulation is a top-ten input for 12 of 14 measures near Chicago. The Chicago summer ranking covers only detached homes without electric heat. Influence within the sample does not show where local data are most wrong, as the study itself says | Change to judgment |
+| 10 | "At least 1,000 profiles… Supported" | S1, S6, Q4 Check | Must say **unique** profiles. DC has 1,265 in total and 208–352 per census area, so no DC neighborhood can meet it. At 300, the 95% range is still about −14% to +20% | Changes a specification item |
+| 11 | "It shows why a leaky home offers little flexibility" | Illustrative example | The storage value, 10 kBtu per °F, is assumed. A brick rowhouse may store more: at 25, the home falls to 66°F, not 60°F. An illustrative number is used as a finding | Relabel |
+| 12 | "Large for single homes [T2]" (occupants) | T2 | T2 measures sampling spread, not the effect of occupants | Unsupported |
+| 13 | "About 42 core-hours" | Q2 | Q2's Check marks the underlying timing unreproduced; not said here | Minor |
+| 14 | Colleges "the largest omission" | S4 | Correct for the 2023 version, by energy use. The 2025 document names mixed-use offices | Minor, dated |
+| 15 | "A fairly wide range of disagreement among programs" | S10 | Describes example results for cases first published in 1995, in a paper about replacing them. A 2020 update exists (OSTI 1643690) but its host is refused | Minor, dated |
+
+### Reasoning weaknesses
+
+- **Quota sampling is described too kindly.** S2 also warns that an option at
+  1% *nationally* may get few or no samples when it is split across many
+  conditions, even at 550,000. The study mentions only the 0.1% case. This
+  matters for heat pumps and other uncommon DC equipment.
+- **T2 tests simple random redraws of a finite library.** It measures chance
+  error against that library, not against DC. The study says so in part.
+- **Choice 6 cites no evidence for bills.** Its own annual result moved 0.6%.
+
+### Against the six-part standard
+
+Purpose, steps with operations, worked example, and limits: **met**. Two are
+partial. *Error size* is missing for steps 3 and 4 and is not stated as
+missing. *What it takes* gives no working time for either route.
+
+### New evidence from newly reachable sources
+
+- **ComStock 2025 Release 3 and 2026 Release 1 reference documents now open**
+  through GitHub, which closes a listed gap. The 2025 document confirms 63%
+  coverage, 15% and 25% oversizing, and the 6,070 metered buildings. It adds
+  the exact design (12,835 segments × 12 = 154,020 models, each real building
+  drawn three times) and the weather regression above.
+  https://raw.githubusercontent.com/NatLabRockies/ComStock.github.io/main/assets/files/comstock_reference_documentation_2025_3.pdf
+- **ComStock 2025 Releases 1–3 overstate weights in 27 states**, by 66% of
+  floor area in Virginia. **DC is not affected.** It matters for the
+  requirement that the method transfer to other communities.
+  https://raw.githubusercontent.com/NatLabRockies/ComStock.github.io/main/docs/resources/explanations/2025_releases_1_2_3_building_weights_known_issue.md
+- **A like-for-like simplified-versus-detailed comparison exists**, which
+  partly closes the gap the study rates "Low" confidence. OCHRE against
+  EnergyPlus for **one new, very efficient Colorado home with a heat pump**,
+  nothing like a DC rowhouse: total −0.4%, heating −8.7%,
+  cooling +0.8%, water heating +4.1% over a year. No peak error is tabulated,
+  and the authors plan tests on more buildings. (Blonsky and others, 2021.)
+  https://www.osti.gov/servlets/purl/1772999
+- **S1 used metered data from DC**: 3,898 Pepco commercial buildings in 518
+  groups, for commercial calibration. The study does not mention it.
+
+Still closed: the ResStock and ComStock websites and the journal sensitivity
+studies.
+
+### What the synthesis may rely on
+
+- The seven-step procedure, the heat-balance and one-resistor equations, and
+  the ResStock weight.
+- The worked example, including the draw, and the T2 sampling table as ranges
+  for the ResStock library.
+- "Add hour by hour, then find the peak", and never scale one home to a peak.
+- Heating system and floor area as the leading drivers *within the DC sample*.
+
+### What it must not rely on
+
+- The ComStock weight definition as written.
+- ComStock's "2018 weather" as aligned within DC for local peaks, without
+  first filtering or re-simulating.
+- 6.7% as the effect of weather year on DC's winter peak.
+- The 14.8% emulator error for homes.
+- Baltimore's 10% and 22% as the model's expected error in DC.

@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M9-use-method-microgrid-feasibility.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer
 A community microgrid feasibility study decides which services must stay on, for how long, and at which sites. It then builds hourly loads, finds the least-cost equipment that serves those loads through chosen outages, and tests that design against an outage starting in every hour of the year. Electrical, legal, and benefit-cost checks follow.
@@ -377,3 +377,75 @@ All accessed 2026-12-23. Sources S1–S12 were downloaded and their relevant sec
 | L4 | Microgrid Incentive Program webinar deck; SCE handbook | PG&E; SCE | Lead | 2023-10 | https://www.pge.com/assets/pge/docs/save-energy-and-money/rebate-and-incentives/MIP-Technical-Webinar-Deck-10.24.2023.pdf ; https://www.sce.com/sites/default/files/custom-files/PDF_Files/SCE_MIP_Handbook_Final_20231019.pdf |
 | L5 | BCA webinar slides, spring 2022 ($174 value) | New York State DHSES | Lead | 2022 | https://www.dhses.ny.gov/system/files/documents/2023/05/bca-webinar-slides-spring-2022-3.pdf |
 | Q5, Q8 | Earlier findings, with their Check sections | This programme | Findings | 2026-12-23 | `findings/Q5.md`, `findings/Q8.md` |
+
+## Check
+**Checked:** 2026-12-23, by an independent source-checker.
+
+**Verdict:** passed with corrections. The ten steps, the optimizer explanation, and the arithmetic hold. The corrections concern how the California study is read, how the valuation table is interpreted, and how much weight the invented example carries.
+
+**Claims checked:** every figure and nearly every sourced claim outside the L items, plus all worked-example calculations. I did not keep an exact count.
+- S1–S8, S10, and S11 were re-downloaded and compared with the text.
+- S12's link now redirects to a blocked host (`www.nlr.gov`). I checked it against the researcher's saved copy.
+- S9 was read in the current code, plus `site.jl`.
+- **Not checked:** L1–L5 (hosts still blocked), so every "lead" figure remains a lead. S5 was read only in the sections cited. DC rules were compared with `findings/Q8.md`, not with the orders.
+
+### Problems
+
+| # | Claim | Source | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | "Two studies disagree with 'resilience always costs more'. The California 48-hour design still had positive value" | S7, slides 6, 36, 39 | Only one study is given, and it does not disagree. The 48-hour design is worth **$117,000 less** than the lowest-cost design ($314,719 against $431,736). Its value is positive because the base case already includes a 160 kW diesel generator ($104,000 up front, $3,200 a year); the authors call it a "diesel-only alternative". The study names other reasons but not this one | Reverses one listed contradiction |
+| 2 | The "Real case" table for S7 leaves out the diesel base case | S7, slides 36–37 | The diesel generator alone survived **40 hours** at 95% or better, and 94% of 48-hour outages. The lowest-cost solar and battery design survived 1 hour. This is the best real evidence for the Answer's third point, and it is missing | Changes the evidence for a main point |
+| 3 | "The method chosen spans a hundredfold range, so it decides the headline" | Own table | The hundredfold span is one method, a flat value of lost load, run at $1 and at $100. The study itself calls $1 a placeholder. Without it the range is $68,000 to $272,000, about fourfold, and the low end counts only the first day. The $100 and the 300 people are also assumed. What is shown is sensitivity to the *input*, not to the method | Changes a stated conclusion |
+| 4 | "FEMA 2019 value, 300 people (assumed): $216,000" | S11, slide 29 | Doubtful use. FEMA's own example counts people whose electric service is protected (20 homes × 2.81 people). Visitors to a hub still have no power at home. The method table and example should say who may be counted | Changes a figure; misleading as a lesson |
+| 5 | "Generator allowed: battery energy none needed" | `sim.py`, `run2.py` | The script **priced the battery out** for this row and for "Bills only". That is not disclosed. With a battery allowed, the linear model picked a small one (18 kW / 50 kWh). It adds the $222,115 fixed battery cost only afterwards, which makes that design dearer ($597,000). Leaving the battery out is the cheaper of the two, but it was imposed, not found | Minor to the result; must be disclosed |
+| 6 | Break-even "$28" and "$263 per kWh" | Own calculation | Conditional on two inputs the reader is not told clearly. The one-in-ten-year outage is an assumption: at one in five years both values halve. The 1.62 multiplier also grows outage harm by 2.5% a year. With no growth it is 1.25, and the values become **$36 and $341** | Changes a figure |
+| 7 | "Survives 72 h" compared across cases | Own table | Each case is tested against its **own** critical load, which the table does not say. "Flat 50%: 94%" and "Tier 1: 90%" are not the same test | Minor; misleading if read across |
+| 8 | Survival of 97% for the main case | Researcher's own run | An annual average that hides winter. The same run gives 91% for December–February at 72 hours, and **61% in December at 96 hours**. The text recommends reporting by season but omits its own seasonal result | Moderate |
+| 9 | REopt trap 1: "Scale the value of lost load by the true frequency" | S9, `outage_constraints.jl` | Correct for unserved load, but incomplete. Outage fuel cost is added **once**, not multiplied over the years, so scaling lost load does not put fuel on the same footing. Probabilities are shares across outage *durations*, not annual frequencies | Minor; add to the trap |
+| 10 | Example inputs | `sim.py` | Not stated: 1.66% a year electricity growth, 2.5% a year maintenance growth, 2.5% a year battery upkeep, a 500-gallon tank, and outage fuel left out of the cost | Minor; needed to reproduce |
+| 11 | "FEMA mitigation grants" row | S2, section 3.1.4 | Omits FEMA's pre-calculated hospital-generator benefit ($6.95 per sq ft urban, $12.62 rural, 2021). An eligible hospital can use it instead of a full analysis | Minor omission |
+
+### Reasoning weaknesses
+- **The Answer leans on the invented example.** "It dominated cost in the worked example" and the 52%, 103%, and 0% figures are labelled as from the example, but they are the main support for the third change to the hypothesis. The claim that critical load matters more than the optimizer has **no published test** behind it. Treat it as judgment. The Maine and California generator results are the real evidence.
+- **The recommended sizing rule does not guarantee the survival target.** Every case had to meet its load at all 85 design start times. Tested from every hour, the three 72-hour solar and battery cases survived 72 hours 90% to 97% of the time, and the 24-hour case survived 24 hours only 87% of the time. The procedure needs an explicit loop: size, test all 8,760 starts, add the failing starts, and size again.
+- **The fuelled generator looks better than it should.** It is credited with 100% in the table; 92% appears only in the text. The minimum running level, outage fuel, refuelling, and air permits are left out.
+- **"Break-even is the more honest result"** holds only if the assumed outage frequency is shown beside it.
+
+### Calculations rerun
+The study left no script in `analysis/`. I found the researcher's scripts in the session scratch folder (`M9sim`) and reran them. They should be moved to `analysis/M9-tests/`, or the example cannot be reproduced later.
+
+| Test | Result |
+|---|---|
+| Worked-example tables: sizes, capital, net value, survival, sensitivities | All reproduce to the rounding shown |
+| Generator reliability | 92.3% for one unit, 99.4% for two: correct |
+| Break-even, resilience values, Sandia cost example, 94 minutes | Correct as calculated |
+| Battery price ±30% with the solar limit raised to 1,000 kW | Battery energy moves by +7% and −4%. The "0%" comes from the solar limit, but the conclusion that price matters little holds |
+| Second set of random weather (main case) | 1,251 kWh against 1,211; 72-hour survival 95% against 97%. The pattern is stable |
+
+These runs use the researcher's model, so they confirm the arithmetic, not the model's realism.
+
+### Six-part standard
+Purpose, steps, worked example, limits, and misuse are met. Two parts are thin:
+- **Size of error:** published evidence is given for load shape only. Steps 3, 5, 8, 9, and 10 name errors without a size, and mostly do not say that none was found.
+- **What it takes:** no published cost for steps 1–10 beyond leads, and no staff-time estimate.
+
+### New evidence from newly reachable sources
+- **NARUC, User Objectives and Design Approaches for Microgrids (January 2021)**, https://pubs.naruc.org/pub/E1F332D4-155D-0A36-31CB-889ABED753D5
+  - Supports the early screen. It puts critical-load tiers first and interconnection inside the feasibility study.
+  - It says feasibility cost and time rise with complexity, and that an interconnection study adds to both. It gives no figures, so the cost gap stays open.
+  - **A DC case the study missed:** Maycroft Apartments has 62 kW of solar and 46 kW / 56 kWh of storage, described as able to island for up to three days. Pepco and the District's energy department supported it. It is a useful real comparison for a small critical load.
+- **FEMA's current value:** still not confirmed. A search extract points to $174 per person per day in FEMA's July 2020 toolkit notes, and to a 2023 methodology report with later updates. Both hosts were blocked. **Lead only.**
+
+### What the synthesis may rely on
+- The ten steps, with the legal and grid screen before sizing. The order is judgment, consistent with S1 and NARUC.
+- The plain-language account of REopt: objective, constraints, two outage modes, `min_resil_time_steps`, and the three traps with problem 9 added.
+- ICE for outages up to 24 hours only, and the 2026 ICE averages.
+- The Maine results, and the California results **with the diesel base case shown**.
+- Flat fraction for screening; end-use tiers for feasibility.
+
+### What it must not rely on
+- Any number from the three-building example as evidence, including 52%, 103%, $28, and $263.
+- "A hundredfold range" as a finding about valuation methods.
+- The California study as evidence that resilience can cost nothing extra.
+- The $216,000 FEMA figure, or counting hub visitors at FEMA's electricity value.
+- Any L1–L5 cost, duration, or value until the original is opened.

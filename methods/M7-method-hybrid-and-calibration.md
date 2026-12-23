@@ -2,7 +2,7 @@
 
 **Prompt:** `prompts/M7-method-hybrid-and-calibration.md`
 **Date:** 2026-12-23
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 Citations: **[S#]** = source opened for this question. **[Q#]** = findings
 file, as corrected by its Check. **[T#]** = my own test on public DC data
@@ -573,3 +573,99 @@ in full.
 | S21 | Leveraging NREL's ResStock & ComStock Dataset to Evaluate Building Stock Electrification (ACEEE Summer Study), case 1 | Landsman et al., E3 and NREL | Conference | Aug 2024 | https://docs.nlr.gov/docs/fy24osti/90957.pdf |
 | S22 | Form EIA-861M sales and revenue, monthly by state | US Energy Information Administration | Government | 2018 data | https://www.eia.gov/electricity/data/eia861m/xls/sales_revenue.xlsx |
 | S23 | New ComStock Sampling Method | NLR | Tool documentation | n.d. | https://raw.githubusercontent.com/NatLabRockies/ComStock.github.io/main/docs/resources/explanations/new_sampling_method.md |
+
+## Check
+
+**Checker:** independent source check, 2026-12-23. The study's text above is unedited.
+
+**Verdict: passed with corrections.** The weighting mathematics, the worked
+examples, and the study's own calculations are sound: every test figure
+reproduced. The recommendation (weights for counts, bounded output factors for
+energy, a visible residual) stands as a judgment. Two readings of the DC tests do
+not stand as written: that the library uses too much energy, and that monthly
+data leave the peak open by −16% to +43% in any practical sense.
+
+**Claims checked:** 22 of 23 listed sources were opened and the claims resting on
+them compared. For long reports only the cited sections were read. All six scripts
+were rerun. Not checked: S1's README, though its data were rerun. The word-for-word use of [Q4] and [Q5] was
+sampled only.
+
+### Reruns
+
+- **Data.** I downloaded the 1,259 DC hourly files again: identical to the
+  study's. EIA's 2018 DC file is also identical, marked "Final".
+- **Tests T1–T5.** All printed figures reproduce to rounding.
+- **Worked examples.** Raking (weights, 8,331 MWh, 2,394 kW, 44%), regression
+  weights (8,350 MWh), the three computed lever rows, the 81% share, and NREL's
+  8.849 all reproduce.
+- **City tilt formula** (choice 9, "not yet run"). I ran it once on artificial
+  groups with one city control. It met group and city totals exactly. The
+  algebra is right; it has not been tried with several controls or limits.
+- **Scripts** are now in `analysis/M7-tests/`, so the "temporary storage" note is
+  out of date.
+
+### Problems
+
+| # | Claim | Source or test | What is wrong | Severity |
+|---|---|---|---|---|
+| 1 | T2: "The library gives 2,943 GWh; EIA reports 2,592, 12% less" | S22; rerun | True in total, but the cause is the unit count. EIA has 9,426 kWh per customer; the library has 9,205 per dwelling. Per unit, EIA is **2% higher**. The library has about 45,000 more dwellings than EIA has customers. The study reports both counts but still applies energy factors to the whole gap. At 275,000 dwellings the monthly ratios run 0.89–1.18 and the uncalibrated winter peak is 713 MW, not 829 | **Changes the reading of T2 and the lever table** |
+| 2 | "Weight sets that agreed on all twelve months still differed in winter peak by −16% to at least +43%" (Answer, T4, error table) | Rerun and extension | Arithmetic is right. These are worst cases built by an optimizer that picks homes for one hour. The +43% case is a spike: 1,186 MW, with 1,019 and 990 MW in the hours either side. The average of its 20 highest hours is 12% above base. The Answer says "at the extremes" but not how they were built | **Changes how a headline figure may be used** |
+| 3 | T4: "systematic ones matter greatly, and monthly data cannot reveal them" | My test | Not shown. I tilted weights by four randomly chosen building traits at a time, then refitted margins and months (394 usable sets). Winter peak moved −1.4% to +3.0% (95% range), summer −1.7% to +2.2%. T5's first row (0.6–1.2% after monthly calibration) agrees. The risk that monthly fit hides a wrong hourly shape is real, but its evidence is S18 and S14, not T4 | **Changes a conclusion** |
+| 4 | T5: "The best lever is the one that matches the cause" | Rerun | Only winter medians are shown. For **summer** peak, weights won all three rows (0.6%, 0.3%, 0.8%, against 0.8%, 0.9%, 1.1% by uncertainty). The spread is also omitted: 90th-percentile winter errors after monthly calibration are 1.9–3.8%. The energy errors were drawn with the same 30/30/10% the "by uncertainty" method assumes, which favors it | **Changes a conclusion** |
+| 5 | Step 5: "Send the rest to a published residual" | Study's own rule; S15 | Conflicts with "A **negative** residual means the model is too high and must be fixed". In DC the leftover is negative: May hits the 0.5 limit with 7.9 GWh unexplained. EIA's "unknown" use opens only when the bill is **larger** than the model, which the study does not say. It gives no precedent for DC's gap | **Changes a recommendation step** |
+| 6 | Choice 4: split corrections across all uses, "supported by EIA practice" | S14, p. 122; S15 | EIA does this per household, with bills. NREL, at state scale, deliberately left other uses alone because correcting them is "too much of an underdetermined problem". The two precedents conflict and the study does not say so | Weakens a "supported" label |
+| 7 | NREL's ResStock correction, listed as four rules | S14, pp. 122–128 | The model NREL chose (Type 9) scales to a **ten-year degree-day model** fitted to EIA data, not to one year's twelve totals. That avoids fitting one odd year and suits DC's noisy months | Omission that matters |
+| 8 | NREL practice applied to DC with EIA-861M | S14, p. 126 | NREL states EIA-861M has no DC data and excluded DC. EIA's current file does have it (see Q5's Check). NREL's method was therefore never run or tested for DC | Omission |
+| 9 | Technique D step 5: "`w = d · exp(x·λ)`" after limits are set | S7, appendix; `neigh.py` | True only without limits. With limits, the ratio is held at the bound: `w = d · min(U, max(L, exp(x·λ)))`, and `λ` is re-solved. Coding the printed formula would ignore the limits. The city tilt has the same gap | Method error, minor to fix |
+| 10 | Technique D: minimize `Σ w·ln(w/d)` | S6, p. 4 | Correct only when the total count is a control. Otherwise add `− w + d` | Minor |
+| 11 | "EIA and Pepco differ by about 10% [Q5]" | Q5 Check | 10% is all classes, 2023. For **residential**, the class calibrated here, Pepco is 14% lower | Changes a figure |
+| 12 | T4: "all weight sets (ratio 0.2–5)" heads a table that includes random starts | `feas.py` | The random-start column used limits of 0.1–10 around an already randomized start | Minor |
+| 13 | LEAP listed under "Published local uses" as reweighted | S11, p. 10 | The target was ResStock's own distribution for the area. Changing it to local knowledge was optional | Minor |
+| 14 | S9: machine learning "beat it by 27.6%" | S9 | Figure is right, but it is error for individual buildings, not a neighborhood sum | Minor |
+
+### Reasoning weaknesses
+
+- **T3 is robust, but narrower than the Answer implies.** I repeated it with the
+  dwelling count at 290,000 and 275,000, and free. Within ratios of 0.2–5, the
+  best worst-month error stays at 8.8–9.5%. So the misfit is one of monthly
+  *pattern*. It is not proof that energy weighting fails: assuming half of sales
+  are billing-month cuts it to 5.1%, and an energy target with a tolerance was not tried.
+- **Order of work.** Settling which dwellings the EIA total covers comes before
+  any factor. The study lists this third of seven, after weighting. It should
+  come first, because it sets the unit total that the weights must meet.
+- **"About 90 MW" is the gap between two levers**, not a measured error. It is
+  unaffected by the unit count (730 against 638 MW either way).
+- **No thresholds from sources** support effective size, design effect, top-10%
+  share, margin fit, or the 0.2–5 limits. The study labels these as judgment;
+  keep that label.
+- **Illustrative figures** are labelled and are not used as evidence.
+
+### Six-part standard
+
+Met for raking, the output levers, and the overall error table. Missing: a worked
+example with limits (the recommended default, technique D), for matching, for
+Bayesian calibration, and for the city tilt. The regression example gives only the answer,
+so it cannot be followed by hand.
+
+### New evidence from newly reachable sources
+
+None. The raking guide (Battaglia and others) and Tanton and others (2014) are
+still blocked. A search confirms that both exist and that the second compares the
+two methods on identical data, but not what it found.
+
+### What the synthesis may rely on
+
+- The procedures and equations for techniques A to C, and D with correction 9.
+- Thin samples: a healthy effective size can hide segments with few homes.
+- For DC homes, weights within 0.2–5 do not reproduce EIA's 2018 monthly pattern.
+- Bounded, separately published heating and cooling factors have NREL precedent.
+- Local mix can move the peak from winter to summer (T1, illustrative mix).
+
+### What it must not rely on
+
+- That the library overstates DC household electricity use by 12%.
+- −16% to +43% as an uncertainty range for the DC peak.
+- 829 MW as an uncalibrated DC peak, or any lever result in MW as an estimate,
+  until the dwelling count is settled.
+- T5 as proof of which lever is best, or as expected accuracy.
+- An "unknown" or residual term to absorb a model that is too high.
