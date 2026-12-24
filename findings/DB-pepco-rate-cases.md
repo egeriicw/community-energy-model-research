@@ -1,6 +1,6 @@
 # DB. What Pepco's rate cases and tariff filings publish
 
-**Status: draft, unchecked.** Lane B. Access date 2026-12-24 for every source. No fresh reviewer has read it. Page numbers are PDF page numbers unless stated.
+**Check status: passed with corrections (see `## Check`).** Lane B. Access date 2026-12-24 for every source. Page numbers are PDF page numbers unless stated.
 
 ## Answer to the hypothesis
 
@@ -205,3 +205,107 @@ Every document cited is in the catalogue with its link, plus:
 - DR1176-13, AOBA's request (2023-06-30) https://edocket.dcpsc.org/apis/api/Filing/download?attachId=191650&guidFileName=072ff715-6979-4a65-a78a-66c3c18da681.pdf
 - FC1149-68, Order 23131 (2026-07-29) https://edocket.dcpsc.org/apis/api/Filing/download?attachId=247643&guidFileName=4ba65e50-e736-48ca-939c-c8cedd8facf3.pdf
 - FC1176-448, rate design working group (2025-04-24) https://edocket.dcpsc.org/apis/api/Filing/download?attachId=222166&guidFileName=e9074ae1-8a6b-4176-8c9a-605f4f42f7f6.pdf
+
+## Check
+
+Independent check, 2026-12-24. All 31 PDFs linked above were downloaded again and read separately from the first extraction. EIA files came from www.eia.gov. Scripts: `analysis/D-B-check/`.
+
+- **Verdict:** passed with corrections. The tables are accurate copies of the filings. Several readings of them need changing, listed below.
+- **Claims checked:** the source page behind 20 of the 22 catalogue rows was opened (all high-value ones). B11 was checked for table values only; the B22 code list was not read. All 19 CSV files were tested, at different depths.
+- **Not checked:** the size of the text search ("about 1,980 documents"); the confidential-filing counts; replies in DR1087, and DR1103-44; DR1176-260; FC1176-448; the chart-reading of B12 beyond class peaks and one page by eye; Pepco's eBridge site.
+
+### Problems
+
+| Claim | What is wrong | Severity |
+|---|---|---|
+| "All-electric homes have become more common" (B07) | True only to 2017. AE was 22.7% of residential accounts in 2009, 27.8% in 2017 and **24.5% in 2022**. AE accounts have stood still at about 74,900 since 2018 while the rest of the class grew by about 32,000. The flat count suggests new electric homes may no longer be put on AE (our inference; not verified). Do not use AE counts as a count of electrically heated homes after 2017 | Changes the answer for electrification |
+| RAD averages at or below the median "suggest a different customer base" (B15) | The fault is in the averages exhibit, not shown to be in the quartiles. For R and AE the exhibit's averages equal B07 **excluding RAD** to the kWh in all 12 months, so those averages are for non-RAD homes. For RAD it does not match B07: January is 654 in the exhibit and 747 in B07; July 814 and 1,049. Against B07, RAD average over median is 1.28, which is plausible. RAD-AE is 1.62, with the average above the top quartile in all 12 months, which is not | Changes a figure: use B07 averages for RAD; still do not fit RAD-AE |
+| MMA size bands "−2.6%" short of 56,970 units | Wrong comparison. 56,970 is the 2015 yearly average. The same filing gives 55,532 units for the 1,014 accounts (DR1139-126 p. 2). Bands times averages give 55,513: **within 0.03%** | Changes a figure (for the better) |
+| `apartment_buildings_master_metered.csv`, "2015" kWh | The 2015 kWh is the rate-case test year, **April 2015–March 2016**: the 12 monthly values on DR1139-126 p. 4 add to it exactly, for both MMA-R and MMA-AE, and B07 for those months gives the same 324,096,713. The unit counts are calendar 2015. Calendar-2015 kWh is 321,325,739 (B07), 0.9% less | Changes a figure |
+| Same file, average units by band labelled `MMA-R` | The source heading is "MMA". The separate MMA-AE rows (11, 60 and 133 units per account) were left out | Minor |
+| "5,300–5,700 kWh per flat" | Right for MMA-R only. MMA-AE swings from 5,362 to 10,826 on 12–13 accounts, too few to use. For all MMA, use fell to **4,874 kWh per flat in 2022** on 52,647 flats (B07) | Changes a figure if used today |
+| B07 detail rows, 2009–2016 | `Pepco DC Residential Service` kWh is a dash in the source and **0 in the CSV** for all 96 months. It is missing, not zero. Get it by subtraction: Residential Svc less AE less time-metered. The 2009 "Total Detailed Commercial" customer row (39,814) also conflicts with the main table (17,326) | Would mislead a user |
+| B13 discount customers | 66 of 90 months agree with B07. The rest differ, by up to 32% (September 2018: 18,617 against 14,112). November 2022 repeats September's 24,341; B06 and B07 both give 28,702. All of 2016 differs. **Prefer B07 to June 2023** and B13 after that | Changes a figure |
+| "Multiply energy at the meter by 1.0336 to reach the distribution system's inlet" | The factor is right but the inlet is where 69 and 34 kV lines leave the transmission system. **At the feeder head** our product of the study's steps is about 1.022 for energy and 1.031 for peak | Changes a figure in a feeder model |
+| B01 "one period, 2017–18" | No period is printed. The source is minutes of a March 2018 meeting. The first group also excludes the senior/disabled group, not only RAD | Minor |
+| B01 "senior RAD target numbers by ward" | These are the original senior/disabled target group (they add to 18,090, the "about 18,000" in the minutes), not RAD customers | Minor |
+| B12 "2017–2021, six classes" | MGT-LV and GT-LV have 2019–2021 only | Minor |
+| B20 "Hourly meter data for every master-metered building was filed as public" | The cover letter says "public response" and points to Attachments A–D. It does not list their contents, so whether the disc has addresses is unconfirmed. "About 1,000 buildings" are accounts | Minor; soften |
+| Feeder load: "Nothing" | See "Found public" below | Changes a statement |
+
+### The five points the check was asked to test
+
+**1. Usage quartiles and bands: they cannot support a claim about who pays more under a rate change today.**
+
+| | Quartiles (B15) | Bands (B01) |
+|---|---|---|
+| Population | R, AE, RAD, RAD-AE separately. The matching averages for R and AE exclude RAD. The filing does not say how zero, part-month or vacant bills were treated | 17,190 sampled homes, 18,588 RAD, 15,099 owners with senior/disabled tax relief |
+| Period | Each month of 2012 | Not stated; filed March 2018 |
+| What is missing | Income, building type, place, and any link between one month and the next for the same home | The same, plus how the sample was drawn. Its average (757) is above the class average (675, minutes p. 2) |
+| Rate schedule | Rates proposed in 2013 (minimum charge for the first 30 kWh, then 370, then the rest) | None |
+
+They can support: use is widely spread; in 2012 RAD homes used **more** at the median than other R homes in every month (516 against 489 in January, 944 against 838 in July). So low income must not be read as low use. They cannot show today's winners and losers.
+
+*Better current evidence is already in B06.* It gives, for the **whole** R class by month in 2021–2022, customers, kWh in the first 400 and kWh above it, with RAD and non-RAD totals. The present tariff has the same 400 kWh step (lane E tariff table: 1.982 cents, then 3.952 winter or 5.659 summer, plus $18.09 a month). In 2022 RAD homes averaged more than others in every month but June. A lognormal curve fitted by us to B06 gives a spread of 0.68–0.98 and a January 2022 median near 510 kWh. That is an estimate from two numbers a month, with no test against real bills. The finding should say that partial whole-class evidence for 2021–2022 exists.
+
+**2. Master-metered apartments.** Every annual count, unit and kWh value matches the scans, with the corrections above. Billing "customers" are flats; load files count accounts.
+
+**3. Loss factors.** All 38 values match. Segments add to 309.28 MW and 1,014,946 MWh, as stated. They cover Pepco DC and Maryland, 2017, technical losses only. No newer study existed in July 2023 (DR1176-25 p. 1401).
+
+**4. Monthly class kWh against EIA-861M, January 2009–June 2023 (174 months).**
+
+| Test | Result |
+|---|---|
+| Yearly total, B07 against EIA for DC | Within 1.3% in every full year but 2016 (−2.9%); most within 0.8% |
+| Single months, total | Median gap **6.1%**; one in ten above 13%; worst +23% (March 2015) |
+| Single months, residential | Up to 58% apart, but mostly a definition change: see below |
+| Residential customers | R equals EIA to within one customer a year, 2009–2014 |
+
+- *Why months differ.* B07 is by billing month. About half of each B07 month matches EIA's previous month (fitted weights 0.47 same, 0.53 previous); allowing for that cuts the median gap from 6.2% to 3.4%.
+- *Definition change.* EIA "residential" equals R alone to 2014 and **R plus master-metered from 2015**.
+- **Do not calibrate calendar-month or weather-driven loads to B07 months as they stand.** Yearly totals are safe.
+
+**5. The refusal on feeder load.** Confirmed word for word. Formal Case 1156, response to DC Government Data Request 5, Question 35, DR1156-173, PDF p. 50 (printed p. 39), sponsor Bryan L. Clark: "The Company has hourly data on most distribution feeders and substations. The Company does not release distribution hourly load profiles for security reasons." The question asked for **peak-day** hourly profiles by circuit or substation. The filing followed objections dated 14 January 2020, so this is a statement nearly seven years old, not a ruling by the Commission. Question 36 (p. 51) was an objection with **no reason given on that page**; do not attribute it to security. The 2020 "not yet available" answer (DR1156-340 p. 5) is also confirmed.
+
+### Tables
+
+| Table | Values compared | Errors |
+|---|---|---|
+| Quartiles 2012 (B15) | all 144 quartile values and 48 averages | 0 |
+| Usage bands (B01); loss factors (B04); meters (B03) | all | 0 |
+| Apartments (B16–B18) | all 46 | 0 in values; labels as above |
+| Load research 2014 (B02) | all six class rows for July, by eye | 0 |
+| Monthly billing determinants (B07) | Printed pages for 2009, 2016, 2017 and 2023 read; totals tested against B18, B19 and EIA | 0 found; false zeros as above |
+| Average use (B10), weather-corrected sales (B19), annual sales (B05), substations (B14), class peaks (B03), blocks (B06), RAD (B13), sampled bills (B12), weather response (B11) | every value searched for on its cited page; about 9 rows traced to the right row and column in each of the first seven | 0 found. (three class peaks are rounded from printed decimals) |
+| Hourly profiles (B12) | chart readings against B03 class peaks | Residential within about 1% for 2019–2021, once RAD is added |
+| Weather effect (B09), billed revenue (B08) | One month each | 0. B09 R for February 2023 equals B19 residential + RAD + time-metered exactly |
+
+No table needs to be withdrawn. Do not use: `class_average_kwh` for RAD and RAD-AE in the quartile file; the zero rows in B07; R for 2017 in the B10 file (as the finding says).
+
+### Joins
+
+- **B14 to lane A substations:** 186 of 186 station-years (2017–2022) agree to 0.1 MVA. Trap: `Sta. 'B'` here is `B` in lane A, and stations 8 and 13 appear twice, once per voltage, so join on number **and** voltage.
+- **B06 to B07, RAD customers:** exact in all 24 months.
+- **B07 to B18, B19 and B09:** exact where tested, once the test-year point above is allowed for.
+- **B07 to EIA-861M:** by year, yes; by month, only with the lag; from 2015, add master-metered to R.
+
+### Found public that the findings said was not
+
+- **When DC feeders peak, by hour and month, 2019 and 2020.** PEPCO (E)-11, FC1176-368 pp. 977–978, three pages before a table this lane extracted. It counts, for all feeders together, the instances at 95% or more of each feeder's own yearly peak, for each clock hour and month. It has no feeder names and no kW. It is a direct test for simulated feeder peak timing: most instances fall from late morning to early evening in summer, with a winter morning group around hours 8–12. It should be added to the catalogue and extracted.
+- Other lanes already report feeder ratings and spare capacity on Pepco's maps (lane C). "All of it" missing is true of this lane only.
+- Description searches of the e-docket for "feeder hourly load" and "hourly load data" returned nothing. That does not search inside documents.
+
+### Reasoning weaknesses
+
+- Agreement between B05, B06, B07 and B19 is agreement among Pepco's own files. EIA data also starts from Pepco. None is an outside measurement.
+- "Electric heating doubles the winter peak" compares two groups of homes that also differ in size and type. The kW figures are right; the cause is an inference.
+- The advice that a plain request "will likely be refused again" rests on one 2020 answer.
+
+### Publication care
+
+No names, addresses or account numbers were found in the 19 files. No table comes from a page stamped confidential; the stamped FC1149-64 slides were rightly left alone. One caution: schedule GT-3B has **one customer**, so its monthly rows show one customer's use. The filings already publish this, but consider dropping it from anything shown.
+
+### What the synthesis may rely on
+
+- **May:** yearly class kWh and customers from B07; the 2014 load research; loss factors with their boundary stated; master-metered units and yearly kWh; substation yearly peaks; the wording of the refusal, with its date.
+- **Must not:** say who pays more under a rate change today from B01 or B15; treat AE accounts as electrically heated homes after 2017; match B07 months to calendar months; say no feeder load information of any kind is public.

@@ -1,6 +1,6 @@
 # DD. What Pepco files in its other DC dockets, 2024–2026
 
-**Status: draft, unchecked.** Lane D. Access date 2026-12-24. No fresh reviewer has read it.
+**Check status: passed with corrections** (2026-12-24, see `## Check` at the end). Lane D. Access date 2026-12-24.
 
 ## Answer to the hypothesis
 
@@ -252,3 +252,147 @@ Form: `https://edocket.dcpsc.org/apis/api/Filing/download?attachId=<id>&guidFile
 Consumer Bill of Rights, 2026: https://dcpsc.org/PSCDC/media/PDFFiles/District-of-Columbia-Consumer-Bill-of-Rights-(2026).pdf
 
 Lane A files used for tests: `data/pepco-public/A/` (crosswalk, cross-border customers, substation customers) and the annual reports it downloaded.
+
+## Check
+
+Independent check, 2026-12-24. Scripts: `analysis/D-D-check/`. The parsed text of lane D's downloads was reused; the index, the customer calculation and the comparisons were rebuilt separately.
+
+**Verdict: passed with corrections.** The index is complete, the extracted numbers match their sources, and the customer calculation works. Five things must change: the "not public" line for ratings and solar, the coverage figure for feeders, the ward crosswalk, the sales total to calibrate to, and the solar-by-quadrant table.
+
+### Claims checked
+
+- **Datasets:** 19 of 20 opened or tested against source text or image. D8 was opened but its 310-meter count was not recounted. D12's apartment and total customer counts match (51,405 and 404,842). D13 was tested through its table. D20 was checked only for page count.
+- **Tables:** 24 CSVs. Ten were sampled against source text, two against page images, and most others recomputed or tested by join. `pepco-dockets.csv` was checked for counts only.
+- **Not reached:** 2024 half-year EV tables, the 2024 control-event image, and D.C. Code § 34-1507 (still blocked).
+
+### 1. The index: holds
+
+| Sample | All filings, all filers | Pepco filings found | In lane D's index | Missing or extra |
+|---|---|---|---|---|
+| May 2024, day by day | 1,525 | 44 | 44 | 0 |
+| October 2025 | 1,338 | 50 | 50 | 0 |
+| March 2026 | 2,012 | 71 | 71 | 0 |
+| FC1156, FC1171, FC1050 | 66, 283, 249 | 46, 104, 152 | same | 0 |
+
+Each month's pull equals the site's reported count. The totals (1,919 filings, 194 dockets, 210 confidential, and every per-docket count) recompute exactly. The index covers filings *by* Pepco. Pepco data inside orders and other parties' filings is outside it.
+
+### 2. Problems
+
+| Claim | What is wrong | Severity |
+|---|---|---|
+| "Still not public: feeder load, feeder ratings, solar by feeder" | True of these dockets only. Pepco's public maps give a rating and spare capacity for 670 DC feeders, and active generation in kW for 174 radial feeders (lane C, C1 and C2; `C/map-derived/`). Pepco describes the load and heat maps itself in filing 213424. Load over time is still not public. | Changes the answer |
+| "258 of 302 recently active feeders" | 302 counts only feeders that had an outage. The DC map has 670. Of those, 211 have a customer estimate: 174 of 250 radial, 37 of 420 network. The other 47 estimates are for feeders not on the DC map. | Changes the answer |
+| Two sales totals "not explained" | Largely explained below. Calibrate to about 10.1–10.2 TWh, not 9.1. | Changes the answer |
+| Crosswalk `n_outages` (776 outages) | Outages in both the yearly list and their own filing count twice. There are about 602 distinct feeder-days. The median feeder has 2, not 3, and 64 of 205 feeders rest on one. Main ward becomes a tie on 11 feeders. | Changes a figure |
+| `interconnected_solar_by_quadrant_monthly.csv` | Includes 19.3 MW that is not solar (below). | Changes a figure |
+| Control devices, 2025 | The feeder and substation tables for Q1 and Q2 2025 repeat Q4 2024 (27,546). A summary table in D-251503 gives the refreshed totals: 27,442 and 27,286. | Changes a figure |
+| "We did not find a report for the second half of 2025" (EV) | It is in lane D's own index: filing 236190, 28 January 2026. It has 2025 kWh by quarter and ward, and 11,727 battery-electric vehicles in December 2025. | Changes a figure |
+| Feeder customers | 17 of the 258 "latest" values are from 2020–2024. Old columns hold impossible values: 79,569 for feeder 00387 in 2021, 8,768 for 00208 in 2020. | Changes a figure |
+| DER additions, Q1 2024 | 51 substation names carry a stray `s` prefix ("s     Veazey East"). Joins on name will fail. | Minor |
+| `interconnection_requests_quarterly.csv` | Approvals to install are blank for Q3 2024 to Q1 2025, but are printed: 1,117, 1,303 and 916. Level 1 for Q1 2026 is 581. | Minor |
+| "No home charging load is published" | True citywide. One small exception: two apartment chargers used 1,292 kWh and added 12 kW in the first half of 2025 (filing 227569). | Minor |
+
+### 3. Extracted tables
+
+| Table | Rows tested | Errors |
+|---|---|---|
+| Outage events | 62, plus a full re-parse: 16,149 rows both times | 0 |
+| Reliability indices | 62 | 0 |
+| Control devices, feeder / substation | 62 / 42 | 0 / 0; feeder rows short in Q4 2023, Q1 2024 and Q2 2026, as disclosed |
+| DER additions | 62 | 0 in values; 2 bad names |
+| Solar peak reduction | 42 | 0 |
+| Customers, sales, demand | 62 | 0 |
+| Arrears | 62 values | 0 |
+| Payment plans | 62 | 0; three zeros are blanks or dashes in the source |
+| Smart meters | 36 values | 0 |
+| EV kWh, 2022 to Q2 2026 (image) | All annual, Q1 and Q2 2026 values | 0 |
+| ZIP chart (image) | All 21 | 0 |
+| Control events | 11 of 13 | 0 |
+| Interconnection requests | All 12 request counts | 0; blanks as above |
+
+No table is wrong throughout. **Do not use as they stand:** the ward crosswalk as a location, the quadrant table as solar, and the Q1–Q2 2025 control-device rows.
+
+### 4. Customers per feeder: holds, with limits
+
+**Re-derived** with a separate parser and a simpler rule for major-event days (drop days above one threshold of customer minutes). Against lane D's values: 831 feeder-years, median gap 0.02%, 806 within 5%, 817 within 10%.
+
+| Test | Result |
+|---|---|
+| Pepco's own counts, same year (lane A's priority-feeder table, 52 feeder-years) | 47 within 1%, all within 4% |
+| DC plus Maryland customers on cross-border feeders, nearest year-end (122 feeder-years) | Median gap 6%; 82 within 10%, 106 within 20% |
+| Same, by lane D's label | High 4%, medium 6%, low 11% |
+| Substation totals, where every listed feeder has an estimate | Fort Slocum 1.02 of Pepco's DC total; 52 is 0.90; 168 is 0.87; 146 is 0.82 once Maryland is removed |
+| A feeder cannot lose more customers than it has | Broken in 31 of 831 feeder-years by over 5%, and in 7 by over 50% |
+
+The Pepco statements cover only the *worst* feeders, where many outages make the arithmetic tight. The 0.02% should not be quoted for the rest. The cross-border test is the fairer guide.
+
+**Error to attach:** high ±5%, medium ±10%, low ±25% or leave out. Drop any value below the largest single outage on that feeder.
+
+**A modeller may** use the totals to size radial feeders, weight feeders within a substation, and check a synthetic building-to-feeder assignment.
+
+**A modeller may not** use them to split homes from businesses, count apartments (a master-metered building is one customer), describe downtown network feeders, add them up to a citywide total, or read year-to-year change as growth, since Pepco switches load between feeders. Cross-border values include Maryland.
+
+### 5. Feeder to ward: do not use as a location
+
+- **Thin.** 108 of 205 feeders have two or fewer distinct outages.
+- **Against the feeder lines on Pepco's map** (lane C): 170 feeders can be compared. The main ward agrees on 132 (78%). On 10 feeders, none of the line is in the ward we assigned.
+- **Feeders cross wards.** 64 of the 170 have over 5% of their line in two or more wards. The crosswalk calls 133 single-ward, and 39 of those are not.
+- **Other sources:** tree-trimming schedules agree on 105 of 117 feeders, and city work permits naming one feeder on 82 of 94.
+- **Pepco's own ward field is sometimes wrong.** At least 26 rows pair a ward with a quadrant it does not reach. The source prints 17th and Franklin St NE as Ward 1.
+- **Use instead** `C/map-derived/dc_feeder_ward_shares.csv`: shares by ward, 670 feeders. Keep the outage table only for feeders not on that map. `feeder_master.csv` carries the weaker ward.
+
+### 6. Air-conditioner control: what is measured
+
+- **Counted:** premises and devices listed as *active in the program*, by cycling level, at quarter-end. That is not devices that responded.
+- **Assumed:** 0.85, 0.99 or 1.105 kW a device. The same factors apply to every substation and quarter, with no weather, time or response rate. The 22.9 MW is this product.
+- **Events:** date, start, end and type only. No load drop, participation or override rate. The reports also give PJM revenue ($123,645 in 2023, $94,669 in 2024, $154,009 in 2025), which is not a load measurement.
+- **Looked for a measurement:** Pepco's 2014 evaluation and its correction (filings 49718 and 51421) contain no metered kW per device. "Not published" stands on what we opened.
+
+### 7. Community solar output: holds, use the right column
+
+- 7,776 rows, 259 sites, no duplicate site-months. Site meters total 76.0 GWh and Pepco meters 76.9 GWh. Where both read, 5,874 of 6,957 pairs agree within 5%.
+- **The Pepco column is not a clean monthly series.** On 272 rows, at 113 sites, it is zero while the site meter ran. On 216 rows it is over 1.5 times the site meter, often a catch-up reading. Use the site meter for monthly shape and either for site totals.
+- **Yield holds:** 1,285 kWh per AC kW by our method (214 site-years, 133 sites), against 1,283. Lane C's 1,072 in 2022 is per DC kW, so the two are not in conflict.
+- These are community solar sites only. Do not apply the yield to small home systems without a check.
+
+### 8. The 9.1 and 10.1 TWh
+
+| Year | Market report (D11) | EIA-861, Pepco DC | Rate case, actual sales |
+|---|---|---|---|
+| 2020 | 8,834 GWh | 9,782 | 9,860 |
+| 2021 | 8,936 | 10,080 | 10,159 |
+| 2022 | 9,115 | 10,238 | 10,186 |
+| 2025 | 9,097 | 10,248 | not available |
+
+- **The market report is the odd one out,** about 1.0–1.1 TWh low every year. The 10.14 TWh in D-248787 fits the other two. All three come from Pepco, so this shows consistency, not independent measurement.
+- **Where the gap is.** In 2025, Standard Offer sales nearly agree (3,110 against 3,232). Competitive supply does not (5,987 against 7,006). Almost all the gap is in energy bought from other suppliers.
+- **Homes.** The market report's residential line equals schedules R and RAD within 1% (7,493 against 7,540 GWh over 41 months). It leaves out master-metered apartments, about 240–260 GWh a year.
+- **The rest is not proven.** Metro (about 330 GWh) and one industrial customer (about 200 GWh) appear in EIA and may be missing from the report. Our matching of schedules could not settle it.
+- **Use:** about 10.1–10.2 TWh for the city total. Use the market report only for homes on R and RAD.
+
+### 9. The 19 MW that is not solar: confirmed
+
+- The December 2026 list holds seven generators totalling **19.27 MW**: co-generation, combined heat and power, and natural gas. DD2 counts eleven entries in the October list, which we did not reconcile; the megawatts agree.
+- December 2026 breaks down as 292.8 MW solar (24,243 systems), 19.3 MW generators, 2.4 MW storage or storage with solar, and 0.03 MW other. The total is 314.5 MW.
+- **The amount changes over time,** so do not subtract 19 MW from every month: 8.6 MW to June 2025, 12.3 MW in August 2025, 19.3 MW in the June, October and December 2026 lists.
+- By quadrant in December: 9.4 MW northwest, 0.2 southwest, 9.7 with no quadrant found.
+- The findings text does say "including a few generators and batteries". The file name and column guide do not.
+
+### 10. Joins
+
+- **Feeder number, lanes D and C:** works after removing leading zeros. 255 of 302 active feeders are on the DC map; the other 47 are not.
+- **Feeder master:** no duplicate feeders. The counts of 275, 225 and 258 recompute. Substation numbers agree with lane A on 103 of 107; the four that differ are 00128, 00365, 14896 and 14900.
+- **Veazey "1.52":** explained by Maryland customers. It falls to 0.82 without them.
+
+### 11. Publication care
+
+- **No names, account numbers or house numbers** were found in the extracted tables. Community solar rows keep an installation number that links to an owner name and address in the public filing. Consider replacing it with a random number.
+- **Confidential filings:** 210, listed by title with no link or content.
+- **Small counts:** some feeders have fewer than ten customers or control devices. Do not show them in a product.
+- **Market report:** its cover letter carries standard "should be designated as confidential" wording, but the copy used is marked PUBLIC and holds only the aggregate.
+
+### What the synthesis may rely on, and what it must not
+
+**May:** the index; every extracted value outside the exceptions above; customers on radial feeders with the errors given; community solar output from the site meter; 10.1–10.2 TWh.
+
+**Must not:** say ratings or solar by feeder are not public; quote 0.02% as the general error; use the outage-based ward as a location; call the 22.9 MW measured; use the quadrant table as solar; calibrate the city to 9.1 TWh.

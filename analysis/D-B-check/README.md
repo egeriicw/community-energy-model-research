@@ -1,0 +1,1 @@
+Check scripts for lane B. Run from `/tmp/claude-0/s/105343616819/scratchpad/check-DB/`, which holds the re-downloaded PDFs (`raw/`), their text (`txt/`, one file per e-docket attachment number) and EIA files (`eia/`). `eia_lag.py` reads `eia.py`, and `row_samples.py` reads `chk.py`, by their scratch names (`eia861m_compare.py` and `values_on_page.py` here).
