@@ -1,0 +1,397 @@
+year,month,metric,rate_schedule,value,attachment_id,source_id
+2025,1,billed_distribution_revenue_usd,GS 3A,2421,239720,B08
+2025,2,billed_distribution_revenue_usd,GS 3A,2788,239720,B08
+2025,3,billed_distribution_revenue_usd,GS 3A,2490,239720,B08
+2025,4,billed_distribution_revenue_usd,GS 3A,2798,239720,B08
+2025,5,billed_distribution_revenue_usd,GS 3A,2571,239720,B08
+2025,6,billed_distribution_revenue_usd,GS 3A,3408,239720,B08
+2025,7,billed_distribution_revenue_usd,GS 3A,4163,239720,B08
+2025,8,billed_distribution_revenue_usd,GS 3A,4069,239720,B08
+2025,9,billed_distribution_revenue_usd,GS 3A,3272,239720,B08
+2025,10,billed_distribution_revenue_usd,GS 3A,3248,239720,B08
+2025,11,billed_distribution_revenue_usd,GS 3A,2547,239720,B08
+2025,12,billed_distribution_revenue_usd,GS 3A,3527,239720,B08
+2025,1,billed_distribution_revenue_usd,GS LV,3152780,239720,B08
+2025,2,billed_distribution_revenue_usd,GS LV,3422076,239720,B08
+2025,3,billed_distribution_revenue_usd,GS LV,3080187,239720,B08
+2025,4,billed_distribution_revenue_usd,GS LV,2980095,239720,B08
+2025,5,billed_distribution_revenue_usd,GS LV,2898185,239720,B08
+2025,6,billed_distribution_revenue_usd,GS LV,3503720,239720,B08
+2025,7,billed_distribution_revenue_usd,GS LV,4236016,239720,B08
+2025,8,billed_distribution_revenue_usd,GS LV,3956978,239720,B08
+2025,9,billed_distribution_revenue_usd,GS LV,3603766,239720,B08
+2025,10,billed_distribution_revenue_usd,GS LV,3408867,239720,B08
+2025,11,billed_distribution_revenue_usd,GS LV,2675104,239720,B08
+2025,12,billed_distribution_revenue_usd,GS LV,3060451,239720,B08
+2025,1,billed_distribution_revenue_usd,GS ND,1981777,239720,B08
+2025,2,billed_distribution_revenue_usd,GS ND,2260618,239720,B08
+2025,3,billed_distribution_revenue_usd,GS ND,1924588,239720,B08
+2025,4,billed_distribution_revenue_usd,GS ND,1826013,239720,B08
+2025,5,billed_distribution_revenue_usd,GS ND,1722139,239720,B08
+2025,6,billed_distribution_revenue_usd,GS ND,2047733,239720,B08
+2025,7,billed_distribution_revenue_usd,GS ND,2597209,239720,B08
+2025,8,billed_distribution_revenue_usd,GS ND,2306729,239720,B08
+2025,9,billed_distribution_revenue_usd,GS ND,2170422,239720,B08
+2025,10,billed_distribution_revenue_usd,GS ND,2118994,239720,B08
+2025,11,billed_distribution_revenue_usd,GS ND,1676471,239720,B08
+2025,12,billed_distribution_revenue_usd,GS ND,1877833,239720,B08
+2025,1,billed_distribution_revenue_usd,GT 3A,4515076,239720,B08
+2025,2,billed_distribution_revenue_usd,GT 3A,5380405,239720,B08
+2025,3,billed_distribution_revenue_usd,GT 3A,5981340,239720,B08
+2025,4,billed_distribution_revenue_usd,GT 3A,6657606,239720,B08
+2025,5,billed_distribution_revenue_usd,GT 3A,6379604,239720,B08
+2025,6,billed_distribution_revenue_usd,GT 3A,6540105,239720,B08
+2025,7,billed_distribution_revenue_usd,GT 3A,8613048,239720,B08
+2025,8,billed_distribution_revenue_usd,GT 3A,7126782,239720,B08
+2025,9,billed_distribution_revenue_usd,GT 3A,8852014,239720,B08
+2025,10,billed_distribution_revenue_usd,GT 3A,6419404,239720,B08
+2025,11,billed_distribution_revenue_usd,GT 3A,5944226,239720,B08
+2025,12,billed_distribution_revenue_usd,GT 3A,5898931,239720,B08
+2025,1,billed_distribution_revenue_usd,GT 3B,52553,239720,B08
+2025,2,billed_distribution_revenue_usd,GT 3B,55320,239720,B08
+2025,3,billed_distribution_revenue_usd,GT 3B,55185,239720,B08
+2025,4,billed_distribution_revenue_usd,GT 3B,52656,239720,B08
+2025,5,billed_distribution_revenue_usd,GT 3B,58071,239720,B08
+2025,6,billed_distribution_revenue_usd,GT 3B,56542,239720,B08
+2025,7,billed_distribution_revenue_usd,GT 3B,53481,239720,B08
+2025,8,billed_distribution_revenue_usd,GT 3B,0,239720,B08
+2025,9,billed_distribution_revenue_usd,GT 3B,98145,239720,B08
+2025,10,billed_distribution_revenue_usd,GT 3B,97463,239720,B08
+2025,11,billed_distribution_revenue_usd,GT 3B,0,239720,B08
+2025,12,billed_distribution_revenue_usd,GT 3B,99856,239720,B08
+2025,1,billed_distribution_revenue_usd,GT LV,10894368,239720,B08
+2025,2,billed_distribution_revenue_usd,GT LV,13315098,239720,B08
+2025,3,billed_distribution_revenue_usd,GT LV,13942185,239720,B08
+2025,4,billed_distribution_revenue_usd,GT LV,12058008,239720,B08
+2025,5,billed_distribution_revenue_usd,GT LV,11544040,239720,B08
+2025,6,billed_distribution_revenue_usd,GT LV,11847815,239720,B08
+2025,7,billed_distribution_revenue_usd,GT LV,14914365,239720,B08
+2025,8,billed_distribution_revenue_usd,GT LV,12725151,239720,B08
+2025,9,billed_distribution_revenue_usd,GT LV,12378643,239720,B08
+2025,10,billed_distribution_revenue_usd,GT LV,12730312,239720,B08
+2025,11,billed_distribution_revenue_usd,GT LV,10115237,239720,B08
+2025,12,billed_distribution_revenue_usd,GT LV,13595663,239720,B08
+2025,1,billed_distribution_revenue_usd,MGT LV,16621008,239720,B08
+2025,2,billed_distribution_revenue_usd,MGT LV,18468121,239720,B08
+2025,3,billed_distribution_revenue_usd,MGT LV,17594584,239720,B08
+2025,4,billed_distribution_revenue_usd,MGT LV,16241097,239720,B08
+2025,5,billed_distribution_revenue_usd,MGT LV,15886931,239720,B08
+2025,6,billed_distribution_revenue_usd,MGT LV,17400040,239720,B08
+2025,7,billed_distribution_revenue_usd,MGT LV,19684505,239720,B08
+2025,8,billed_distribution_revenue_usd,MGT LV,18874783,239720,B08
+2025,9,billed_distribution_revenue_usd,MGT LV,17479742,239720,B08
+2025,10,billed_distribution_revenue_usd,MGT LV,17211622,239720,B08
+2025,11,billed_distribution_revenue_usd,MGT LV,14862937,239720,B08
+2025,12,billed_distribution_revenue_usd,MGT LV,17007876,239720,B08
+2025,1,billed_distribution_revenue_usd,MMA,1077721,239720,B08
+2025,2,billed_distribution_revenue_usd,MMA,1069655,239720,B08
+2025,3,billed_distribution_revenue_usd,MMA,986569,239720,B08
+2025,4,billed_distribution_revenue_usd,MMA,891594,239720,B08
+2025,5,billed_distribution_revenue_usd,MMA,954636,239720,B08
+2025,6,billed_distribution_revenue_usd,MMA,1183976,239720,B08
+2025,7,billed_distribution_revenue_usd,MMA,1630540,239720,B08
+2025,8,billed_distribution_revenue_usd,MMA,1601493,239720,B08
+2025,9,billed_distribution_revenue_usd,MMA,1356620,239720,B08
+2025,10,billed_distribution_revenue_usd,MMA,1186507,239720,B08
+2025,11,billed_distribution_revenue_usd,MMA,839019,239720,B08
+2025,12,billed_distribution_revenue_usd,MMA,912110,239720,B08
+2025,1,billed_distribution_revenue_usd,R,10695763,239720,B08
+2025,2,billed_distribution_revenue_usd,R,11638084,239720,B08
+2025,3,billed_distribution_revenue_usd,R,9686047,239720,B08
+2025,4,billed_distribution_revenue_usd,R,8776050,239720,B08
+2025,5,billed_distribution_revenue_usd,R,8321521,239720,B08
+2025,6,billed_distribution_revenue_usd,R,9821519,239720,B08
+2025,7,billed_distribution_revenue_usd,R,14006057,239720,B08
+2025,8,billed_distribution_revenue_usd,R,12373115,239720,B08
+2025,9,billed_distribution_revenue_usd,R,10458752,239720,B08
+2025,10,billed_distribution_revenue_usd,R,9748853,239720,B08
+2025,11,billed_distribution_revenue_usd,R,7872205,239720,B08
+2025,12,billed_distribution_revenue_usd,R,9952840,239720,B08
+2026,1,billed_distribution_revenue_usd,GS 3A,2947,253732,B08
+2026,2,billed_distribution_revenue_usd,GS 3A,2813,253732,B08
+2026,3,billed_distribution_revenue_usd,GS 3A,3292,253732,B08
+2026,4,billed_distribution_revenue_usd,GS 3A,12252,253732,B08
+2026,5,billed_distribution_revenue_usd,GS 3A,9907,253732,B08
+2026,6,billed_distribution_revenue_usd,GS 3A,33617,253732,B08
+2026,7,billed_distribution_revenue_usd,GS 3A,26300,253732,B08
+2026,8,billed_distribution_revenue_usd,GS 3A,29819,253732,B08
+2026,9,billed_distribution_revenue_usd,GS 3A,38675,253732,B08
+2026,10,billed_distribution_revenue_usd,GS 3A,29237,253732,B08
+2026,1,billed_distribution_revenue_usd,GS LV,3402309,253732,B08
+2026,2,billed_distribution_revenue_usd,GS LV,3614521,253732,B08
+2026,3,billed_distribution_revenue_usd,GS LV,3269579,253732,B08
+2026,4,billed_distribution_revenue_usd,GS LV,3037685,253732,B08
+2026,5,billed_distribution_revenue_usd,GS LV,2829883,253732,B08
+2026,6,billed_distribution_revenue_usd,GS LV,3666830,253732,B08
+2026,7,billed_distribution_revenue_usd,GS LV,4151331,253732,B08
+2026,8,billed_distribution_revenue_usd,GS LV,3955067,253732,B08
+2026,9,billed_distribution_revenue_usd,GS LV,3893598,253732,B08
+2026,10,billed_distribution_revenue_usd,GS LV,3419527,253732,B08
+2026,1,billed_distribution_revenue_usd,GS ND,2181103,253732,B08
+2026,2,billed_distribution_revenue_usd,GS ND,2194980,253732,B08
+2026,3,billed_distribution_revenue_usd,GS ND,2129502,253732,B08
+2026,4,billed_distribution_revenue_usd,GS ND,1823655,253732,B08
+2026,5,billed_distribution_revenue_usd,GS ND,1592894,253732,B08
+2026,6,billed_distribution_revenue_usd,GS ND,2228016,253732,B08
+2026,7,billed_distribution_revenue_usd,GS ND,2527696,253732,B08
+2026,8,billed_distribution_revenue_usd,GS ND,2423662,253732,B08
+2026,9,billed_distribution_revenue_usd,GS ND,2372839,253732,B08
+2026,10,billed_distribution_revenue_usd,GS ND,2147876,253732,B08
+2026,1,billed_distribution_revenue_usd,GT 3A,5378038,253732,B08
+2026,2,billed_distribution_revenue_usd,GT 3A,6223473,253732,B08
+2026,3,billed_distribution_revenue_usd,GT 3A,6412630,253732,B08
+2026,4,billed_distribution_revenue_usd,GT 3A,7057781,253732,B08
+2026,5,billed_distribution_revenue_usd,GT 3A,6106608,253732,B08
+2026,6,billed_distribution_revenue_usd,GT 3A,8332438,253732,B08
+2026,7,billed_distribution_revenue_usd,GT 3A,7159213,253732,B08
+2026,8,billed_distribution_revenue_usd,GT 3A,6444197,253732,B08
+2026,9,billed_distribution_revenue_usd,GT 3A,9545833,253732,B08
+2026,10,billed_distribution_revenue_usd,GT 3A,7543319,253732,B08
+2026,1,billed_distribution_revenue_usd,GT 3B,0,253732,B08
+2026,2,billed_distribution_revenue_usd,GT 3B,105686,253732,B08
+2026,3,billed_distribution_revenue_usd,GT 3B,56484,253732,B08
+2026,4,billed_distribution_revenue_usd,GT 3B,49547,253732,B08
+2026,5,billed_distribution_revenue_usd,GT 3B,52721,253732,B08
+2026,6,billed_distribution_revenue_usd,GT 3B,75961,253732,B08
+2026,7,billed_distribution_revenue_usd,GT 3B,0,253732,B08
+2026,8,billed_distribution_revenue_usd,GT 3B,84588,253732,B08
+2026,9,billed_distribution_revenue_usd,GT 3B,49892,253732,B08
+2026,10,billed_distribution_revenue_usd,GT 3B,52626,253732,B08
+2026,1,billed_distribution_revenue_usd,GT LV,14350994,253732,B08
+2026,2,billed_distribution_revenue_usd,GT LV,14099131,253732,B08
+2026,3,billed_distribution_revenue_usd,GT LV,12856715,253732,B08
+2026,4,billed_distribution_revenue_usd,GT LV,13878448,253732,B08
+2026,5,billed_distribution_revenue_usd,GT LV,11446062,253732,B08
+2026,6,billed_distribution_revenue_usd,GT LV,11947286,253732,B08
+2026,7,billed_distribution_revenue_usd,GT LV,13442520,253732,B08
+2026,8,billed_distribution_revenue_usd,GT LV,12250902,253732,B08
+2026,9,billed_distribution_revenue_usd,GT LV,12150976,253732,B08
+2026,10,billed_distribution_revenue_usd,GT LV,12772473,253732,B08
+2026,1,billed_distribution_revenue_usd,MGT LV,18276115,253732,B08
+2026,2,billed_distribution_revenue_usd,MGT LV,18951441,253732,B08
+2026,3,billed_distribution_revenue_usd,MGT LV,17877143,253732,B08
+2026,4,billed_distribution_revenue_usd,MGT LV,16702550,253732,B08
+2026,5,billed_distribution_revenue_usd,MGT LV,16268429,253732,B08
+2026,6,billed_distribution_revenue_usd,MGT LV,18227378,253732,B08
+2026,7,billed_distribution_revenue_usd,MGT LV,19797113,253732,B08
+2026,8,billed_distribution_revenue_usd,MGT LV,18927509,253732,B08
+2026,9,billed_distribution_revenue_usd,MGT LV,18684232,253732,B08
+2026,10,billed_distribution_revenue_usd,MGT LV,17445713,253732,B08
+2026,1,billed_distribution_revenue_usd,MMA,1116891,253732,B08
+2026,2,billed_distribution_revenue_usd,MMA,1085125,253732,B08
+2026,3,billed_distribution_revenue_usd,MMA,954945,253732,B08
+2026,4,billed_distribution_revenue_usd,MMA,872878,253732,B08
+2026,5,billed_distribution_revenue_usd,MMA,891442,253732,B08
+2026,6,billed_distribution_revenue_usd,MMA,1190023,253732,B08
+2026,7,billed_distribution_revenue_usd,MMA,1692840,253732,B08
+2026,8,billed_distribution_revenue_usd,MMA,1544947,253732,B08
+2026,9,billed_distribution_revenue_usd,MMA,1462940,253732,B08
+2026,10,billed_distribution_revenue_usd,MMA,1174771,253732,B08
+2026,1,billed_distribution_revenue_usd,R,12182576,253732,B08
+2026,2,billed_distribution_revenue_usd,R,13714930,253732,B08
+2026,3,billed_distribution_revenue_usd,R,11277386,253732,B08
+2026,4,billed_distribution_revenue_usd,R,9494294,253732,B08
+2026,5,billed_distribution_revenue_usd,R,8596651,253732,B08
+2026,6,billed_distribution_revenue_usd,R,11501883,253732,B08
+2026,7,billed_distribution_revenue_usd,R,14690487,253732,B08
+2026,8,billed_distribution_revenue_usd,R,13814618,253732,B08
+2026,9,billed_distribution_revenue_usd,R,13244855,253732,B08
+2026,10,billed_distribution_revenue_usd,R,10610439,253732,B08
+2025,1,customers,GS 3A,6,237572,B08
+2025,2,customers,GS 3A,6,237572,B08
+2025,3,customers,GS 3A,6,237572,B08
+2025,4,customers,GS 3A,6,237572,B08
+2025,5,customers,GS 3A,6,237572,B08
+2025,6,customers,GS 3A,6,237572,B08
+2025,7,customers,GS 3A,6,237572,B08
+2025,8,customers,GS 3A,6,237572,B08
+2025,9,customers,GS 3A,6,237572,B08
+2025,10,customers,GS 3A,6,237572,B08
+2025,11,customers,GS 3A,7,237572,B08
+2025,12,customers,GS 3A,8,237572,B08
+2025,1,customers,GS LV,4274,237572,B08
+2025,2,customers,GS LV,4269,237572,B08
+2025,3,customers,GS LV,4269,237572,B08
+2025,4,customers,GS LV,4272,237572,B08
+2025,5,customers,GS LV,4301,237572,B08
+2025,6,customers,GS LV,4306,237572,B08
+2025,7,customers,GS LV,4304,237572,B08
+2025,8,customers,GS LV,4304,237572,B08
+2025,9,customers,GS LV,4302,237572,B08
+2025,10,customers,GS LV,4303,237572,B08
+2025,11,customers,GS LV,4300,237572,B08
+2025,12,customers,GS LV,4290,237572,B08
+2025,1,customers,GS ND,18949,237572,B08
+2025,2,customers,GS ND,18939,237572,B08
+2025,3,customers,GS ND,18962,237572,B08
+2025,4,customers,GS ND,18942,237572,B08
+2025,5,customers,GS ND,18871,237572,B08
+2025,6,customers,GS ND,18853,237572,B08
+2025,7,customers,GS ND,18868,237572,B08
+2025,8,customers,GS ND,18864,237572,B08
+2025,9,customers,GS ND,18874,237572,B08
+2025,10,customers,GS ND,18900,237572,B08
+2025,11,customers,GS ND,18901,237572,B08
+2025,12,customers,GS ND,18928,237572,B08
+2025,1,customers,GT 3A,154,237572,B08
+2025,2,customers,GT 3A,154,237572,B08
+2025,3,customers,GT 3A,155,237572,B08
+2025,4,customers,GT 3A,154,237572,B08
+2025,5,customers,GT 3A,154,237572,B08
+2025,6,customers,GT 3A,154,237572,B08
+2025,7,customers,GT 3A,154,237572,B08
+2025,8,customers,GT 3A,155,237572,B08
+2025,9,customers,GT 3A,155,237572,B08
+2025,10,customers,GT 3A,155,237572,B08
+2025,11,customers,GT 3A,155,237572,B08
+2025,12,customers,GT 3A,155,237572,B08
+2025,1,customers,GT 3B,1,237572,B08
+2025,2,customers,GT 3B,1,237572,B08
+2025,3,customers,GT 3B,1,237572,B08
+2025,4,customers,GT 3B,1,237572,B08
+2025,5,customers,GT 3B,1,237572,B08
+2025,6,customers,GT 3B,1,237572,B08
+2025,7,customers,GT 3B,1,237572,B08
+2025,8,customers,GT 3B,1,237572,B08
+2025,9,customers,GT 3B,1,237572,B08
+2025,10,customers,GT 3B,1,237572,B08
+2025,11,customers,GT 3B,1,237572,B08
+2025,12,customers,GT 3B,1,237572,B08
+2025,1,customers,GT LV,354,237572,B08
+2025,2,customers,GT LV,354,237572,B08
+2025,3,customers,GT LV,357,237572,B08
+2025,4,customers,GT LV,357,237572,B08
+2025,5,customers,GT LV,360,237572,B08
+2025,6,customers,GT LV,358,237572,B08
+2025,7,customers,GT LV,357,237572,B08
+2025,8,customers,GT LV,357,237572,B08
+2025,9,customers,GT LV,356,237572,B08
+2025,10,customers,GT LV,356,237572,B08
+2025,11,customers,GT LV,354,237572,B08
+2025,12,customers,GT LV,352,237572,B08
+2025,1,customers,MGT LV,3582,237572,B08
+2025,2,customers,MGT LV,3582,237572,B08
+2025,3,customers,MGT LV,3580,237572,B08
+2025,4,customers,MGT LV,3584,237572,B08
+2025,5,customers,MGT LV,3599,237572,B08
+2025,6,customers,MGT LV,3598,237572,B08
+2025,7,customers,MGT LV,3601,237572,B08
+2025,8,customers,MGT LV,3602,237572,B08
+2025,9,customers,MGT LV,3605,237572,B08
+2025,10,customers,MGT LV,3605,237572,B08
+2025,11,customers,MGT LV,3604,237572,B08
+2025,12,customers,MGT LV,3608,237572,B08
+2025,1,customers,MMA,52081,237572,B08
+2025,2,customers,MMA,51883,237572,B08
+2025,3,customers,MMA,51608,237572,B08
+2025,4,customers,MMA,51582,237572,B08
+2025,5,customers,MMA,51702,237572,B08
+2025,6,customers,MMA,51702,237572,B08
+2025,7,customers,MMA,51699,237572,B08
+2025,8,customers,MMA,51702,237572,B08
+2025,9,customers,MMA,51705,237572,B08
+2025,10,customers,MMA,51718,237572,B08
+2025,11,customers,MMA,51718,237572,B08
+2025,12,customers,MMA,51732,237572,B08
+2025,1,customers,R,321594,237572,B08
+2025,2,customers,R,322087,237572,B08
+2025,3,customers,R,323438,237572,B08
+2025,4,customers,R,324195,237572,B08
+2025,5,customers,R,323806,237572,B08
+2025,6,customers,R,323964,237572,B08
+2025,7,customers,R,324368,237572,B08
+2025,8,customers,R,324221,237572,B08
+2025,9,customers,R,324143,237572,B08
+2025,10,customers,R,324402,237572,B08
+2025,11,customers,R,324573,237572,B08
+2025,12,customers,R,325146,237572,B08
+2026,1,customers,GS 3A,9,253732,B08
+2026,2,customers,GS 3A,9,253732,B08
+2026,3,customers,GS 3A,9,253732,B08
+2026,4,customers,GS 3A,9,253732,B08
+2026,5,customers,GS 3A,9,253732,B08
+2026,6,customers,GS 3A,9,253732,B08
+2026,7,customers,GS 3A,9,253732,B08
+2026,8,customers,GS 3A,9,253732,B08
+2026,9,customers,GS 3A,8,253732,B08
+2026,10,customers,GS 3A,8,253732,B08
+2026,1,customers,GS LV,4294,253732,B08
+2026,2,customers,GS LV,4290,253732,B08
+2026,3,customers,GS LV,4286,253732,B08
+2026,4,customers,GS LV,4275,253732,B08
+2026,5,customers,GS LV,4324,253732,B08
+2026,6,customers,GS LV,4335,253732,B08
+2026,7,customers,GS LV,4322,253732,B08
+2026,8,customers,GS LV,4320,253732,B08
+2026,9,customers,GS LV,4330,253732,B08
+2026,10,customers,GS LV,4329,253732,B08
+2026,1,customers,GS ND,19001,253732,B08
+2026,2,customers,GS ND,19016,253732,B08
+2026,3,customers,GS ND,19025,253732,B08
+2026,4,customers,GS ND,18998,253732,B08
+2026,5,customers,GS ND,18943,253732,B08
+2026,6,customers,GS ND,18937,253732,B08
+2026,7,customers,GS ND,18946,253732,B08
+2026,8,customers,GS ND,18932,253732,B08
+2026,9,customers,GS ND,18936,253732,B08
+2026,10,customers,GS ND,18937,253732,B08
+2026,1,customers,GT 3A,154,253732,B08
+2026,2,customers,GT 3A,154,253732,B08
+2026,3,customers,GT 3A,154,253732,B08
+2026,4,customers,GT 3A,151,253732,B08
+2026,5,customers,GT 3A,151,253732,B08
+2026,6,customers,GT 3A,150,253732,B08
+2026,7,customers,GT 3A,150,253732,B08
+2026,8,customers,GT 3A,150,253732,B08
+2026,9,customers,GT 3A,150,253732,B08
+2026,10,customers,GT 3A,149,253732,B08
+2026,1,customers,GT 3B,1,253732,B08
+2026,2,customers,GT 3B,1,253732,B08
+2026,3,customers,GT 3B,1,253732,B08
+2026,4,customers,GT 3B,1,253732,B08
+2026,5,customers,GT 3B,1,253732,B08
+2026,6,customers,GT 3B,1,253732,B08
+2026,7,customers,GT 3B,1,253732,B08
+2026,8,customers,GT 3B,1,253732,B08
+2026,9,customers,GT 3B,1,253732,B08
+2026,10,customers,GT 3B,1,253732,B08
+2026,1,customers,GT LV,351,253732,B08
+2026,2,customers,GT LV,352,253732,B08
+2026,3,customers,GT LV,349,253732,B08
+2026,4,customers,GT LV,351,253732,B08
+2026,5,customers,GT LV,352,253732,B08
+2026,6,customers,GT LV,354,253732,B08
+2026,7,customers,GT LV,355,253732,B08
+2026,8,customers,GT LV,357,253732,B08
+2026,9,customers,GT LV,357,253732,B08
+2026,10,customers,GT LV,356,253732,B08
+2026,1,customers,MGT LV,3609,253732,B08
+2026,2,customers,MGT LV,3595,253732,B08
+2026,3,customers,MGT LV,3601,253732,B08
+2026,4,customers,MGT LV,3596,253732,B08
+2026,5,customers,MGT LV,3619,253732,B08
+2026,6,customers,MGT LV,3620,253732,B08
+2026,7,customers,MGT LV,3619,253732,B08
+2026,8,customers,MGT LV,3620,253732,B08
+2026,9,customers,MGT LV,3624,253732,B08
+2026,10,customers,MGT LV,3632,253732,B08
+2026,1,customers,MMA,51732,253732,B08
+2026,2,customers,MMA,51714,253732,B08
+2026,3,customers,MMA,51714,253732,B08
+2026,4,customers,MMA,51668,253732,B08
+2026,5,customers,MMA,51634,253732,B08
+2026,6,customers,MMA,51598,253732,B08
+2026,7,customers,MMA,51551,253732,B08
+2026,8,customers,MMA,51405,253732,B08
+2026,9,customers,MMA,51405,253732,B08
+2026,10,customers,MMA,51405,253732,B08
+2026,1,customers,R,325353,253732,B08
+2026,2,customers,R,325673,253732,B08
+2026,3,customers,R,325769,253732,B08
+2026,4,customers,R,326042,253732,B08
+2026,5,customers,R,325739,253732,B08
+2026,6,customers,R,325810,253732,B08
+2026,7,customers,R,325969,253732,B08
+2026,8,customers,R,326029,253732,B08
+2026,9,customers,R,326241,253732,B08
+2026,10,customers,R,326025,253732,B08

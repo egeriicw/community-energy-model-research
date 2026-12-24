@@ -1,0 +1,777 @@
+year,date,feeder,ward,quadrant,oh_ug,place,cause,source_id
+2022,"August 25, 2022",15997,2,NW,,3300 Blk of Prospect St NW,,D-180010
+2022,"August 26, 2022",15778,1,NW,,Vicinity of 11th St NW,,D-179931
+2022,"August 8, 2022",15711,7,NE,,Vicinity of Foote St NE,,D-170955
+2022,"July 11, 2022",15021,4,NW,,Vicinity of “16th” Street NW,,D-169545
+2022,"July 13, 2022",00499,8,NW,,Vicinity of “16th” Street NW,,D-169585
+2022,"July 14, 2022",14016,5,NE,,3123 South Dakota Ave NE,,D-169563
+2022,"July 14, 2022",14016,5,NE,,3123 South Dakota Ave NE,,D-169660
+2022,"July 21, 2022",14133,3,NW,,Vicinity of Van Ness St NW,,D-169656
+2022,"July 22, 2022",15867,3,NW,,Vicinity of 9th St NW,,D-169780
+2022,"July 31, 2022",15295,6,NE,,202 15th St NE,,D-169822
+2022,"June 05, 2022",15711,7,NW,,800 Blk of Division Ave NW,,D-168929
+2022,"June 13, 2022",15018,5,NE,,5300 S Dakota Ave NE,,D-168935
+2022,"June 15, 2022",15175,8,,,Vicinity of Alabama Ave SE,,D-168920
+2022,"June 15, 2022",15175,8,,,Vicinity of Alabama Ave SE,,D-168931
+2022,"June 17, 2022",15178,8,SE,,2341 Pomeroy Rd SE,,D-169073
+2022,"June 20, 2022",14765,3,NW,,4400 MacArthur Blvd NW,,D-169075
+2022,"June 22, 2022",15943,5,NW,,Vicinity of 3800 Blk of “T” Street NW,,D-169130
+2022,"June 23, 2022",00167,7,SE,,Vicinity of Blaine St SE,,D-169093
+2022,"June 26, 2022",15175,8,SE,,Vicinity of Newcomb St SE,,D-169223
+2022,"November 11, 2022",15172,8,SE,,3000 Blk of Stanton Rd SE,,D-182080
+2022,"October 04, 2022",00128,3,,,,,D-181144
+2022,"October 10, 2022",15172,8,SE,,2200 Blk of Savannah St SE,,D-181329
+2022,"October 17, 2022",15867,3,SE,,2200 Blk of Savannah St SE,,D-181384
+2022,"October 20, 2022",15770,1,NW,,Vicinity of “11th” Street & Fairmont St NW,,D-181543
+2022,"September 11, 2022",15200,4,NW,,Vicinity of Eastern Ave NW,,D-180301
+2022,"September 22, 2022",14717,7,,,,,D-180960
+2022,"September 23, 2022",15778,1,NW,,Vicinity of Spring Rd NW,,D-180882
+2022,"September 24, 2022",14788,6,NE,,Vicinity of “3rd” Street and “H” Street NE,,D-180961
+2022,"September 26, 2022",15021,4,,,,,D-180962
+2022,"September 3, 2022",00029,2,,,,,D-180056
+2023,"April 08, 2023",14758,8,,,,,D-187400
+2023,"April 1, 2023",15946,3,NW,,,,D-187157
+2023,"April 15, 2023",00064,3,,,,,D-187543
+2023,"April 28, 2023",15171,8,,,,,D-188410
+2023,"August 25, 2023",14766,3,NW,,Vicinity of 5000 Blk of Warren St NW,,D-192255
+2023,"August 27, 2023",15762,1,NW,,Vicinity of 1600 Blk of Argonne Pl NW,,D-192224
+2023,"December 01, 2022",14016,5,,,,,D-183314
+2023,"December 05, 2022",15711,7,,,,,D-183315
+2023,"December 08, 2022",14753,8,SE,,"Vicinity of Blue Plains Dr & M L King Jr, Ave SE",,D-183316
+2023,"December 17, 2023",00368,7,SE,,Vicinity of Alabama Ave SE,,D-195879
+2023,"December 23, 2023",00223,6,,,,,D-196175
+2023,"December 3, 2023",14035,7,,,Vicinity of Fort Davis St SE,,D-195478
+2023,"December 31, 2022",15171,8,,,,,D-183290
+2023,"February 17, 2023",00102,3,,,,,D-185036
+2023,"January 01, 2023",15001,4,NW,,4800 Blk of Iowa Ave NW,,D-183394
+2023,"July 13, 2023",00211,6,SE,,Vicinity of “12th” St SE,,D-190738
+2023,"July 2, 2023",00075,3,,,,,D-190400
+2023,"July 21, 2023",14132,3,NW,,Vicinity of Sutton Pl NW,,D-190997
+2023,"July 4, 2023",15003,4,NW,,Vicinity of Kansas Ave NW,,D-190460
+2023,"July 7, 2023",00087,3,NW,,3855 Massachusetts Ave NW,,D-190569
+2023,"July 9, 2023",14016,5,,,Vicinity of Rhode Island Ave NE,,D-190627
+2023,"June 10, 2023",14093,5,NE,,Vicinity of “18th” St NE,,D-189906
+2023,"June 11, 2023",14708,7,,,,,D-189907
+2023,"June 13, 2023",15778,4,NW,,Vicinity of “14th” St NW,,D-190047
+2023,"June 15, 2023",15174,8,SE,,Vicinity of 22nd St SE,,D-190203
+2023,"June 16, 2023",14005,5,NE,,2800 “V” St NE,,D-190102
+2023,"June 23, 2023",14022,5,,,,,D-190399
+2023,"June 3, 2023",14200,5,NW,,Vicinity of N Capitol St NW,,D-189714
+2023,"June 6, 2023",15175,8,SE,,Vicinity of Savannah St SE,,D-189797
+2023,"June 7, 2023",14014,5,NE,,Vicinity of “13th” St NE,,D-189729
+2023,"March 1, 2023",00329,8,SE,,700 block of Atlantic St SE,,D-185882
+2023,"March 14, 2023",14755,8,SE,,,,D-186340
+2023,"March 2, 2023",14200,5,,,,,D-185883
+2023,"March 22, 2023",15707,7,,,,,D-186691
+2023,"March 22, 2023",15707,7,,,,,D-186692
+2023,"March 23, 2023",14765,3,,,,,D-186785
+2023,"May 14, 2023",14150,3,NW,,Vicinity of Tilden St NW,,D-188659
+2023,"May 26, 2023",00211,6,SE,,,,D-188943
+2023,"May 27, 2023",15171,8,SE,,1900 Blk of Mississippi Ave SE,,D-188964
+2023,"May 6, 2023",15769,1,NW,,Vicinity of “6th” St NW,,D-188524
+2023,"May 7, 2023",00065,3,,,,,D-188552
+2023,"November 02, 2023",15012,4,NW,,500 Blk of Taylor St NW,,D-194587
+2023,"November 15, 2023",15012,4,NW,,Vicinity of “5th” St NW,,D-194795
+2023,"November 21, 2023",00075,3,,,,,D-195097
+2023,"November 22, 2023",00075,3,NW,,Vicinity of 49h St NW,,D-195098
+2023,"November 27, 2022",00075,3,NW,,,,D-183294
+2023,"November 3, 2023",15178,8,SE,,Vicinity of “16th” St SE,,D-194238
+2023,"October 2, 2023",00118,7,,,,,D-193190
+2023,"October 30, 2023",14896,3,,,,,D-194162
+2023,"September 10, 2023",00118,7,SE,,Vicinity of N St SE,,D-192636
+2023,"September 2, 2023",16001,6,,,,,D-192635
+2023,"September 22, 2023",15005,4,NW,,Vicinity of Kenyon St NW,,D-192936
+2023,"September 23, 2023",15005,4,NW,,Vicinity of Kenyon St NW,,D-192937
+2023,"September 24, 2023",15867,3,,,,,D-192921
+2023,"September 25, 2023",00476,3,,,Vicinity of Chevy Chase Cir NW,,D-192939
+2024,1-Apr,00451,7,SE,OH,Vicinity of “G” St SE & Ridge Rd SE,Tree down/services dropped,D-215555
+2024,1-Oct,14133,3,NW,OH,4500 Block of Broad Branch Rd NW,"Tree limb/blown fuse, damaged equipment, services d",D-215555
+2024,1-Oct,14133,3,NW,OH,4500 Block of Broad Branch Rd NW,"Tree limb/blown fuse, damaged equipment, services d",D-215555
+2024,1-Oct,15001,4,NW,OH,Substation #190,"Tree limb/blown fuses, services dropped",D-215555
+2024,1-Oct,15004,4,NW,UG,Substation #190,"Cable failure/blown fuse, services dropped",D-215555
+2024,1-Sep,00211,6,SW,UG,Substation #28,"Unknown/feeder tripped, services dropped",D-215555
+2024,1-Sep,14093,5,NE,UG,2210 Adams Pl NE,Equipment failure/services dropped,D-215555
+2024,1-Sep,16002,6,SE,UG,Vicinity of “8th” St SE & “I” St SE,Equipment failure/services dropped,D-215555
+2024,10-Mar,14015,5,NE,OH,Substation# 133,"Wind/wires down, pole down; services dropped",D-215555
+2024,11-Dec,00328,7,SE,OH,Vicinity of 42nd St SE & Southern Ave SE,"Weather - Wind/Feeder tripped, services dropped",D-215555
+2024,12-Feb,14752,8,SW,OH,Substation# 168,"Unknown/recloser tripped, services dropped",D-215555
+2024,12-Jul,14769,3,NW,OH,Substation #77,Motor Vehicle/fuse blown; services dropped,D-215555
+2024,12-Jul,15711,7,NE,OH,Substation #7,Unknown/feeder tripped; services dropped,D-215555
+2024,12-Jun,00323,8,SE,OH,Substation #181,Unknown/feeder tripped; services dropped,D-215555
+2024,12-Mar,15011,3,NW,UG,Vicinity of 14th St NW & Fort Stevens Dr NW,Equipment failure/ services dropped,D-215555
+2024,13-Dec,14135,3,NW,UG,Vicinity of Van Ness St NW & Wisconsin Ave NW,"Manhole fire-Cable failure/feeder tripped, services dro",D-215555
+2024,13-Dec,14717,7,NE,OH,Vicinity of Eastern Ave NE & Kenilworth Ave NE,"Employee/feeder tripped, services dropped",D-215555
+2024,13-Jun,00118,7,SE,OH,Vicinity of Fort Davis ST SE and R St SE,Equipment failure; feeder tripped/ services dropped,D-215555
+2024,13-Jun,14023,5,NE,OH,Vicinity of V St NE and Brentwood Rd NE,Motor vehicle/ services dropped,D-215555
+2024,13-Sep,14767,3,NW,UG,2800 Block of Battery Pl NW,"Cable failure/blown fuse, services dropped",D-215555
+2024,14-Feb,14768,3,NW,OH,Substation# 77,"Unknown/blown fuse, services dropped",D-215555
+2024,14-Jul,15013,4,NW,UG,Substation #190,Cable failure/feeder tripped; services dropped,D-215555
+2024,14-Nov,15172,8,SE,UG,Substation #136,Cable failure/ feeder tripped; fuses blown,D-215555
+2024,15-Aug,15176,8,SE,OH,1441 Howard Rd SE,Equipment failure/services dropped,D-215555
+2024,15-Aug,15992,1,NW,UG,Vicinity of “14th” St NW & Otis Pl NW,Cable failure/services dropped,D-215555
+2024,15-Jul,15992,5,NW,UG,Vicinity of Oak St NW and Center St NW,Equipment failure/ services dropped,D-215555
+2024,15-Mar,14786,2,NE,UG,Vicinity of K St NE & 6th St NE,Cable failure/ services dropped,D-215555
+2024,16-Aug,14019,2,NE,OH,Substation #133,Unknown/ recloser tripped; services dropped,D-215555
+2024,16-Aug,16080,4,NW,UG,Substation #13,Equipment failure/services dropped,D-215555
+2024,16-Feb,00228,6,SE,OH,Substation# 28,Cable failure/services dropped,D-215555
+2024,16-Jul,00495,7,SE,OH,Substation #150,Unknown/fuse blown; services dropped,D-215555
+2024,16-Jul,14711,5,NE,UG,Substation #7,Equipment failure/ services dropped,D-215555
+2024,16-Jul,15002,4,NW,UG,Substation #190,Equipment failure/ services dropped,D-215555
+2024,16-Jul,15992,4,NW,UG,Substation #25,Equipment failure/ services dropped,D-215555
+2024,16-Oct,15710,5,NE,OH,Vicinity of “36th” St NE & Benning Rd NE,"Motor vehicle/feeder tripped, services dropped",D-215555
+2024,17-Jul,00343,4,NW,UG,Vicinity of Warder St NW and Keny Equipment failure/ services dropped,15002,D-215555
+2024,17-Jul,14010,5,NE,UG,Vicinity of 4th St NE and Rhode Island Ave NE,Equipment failure/feeder tripped; services dropped,D-215555
+2024,17-Jul,14019,5,NW,UG,Vicinity of New York Ave NW and 14th St NW,Equipment failure/feeder tripped; services dropped,D-215555
+2024,17-Jul,15002,4,NW,UG,Vicinity of Warder St NW and Kenyon St NW,Equipment failure/ services dropped,D-215555
+2024,17-Jul,15002,4,NW,UG,Vicinity of Warder St NW and Kenyon St NW,Equipment failure/ services dropped,D-215555
+2024,17-Jul,15992,5,NW,UG,Vicinity of Oak St NW and Center St NW,Equipment failure/ services dropped,D-215555
+2024,18-Apr,14015,5,NE,OH,Substation #133,Unknown/feeder tripped; services dropped,D-215555
+2024,18-Aug,00117,8,SW,UG,Vicinity of Irvington St SW & IvanhoEquipment failure/services dropped,14758,D-215555
+2024,18-Aug,00233,7,SE,OH,Vicinity of “S” St SE & “30th” St SETree down/services dropped,15179,D-215555
+2024,18-Aug,14758,8,SW,UG,Vicinity of Irvington St SW & Ivanhoe St SW,Equipment failure/services dropped,D-215555
+2024,18-Aug,15179,7,SE,OH,Vicinity of “S” St SE & “30th” St SE,Tree down/services dropped,D-215555
+2024,18-Jan,00348,8,SE,OH,Substation #150,Fire/services dropped,D-215555
+2024,18-Jan,00476,3,NW,OH,Vicinity of Rittenhouse St NW & 33rd St NW,Feeder tripped/cable failure/services dropped,D-215555
+2024,18-Jun,14003,1,NE,OH,Substation #133,"Squirrel/wires down, fuse blown, services dropped",D-215555
+2024,18-Jun,15015,4,NW,OH,Substation #190,"Equipment failure/unknown; recloser tripped, services",D-215555
+2024,18-Nov,00164,8,SE,OH,Substation #181,"Unknown/feeder tripped, services dropped",D-215555
+2024,18-Sep,15171,8,SE,OH,Substation #136,Motor vehicle/recloser tripped; services,D-215555
+2024,19-Nov,00164,8,SE,OH,Vicinity of 6th St SE & Chesapeake St SE,Feeder Trip (unknown)/ services dropped,D-215555
+2024,2-Aug,15007,4,NW,OH,Substation #190,Equipment failure/ feeder tripped; services dropped,D-215555
+2024,2-Aug,15703,5,NE,UG,Substation #7,Equipment failure/ fuse blown; services dropped,D-215555
+2024,2-Aug,15764,1,NW,UG,Substation #10,Equipment failure/ feeder tripped; services dropped,D-215555
+2024,2-Jul,15199,4,NW,OH,Vicinity of “14th” St NW & Jonquil St NW,"Tree limb/wire down, blown fuse, services dropped",D-215555
+2024,2-Jun,14731,1,NW,UG,Vicinity of Ontario Rd NW & Ontario Pl,Equipment failure/services dropped,D-215555
+2024,2-Mar,14787,5,NE,OH,Substation #161,"Cable failure/feeder tripped, services dropped",D-215555
+2024,20-Jun,14765,3,NW,UG,2401 Foxhall Rd NW,Equipment failure/services dropped,D-215555
+2024,20-Jun,15005,4,NW,UG,Vicinity of Newton Pl NW & Warder St NW,"Cable failure/blown fuse, services dropped",D-215555
+2024,20-Jun,15701,5,NE,UG,Vicinity of Holbrook Ter NE & Queen St NE,Equipment failure/services dropped,D-215555
+2024,21-Aug,00119,8,SE,OH,Substation #181,"Unknown/feeder tripped, services",D-215555
+2024,21-Jul,15176,7,SE,OH,Substation #136,Foreign Contact/ wires down; services,D-215555
+2024,21-Nov,00495,7,SE,OH,Vicinity of “18th” St SE & “U” St SE,"Foreign contact/feeder tripped, services dropped",D-215555
+2024,21-Nov,15170,7,SE,UG,Vicinity of “15th” Pl SE & Tubman Rd SE,"Cable failure/blown fuse, services dropped",D-215555
+2024,22-Dec,15335,1,NW,UG,Substation #10,Cable failure/services dropped,D-215555
+2024,22-Dec,15335,1,NW,UG,Substation #10,"Employee/feeder tripped, services dropped",D-215555
+2024,22-Dec,15336,1,NW,UG,Substation #10,Cable failure/services dropped,D-215555
+2024,22-Dec,15337,1,NW,UG,Substation #10,Cable failure/services dropped,D-215555
+2024,22-Dec,15338,1,NW,UG,Substation #10,Cable failure/services dropped,D-215555
+2024,22-Jun,15002,4,NW,UG,Vicinity of New Hampshire Ave NW and Spring Rd NW,Equipment failure/ services dropped,D-215555
+2024,22-Jun,15010,4,NW,OH,Vicinity of Georgia Ave NW and Van Buren St NW,Equipment failure/ services dropped,D-215555
+2024,22-Jun,15206,1,NW,UG,Vicinity of R St NW and 14th St NW,Equipment failure/ services dropped,D-215555
+2024,22-Nov,15004,4,NW,UG,Vicinity of Lamont St NW & 6th St NW,Equipment failure/services dropped,D-215555
+2024,23-Dec,14890,3,NW,OH,Vicinity of Quesada St NW and 33rd St NW,"Tree limb/wire down, services dropped",D-215555
+2024,23-Dec,16000,6,SW,OH,Vicinity of Half St SW and O St SW,"Vehicle/feeder tripped, services dropped",D-215555
+2024,23-Jun,00031,1,NW,UG,Vicinity of Georgia Ave NW & MortoEquipment failure/services dropped,16080,D-215555
+2024,23-Jun,14712,5,NE,UG,Vicinity of Montello Ave NE & Neal St NE,Equipment failure/services dropped,D-215555
+2024,23-Jun,15004,4,NW,UG,Vicinity of Georgia Ave NW & Morton St NW,Equipment failure/services dropped,D-215555
+2024,23-Jun,15005,4,NW,UG,Vicinity of Columbia Rd NW & Sherman Ave NW,Equipment failure/services dropped,D-215555
+2024,23-Jun,16080,1,NW,UG,Vicinity of Georgia Ave NW & Morton St NW,Equipment failure/services dropped,D-215555
+2024,24-Jun,14151,5,NE,UG,Substation #7,"Equipment failure/unknown; fuse blown, services drop",D-215555
+2024,24-Nov,15204W,1,NW,UG,Vicinity of “7th” St NW & “P” St NW,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,24-Nov,15207R,1,NW,UG,Vicinity of “7th” St NW & “P” St NW,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,24-Nov,15207W,1,NW,UG,Vicinity of “7th” St NW & “P” St NW,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,24-Oct,00328,7,SE,OH,Substation #58,Equipment failure/ feeder tripped; services dropped,D-215555
+2024,25-Aug,14900,3,NW,OH,Vicinity of “31st” Pl NW & Utah Ave NW,"Squirrel/blown fuse, services dropped",D-215555
+2024,25-Dec,00038,2,SE,UG,Substation #18,Manhole fire-Equipment failure/feeder 15875,D-215555
+2024,25-Dec,15874,2,SE,UG,Substation #18,"Manhole fire-Damaged cable/blown fuses, services dr",D-215555
+2024,25-Dec,15875,2,SE,UG,Substation #18,"Manhole fire-Equipment failure/feeder tripped, service",D-215555
+2024,25-Oct,15461,5,NE,UG,Substation #212,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,25-Oct,15462,5,NE,UG,Substation #212,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,25-Sep,15711,7,NE,OH,Substation #7,"Unknown/feeder tripped, services dropped",D-215555
+2024,26-May,14003,1,NE,OH,Vicinity of 17th St NE & Franklin St NE,Animal/Squirrel / services dropped,D-215555
+2024,26-Oct,14001,1,NW,UG,Vicinity of Rhode Island Ave NW & North Capitol St NW,Employee/ services dropped,D-215555
+2024,26-Sep,14132,3,NW,UG,Vicinity of Massachusetts Ave NW & Westover Pl NW,Equipment failure/ services dropped,D-215555
+2024,26-Sep,14767,3,NW,OH,Vicinity of 46th St NW & W St NW,Tree Down/ services dropped,D-215555
+2024,26-Sep,14767,3,NW,OH,Vicinity of 46th St NW & W St NW,Tree Down/ services dropped,D-215555
+2024,27-Aug,00368,7,SE,OH,Vicinity of “51st” St SE & Fitch St SE,"Motor vehicle/wire down, services dropped",D-215555
+2024,27-Aug,00386,7,SE,OH,Vicinity of “G” St SE & Benning St SE,"Motor vehicle/feeder tripped, services",D-215555
+2024,27-Jun,14752,8,SW,OH,Substation #168,"Lightning/Wind, fuse blown; services dropped",D-215555
+2024,27-Sep,00323,8,SE,OH,Substation #181,Motor vehicle/feeder tripped; services 333,D-215555
+2024,27-Sep,00333,8,SE,OH,Substation #181,Motor vehicle/feeder tripped; services dropped,D-215555
+2024,27-Sep,15012,4,NW,OH,Substation #190,Squirrel/blown fuse; services dropped,D-215555
+2024,28-May,14896,3,SW,OH,Substation #168,Lightning/equipment damaged; services dropped,D-215555
+2024,28-Sep,00211,6,SW,UG,Substation #28,"Unknown/feeder tripped, services dropped",D-215555
+2024,28-Sep,15207R,1,NW,UG,Vicinity of “12th” St NW & “S” St NW,Cable failure/services dropped,D-215555
+2024,28-Sep,15703,5,SE,UG,Vicinity of “15th” St SE & E Capitol St SE,"Cable failure/blown fuse, services dropped",D-215555
+2024,29-Aug,14321,3,NW,UG,Substation #129,Equipment failure/ services dropped,D-215555
+2024,29-Dec,15174,8,SE,OH,Vicinity of Hartford St SE and 24th Pl SE,"Foreign Contact, services dropped",D-215555
+2024,29-Feb,15705,7,NE,OH,Vicinity of Minnesota Ave NE & Quarles St NE,Broken Pole/ services dropped,D-215555
+2024,29-Feb,15707,7,NE,OH,Vicinity of 47th Pl NE & Lee St NE,Broken Pole/ services dropped,D-215555
+2024,29-Feb,15707,7,NE,OH,Vicinity of Gault Pl NE & 46th St NE,Broken Pole/ services dropped,D-215555
+2024,29-Jun,16002,6,SW,UG,Substation #223,"Cable failure/blown fuse, services dropped",D-215555
+2024,29-Mar,00383,7,SE,OH,Substation #48,"Wind/blown fuse, services dropped",D-215555
+2024,3-Nov,15170,7,SE,OH,Vicinity of Alabama Ave SE & Stanton Ter SE,"Squirrel/blown fuse, services dropped",D-215555
+2024,3-Oct,16002,6,SW,UG,Substation #223,Cable failure/fuse blown; services dropped,D-215555
+2024,30-Aug,00211,6,SW,UG,Substation #28,"Unknown/feeder tripped, services dropped",D-215555
+2024,30-Aug,15197,4,NW,OH,Vicinity of “17th” St NW & Varnum St NW,Lightning/services dropped,D-215555
+2024,30-Jul,00223,6,SW,UG,Substation #28,Unknown/ feeder tripped; services dropped,D-215555
+2024,30-Jul,15171,8,SE,UG,Substation #136,Unknown/ feeder tripped; services dropped,D-215555
+2024,30-Sep,00208,6,SW,UG,Substation #28,Smoking Manhole-Cable failure/fuse blown; services d,D-215555
+2024,31-Mar,00451,7,SE,OH,Substation #100,"Tree Down/wires down, pole down",D-215555
+2024,4-Apr,15709,7,NE,OH,Substation #7,"Equipment failure/feeder tripped, services dropped",D-215555
+2024,4-Aug,14133,3,NW,UG,Substation #129,Equipment failure/ services dropped,D-215555
+2024,4-Aug,15801,3,NW,OH,Substation #77,Lightning/ fuse blown; services dropped,D-215555
+2024,4-Feb,14786,2,NE,UG,Substation# 161,Feeder tripped/cable failure/services dropped,D-215555
+2024,4-May,15337,1,NW,OH,2623 Garfield St NW,Cable failure/services dropped,D-215555
+2024,5-Jul,15004,4,NW,UG,Substation #190,"Cable cut/blown fuse, services dropped",D-215555
+2024,5-Jul,15005,4,NW,UG,Substation #190,"Cable cut/blown fuse, services dropped",D-215555
+2024,5-Jun,14019,5,NE,OH,Substation #133,"Unknown/feeder tripped, services dropped",D-215555
+2024,6-Jan,00132,3,NW,OH,Vicinity of Forest Ln NW & 44th St NW,Tree/ services dropped,D-215555
+2024,6-Jan,00132,3,NW,OH,Vicinity of Forest Ln NW & 44th St NW,Tree/ services dropped,D-215555
+2024,6-Jun,15770,1,NW,UG,Substation #10,Cable failure/fuse blown; services dropped,D-215555
+2024,7-Jan,00132,3,NW,OH,Vicinity of Klingle St NW & New Mexico Ave NW,Tree/ services dropped,D-215555
+2024,7-Jun,14023,7,NE,OH,"945 V St, NE","Motor vehicle/equipment damaged, services dropped",D-215555
+2024,7-Jun,15707,7,NE,OH,Vicinity of Jay St NE & 52nd St NE,Equipment failure/services dropped,D-215555
+2024,8-Aug,00380,7,SE,OH,Substation #71,"Tree limb/feeder tripped, services dropped",D-215555
+2024,8-Jul,14731,1,NW,UG,Substation #25,"Cable failure/blown fuse, services dropped",D-215555
+2024,8-Mar,00199,3,NW,UG,2223 & 2227 Hall Pl NW,Cable failure/services dropped,D-215555
+2024,9-Oct,00333,8,SE,OH,Substation #181,Unknown/feeder tripped; services dropped,D-215555
+2024,9-Oct,14765,3,NW,UG,Substation #77,Cable failure/ services dropped,D-215555
+2024,9-Oct,15005,4,NW,UG,Substation #190,Equipment failure/ services dropped,D-215555
+2024,9-Sep,15172,8,SE,OH,Substation #136,Equipment failure/services dropped,D-215555
+2024,"April 1, 2024",00451,7,SE,,Vicinity of “G” St SE,,D-201813
+2024,"April 3, 2024",00228,7,SE,,Vicinity of 11th St SE,,D-202221
+2024,"April 4, 2024",15709,7,,,,,D-202076
+2024,"April 7, 2024",14758,8,,,Vicinity of Galveston St SW,,D-202165
+2024,"August 21, 2024",00119,8,,,,,D-208810
+2024,"August 29, 2024",14321,3,,,,,D-209050
+2024,"August 8, 2024",00380,7,,,,,D-207829
+2024,"February 12, 2024",14752,8,,,,,D-200940
+2024,"February 14, 2024",14768,3,,,,,D-200941
+2024,"February 16, 2024",00228,6,,,,,D-200942
+2024,"January 18, 2024",00348,8,,,,,D-197682
+2024,"January 7, 2023",00132,3,NW,,Vicinity of Klingle St NW,,D-196951
+2024,"July 15, 2024",15992,5,NW,,Vicinity of Oak St NW,,D-207161
+2024,"July 16, 2024",15002,4,,,,,D-206924
+2024,"July 2, 2024",15199,4,NW,,Vicinity of “14th” St NW,,D-206240
+2024,"July 21, 2024",15176,7,,,,,D-207243
+2024,"July 8, 2024",14731,1,,,,,D-206484
+2024,"June 06, 2024",15770,1,,,,,D-205516
+2024,"June 12, 2024",00323,8,,,,,D-205774
+2024,"June 2, 2024",14731,1,NW,,Vicinity of Ontario Rd NW,,D-205085
+2024,"June 29, 2024",16002,6,,,,,D-206181
+2024,"June 5, 2024",14019,5,,,,,D-205222
+2024,"March 10, 2024",14015,5,,,,,D-201004
+2024,"March 29, 2024",00383,7,,,,,D-201655
+2024,"March 31, 2024",00451,7,,,,,D-202077
+2024,"March 8, 2024",00199,3,NW,,2223 & 2227 Hall Pl NW,,D-200671
+2024,"May 28, 2024",14896,3,,,,,D-205291
+2024,"November 14, 2024",15172,8,,,,,D-213032
+2024,"November 18, 2024",00164,8,,,,,D-212980
+2024,"October 24, 2024",00328,7,,,,,D-211265
+2024,"October 3, 2024",16002,6,,,,,D-210475
+2024,"September 09, 2024",15172,8,,,,,D-209664
+2024,"September 13, 2024",14767,3,NW,,2800 Block of Battery Pl NW,,D-209690
+2024,"September 18, 2024",15171,8,,,,,D-210056
+2024,"September 25, 2024",15711,7,,,,,D-210190
+2024,"September 30, 2024",00208,6,,,,,D-210440
+2024,filed 2024-11-27,15004,4,NW,,Vicinity of Lamont St NW,,D-213548
+2025,1-Apr,15206,1,NW,UG,Vicinity of M St NW & 4th St NW,"Equipment Failure/ Transformer, services dropped",D-235373
+2025,1-Aug,00065,3,NW,OH,Vicinity of Reno Rd NW & Chevy Chase Pkwy NW,"Tree Outside ROW – Limb, services dropped",D-235373
+2025,1-Feb,00144,3,NW,UG,Substation #93,Equipment failure/ services dropped,D-235373
+2025,1-Feb,14151,5,NE,UG,Substation #7,Unknown/ fuse blown; services dropped,D-235373
+2025,1-Jan,14004,8,SE,OH,Vicinity of Forest Ln NW & 44th St NW,"Weather-Wind/ Blown fuse, services dropped",D-235373
+2025,1-Jan,14135,3,NW,OH,Vicinity of Connecticut Ave NW & Military Rd NW,Tree Down/ services dropped,D-235373
+2025,1-May,00233,2,SW,UG,Vicinity of Ohio Dr SW & W Potomac Park Dr SW,"Unknown, services dropped",D-235373
+2025,1-Nov,15013,4,NE,OH,Vicinity of Blair Rd NE & Kennedy St NE,"Equipment failure/ recloser tripped, services dropped",D-235373
+2025,10-Jul,00208,6,SE,UG,Vicinity of Massachusetts Ave SE & 18th St SE,Equipment Failure - Cable/ services dropped,D-235373
+2025,10-Jul,14022,5,NE,OH,Vicinity of 17th St NE & Jackson St NE,Tree Limb/ Services Dropped,D-235373
+2025,10-Jul,14058,7,NE,OH,Vicinity of Dix St NE & 62nd St NE,Weather – Lightning/ Services Dropped,D-235373
+2025,10-Jul,15004,4,NW,UG,Vicinity of Lamont St NW & Georgia Ave NW,Equipment Failure – Transformer/ Services Dropped,D-235373
+2025,10-Jul,15710,5,NE,OH,Vicinity of Benning Rd SE & Minnesota Ave NE,Equipment Failure – Cutout/ Services Dropped,D-235373
+2025,10-Jun,14017,5,NE,OH,"1032 Irving Street, NE",Unknown/feeder tripped; fuses blown; services dropped,D-235373
+2025,10-Jun,14200,5,NE,OH,"1032 Irving Street, NE",Unknown/feeder tripped; fuses blown; services dropped,D-235373
+2025,10-Mar,16087,1,NW,UG,Vicinity of “16th” St NW & Newton St NW,"Equipment failure/feeder tripped, services dropped",D-235373
+2025,10-Mar,16087,1,NW,UG,Vicinity of “16th” St NW & Park Rd NW,"Equipment failure/feeder tripped, services dropped",D-235373
+2025,10-Sep,14019,5,NE,OH,Vicinity of New York Ave NE & Fenwick St NE,"Animal/Bird, services dropped",D-235373
+2025,10-Sep,16000,6,SW,UG,Vicinity of Delaware Ave SW & I St SW,"Equipment Failure/ cable, services dropped",D-235373
+2025,11-Dec,00075,3,NW,UG,Vicinity of Glenbrook Rd NW & Rockwood Pkwy NW,Cable failure/ services dropped,D-235373
+2025,11-Jan,16080,4,NW,UG,Substation #13,Equipment failure/ services dropped,D-235373
+2025,11-Jul,16018,5,NW,UG,Vicinity of 5th St NW & Florida Ave NW,Equipment Failure – Transformer / services dropped,D-235373
+2025,11-Jul,16018,5,NW,UG,Vicinity of Q St NW & 1St St NW,Equipment Failure – Transformer / services dropped,D-235373
+2025,11-Jul,16018,5,NW,UG,Vicinity of Warner St NW & New Jersey Ave NW,Equipment Failure – Transformer / services dropped,D-235373
+2025,11-Mar,14787,3,NE,UG,Vicinity of 6th St NE & M St NE,"Cable fault/feeder trip, services dropped",D-235373
+2025,12-Apr,15945,3,NW,OH,Substation #129,"Fire/wires down, blown fuse, services dropped",D-235373
+2025,12-Feb,14019,5,NE,UG,New York Ave NE & Fenwick St NE,Equipment failure/services dropped,D-235373
+2025,12-Feb,15403,2,NW,UG,26th St NW & L St NW,Equipment failure/ services dropped,D-235373
+2025,12-Feb,15867,3,NW,OH,Vicinity of Connecticut Ave NW & Ordway St NW,"Tree down, services dropped",D-235373
+2025,12-Jul,15175,8,SE,UG,Vicinity of 7th St SE & Cornwell Dr SE,"Equipment Failure - cable, services dropped",D-235373
+2025,12-Jul,15206,8,NW,UG,Vicinity of Florida Ave NW & 3rd St NW,"Equipment Failure - cable, services dropped",D-235373
+2025,12-Jul,16018,5,NW,UG,Vicinity of Florida Ave NW & 4th St NW,"Equipment Failure - cable, services dropped",D-235373
+2025,12-Mar,14767,3,NW,UG,Substation #77,Equipment failure/services dropped,D-235373
+2025,12-May,00325,8,SE,OH,Vicinity of Marion Barry Ave SE & Martin Luther King Jr Ave SE,"Motor vehicle/broken pole, wires down, services dropped 00348, 15178",D-235373
+2025,12-Nov,15165,8,SE,OH,Vicinity of 13th St SE & Congress St SE,Equipment failure/ services dropped,D-235373
+2025,12-Sep,15703,5,NE,UG,Vicinity of Lang Pl NE and 19th St NE,"Equipment Failure/ cable, services dropped",D-235373
+2025,13-Feb,15021,4,NW,OH,Substation #190,Foreign Contact/ feeder tripped; services dropped,D-235373
+2025,13-Feb,15764,1,NW,UG,Substation #10,Blown fuse/ services dropped,D-235373
+2025,13-Jun,14786,2,NE,UG,Vicinity of E St NE & 7th St NE,Equipment Failure – Transformer/ services dropped,D-235373
+2025,13-Oct,14146,2,NW,OH,Vicinity of 30th St NW & Woodland Dr NW,"Tree down/broken pole, wires down, services dropped",D-235373
+2025,14-Dec,16333,6,SW,UG,Vicinity of 3rd St SW & P St SW,Manhole smoking-Cable failure/services dropped,D-235373
+2025,14-Feb,00244,7,SE,OH,3678 Highwood Dr SE,"Tree down/wire down, service dropped",D-235373
+2025,14-Feb,15770,1,NW,UG,300 Bryant St NW,Manhole smoking-Damaged cable/service dropped,D-235373
+2025,14-Feb,15867,3,NW,OH,Vicinity of Porter St NW & Williamsburg Ln NW,"Tree down/pole down, wire down,",D-235373
+2025,14-Jul,15001,4,NW,OH,Vicinity of “13th” St NW & Kennedy St NW,"Lightning/blown fuses, services dropped",D-235373
+2025,14-Jun,00309,3,NW,OH,3600 Block of Upton St NW,"Tree limb/blown fuse, wire down, services dropped",D-235373
+2025,14-Jun,15171,8,SE,OH,"3302 15th Street, SE","Unknown/feeder tripped, services dropped",D-235373
+2025,14-Mar,15010,4,NW,OH,Vicinity of 3rd Pl NW & Madison St NW,"Unknown/ACR trip, services dropped",D-235373
+2025,14-May,00208,6,SE,UG,"1125 G Street, SE",Equipment failure/services dropped,D-235373
+2025,14-May,14135,3,NW,OH,"4000 Van Ness Street, NW","Tree Down/pole down; wires down, fuses blown; service",D-235373
+2025,14-Oct,15874,7,NE,UG,Vicinity of E Capitol St NE & 4th St NE,"Equipment Failure, Cable/Feeder tripped, services drop",D-235373
+2025,15-Dec,15171,8,SE,UG,Vicinity of 21st St SE & Mississippi Ave SE,"Unknown, services dropped",D-235373
+2025,15-Dec,16013,2,NW,UG,Vicinity of 5th St NW & M St NW,"Equipment failure/cable, services dropped",D-235373
+2025,15-Feb,15199,4,NW,UG,Vicinity of Connecticut Ave NW & Ordway St NW,"Load, services dropped",D-235373
+2025,15-Mar,15379,2,NW,UG,Substation # 197,Equipment failure/fuse blown; services dropped,D-235373
+2025,15-Mar,15764,1,NW,UG,Substation #10,Unknown/fuse blown; services dropped,D-235373
+2025,15-Nov,15177,8,SE,OH,Vicinity of MLK Jr Ave SE & Howard Rd SE,Motor Vehicle/ services dropped,D-235373
+2025,16-Feb,15174,8,SE,OH,Substation #136,Wind/ fuse blown; services dropped,D-235373
+2025,16-Feb,16001,6,SW,UG,Substation #223,Cable failure/ services dropped,D-235373
+2025,16-Jan,00223,6,SE,UG,Vicinity of E St SE & Kentucky Av SE,"Equipment failure, services dropped",D-235373
+2025,16-Jan,00227,6,SE,UG,Vicinity of G St SE & 15th St SE,"Equipment failure, services dropped",D-235373
+2025,16-Jul,00132,3,NW,OH,Vicinity of “44th” St NW & Dexter St NW,Tree limb/services dropped,D-235373
+2025,16-Jul,00132,3,NW,OH,Vicinity of “48th” St NW & Ashby St NW,Tree limb/services dropped,D-235373
+2025,16-Jul,15174,8,SE,OH,Vicinity of Alabama Ave SE & Irving St SE,"Lightning/blown fuses, services dropped",D-235373
+2025,16-Jun,00347,7,SE,OH,Vicinity of Ft Baker Dr SE & 28th St SE,Tree Row – Down/ services dropped,D-235373
+2025,16-Oct,15171,8,SE,OH,Vicinity of 13th St SE & Savannah St SE,"Unknown/feeder tripped, services dropped",D-235373
+2025,17-Apr,14758,8,SW,UG,Substation #168,Cable Failure/feeder tripped; fuses blown; services drop,D-235373
+2025,17-Jun,00167,7,SE,OH,Vicinity of “35th” St SE & “A” St SE,"Tree limb/blown fuses, wires down, services dropped",D-235373
+2025,17-Mar,15703,5,NE,UG,Vicinity of “25th” Pl NE & Benning Rd NE,Cable failure/services dropped,D-235373
+2025,18-Aug,15946,3,NW,OH,Vicinity of “46th” St NW and Van Ness St NW,"Tree down/feeder tripped, wires down, services dropped",D-235373
+2025,18-Aug,16000,6,SE,OH,Vicinity of “S” St SW & South Capitol St SE,"Bird/feeder tripped, services dropped",D-235373
+2025,18-Feb,15947,3,NW,OH,Vicinity of 40th St NW & Albemarle St NW,"Weather-Wind, services dropped",D-235373
+2025,18-Jul,14900,3,NW,OH,Vicinity of Western Ave & Greenvale St NW,"Equipment Failure/ Connection, services dropped",D-235373
+2025,18-Oct,15166,8,SE,OH,Vicinity of Newcomb St SE & 2nd St SE,"Animal/Squirrel, Feeder tripped, services dropped",D-235373
+2025,18-Sep,14713,5,NE,UG,Vicinity of I St NE and 21St St NE,"Unknown/fuse blown, services dropped",D-235373
+2025,19-Dec,16080,3,NW,UG,Vicinity of Western Ave & Greenvale St NW,"Unknown/ cable failure, services dropped",D-235373
+2025,19-Feb,14014,5,NE,UG,Substation #133,Equipment failure/ services dropped,D-235373
+2025,19-Jun,00087,3,NW,OH,Vicinity of Woodley Rd NW & Wisconsin Ave NW,"Tree Down/ feeder trip, services dropped",D-235373
+2025,19-Jun,00122,3,NW,OH,"Vicinity of Woodley Rd NW & Wisconsin Ave NW Tree Down/ feeder trip, services dropped",87,D-235373
+2025,19-Jun,14435,2,NW,UG,Vicinity of N St NW & 19th St NW,Load/ Services dropped,D-235373
+2025,19-May,00064,3,NW,OH,Vicinity of Lowell St NW & Loughboro Rd NW,"Tree (Limb) Down, services dropped",D-235373
+2025,19-May,15947,3,NW,OH,Vicinity of 40th St NW & Albmarle St NW,"Animal- Squirrel/ Blown fuse, services dropped",D-235373
+2025,19-Oct,00063,3,NW,UG,Vicinity of Massachusetts Ave NW & Wisconsin Ave NW,"Cable failure/feeder tripped, services dropped",D-235373
+2025,2-Aug,14896,3,NW,OH,5210 Wisconsin Avenue NW,"Tree down/recloser tripped, blown fuse, wires down, ser",D-235373
+2025,2-Jan,15013,4,NW,OH,Substation #190,"Tree Limb on Wire/ feeder tripped, recloser opened; wir",D-235373
+2025,2-May,15001,4,NW,OH,"5900 North Dakota Avenue, NW",Tree Down/pole down; fuses blown; services dropped,D-235373
+2025,20-Feb,00309,3,NW,OH,Substation #90,"Tree Down/ wires down, services dropped",D-235373
+2025,20-Feb,00309,3,NW,UG,Substation #90,Unknown/ feeder tripped; services dropped,D-235373
+2025,20-Jan,00144,3,NW,UG,Vicinity of 49th St NW & Quebec St NW,"Equipment failure, services dropped",D-235373
+2025,20-Jan,00144,3,NW,UG,Vicinity of 52nd St SW & Rodman St NW,"Equipment failure, services dropped",D-235373
+2025,20-Jan,00144,3,NW,UG,Vicinity of Sedgwick St NW & Fordham Rd NW,"Equipment failure, services dropped",D-235373
+2025,20-Jan,00144,3,NW,UG,Vicinity of Tilden St NW & 49th St NW,"Equipment failure, services dropped",D-235373
+2025,20-Jul,14581,2,NW,UG,Vicinity of 22nd St NW & Ward Pl NW,"Load shedding/feeders dropped, services dropped",D-235373
+2025,20-Jul,14583,2,NW,UG,Vicinity of Q St NW & 27the St NW,"Load shedding/feeders dropped, services dropped",D-235373
+2025,20-Jun,00229,6,NE,OH,Vicinity of 20th St NE & C St NE,Weather – Lightning; services dropped,D-235373
+2025,20-Jun,00414,3,NW,OH,Vicinity of Northampton St NW & Connecticut Ave NW,Tree Down; services dropped,D-235373
+2025,20-Jun,14004,8,SE,OH,Vicinity of Ainger Pl SE & Alabama Av SE,"Weather-Wind/ Blown fuse, services dropped",D-235373
+2025,20-Jun,14007,5,NE,OH,Vicinity of 20th St NE & Upshur St NE,Unknown; services dropped,D-235373
+2025,20-Jun,14786,6,NE,UG,Vicinity of 3rd St NE & F St NE,Equipment Failure – Cable; services dropped,D-235373
+2025,20-May,15006,4,NW,OH,Vicinity of “3rd” St NW & Jefferson St NW,"Squirrel/feeder tripped, services dropped",D-235373
+2025,20-Sep,14009,5,NE,OH,Vicinity of 10th St NE & Rhode Island Ave NW,Foreign Contact/ services dropped,D-235373
+2025,20-Sep,14009,5,NE,OH,Vicinity of Channing St NE & 3rd St NE,Foreign Contact/ services dropped,D-235373
+2025,21-Mar,14014,5,NE,OH,Substation #133,Squirrel/fuse blown; services dropped,D-235373
+2025,21-Mar,14755,8,SW,OH,Substation #168,Wind/fuse blown; services dropped,D-235373
+2025,21-Mar,15710,5,NE,OH,Substation #7,Foreign Contact/fuse blown; services dropped,D-235373
+2025,23-Apr,15012,4,NW,OH,Substation #190,Broken Pole/fuses blown; services dropped,D-235373
+2025,23-Jun,14022,5,NE,OH,Vicinity of “12th” St NE & Kearny St NE,"Equipment failure/feeder tripped, services dropped",D-235373
+2025,23-Nov,15018,4,NE,UG,Vicinity of Webster St NE & 6th Pl NE,"Equipment Failure/ Transformer, services dropped",D-235373
+2025,23-Oct,00043,2,NW,UG,Vicinity of K St NW & Rock Creek Pkwy NW,"Cable failure/feeder tripped, services dropped",D-235373
+2025,24-Dec,15845,2,NW,UG,Vicinity of 23rd St NW & California St NW,Equipment failure/ services dropped,D-235373
+2025,24-Jan,00144,3,NW,UG,Vicinity of “52nd” St NW & Rodman St NW,"Equipment failure, services dropped",D-235373
+2025,24-Jul,15705,7,NE,UG,Vicinity of Hunt Pl NE & 48th St NE,"Equipment Failure/ cable, services dropped",D-235373
+2025,24-Jun,00451,7,SE,OH,700 Block of Ridge Rd SE,"Equipment failure/wire down, services dropped",D-235373
+2025,24-Jun,15015,4,NW,OH,Vicinity of Arkansas Ave NW & Iowa Ave NW,Equipment failure/services dropped,D-235373
+2025,24-Jun,15711,7,NE,OH,5300 Block of Jay St NE,Equipment failure/services dropped,D-235373
+2025,24-Mar,15764,1,NW,UG,Substation #10,Equipment failure/fuse blown; services dropped,D-235373
+2025,25-Jun,00383,7,SE,OH,Vicinity of “53rd” St SE & Call Pl SE,"Weather-lightning/blown fuses, services dropped",D-235373
+2025,25-Mar,00210,6,SE,UG,335 Kentucky Ave SE,"Tree root/damaged cable, service dropped",D-235373
+2025,26-Jul,14900,3,NW,UG,Vicinity of Military Rd NW & 27th St NW,"Equipment Failure/ Transformer, services dropped",D-235373
+2025,26-Sep,15166,3,SE,OH,Vicinity of 10th Pl SE & Mississippi Ave SE,"Unknown/ Breaker trip, services dropped",D-235373
+2025,27-Apr,14133,3,NW,OH,Vicinity of Davenport St NW & Linnean Ave NW,"Tree down/feeder tripped, services dropped",D-235373
+2025,27-Dec,14786,3,NE,UG,Vicinity of Penn St NE & Brentwood Pkwy NE,"Cable failure, services dropped",D-235373
+2025,27-Feb,00309,3,NW,OH,Vicinity of Upton St NW & Reno Rd NW,"Motor Vehicle/feeder tripped, services dropped",D-235373
+2025,27-Jul,15171,8,SE,OH,Vicinity of “19th” St SE & Mississippi Ave SE,"Lightning/blown fuse, services dropped",D-235373
+2025,27-Jul,15173,8,SE,OH,1400 Block of Morris Rd SE,Equipment failure/services dropped,D-235373
+2025,27-Jul,15173,8,SE,OH,"3302 15th Street, SE","Lightning/blown fuses, wires down, services dropped",D-235373
+2025,27-Jun,14766,3,NW,OH,Vicinity of “48th” St NW & Rodman St NW,Equipment failure/services dropped,D-235373
+2025,27-Mar,15701,5,NE,UG,Substation #7,Cable failure/fuse blown; services dropped,D-235373
+2025,27-Sep,14765,3,NW,UG,4500 Block Foxhall Cres NW,"Cable failure/blown fuse, services dropped",D-235373
+2025,28-Apr,15004,4,NW,UG,Vicinity of Morton St NE & Georgia Ave NW,"Equipment Failure- Cable, services dropped",D-235373
+2025,28-Jul,14016,5,NE,UG,Vicinity of Bladensburg Rd NE & V St NE,Equipment Failure – Cable /services dropped,D-235373
+2025,28-May,16003,6,SE,UG,Vicinity of Pennsylvania Ave SE & 12th St SE,"Equipment Failure - cable, services dropped",D-235373
+2025,29-Dec,00333,8,SE,OH,Vicinity of 4th St SE & Livingston Ter SE,"Equipment failure/Cutout, services dropped",D-235373
+2025,29-May,00210,6,SE,UG,"1125 G Street, SE",Cable failure; fuses blown; services dropped,D-235373
+2025,29-May,16003,6,SW,UG,"1620 2nd Street, SW",Cable failure; fuses blown; services dropped,D-235373
+2025,29-Oct,16076,1,NW,UG,Vicinity of Columbia Rd NW & Georgia Ave NW,"Unknown/blown fuse, services dropped",D-235373
+2025,3-Jun,15178,8,SE,OH,Vicinity of 16th St SE & W St SE,Equipment Failure - Cable/ services dropped,D-235373
+2025,30-Jan,15701,5,NE,OH,Vicinity of Mount Olivet Rd NE & Trinidad Ave NE,Motor vehicle/services dropped,D-235373
+2025,30-Jul,00365,7,SE,OH,Vicinity of E St SE & Southern Ave SE,Tree Down off ROW/ services dropped,D-235373
+2025,30-Sep,00099,7,NW,OH,Vicinity of Western Ave & Greenvale St NW,"Tree down, services dropped",D-235373
+2025,31-Jan,15462,5,SE,UG,Vicinity of North Capitol St NE & R St NE,"Unknown, services dropped",D-235373
+2025,31-Jan,15874,2,SE,UG,Vicinity of 7th St SE & A St SE,"Fire – cable failure, services dropped",D-235373
+2025,31-Jul,00102,3,NW,OH,Vicinity of “36th” St NW & Appleton St NW,"Tree limb/wires down, services dropped",D-235373
+2025,4-Apr,15995,2,NW,UG,Vicinity of N St NW & 30th St NW,"Equipment Failure/ Transformer, services dropped",D-235373
+2025,4-Feb,14713,5,NE,UG,Vicinity of “21st” St NE & “H” St NE,Equipment failure/services dropped,D-235373
+2025,4-May,15176,2,SE,OH,Vicinity of Martin Luther King Jr Ave SE & Howard Rd SE,"Equipment Failure - Pole, services dropped",D-235373
+2025,4-May,15763,1,NW,UG,Vicinity of 16th St NW & New Hampshire Ave NW,"Equipment Failure - Cable, services dropped",D-235373
+2025,4-Oct,00097,7,NE,OH,Vicinity of Gault Pl NE & 44th St NE,"Foreign Contact, services dropped",D-235373
+2025,5-Apr,15178,8,SE,OH,Substation #136,Foreign Contact/fuse blown; services dropped,D-235373
+2025,5-Aug,15340,3,NW,UG,Vicinity of U St NE & 16th St NW,"Equipment Failure/ cable, services dropped",D-235373
+2025,5-Jun,15705,7,NE,OH,3700 Block of Hayes St NE,Equipment failure/services dropped,D-235373
+2025,5-Mar,14755,8,SE,OH,Vicinity of Mississippi Ave SE & Wayne Pl SE,"Weather-Wind, services dropped",D-235373
+2025,5-May,14708,5,NE,OH,"3400 Benning Road, NE",Equipment failure/feeder tripped; fuses blown; services,D-235373
+2025,5-May,15005,4,NW,UG,"5900 North Dakota Avenue, NW",Unknown/feeder tripped; fuses blown; services dropped,D-235373
+2025,5-May,16002,6,SW,UG,"1620 2nd Street, SW",Equipment failure/fuses blown; services dropped,D-235373
+2025,6-Jul,15013,4,NE,OH,Vicinity of 1st St NE & Webster St NE,Motor Vehicle – ACR tripped/ services dropped,D-235373
+2025,6-Mar,00029,2,NW,UG,Substation #12,Cable failure/services dropped,D-235373
+2025,6-Mar,00043,2,NW,UG,Substation #12,Cable failure/services dropped,D-235373
+2025,6-Mar,15013,4,NW,OH,Substation #190,Squirrel/ feeder tripped; services dropped,D-235373
+2025,6-Mar,15705,7,NE,OH,Substation #7,Equipment failure/feeder tripped; services dropped,D-235373
+2025,6-May,00208,6,SE,UG,Vicinity of “15th” St SE & “C” St SE,Cable failure/services dropped,D-235373
+2025,6-May,14766,3,NW,OH,Vicinity of “49th” St NW & Van Ness St NW,"Tree down/blown fuse, services dropped",D-235373
+2025,6-May,15014,4,NE,OH,Vicinity of Oglethorpe St NW & Sligo Mill Rd NE,"Bird/feeder tripped, blown fuse, services dropped",D-235373
+2025,6-Nov,16076,1,NW,UG,Vicinity of Irving St NW & Park Pl NW,"Cable failure/ blown fuse, services dropped",D-235373
+2025,7-Dec,15011,3,NW,OH,Vicinity of Nicholson St NW & Manchester Ln NW,Motor Vehicle/ services dropped,D-235373
+2025,7-May,14766,3,NW,OH,Vicinity of 50th St NW & Massachusetts Ave NW,"Equipment Failure - cable, services dropped",D-235373
+2025,7-Sep,00383,7,SE,OH,Vicinity of “53rd” St SE & Call Pl SE,"Weather-Wind/blown fuses, services dropped",D-235373
+2025,7-Sep,14806,7,SE,UG,Vicinity of “28th” St SE and “N” St SE,"Equipment failure/blown fuse, services dropped",D-235373
+2025,8-Apr,00451,7,SE,OH,Substation #100,Wires Down/feeder tripped; fuse blown; services droppe,D-235373
+2025,8-Dec,00229,7,SE,OH,Vicinity of 19th St SE & A St SE,"Equipment Failure / wires down, services dropped",D-235373
+2025,8-Feb,15204W,1,NW,UG,Vicinity of “9th” St NW & French St NW,Cable failure/services dropped,D-235373
+2025,8-Jan,14787,5,NE,UG,Substation #161,Cable failure/ services dropped,D-235373
+2025,8-Jun,15014,4,NE,OH,Vicinity of “1st” St NE & Kennedy St NE,Animal/services dropped,D-235373
+2025,9-Dec,15264,4,NE,OH,Vicinity of Eastern Ave NE & Sargent Ave NE,Equipment failure/ services dropped,D-235373
+2025,9-Jan,14151,5,NE,UG,Vicinity of “E” St NE & Tennessee Ave NE,Cable failure/services dropped,D-235373
+2025,9-Jan,14535,6,NE,UG,Vicinity of “11th” St NE & “I” St NE,Cable failure/services dropped,D-235373
+2025,9-Jul,00208,6,SE,UG,Vicinity of “C” St SE & “17th” St SE,Cable failure/services dropped,D-235373
+2025,9-Oct,15874,2,SE,UG,Victinity of 2nd St & Independence Ave SE,"Cable failure/feeder tripped, services dropped",D-235373
+2025,"April 05, 2025",15178,8,,,,,D-219902
+2025,"April 12, 2025",15945,3,,,,,D-220281
+2025,"April 17, 2025",14758,8,,,,,D-220637
+2025,"April 23, 2025",15012,4,,,,,D-220880
+2025,"April 24, 2025",15170,8,,,Vicinity of Bruce Pl SE,,D-220815
+2025,"April 27, 2025",14133,3,NW,,Vicinity of Davenport St NW,,D-220829
+2025,"April 28, 2025",15004,4,NW,,Vicinity of Morton St NE,,D-221043
+2025,"August 2, 2025",14896,3,,,,,D-225984
+2025,"December 11, 2025",00075,3,,UG,Vicinity of Glenbrook Rd NW,,D-233260
+2025,"December 14, 2025",16333,6,SW,UG,Vicinity of “3rd” St SW,,D-233405
+2025,"December 24, 2025",15845,2,NW,UG,Vicinity of “23rd” St NW,,D-234093
+2025,"December 8, 2025",00229,7,SE,OH,Vicinity of “19th” St SE,,D-232819
+2025,"February 19, 2025",14014,5,,,,,D-217066
+2025,"February 20, 2025",00309,3,,,,,D-217247
+2025,"January 11, 2025",16080,4,,,,,D-215504
+2025,"July 14, 2025",15001,4,NW,,Vicinity of “13th” St NW,,D-225265
+2025,"July 31, 2025",00102,3,NW,,Vicinity of “36th” St NW,,D-225939
+2025,"June 17, 2025",00167,7,SE,,Vicinity of “35th” St SE,,D-223506
+2025,"June 23, 2025",14022,5,NE,,Vicinity of “12th” St NE,,D-224229
+2025,"June 25, 2025",00383,7,SE,,Vicinity of “53rd” St SE,,D-224077
+2025,"June 27, 2025",14766,3,NW,,Vicinity of “48th” St NW,,D-224078
+2025,"June 5, 2025",15705,7,NE,,3700 Block of Hayes St NE,,D-222986
+2025,"March 10, 2025",16087,1,NW,,Vicinity of “16th” St NW,,D-218095
+2025,"March 12, 2025",14767,3,,,,,D-218516
+2025,"March 25, 2025",00210,6,SE,,335 Kentucky Ave SE,,D-219302
+2025,"May 02, 2025",15001,4,,,,,D-221113
+2025,"May 20, 2025",15006,4,NW,,Vicinity of “3rd” St NW,,D-221965
+2025,"May 7, 2025",14766,3,NW,,Vicinity of 50th St NW,,D-221625
+2025,"November 15, 2025",15177,8,SE,,Vicinity of MLK Jr Ave SE,,D-231844
+2025,"November 23, 2025",15018,4,NE,,Vicinity of Webster St NE,,D-232295
+2025,"November 6, 2025",16076,1,NW,UG,Vicinity of Irving St NW,,D-231265
+2025,"October 1, 2025",16085,1,NW,UG,Vicinity of Clydesdale Pl NW,,D-229367
+2025,"October 14, 2025",15874,7,NE,,Vicinity of E Capitol St NE,,D-230106
+2025,"October 16, 2025",15171,8,SE,OH,Vicinity of 13th St SE,,D-230137
+2025,"October 18, 2025",15166,8,SE,OH,Vicinity of Newcomb St SE,,D-230144
+2025,"October 19, 2025",00063,3,,UG,Vicinity of Massachusetts Ave NW,,D-230118
+2025,"October 29, 2025",16076,1,NW,UG,Vicinity of Columbia Rd NW,,D-230543
+2025,"October 3, 2025",00211,6,,UG,,,D-229397
+2025,"October 5, 2025",15769,1,NW,UG,Vicinity of “6th” St NW,,D-229474
+2025,"September 20, 2025",14009,5,NE,OH,Vicinity of Channing St NE,,D-229048
+2025,"September 27, 2025",14765,3,NW,UG,4500 Block Foxhall Cres NW,,D-229134
+2025,filed 2025-01-02,15174,8,SE,,Vicinity of Hartford St SE,,D-214964
+2025,filed 2025-01-06,14004,8,SE,,Vicinity of Ainger Pl SE,,D-215116
+2025,filed 2025-02-18,15199,4,NW,,Vicinity of Connecticut Ave NW,,D-217028
+2025,filed 2025-02-21,15947,3,NW,,Vicinity of 40th St NW,,D-217129
+2025,filed 2025-03-11,14755,8,SE,,Vicinity of Mississippi Ave SE,,D-218008
+2025,filed 2025-03-17,14787,3,NE,,Vicinity of 6th St NE,,D-218383
+2025,filed 2025-03-18,15010,4,NW,,Vicinity of 3rd Pl NW,,D-218498
+2025,filed 2025-04-09,15995,2,NW,,Vicinity of N St NW,,D-219939
+2025,filed 2025-06-04,16003,6,SE,,Vicinity of Pennsylvania Ave SE,,D-222805
+2025,filed 2025-06-12,15178,8,SE,,Vicinity of 16th St SE,,D-223134
+2025,filed 2025-07-16,16018,5,NW,UG,Vicinity of Q St NW,,D-225034
+2025,filed 2025-07-31,15705,7,NE,,Vicinity of Hunt Pl NE,,D-225816
+2026,1-Apr,15204W,2,NW,UG,Vicinity of 9th St NW & S St NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,1-Aug,16000,6,SW,OH,Vicinity of 1st St SW & V St SW,"Squirrel/feeder tripped, services dropped",D-252331
+2026,1-Nov,14135,3,NW,OH,Vicinity of Ellicott St NW & 30th St NW,Tree - Limb / services dropped,D-252331
+2026,1-Oct,15171,8,SE,UG,1506 Mississippi Ave SE,Cable failure/service dropped,D-252331
+2026,10-Aug,15170,8,SE,OH,Vicinity of Bruce Pl SE & 15 Pl SE,"Lightning, Breaker Tripped/Services Dropped",D-252331
+2026,10-Aug,15174,8,SE,OH,Vicinity of 18th St SE & Savannah St SE,"Lightning, Breaker Tripped/Services Dropped",D-252331
+2026,10-Jan,00367,7,SE,UG,Vicinity of 53rd St SE & Bass Pl SE,"Cable failure/feeder tripped, services dropped",D-252331
+2026,10-Jan,00367,7,SE,UG,Vicinity of 53rd St SE & Bass Pl SE,"Cable failure/feeder tripped, services dropped",D-252331
+2026,10-Sep,00167,7,SE,OH,Vicinity of Minnesota Ave SE & A St SE,"Wire failure/blown fuse, wire down, services dropped",D-252331
+2026,10-Sep,15943,3,NW,OH,Vicinity of U St NW & 37th St NW,Tree down/services dropped,D-252331
+2026,10-Sep,15943,3,NW,OH,Vicinity of U St NW & 37th St NW,Tree down/services dropped,D-252331
+2026,11-Aug,00064,3,NW,OH,Vicinity of Overlook Rd NW & Glenbrook Rd NW,"Tree down/blown fuse, wire down, services dropped",D-252331
+2026,11-Aug,00132,3,NW,OH,Vicinity of King Pl NW & Calvert St NW,"Tree down/feeder tripped, wire down, broken poles, serv",D-252331
+2026,11-Aug,14767,3,NW,OH,Vicinity of 49th St NW & Calvert St NW,"Tree down/blown fuse, services dropped",D-252331
+2026,11-Jun,15171,8,SE,OH,Vicinity of 24th St SE & Southern Ave SE,"Weather/Lightning, feeder dropped",D-252331
+2026,11-Sep,14713,5,NE,UG,Vicinity of Bennett Pl NE & 19th St NE,"Squirrel/blown fuse, services dropped",D-252331
+2026,12-Jun,00064,3,NW,OH,Vicinity of Loughboro Rd NW & Maud St NW,"Tree down/blown fuse, services dropped",D-252331
+2026,12-Jun,00152,7,SE,OH,4000 Block of Massachusetts Ave SE,"Unknown/blown fuse, services dropped",D-252331
+2026,12-Jun,14146,3,NW,OH,2701 32nd St NW,"Tree down/wire down, service dropped",D-252331
+2026,12-Jun,14752,8,SE,OH,Vicinity of Halley Pl SE & South Capitol St SE,"Unknown/blown fuse, services dropped",D-252331
+2026,12-Jun,14753,8,SE,OH,4000 Block of Livingston Rd SE,"Wind/blown fuse, services dropped",D-252331
+2026,12-Jun,15174,8,SE,OH,Vicinity of Ainger Pl SE & Alabama Ave SE,"Unknown/blown fuse, services dropped",D-252331
+2026,12-Jun,15177,8,SE,OH,Vicinity of Pomeroy Rd SE & Eerie St SE,"Unknown/recloser tripped, services dropped",D-252331
+2026,12-Jun,15701,5,NE,OH,1700 Block of 15th St NE,"Lightning/blown fuse, services dropped",D-252331
+2026,12-Oct,15179,7,SE,OH,Vicinity of 30th St SE & S St SE,"Wire Down/ Feeder Tripped, Services Dropped",D-252331
+2026,12-Oct,15179,7,SE,OH,Vicinity of Ridge Pl SE & 24th Pl SE,"Wire Down/ ACR Tripped, services dropped",D-252331
+2026,13-Aug,15174,8,SE,OH,Vicinity of Stanton Rd SE & Savannah St SE,Crossarm failure/services dropped,D-252331
+2026,13-Jun,15845,1,NW,UG,Vicinity of U St NW & Florida Ave NW,"Equipment Failure/Switch, services dropped",D-252331
+2026,14-Jul,16001,6,SE,UG,Vicinity of L St SE & Half St SE,"Cable failure/blown fuse, services dropped",D-252331
+2026,14-Jun,14900,4,NW,OH,Vicinity of Oregon Ave NW & Beech St NW,"Squirrel/wire down, services dropped",D-252331
+2026,14-Mar,00228,6,SE,UG,1900T M St SE,"Cable failure/blown fuse, services dropped",D-252331
+2026,15-Jul,14200,5,NW,OH,Vicinity of 1st St NW & Adams St NW,"Foreign Contact, services dropped",D-252331
+2026,15-May,16079,1,NW,UG,Vicinity of Holmead Pl NW & Spring Rd NW,"Bird/blown fuse, services dropped",D-252331
+2026,16-Apr,14758,8,SW,OH,Vicinity of Galveston St SW & S Capitol St SE,"Unknown / Breaker trip, services dropped",D-252331
+2026,16-Aug,15085,8,SE,OH,Vicinity of Wheeler Rd SE & Southern Ave SE,"Equipment Failure/Regulator, services dropped",D-252331
+2026,16-Feb,00060,3,NW,OH,2819 38th St NW,"Tree limb/ wire arcing, service dropped",D-252331
+2026,16-Jun,15001,4,NW,OH,Vicinity of Blagden Ave NW & Allison St NW,"Tree down/wires down, broken poles, services dropped",D-252331
+2026,16-Mar,14007,5,NE,OH,Vicinity of 19th St NE & Bunker Hill Rd NE,"Tree limb/blown fuses, services dropped",D-252331
+2026,16-Mar,15170,8,SE,OH,Vicinity of 15th Pl SE & Alabama Ave SE,"Connection failure, services dropped",D-252331
+2026,16-May,14016,5,NE,OH,Vicinity of Yost Pl NE & 30th St NE,"Equipment failure/ regulator, services dropped",D-252331
+2026,16-Sep,16014,2,NW,UG,1237 12th St NW,Cable cut/service dropped,D-252331
+2026,17-Apr,15170,8,SE,OH,2585 Naylor Rd SE,"Motor vehicle/broken pole, wires down, services dropped",D-252331
+2026,17-Jul,14151,6,NE,UG,Vicinity of 10th St NE & K St NE,"Equipment failure/ cable, services dropped",D-252331
+2026,17-Jul,15702,6,NE,UG,Vicinity of Emerald St NE & 14th St NE,"Equipment failure/ cable, services dropped",D-252331
+2026,17-May,15003,4,NW,OH,Vicinity of 4th St NW & Webster St NW,"Squirrel/blown fuses, services dropped",D-252331
+2026,18-Aug,00087,3,NW,OH,Vicinity of 39th St NW & Macomb St NW,"Tree Limb, services dropped",D-252331
+2026,18-Aug,16018,5,NW,UG,Vicinity of New Jersey Ave NW & P St NW,"Equipment Failure/Elbow, Services dropped",D-252331
+2026,18-Feb,14787,5,NE,UG,Vicinity of 5th St NE & Neal Pl NE,"Cable failure/ feeder tripped, services dropped",D-252331
+2026,18-Feb,16002,6,SE,UG,Vicinity of 5th St SE & D St SE,"Cable failure/ blown fuse, services dropped",D-252331
+2026,19-Jun,15198,4,NE,OH,Vicinity of South Dakota Ave NE & Kennedy St NE,"Animal/Squirrel, services dropped",D-252331
+2026,19-May,14004,5,NE,UG,Vicinity of 2nd St NE & Seaton Pl NE,"Cable failure/blown fuse, services dropped",D-252331
+2026,2-Aug,15707,7,NE,OH,Vicinity of 48th St NE & Lee St NE,"Tree Down, services dropped",D-252331
+2026,2-Feb,00223,6,SE,UG,Vicinity of Pennsylvannia Ave SE & Potomac Ave SE,"Cable cut/ feeder tripped, services dropped",D-252331
+2026,2-Jul,14004,5,NW,UG,Vicinity of of Randolph Pl NW & 1st St NW,Cable failure/services dropped,D-252331
+2026,2-Jul,14890,3,NW,OH,Vicinity of Western Ave NW & Oliver St NW,"PAC failure/feeder tripped, wire down, services dropped",D-252331
+2026,2-Jul,15944,3,NW,OH,Vicinity of Fessenden St NW & Wisconsin Ave NW,Load shedding/services dropped,D-252331
+2026,2-Jul,15944,3,NW,OH,Vicinity of Livingston Rd NW & Chevy Chase Pkwy NW,"Load/feeder tripped, services dropped",D-252331
+2026,2-Jun,15204W,2,NW,UG,Vicinity of Q St NW & 8th St NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,2-Oct,15171,8,SE,OH,3302 15th St SE,"Unknown/feeder tripped, services dropped",D-252331
+2026,2-Sep,14093,5,NE,OH,Vicinity of Queens Chapel Rd NE & Douglas St NE,"Tree limb/feeder tripped, wires down, services dropped",D-252331
+2026,20-Aug,00211,6,NE,UG,Vicinity of Tennessee Ave NE & E Capitol St NE,Unknown/ Services Dropped,D-252331
+2026,20-Feb,00128,3,NW,OH,Vicinity of 41 St NW & Emery Pl NW,"Equipment failure/ feeder tripped, services dropped",D-252331
+2026,20-Jan,14581,3,NW,UG,Vicinity of Massachusetts Ave NW & 22nd St NW,"Equipment failure/ cable, services dropped",D-252331
+2026,20-Jul,14009,5,NE,OH,Vicinity of 8th St NE & Edgewood St NE,"Motor Vehicle/recloser tripped, blown fuse, wire down, se",D-252331
+2026,20-Jul,14009,5,NE,OH,Vicinity of 8th St NE & Edgewood St NE,"Motor Vehicle/recloser tripped, blown fuse, wire down, se",D-252331
+2026,20-Jul,14009,5,NE,UG,Vicinity of 7th St NE & Edgewood St NE,"Manhole Smoking - Transformer failure/damaged cable, services dro",D-252331
+2026,20-Jun,14767,3,NW,UG,2800 Block of Battery Pl NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,20-Jun,15762,1,NW,UG,Vicinity of 16th St NW & Fuller St NW,Transformer failure/services dropped,D-252331
+2026,20-Oct,14004,7,NW,OH,Vicinity of Rhode Island Ave NW & 1st St NW,"Cable Cut, Services Dropped",D-252331
+2026,21-Apr,00120,8,SE,OH,Vicinity of Southern Ave SE & Wheeler Rd SE,"Tree limb/feeder tripped, services dropped",D-252331
+2026,21-Jan,14008,5,NE,OH,Vicinity of 14th St NE & Saratoga Ave NE,"Squirrel/recloser tripped, services dropped",D-252331
+2026,21-Jun,15197,4,NW,OH,Vicinity of Quincy St NW & 18th St NW,"Tree ROW - Down, services dropped",D-252331
+2026,21-May,15943,2,NW,UG,Vicinity of Highwood Ct NW & Hillandale Dr NW,"Joint failure/blown fuse, services dropped",D-252331
+2026,21-Sep,16003,6,SE,UG,Vicinity of 1st St SE & E St SE,"Cable failure/blown fuse, services dropped",D-252331
+2026,22-Jun,00328,7,SE,OH,Vicinity of Pennsylvania Ave SE & Southern Ave SE,"Tree down/feeder tripped, wires down, services dropped",D-252331
+2026,22-Jun,00495,8,SE,OH,1800 Block of Woodmont Pl SE,"Tree down/blown fuse, services dropped",D-252331
+2026,22-Jun,00495,8,SE,OH,Vicinity of Good Hope Rd SE & Altamont Pl SE,"Tree down/feeder tripped, wires down, broken poles, ser",D-252331
+2026,22-Jun,15179,8,SE,OH,Vicinity of Good Hope Rd SE & Naylor Rd SE,"Connection failure/recloser tripped, wire down, services d",D-252331
+2026,22-Jun,16080,4,NW,UG,Vicinity of Quincy St NW & Spring Rd NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,22-Mar,15711,7,NE,UG,4800 Meade St NE,Manhole smoking -- Cable failure/services dropped,D-252331
+2026,22-May,00467,3,NW,OH,Vicinity of 39th St NW & Morrison St NW,"Equipment Failure/ Wire - Bare, services dropped",D-252331
+2026,23-Feb,00132,3,NW,OH,Vicinity of 48th St NW & V St NW,"Tree Down -- Outside ROW, services dropped",D-252331
+2026,23-Feb,14146,2,NW,UG,Vicinity of Cathedral Ave NW & 29th St NW,"Unknown, services dropped",D-252331
+2026,23-Feb,15170,7,SE,OH,Vicinity of Town Ctr Dr SE & Alabama Ave SE,"Motor Vehicle, services dropped",D-252331
+2026,23-Jun,00328,7,SE,OH,Vicinity of Southern Ave SE & Fort Dupont St SE,"Tree Outside ROW - Limb, feeder tripped/services dropped",D-252331
+2026,23-Jun,00385,7,SE,OH,Vicinity of C St SE & Burbank St SE,"Tree Outside ROW - Limb, services dropped",D-252331
+2026,23-Jun,00385,7,SE,OH,Vicinity of C St SE & Burns St SE,"Tree Outside ROW - Down, feeder tripped/services drop",D-252331
+2026,23-Jun,15170,7,SE,OH,Vicinity of Town Center Dr SE & Alabama Ave SE,"Tree Outside ROW - Down, services dropped",D-252331
+2026,23-Jun,15709,7,SE,OH,Vicinity of 37th Pl SE & D St SE,"Tree Outside ROW - Down, feeder tripped/services drop",D-252331
+2026,23-Jun,15709,7,SE,OH,Vicinity of 37th Pl SE & Ely Pl SE,"Tree Outside ROW - Limb, services dropped",D-252331
+2026,23-Sep,00333,8,SE,OH,Vicinity of Elmira St SE & Barnaby Rd SE,"High Magnitude Fault/ Breaker Tripped, services dropped",D-252331
+2026,24-Apr,00323,8,SE,OH,Vicinity of Atlantic St SE & 6th St SE,"Motor Vehicle, services dropped",D-252331
+2026,24-Aug,00383,7,SE,OH,Vicinity of Call Pl SE & 50th St SE,"Crossarm failure/wires down, services dropped",D-252331
+2026,24-Feb,15204W,2,NW,UG,Vicinity of 6th St NW & P St NW,"Elbow failure/ feeder tripped, services dropped",D-252331
+2026,24-Jul,00167,7,SE,OH,Vicinity of 35th St SE & A St SE,"Motor vehicle/blown fuses, wires down, broken poles, services dropp",D-252331
+2026,24-Jul,15207W,2,NW,UG,Vicinity of 10th St SW & Rhode Island Ave NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,24-Jun,14008,5,NE,UG,Vicinity of Montana Ave NE & New York Ave NE,"Cable failure/feeder tripped, services dropped",D-252331
+2026,24-Jun,16018,2,NW,UG,Vicinity of 5th St NW & Florida Ave NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,24-Mar,14555,2,NW,UG,3232 & 3234 Prospect St NW,Manhole smoking -- Cable failure/services dropped,D-252331
+2026,24-May,15845,1,NW,UG,Vicinity of Belmont Rd NW & Connecticut Ave NW,"Equipment Failure/ Fuse, breaker tripped",D-252331
+2026,24-Oct,14752,8,SE,OH,Vicinity of Horner Pl SE & Wilmington Pl SE,"Foreign Contact, services dropped",D-252331
+2026,24-Oct,16018,2,NW,UG,Vicnity of S St NW & 5th St NW,"Equipment Failure/Cable, services dropped",D-252331
+2026,24-Oct,16078,1,NW,OH,Vicinity of New Hampshire Ave NW & Otis Pl NW,"Pole Fire, services dropped",D-252331
+2026,24-Sep,15166,8,SE,OH,Vicinity of Lebaum St SE & Martin Luther King Jr Ave SE,Tree limb/services dropped,D-252331
+2026,25-Aug,00167,7,SE,OH,3401 A St SE #102,Unknown/service dropped,D-252331
+2026,25-Feb,14152,7,SE,UG,Vicinity of C St SE & 19th St SE,"Equipment Failure (Cable), services dropped",D-252331
+2026,25-Jan,14712,5,NE,UG,Vicinity of Morse St NE & Orren St NE,"Equipment failure/blown fuse, services dropped",D-252331
+2026,25-Jan,15703,5,NE,UG,"3400 Benning Road, NE","Cable failure/blown fuse, services dropped",D-252331
+2026,25-Jan,15703,5,NE,UG,Vicinity of Eye Street NE & 18th St NE,"Equipment failure, services dropped",D-252331
+2026,25-Jul,15702,5,NE,UG,Vicinity of Neal St NE & Holbrook St NE,"Equipment failure/ cable, services dropped",D-252331
+2026,25-Jun,14758,8,SW,UG,Vicinity of MLK Jr Ave SW & Irvington St SW,"Employee, services dropped",D-252331
+2026,25-Nov,14717,7,NE,OH,Vicinity of 45th St NE & Quarles St NE,"Motor Vehicle, services dropped",D-252331
+2026,25-Nov,14717,7,NE,OH,Vicinity of Douglas St NE & Kenilworth Ave NE,"Motor Vehicle, services dropped",D-252331
+2026,26-Jun,15010,4,NW,OH,Vicinity of Oglethorpe St NW & 7th St NW,"Tree Outside ROW - Limb, services dropped",D-252331
+2026,26-Mar,16001,8,SE,UG,Vicinity of 3rd St SE & L St SE,"Cable failure/blown fuse, services dropped",D-252331
+2026,26-Nov,14753,8,SE,OH,Vicinity of Elmira St SE & S Capitol St SE,"Tree ROW - Limb, Breaker tripped, services dropped",D-252331
+2026,26-Nov,14753,8,SW,OH,Vicinity of MLK Jr Ave SW & Forrester St SW,"Tree ROW - Limb, Breaker tripped, services dropped",D-252331
+2026,26-Nov,14900,4,NW,OH,Vicinity of Tennyson St NW & 30th St NW,"Tree ROW - Down, services dropped",D-252331
+2026,26-Nov,15001,4,NW,OH,Vicinity of Kennedy St NW & Colorado Ave NW,"Weather/ Wind, services dropped",D-252331
+2026,26-Nov,15170,8,SE,OH,Vicinity of Naylor Rd SE & Marion Barry Ave SE,"Equipment Failure/Connection, services dropped",D-252331
+2026,26-Nov,15944,3,NW,OH,Vicinity of Kanawha St NW & Connecticut Ave NW,"Equipment Failure/ Crossarm, services dropped",D-252331
+2026,26-Oct,15197,4,NW,OH,Vicinity of Randolph St NW & Georgia Ave NW,"Animal/Squirrel, services dropped",D-252331
+2026,26-Sep,14135,3,NW,OH,Vicinity of 37th St NW & Tilden St NW,"Tree limb/feeder tripped, blown fuses, services dropped",D-252331
+2026,27-Apr,14135,3,NW,OH,Vicinity of 37th St NW & Warren St NW,"PAC cable failure/feeder tripped, services dropped",D-252331
+2026,27-Nov,00065,3,NW,UG,Vicinity of Ellicott St NW & 36th St NW,"Equipment failure/ cable, services dropped",D-252331
+2026,27-Nov,00118,7,SE,OH,Vicinity of Q St SE & 31st St SE,"Equipment Failure/Connection, services dropped",D-252331
+2026,27-Nov,14788,6,NE,UG,Vicinity of 3rd St NE & H St NE,"Equipment Failure, Fuse/feeder tripped",D-252331
+2026,27-Nov,15197,4,NW,OH,Vicinity of Allison St NW & 16th St NW,"Equipment Failure/Fuse, Services Dropped",D-252331
+2026,28-Jul,00101,3,NW,OH,Vicinity of 37th St NW & Porter St NW,"Tree down/wires down, broken poles, services dropped",D-252331
+2026,28-Jul,15703,5,NE,UG,Vicinity of 19th St NE & Lang Pl NE,"Cable failure/blown fuse, services dropped",D-252331
+2026,28-Jun,00328,7,SE,OH,Vicinity of Southern Ave SE & Pennsylvania Ave SE,"Tree Outside ROW - Limb, services dropped",D-252331
+2026,28-Jun,16078,1,NW,UG,Vicinity of Lamont St NW & Sherman Ave NW,"Manhole Smoking/Cable Failure, services dropped",D-252331
+2026,28-Mar,15801,3,NW,OH,Vicinity of Reservoir Rd NW & V St NW,"Motor vehicle/feeder tripped, pole down, services droppe",D-252331
+2026,28-May,16080,4,NW,UG,Vicinity of Spring Rd NW & 16th St NW,"Load, services dropped",D-252331
+2026,28-Nov,00065,3,NW,OH,Vicinity of Reno Rd NW & 38th St NW,"Tree - Down, services dropped",D-252331
+2026,28-Nov,14806,7,SE,OH,Vicinity of Minnesota Ave SE & C St SE,"Equipment failure/ cable, services dropped",D-252331
+2026,28-Nov,15264,5,NE,OH,Vicinity of Eastern Ave NE & Michigan Ave NE,"Weather/ Wind, services dropped",D-252331
+2026,28-Nov,15944,4,NW,OH,Vicinity of 32nd St NW & Oliver St NW,"Tree - Down, services dropped",D-252331
+2026,29-Apr,16003,6,SW,UG,Vicinity of 100 Q St SW,"Relay failure/bus tripped, services dropped",D-252331
+2026,29-Aug,15001,4,NW,OH,Vicinity of Blagden Ave NW & Allison St NW,"Tree down/broken pole, wires down, services dropped",D-252331
+2026,29-Jul,14133,3,NW,UG,Vicinity of Van Ness St NW & International Pl NW,"Equipment Failure/ Transformer, services dropped",D-252331
+2026,29-Jul,14135,3,NW,OH,Vicinity of 37th St NW & Tilden St NW,"Tree Down, services dropped",D-252331
+2026,29-Jul,14146,3,NW,OH,Vicinity of 31st St NW & Garfield St NW,"Tree Down, services dropped",D-252331
+2026,29-Jul,15013,5,NE,OH,Vicinity of Webster St NE & 2nd St NE,"Tree Down, services dropped",D-252331
+2026,29-Jun,15710,7,SE,OH,Vicinity of Southern Ave SE & Pennsylvania Ave SE,"Pole Fire, services dropped",D-252331
+2026,29-May,15166,8,SE,OH,Vicinity of Mississippi Ave SE & 13th St SE,"Bird/feeder tripped, wire down, services dropped",D-252331
+2026,29-Nov,16000,6,SW,OH,Vicinity of Canal St SW & O St SW,Tree - Limb / services dropped,D-252331
+2026,3-Aug,15710,7,NE,OH,4000 Block of Minnesota Ave NE,"Tree vine/blown fuses, services dropped",D-252331
+2026,3-Feb,15761,1,NW,UG,Vicinity of University Pl NW & Euclid St NW,Load/ services dropped,D-252331
+2026,3-Jul,14890,3,NW,OH,Vicinity of Western Ave NW & Livingston St NW,"Equipment Failure/ Switch, services dropped",D-252331
+2026,3-Jul,14890,3,NW,OH,Vicinity of Western Ave NW & Livingston St NW,"Equipment Failure/ Switch, services dropped",D-252331
+2026,3-Mar,14717,7,NE,OH,Vicinity of Kenilworth Terrace NE & Jay St NE,"Unknown/Breaker Trip, services dropped",D-252331
+2026,3-Nov,14135,3,NW,OH,Vicinity of Ellicott St NW & 30th St NW,Equipment Failure - Connection (Loose)/ service dropped,D-252331
+2026,3-Oct,14146,3,NW,OH,Vicinity of Benton Pl NW & 30th St NW,"Tree down/recloser tripped, wires down, broken pole, services dropp",D-252331
+2026,30-Jan,00118,7,SE,OH,Vicinity of Q St SE & Branch Ave SE,Foreign Contact/ services dropped,D-252331
+2026,30-Jul,00292,3,NW,UG,Vicinity of Rockwood Pkwy NW & Indian Ln NW,"Cable failure/feeder tripped, services dropped",D-252331
+2026,30-Jul,14022,5,NE,UG,Vicinity of 10th St NE & Kearny St NE,"Cable failure/feeder tripped, services dropped",D-252331
+2026,30-Mar,15764,2,NW,UG,Vicinity of 17th St NW & T St NW,Transformer failure/services dropped,D-252331
+2026,31-Aug,16018,5,NW,UG,Vicinity of 3rd St NW & Q St NW,"Cable failure/blown fuse, services dropped",D-252331
+2026,31-Jul,15702,6,NE,UG,Vicinity of C St NE & 7th St NE,"Equipment Failure/Cable, services dropped",D-252331
+2026,31-Jul,15706,7,NE,OH,Vicinity of Edson Pl NE & 45th St NE,"Equipment Failure/ Transformer, services dropped",D-252331
+2026,31-May,16000,6,SW,OH,Vicinity of 1st St SW & V St SW,"Squirrel/feeder tripped, services dropped",D-252331
+2026,31-Oct,15199,4,NW,UG,Vicinity of Elder St NW & Georgia Ave NW,"Equipment Failure/Cable, services dropped",D-252331
+2026,4-Feb,14009,5,NE,UG,Vicinity of 3rd St NE & U St NE,Manhole smoking -- Equipment failure/ services dropped,D-252331
+2026,4-Jul,14007,5,NE,OH,Vicinity of Randolph St NE & 17th Pl NE,"Tree down/blown fuses, wire down, services dropped",D-252331
+2026,4-Jun,15184,8,SE,UG,2730 Martin Luther King Jr Ave SE,Cable failure/service dropped,D-252331
+2026,4-Oct,15264,6,SE,OH,1125 G Street SE,"Unknown/feeder tripped, services dropped",D-252331
+2026,4-Sep,15335,1,NW,UG,1203 Clifton St NW,Cable cut/services dropped,D-252331
+2026,5-Aug,00365,7,SE,OH,Vicinity of E Street SE & 54th St SE,"Fire, services dropped",D-252331
+2026,5-Aug,15178,8,SE,OH,Vicinity of 13th St SE & W St SE,"Tree limb/blown fuses, services dropped",D-252331
+2026,5-Jan,15945,3,NW,OH,Vicinity of 43rd Pl NW & River Rd NW,"Tree on wires/fire, services dropped",D-252331
+2026,5-Jul,15943,3,NW,UG,Vicinity of Mansion Dr NW & Hillandale Dr NW,"Equipment Failure/transformer, services dropped",D-252331
+2026,5-Mar,14900,4,NW,OH,Vicinity of 31st Pl NW & Tennyson St NW,"Animal/Squirrel, services dropped",D-252331
+2026,5-May,15013,5,NE,OH,Vicinity of Taylor St NE & Harewood Rd NE,"Tree limb/feeder tripped, damaged crossarm, services d",D-252331
+2026,5-Sep,00368,7,NE,OH,Vicinity of Southern Ave SE & Fable St,"Wire failure/wire down, services dropped",D-252331
+2026,5-Sep,14003,5,NE,OH,Vicinity of Central Ave NE & Rhode Island Ave NE,"Unknown/recloser tripped, services dropped",D-252331
+2026,5-Sep,15014,4,NE,OH,Vicinity of 6100 1st Pl NE,Transformer failure/services dropped,D-252331
+2026,5-Sep,15702,6,NE,UG,Vicinity of F St NE & 11th St NE,Unknown/services dropped,D-252331
+2026,6-May,15176,8,SE,UG,Vicinity of MLK Jr Ave SE & Pomeroy Rd SE,"Unknown, services dropped",D-252331
+2026,6-Oct,16014,1,NW,UG,Vicinity of T St NW & 13th St NW,"Equipment Failure/Cable, services dropped",D-252331
+2026,6-Sep,00099,7,SE,OH,Vicinity of D St SE & 33rd St SE,Tree limb/services dropped,D-252331
+2026,6-Sep,00366,7,SE,OH,5359 Central Ave SE,Meter failure/service dropped,D-252331
+2026,6-Sep,14132,3,NW,OH,Vicinity of 2200 40th Pl NW,"Tree down/broken pole, services dropped",D-252331
+2026,7-Apr,14022,5,NE,OH,Vicinity of 7th St NE & Hamlin St NE,"Equipment failure/feeder tripped, wire down, services dro",D-252331
+2026,7-Apr,16079,4,NW,UG,1210 Quincy St NW,Cable failure/service dropped,D-252331
+2026,7-Aug,15701,5,NE,UG,Vicinity of M St NE & Bladensburg Rd NE,"Cable failure/blown fuse, services dropped",D-252331
+2026,7-Feb,14755,8,SE,OH,Vicinity of 1st St SE & Wayne Pl SE,"Weather/ Wind, services dropped",D-252331
+2026,7-Oct,16080,4,NW,UG,Vicinity of Randolph St NW & 14th St NW,"Equipment Failure/Cable, services dropped",D-252331
+2026,7-Sep,00380,7,SE,OH,Vicinity of 31st SE & G St SE,Tree down/services dropped,D-252331
+2026,8-Apr,15204W,2,NW,UG,Vicinity of 13th St NW & Q St NW,"Unknown/Breaker Trip, services dropped",D-252331
+2026,8-Aug,14786,6,NW,UG,Vicinity of 3rd St NW & K St NW,"Equipment Failure/Fuse, Services Dropped",D-252331
+2026,8-Aug,15197,4,NW,OH,Vicinity of Argyle Ter NW & Stepherd St NW,"Unknown, Breaker tripped/Services Dropped",D-252331
+2026,8-Jul,00476,3,NW,OH,Vicinity of Patterson St NW & Chevy Chase Pkwy NW,Crossarm failure/services dropped,D-252331
+2026,8-Jul,15706,7,NE,UG,4274 Benning Rd NE,Cable failure/services dropped,D-252331
+2026,8-Jul,16078,1,NW,UG,Vicinity of Lamont St NW & Sherman Ave NW,Cable failure/services dropped,D-252331
+2026,8-Jun,14713,5,NE,UG,Vicinity of 21st St NE & H St NE,"Bird/blown fuse, services dropped",D-252331
+2026,8-Mar,15197,4,NW,OH,Vicinity of 14th St NW & Webster St NW,"PAC splice failure/feeder tripped, wires down, services d",D-252331
+2026,9-Feb,15761,1,NW,UG,Vicinity of University Pl NW & Euclid St NW,"Load, services dropped",D-252331
+2026,9-Jan,00367,7,SE,UG,Vicinity of 53rd St SE & Bass Pl SE,"Cable failure/feeder tripped, services dropped",D-252331
+2026,9-Jan,14755,8,SW,OH,Vicinity of Atlantic St SW & South Capitol St SE,"Motor vehicle/broken pole, services dropped",D-252331
+2026,9-Mar,15021,4,NW,OH,Vicinity of Georgia Ave NW & Tuckerman St NW,"Connection failure/recloser tripped, services dropped",D-252331
+2026,"April 16, 2026",14758,8,SE,,Vicinity of Galveston St SW,,D-240304
+2026,"April 17, 2026",15170,8,SE,OH,2585 Naylor Rd SE,,D-240111
+2026,"April 21, 2026",00120,8,SE,OH,Vicinity of Southern Ave SE,,D-240305
+2026,"April 24, 2026",00323,8,SE,OH,Vicinity of Atlantic St SE,,D-240548
+2026,"April 27, 2026",14135,3,NW,OH,Vicinity of “37th” St NW,,D-240549
+2026,"August 13, 2026",15174,8,SE,OH,Vicinity of Stanton Rd SE,,D-247103
+2026,"August 16, 2026",15085,8,SE,OH,Vicinity of Wheeler Rd SE,,D-247519
+2026,"August 18, 2026",16018,3,NW,OH,Vicinity of 39th St NW,,D-247589
+2026,"August 2, 2026",15707,7,NE,OH,Vicinity of 48th St NE,,D-246522
+2026,"August 24, 2026",00383,7,SE,OH,Vicinity of Call Pl SE,,D-247824
+2026,"August 25, 2026",00167,7,,OH,3401 A St SE,,D-247825
+2026,"August 29, 2026",15001,4,NW,OH,Vicinity of Blagden Ave NW,,D-247861
+2026,"August 3, 2026",15710,7,NE,OH,4000 Block of Minnesota Ave NE,,D-246433
+2026,"August 7, 2026",15701,5,NE,UG,Vicinity of “M” St NE,,D-246577
+2026,"December 2, 2026",16087,1,NW,UG,Vicinity of 16 th St NW,,D-252226
+2026,"December 3, 2026",15996,2,NW,UG,Vicinity of Avon Pl NE,,D-252227
+2026,"December 8, 2026",15175,8,SE,OH,Vicinity of Wheeler Rd SE,,D-252333
+2026,"February 16, 2026",00060,3,NW,OH,2819 38th St NW,,D-236761
+2026,"February 2, 2026",00223,6,,UG,Vicinity of Pennsylvania Ave SE,,D-236423
+2026,"February 20, 2026",00128,3,NW,OH,Vicinity of “41st” St NW,,D-236930
+2026,"February 3, 2025",15761,1,NW,UG,Vicinity of University Pl NW,,D-236488
+2026,"February 4, 2026",14009,5,NE,UG,Vicinity of “3rd” St NE,,D-236505
+2026,"January 10, 2026",00367,7,SE,UG,Vicinity of “53rd” St SE,,D-235227
+2026,"January 21, 2026",14008,5,NE,OH,Vicinity of “14th” St NE,,D-235927
+2026,"January 30, 2026",00118,7,SE,OH,Vicinity of Q St SE,,D-236388
+2026,"January 5, 2026",15945,3,NW,OH,Vicinity of “43rd” Pl NW,,D-234888
+2026,"July 15, 2026",14200,5,NW,OH,Vicinity of 1st St NW,,D-245646
+2026,"July 20, 2026",14009,5,NE,UG,Vicinity of “7th” St NE,,D-245743
+2026,"July 3, 2026",14890,3,NW,OH,Vicinity of Southern Ave SE,,D-245425
+2026,"July 4, 2026",14007,5,NE,OH,Vicinity of Randolph St NE,,D-245095
+2026,"July 4, 2026",14007,5,NE,OH,Vicinity of Randolph St NE,,D-245496
+2026,"July 5, 2026",15943,3,NW,,Vicinity of Mansion Dr NW,,D-245493
+2026,"June 11, 2026",15171,8,SE,OH,Vicinity of 24th St SE,,D-243811
+2026,"June 21, 2026",15197,4,NW,OH,Vicinity of Quincy St NW,,D-244596
+2026,"June 25, 2026",14758,8,SW,UG,Vicinity of MLK Jr Ave SW,,D-244940
+2026,"June 25, 2026",14758,8,SW,UG,Vicinity of MLK Jr Ave SW,,D-244959
+2026,"June 26, 2026",15010,4,NW,OH,Vicinity of Oglethorpe St NW,,D-244960
+2026,"June 29, 2026",15710,7,,OH,Vicinity of Southern Ave SE,,D-245084
+2026,"June 29, 2026",15710,7,,OH,Vicinity of Southern Ave SE,,D-245085
+2026,"June 4, 2026",15184,8,SE,UG,2730 Martin Luther King Jr Ave SE,,D-243176
+2026,"June 8, 2026",14713,5,NE,UG,Vicinity of “21st” St NE,,D-243442
+2026,"March 22, 2026",15711,7,NE,UG,4800 Meade St NE,,D-238720
+2026,"March 24, 2026",14555,2,NW,UG,3232 & 3234 Prospect St NW,,D-238843
+2026,"March 26, 2026",16001,8,SE,UG,Vicinity of “3rd” St SE,,D-238993
+2026,"March 28, 2026",15801,3,NW,OH,Vicinity of Reservoir Rd NW,,D-239100
+2026,"March 3, 2026",14717,7,NE,OH,Vicinity of Kenilworth Terrace NE,,D-237981
+2026,"March 30, 2026",15764,2,NW,UG,Vicinity of “17th” St NW,,D-239105
+2026,"March 8, 2026",15197,4,NW,OH,Vicinity of “14th” St NW,,D-237979
+2026,"March 9, 2026",15021,4,NW,OH,Vicinity of Georgia Ave NW,,D-238294
+2026,"May 15, 2026",16079,1,NW,UG,Vicinity of Holmead Pl NW,,D-241422
+2026,"May 16, 2026",14016,5,NE,OH,Vicinity of Yost Pl NE,,D-241739
+2026,"May 17, 2026",15003,4,NW,OH,Vicinity of “4th” St NW,,D-241530
+2026,"May 19, 2026",14004,5,NE,UG,Vicinity of “2nd” St NE,,D-241636
+2026,"May 21, 2026",15943,2,,UG,Vicinity of Highwood Ct NW,,D-241915
+2026,"May 29, 2026",15166,8,SE,OH,Vicinity of Mississippi Ave SE,,D-242775
+2026,"May 6, 2026",15176,8,SE,,Vicinity of MLK Jr Ave SE,,D-241021
+2026,"November 1, 2026",14135,3,NW,OH,Vicinity of Ellicott St NW,,D-251378
+2026,"November 25, 2026",14717,7,NE,,Vicinity of Douglas St NE,,D-252163
+2026,"November 29, 2026",16000,6,SW,OH,Vicinity of Canal St SW,,D-252244
+2026,"November 3, 2026",14135,3,NW,OH,Vicinity of Ellicott St NW,,D-251379
+2026,"October 1, 2026",15171,8,SE,,1506 Mississippi Ave SE,,D-249362
+2026,"October 12, 2026",15179,7,SE,OH,Vicinity of 30th St SE,,D-249979
+2026,"October 2, 2026",15171,8,,OH,,,D-249371
+2026,"October 20, 2026",14004,7,NW,OH,Vicinity of Rhode Island Ave NW,,D-250255
+2026,"October 26, 2026",15197,4,NW,OH,Vicinity of Randolph St NW,,D-251044
+2026,"October 26, 2026",15199,4,NW,UG,Vicinity of Elder St NW,,D-251045
+2026,"October 3, 2026",14146,3,NW,OH,Vicinity of Benton Pl NW,,D-249372
+2026,"October 6, 2026",16014,1,NW,UG,Vicinity of T St NW,,D-249416
+2026,"October 7, 2026",16080,4,NW,UG,Vicinity of Randolph St NW,,D-249871
+2026,"September 10, 2026",15943,7,SE,OH,Vicinity of Minnesota Ave SE,,D-248476
+2026,"September 11, 2026",14713,5,NE,UG,Vicinity of Bennett Pl NE,,D-248490
+2026,"September 16, 2026",16014,2,NW,UG,1237 12th St NW,,D-248650
+2026,"September 2, 2026",14093,5,,OH,Vicinity of Queens Chapel Rd NE,,D-248191
+2026,"September 21, 2026",16003,6,SE,UG,Vicinity of 1st St SE,,D-248791
+2026,"September 24, 2026",15166,8,,OH,Vicinity of Lebaum St SE,,D-249075
+2026,"September 26, 2026",14135,3,NW,OH,Vicinity of 37th St NW,,D-249076
+2026,"September 4, 2026",15335,1,NW,UG,1203 Clifton St NW,,D-248410

@@ -1,0 +1,25 @@
+population,usage_band,kwh_low,kwh_high,accounts,percent_of_accounts,average_kwh_per_month,source_page,source_id
+"Residential not RAD, sample",>1000,1001,,3920,22.8,1525,9,B01
+"Residential not RAD, sample",901$1000,901,1000,966,5.6,948,9,B01
+"Residential not RAD, sample",801$900,801,900,1177,6.8,849,9,B01
+"Residential not RAD, sample",701$800,701,800,1452,8.4,751,9,B01
+"Residential not RAD, sample",601$700,601,700,1630,9.5,650,9,B01
+"Residential not RAD, sample",501$600,501,600,1772,10.3,550,9,B01
+"Residential not RAD, sample",401$500,401,500,1913,11.1,451,9,B01
+"Residential not RAD, sample",<=400,0,400,4360,25.4,261,9,B01
+RAD customers,>1000,1001,,4101,22.1,1382,9,B01
+RAD customers,901$1000,901,1000,1156,6.2,948,9,B01
+RAD customers,801$900,801,900,1463,7.9,849,9,B01
+RAD customers,701$800,701,800,1594,8.6,750,9,B01
+RAD customers,601$700,601,700,1898,10.2,649,9,B01
+RAD customers,501$600,501,600,2035,10.9,550,9,B01
+RAD customers,401$500,401,500,2230,12.0,450,9,B01
+RAD customers,<=400,0,400,4111,22.1,282,9,B01
+Property owners with senior or disabled tax relief,>1000,1001,,2677,17.7,1590,9,B01
+Property owners with senior or disabled tax relief,901$1000,901,1000,855,5.7,948,9,B01
+Property owners with senior or disabled tax relief,801$900,801,900,1074,7.1,848,9,B01
+Property owners with senior or disabled tax relief,701$800,701,800,1406,9.3,748,9,B01
+Property owners with senior or disabled tax relief,601$700,601,700,1723,11.4,648,9,B01
+Property owners with senior or disabled tax relief,501$600,501,600,1878,12.4,549,9,B01
+Property owners with senior or disabled tax relief,401$500,401,500,1816,12.0,450,9,B01
+Property owners with senior or disabled tax relief,<=400,0,400,3670,24.3,260,9,B01

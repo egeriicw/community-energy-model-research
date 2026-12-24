@@ -1,0 +1,670 @@
+feeder,substation_no,first_year,last_year,evidence_lines,distinct_sources,other_substations_seen,status
+29,12,2015,2015,1,1,,one report only
+31,13,2014,2014,1,1,,one report only
+37,12,2014,2015,3,1,,one report only
+43,12,2019,2019,1,1,,one report only
+52,152,2015,2023,4,3,,"consistent, 2+ reports"
+53,13,2014,2015,8,1,,one report only
+56,8,2015,2026,11,9,,"consistent, 2+ reports"
+57,12,2015,2015,1,1,,one report only
+58,12,2015,2025,4,4,,"consistent, 2+ reports"
+59,12,2015,2015,3,1,,one report only
+60,FULTON,2014,2023,5,3,,"consistent, 2+ reports"
+63,90,2015,2025,5,4,,"consistent, 2+ reports"
+64,61,2015,2023,8,3,,"consistent, 2+ reports"
+65,90,2015,2019,7,2,"38 (2023-2023, n=1)",conflict between tables or real transfer
+66,13,2019,2019,2,1,,one report only
+74,12,2015,2015,2,1,,one report only
+75,61,2014,2023,11,3,,"consistent, 2+ reports"
+76,13,2014,2015,7,1,,one report only
+82,90,2014,2025,8,4,"92 (2018-2018, n=1)",consistent except equipment-team list
+84,13,2014,2015,6,1,,one report only
+86,13,2015,2015,3,1,,one report only
+87,61,2014,2023,9,3,,"consistent, 2+ reports"
+91,12,2015,2015,1,1,,one report only
+94,12,2014,2015,5,1,,one report only
+96,8,2017,2017,3,2,,"consistent, 2+ reports"
+97,70,2014,2023,16,8,,"consistent, 2+ reports"
+99,71,2015,2025,13,7,,"consistent, 2+ reports"
+101,90,2015,2023,7,3,,"consistent, 2+ reports"
+102,90,2014,2025,9,4,"92 (2018-2018, n=1)",consistent except equipment-team list
+104,FULTON,2019,2023,2,2,,"consistent, 2+ reports"
+117,92,2014,2025,14,8,,"consistent, 2+ reports"
+118,71,2014,2025,16,9,,"consistent, 2+ reports"
+119,181,2015,2023,10,7,,"consistent, 2+ reports"
+120,181,2014,2026,26,15,,"consistent, 2+ reports"
+122,130,2015,2015,1,1,,one report only
+128,90,2014,2025,11,7,"146 (2014-2015, n=2)",consistent except equipment-team list
+132,61,2014,2025,22,7,,"consistent, 2+ reports"
+133,89,2017,2024,6,5,"92 (2014-2025, n=16)",conflict between tables or real transfer
+138,12,2015,2015,1,1,,one report only
+139,12,2014,2014,3,1,,one report only
+140,13,2014,2015,9,1,,one report only
+141,13,2014,2015,4,1,,one report only
+144,93,2014,2023,10,5,,"consistent, 2+ reports"
+147,13,2014,2014,3,1,,one report only
+152,58,2016,2026,17,13,"71 (2016-2026, n=12)",two-substation 4 kV primary network feeder
+157,70,2014,2014,1,1,,one report only
+164,181,2014,2023,9,5,,"consistent, 2+ reports"
+165,181,2014,2023,8,5,,"consistent, 2+ reports"
+166,12,2014,2014,1,1,,one report only
+167,70,2014,2023,15,8,,"consistent, 2+ reports"
+177,8,2014,2018,12,6,,"consistent, 2+ reports"
+178,64,2014,2023,11,7,,"consistent, 2+ reports"
+181,145,2014,2023,10,6,,"consistent, 2+ reports"
+183,181,2015,2026,23,15,,"consistent, 2+ reports"
+199,FULTON,2019,2019,1,1,,one report only
+205,70,2014,2026,25,13,"30 (2016-2026, n=13)",two-substation 4 kV primary network feeder
+208,28,2014,2025,4,3,,"consistent, 2+ reports"
+209,28,2014,2015,2,2,,"consistent, 2+ reports"
+210,28,2014,2015,3,2,,"consistent, 2+ reports"
+211,28,2014,2025,6,4,,"consistent, 2+ reports"
+212,28,2014,2015,10,2,,"consistent, 2+ reports"
+218,126,2014,2018,3,3,,"consistent, 2+ reports"
+221,28,2014,2014,1,1,,one report only
+223,28,2014,2015,3,2,,"consistent, 2+ reports"
+227,28,2014,2024,18,7,,"consistent, 2+ reports"
+228,28,2014,2024,14,8,,"consistent, 2+ reports"
+229,28,2014,2024,17,7,,"consistent, 2+ reports"
+230,126,2014,2018,12,4,,"consistent, 2+ reports"
+232,126,2014,2018,4,4,,"consistent, 2+ reports"
+233,126,2014,2018,7,4,,"consistent, 2+ reports"
+234,130,2014,2015,4,1,,one report only
+237,28,2014,2014,1,1,,one report only
+244,100,2017,2025,11,8,,"consistent, 2+ reports"
+258,28,2014,2014,1,1,,one report only
+292,61,2014,2023,13,3,,"consistent, 2+ reports"
+294,64,2015,2023,6,4,,"consistent, 2+ reports"
+308,38,2014,2024,15,9,"93 (2016-2022, n=11); 146 (2019-2025, n=3)",two-substation 4 kV primary network feeder
+309,90,2014,2025,10,7,,"consistent, 2+ reports"
+310,38,2025,2025,1,1,,one report only
+323,181,2015,2023,7,4,,"consistent, 2+ reports"
+324,181,2015,2023,11,7,,"consistent, 2+ reports"
+327,58,2015,2026,27,15,"111 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+328,58,2014,2026,25,15,"100 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+329,181,2015,2023,9,4,,"consistent, 2+ reports"
+332,64,2017,2023,4,3,,"consistent, 2+ reports"
+333,181,2014,2026,24,15,,"consistent, 2+ reports"
+343,64,2014,2017,6,3,,"consistent, 2+ reports"
+345,150,2014,2025,15,9,"161 (2014-2015, n=3)",consistent except equipment-team list
+347,150,2014,2025,21,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+348,150,2014,2025,10,8,"161 (2014-2015, n=3)",consistent except equipment-team list
+349,150,2014,2025,13,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+364,8,2017,2017,3,2,,"consistent, 2+ reports"
+365,48,2016,2026,23,14,"58 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+366,30,2016,2026,16,13,"48 (2016-2026, n=13)",two-substation 4 kV primary network feeder
+367,48,2014,2025,20,9,,"consistent, 2+ reports"
+368,48,2015,2026,30,15,"100 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+369,48,2014,2025,19,9,,"consistent, 2+ reports"
+370,126,2014,2018,6,4,,"consistent, 2+ reports"
+371,126,2014,2018,3,3,,"consistent, 2+ reports"
+372,30,2016,2026,13,11,"48 (2016-2026, n=13)",two-substation 4 kV primary network feeder
+380,71,2014,2025,9,7,,"consistent, 2+ reports"
+381,58,2017,2024,9,6,,"consistent, 2+ reports"
+383,48,2014,2025,15,9,,"consistent, 2+ reports"
+385,48,2014,2025,22,9,,"consistent, 2+ reports"
+386,48,2015,2025,19,9,,"consistent, 2+ reports"
+387,48,2015,2025,16,9,,"consistent, 2+ reports"
+388,48,2014,2026,28,15,,"consistent, 2+ reports"
+389,48,2014,2014,1,1,,one report only
+394,90,2014,2025,9,6,,"consistent, 2+ reports"
+411,64,2017,2023,4,3,,"consistent, 2+ reports"
+413,38,2017,2024,6,5,"90 (2018-2018, n=4); 146 (2025-2025, n=1)",conflict between tables or real transfer
+414,38,2017,2024,6,5,"89 (2014-2025, n=6)",conflict between tables or real transfer
+416,38,2017,2018,5,4,"89 (2014-2025, n=4)",conflict between tables or real transfer
+451,100,2014,2026,20,13,"111 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+467,146,2014,2015,6,3,"92 (2018-2023, n=2)",conflict between tables or real transfer
+476,89,2014,2026,25,14,"146 (2016-2026, n=11)",two-substation 4 kV primary network feeder
+479,150,2014,2025,17,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+480,64,2014,2017,8,3,,"consistent, 2+ reports"
+481,40,2014,2024,13,7,,"consistent, 2+ reports"
+482,40,2015,2024,12,6,,"consistent, 2+ reports"
+484,40,2014,2018,4,3,,"consistent, 2+ reports"
+485,40,2014,2024,13,7,,"consistent, 2+ reports"
+488,40,2014,2024,13,7,,"consistent, 2+ reports"
+489,40,2015,2024,12,6,,"consistent, 2+ reports"
+490,40,2014,2024,12,7,,"consistent, 2+ reports"
+491,40,2014,2024,9,7,,"consistent, 2+ reports"
+494,150,2014,2025,16,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+495,150,2014,2025,16,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+496,150,2014,2025,13,10,"161 (2014-2015, n=3)",consistent except equipment-team list
+499,150,2014,2025,11,8,"161 (2014-2015, n=3)",consistent except equipment-team list
+14001,133,2014,2015,6,1,,one report only
+14002,133,2023,2026,2,2,,"consistent, 2+ reports"
+14003,133,2024,2026,4,3,,"consistent, 2+ reports"
+14004,133,2014,2015,11,1,,one report only
+14005,133,2014,2026,10,6,,"consistent, 2+ reports"
+14006,133,2014,2026,24,8,,"consistent, 2+ reports"
+14007,133,2014,2026,15,5,,"consistent, 2+ reports"
+14008,133,2014,2026,15,5,,"consistent, 2+ reports"
+14009,133,2014,2026,13,5,,"consistent, 2+ reports"
+14010,133,2023,2026,2,2,,"consistent, 2+ reports"
+14014,133,2014,2026,29,13,,"consistent, 2+ reports"
+14015,133,2014,2026,22,13,,"consistent, 2+ reports"
+14016,133,2014,2026,19,11,,"consistent, 2+ reports"
+14017,133,2014,2026,12,5,,"consistent, 2+ reports"
+14019,133,2017,2026,5,4,,"consistent, 2+ reports"
+14020,133,2017,2026,5,4,,"consistent, 2+ reports"
+14021,133,2023,2026,2,2,,"consistent, 2+ reports"
+14022,133,2021,2026,5,3,,"consistent, 2+ reports"
+14023,133,2014,2026,16,7,,"consistent, 2+ reports"
+14031,134,2015,2026,30,14,,"consistent, 2+ reports"
+14032,134,2016,2026,17,13,,"consistent, 2+ reports"
+14033,134,2016,2026,17,13,,"consistent, 2+ reports"
+14035,134,2014,2026,37,14,,"consistent, 2+ reports"
+14054,13,2014,2023,25,6,,"consistent, 2+ reports"
+14055,7,2014,2023,9,7,,"consistent, 2+ reports"
+14057,13,2014,2018,20,3,,"consistent, 2+ reports"
+14058,7,2014,2023,7,5,,"consistent, 2+ reports"
+14093,133,2014,2026,13,4,,"consistent, 2+ reports"
+14102,148,2016,2026,18,13,,"consistent, 2+ reports"
+14120,B,2015,2015,1,1,,one report only
+14132,129,2014,2023,21,9,,"consistent, 2+ reports"
+14133,129,2014,2023,15,8,,"consistent, 2+ reports"
+14134,129,2014,2023,7,6,,"consistent, 2+ reports"
+14135,129,2014,2023,18,7,,"consistent, 2+ reports"
+14136,129,2014,2023,15,8,,"consistent, 2+ reports"
+14138,129,2014,2014,2,1,,one report only
+14139,129,2014,2023,7,6,,"consistent, 2+ reports"
+14140,129,2014,2023,7,6,,"consistent, 2+ reports"
+14141,129,2014,2015,2,2,,"consistent, 2+ reports"
+14142,129,2014,2015,2,2,,"consistent, 2+ reports"
+14143,129,2014,2015,2,2,,"consistent, 2+ reports"
+14144,129,2014,2015,2,2,,"consistent, 2+ reports"
+14144R,129,2023,2023,1,1,,one report only
+14145,129,2014,2023,12,7,,"consistent, 2+ reports"
+14146,129,2014,2023,17,8,,"consistent, 2+ reports"
+14147,129,2014,2015,2,2,,"consistent, 2+ reports"
+14148,129,2014,2015,2,2,,"consistent, 2+ reports"
+14149,129,2014,2015,2,2,,"consistent, 2+ reports"
+14150,129,2014,2023,10,8,,"consistent, 2+ reports"
+14158,7,2014,2025,18,7,,"consistent, 2+ reports"
+14159,7,2015,2023,9,7,,"consistent, 2+ reports"
+14176,124,2014,2014,1,1,,one report only
+14177,124,2014,2014,1,1,,one report only
+14197,12,2014,2014,1,1,,one report only
+14198,12,2014,2014,1,1,,one report only
+14200,133,2014,2026,25,9,,"consistent, 2+ reports"
+14251,159,2021,2021,1,1,,one report only
+14252,159,2021,2021,1,1,,one report only
+14253,159,2021,2021,1,1,,one report only
+14255,159,2021,2021,1,1,,one report only
+14256,159,2021,2021,1,1,,one report only
+14257,159,2021,2021,1,1,,one report only
+14258,159,2021,2021,1,1,,one report only
+14259,159,2021,2021,1,1,,one report only
+14260,159,2021,2021,1,1,,one report only
+14261,159,2014,2026,38,12,,"consistent, 2+ reports"
+14263,156,2016,2026,18,13,,"consistent, 2+ reports"
+14270,156,2021,2026,7,6,,"consistent, 2+ reports"
+14271,156,2016,2026,24,13,,"consistent, 2+ reports"
+14289,GM,2018,2019,8,4,,"consistent, 2+ reports"
+14296,GM,2019,2019,2,1,,one report only
+14297,GM,2019,2019,2,1,,one report only
+14301,129,2014,2015,5,3,,"consistent, 2+ reports"
+14302,129,2014,2015,2,2,,"consistent, 2+ reports"
+14303,129,2014,2015,2,2,,"consistent, 2+ reports"
+14304,129,2014,2015,2,2,,"consistent, 2+ reports"
+14305,129,2014,2015,2,2,,"consistent, 2+ reports"
+14306,129,2014,2015,2,2,,"consistent, 2+ reports"
+14321,129,2014,2015,3,3,,"consistent, 2+ reports"
+14322,129,2014,2015,2,2,,"consistent, 2+ reports"
+14323,129,2014,2015,2,2,,"consistent, 2+ reports"
+14324,129,2014,2015,2,2,,"consistent, 2+ reports"
+14325,129,2014,2015,2,2,,"consistent, 2+ reports"
+14326,129,2014,2015,2,2,,"consistent, 2+ reports"
+14327,129,2014,2015,6,3,,"consistent, 2+ reports"
+14328,129,2014,2015,3,3,,"consistent, 2+ reports"
+14329,129,2014,2015,2,2,,"consistent, 2+ reports"
+14330,129,2014,2015,2,2,,"consistent, 2+ reports"
+14351,38,2014,2015,2,2,,"consistent, 2+ reports"
+14352,38,2014,2026,13,13,,"consistent, 2+ reports"
+14360,2,2014,2016,3,3,,"consistent, 2+ reports"
+14361,2,2014,2016,3,3,,"consistent, 2+ reports"
+14362,2,2014,2016,3,3,,"consistent, 2+ reports"
+14363,2,2014,2016,3,3,,"consistent, 2+ reports"
+14364,2,2014,2016,3,3,,"consistent, 2+ reports"
+14365,2,2014,2016,3,3,,"consistent, 2+ reports"
+14366,2,2014,2016,3,3,,"consistent, 2+ reports"
+14367,2,2014,2016,3,3,,"consistent, 2+ reports"
+14368,2,2014,2016,3,3,,"consistent, 2+ reports"
+14369,2,2014,2016,3,3,,"consistent, 2+ reports"
+14370,2,2014,2016,3,3,,"consistent, 2+ reports"
+14371,2,2014,2016,3,3,,"consistent, 2+ reports"
+14372,2,2014,2016,4,4,,"consistent, 2+ reports"
+14373,2,2014,2016,3,3,,"consistent, 2+ reports"
+14374,2,2014,2016,3,3,,"consistent, 2+ reports"
+14375,2,2014,2016,3,3,,"consistent, 2+ reports"
+14376,2,2014,2016,3,3,,"consistent, 2+ reports"
+14377,2,2014,2016,3,3,,"consistent, 2+ reports"
+14390,2,2014,2016,3,3,,"consistent, 2+ reports"
+14391,2,2014,2016,3,3,,"consistent, 2+ reports"
+14392,2,2014,2016,3,3,,"consistent, 2+ reports"
+14393,2,2014,2016,3,3,,"consistent, 2+ reports"
+14394,2,2014,2016,3,3,,"consistent, 2+ reports"
+14395,2,2014,2016,3,3,,"consistent, 2+ reports"
+14396W,2,2015,2016,2,2,,"consistent, 2+ reports"
+14396R,2,2015,2016,2,2,,"consistent, 2+ reports"
+14396,2,2014,2014,1,1,,one report only
+14397W,2,2015,2016,2,2,,"consistent, 2+ reports"
+14397R,2,2015,2016,2,2,,"consistent, 2+ reports"
+14397,2,2014,2014,1,1,,one report only
+14398,2,2014,2016,3,3,,"consistent, 2+ reports"
+14399,2,2014,2016,3,3,,"consistent, 2+ reports"
+14400,2,2014,2016,3,3,,"consistent, 2+ reports"
+14401,B,2015,2015,2,1,,one report only
+14404,B,2014,2015,4,1,,one report only
+14406,B,2015,2015,1,1,,one report only
+14407,B,2015,2015,1,1,,one report only
+14409,B,2014,2014,1,1,,one report only
+14410,B,2014,2014,1,1,,one report only
+14414,161,2014,2015,2,2,"146 (2014-2014, n=1)",consistent except equipment-team list
+14415,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14416,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14417,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14418,161,2014,2015,3,2,"146 (2014-2014, n=1)",consistent except equipment-team list
+14419,161,2014,2014,2,2,"146 (2014-2014, n=1)",consistent except equipment-team list
+14421,124,2014,2014,1,1,,one report only
+14422,124,2014,2014,1,1,,one report only
+14423,124,2014,2014,1,1,,one report only
+14424,124,2014,2015,3,2,,"consistent, 2+ reports"
+14425,124,2014,2014,1,1,,one report only
+14426,124,2014,2014,2,2,,"consistent, 2+ reports"
+14427,2,2014,2016,3,3,,"consistent, 2+ reports"
+14428,2,2014,2016,3,3,,"consistent, 2+ reports"
+14429,2,2014,2016,3,3,,"consistent, 2+ reports"
+14431,124,2014,2014,1,1,,one report only
+14432,124,2014,2014,1,1,,one report only
+14433,124,2014,2014,1,1,,one report only
+14434,124,2014,2014,1,1,,one report only
+14435,124,2014,2014,1,1,,one report only
+14436,124,2014,2014,1,1,,one report only
+14501,21,2014,2015,2,2,"2 (2017-2018, n=2); 38 (2014-2015, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14502,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14503,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14504,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14505,21,2014,2015,3,3,"2 (2017-2018, n=2)",consistent except equipment-team list
+14506,21,2014,2015,3,3,"2 (2017-2018, n=2)",consistent except equipment-team list
+14507,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14508,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14509,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14510,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14511,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14512,21,2014,2015,2,2,"2 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+14516,52,2015,2017,3,3,,"consistent, 2+ reports"
+14517,52,2016,2017,2,2,,"consistent, 2+ reports"
+14518,52,2016,2017,2,2,,"consistent, 2+ reports"
+14519,52,2016,2017,2,2,,"consistent, 2+ reports"
+14520,52,2015,2017,3,3,,"consistent, 2+ reports"
+14521,52,2016,2017,2,2,,"consistent, 2+ reports"
+14524,25,2014,2015,2,1,,one report only
+14531,7,2015,2015,1,1,,one report only
+14535,7,2014,2015,3,1,,one report only
+14541,124,2014,2014,2,2,,"consistent, 2+ reports"
+14542,124,2014,2026,2,2,,"consistent, 2+ reports"
+14543,124,2014,2014,1,1,,one report only
+14544,124,2014,2014,1,1,,one report only
+14545,124,2014,2014,1,1,,one report only
+14546,124,2014,2014,1,1,,one report only
+14548,12,2014,2014,1,1,,one report only
+14549,12,2014,2014,1,1,,one report only
+14550,12,2014,2014,1,1,,one report only
+14551,12,2014,2014,1,1,,one report only
+14552,12,2014,2014,1,1,,one report only
+14553,12,2014,2014,1,1,,one report only
+14554,12,2014,2014,1,1,,one report only
+14555,12,2014,2015,5,2,,"consistent, 2+ reports"
+14556,12,2014,2014,1,1,,one report only
+14557,12,2014,2014,1,1,,one report only
+14558,12,2014,2014,2,2,,"consistent, 2+ reports"
+14559,12,2014,2014,2,2,,"consistent, 2+ reports"
+14581,124,2014,2026,4,3,,"consistent, 2+ reports"
+14582,124,2014,2014,1,1,,one report only
+14583,124,2014,2014,1,1,,one report only
+14584,124,2014,2014,1,1,,one report only
+14585,124,2014,2014,1,1,,one report only
+14586,124,2014,2014,1,1,,one report only
+14593,9,2016,2026,11,11,,"consistent, 2+ reports"
+14595,9,2016,2026,11,11,,"consistent, 2+ reports"
+14615W,52,2016,2017,2,2,,"consistent, 2+ reports"
+14615R,52,2016,2017,2,2,,"consistent, 2+ reports"
+14616W,52,2016,2017,2,2,,"consistent, 2+ reports"
+14616R,52,2016,2017,2,2,,"consistent, 2+ reports"
+14617,52,2016,2017,2,2,,"consistent, 2+ reports"
+14618W,52,2016,2017,2,2,,"consistent, 2+ reports"
+14618R,52,2016,2017,2,2,,"consistent, 2+ reports"
+14619,52,2016,2017,2,2,,"consistent, 2+ reports"
+14624,129,2014,2015,2,2,,"consistent, 2+ reports"
+14625,129,2014,2015,2,2,,"consistent, 2+ reports"
+14626,129,2014,2015,2,2,,"consistent, 2+ reports"
+14628,38,2014,2015,2,2,,"consistent, 2+ reports"
+14629,38,2014,2015,2,2,,"consistent, 2+ reports"
+14631,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14632,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14633,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14634,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14635,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14636,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14650,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14651,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14652,161,2014,2014,1,1,"2 (2015-2016, n=2); 146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14653,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14654,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14655,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14656,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14661,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14662,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14663,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14664,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14665,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14666,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14667,161,2014,2014,1,1,"146 (2014-2014, n=1)",equipment-team lists disagree; settled by group-mates in the outage log
+14674,74,2015,2015,1,1,,one report only
+14691,2,2014,2016,3,3,,"consistent, 2+ reports"
+14692,2,2014,2014,1,1,,one report only
+14693,2,2014,2016,3,3,,"consistent, 2+ reports"
+14694,2,2014,2016,3,3,,"consistent, 2+ reports"
+14695,2,2014,2016,3,3,,"consistent, 2+ reports"
+14696,2,2014,2016,3,3,,"consistent, 2+ reports"
+14700,8,2014,2017,11,3,,"consistent, 2+ reports"
+14701,8,2014,2023,16,3,,"consistent, 2+ reports"
+14702,8,2014,2023,12,3,,"consistent, 2+ reports"
+14703,8,2017,2017,3,2,,"consistent, 2+ reports"
+14707,8,2023,2023,1,1,,one report only
+14709,8,2017,2023,4,3,,"consistent, 2+ reports"
+14711,7,2020,2023,2,2,,"consistent, 2+ reports"
+14712,7,2014,2021,27,2,,"consistent, 2+ reports"
+14713,7,2014,2023,39,8,,"consistent, 2+ reports"
+14715,7,2017,2025,11,6,,"consistent, 2+ reports"
+14716,7,2014,2023,9,7,,"consistent, 2+ reports"
+14717,7,2014,2026,48,15,,"consistent, 2+ reports"
+14718,8,2014,2023,7,5,,"consistent, 2+ reports"
+14719,8,2018,2023,5,4,,"consistent, 2+ reports"
+14722,13,2014,2018,15,3,,"consistent, 2+ reports"
+14723,13,2015,2018,3,3,,"consistent, 2+ reports"
+14724,13,2015,2018,3,3,,"consistent, 2+ reports"
+14725,13,2015,2018,3,3,,"consistent, 2+ reports"
+14726,13,2015,2018,2,2,,"consistent, 2+ reports"
+14727,13,2015,2018,2,2,,"consistent, 2+ reports"
+14728,13,2015,2018,2,2,,"consistent, 2+ reports"
+14729,13,2014,2018,21,3,,"consistent, 2+ reports"
+14731,25,2014,2015,13,1,,one report only
+14732,25,2014,2015,8,1,,one report only
+14733,25,2014,2015,7,1,,one report only
+14736,25,2015,2015,6,1,,one report only
+14751,168,2018,2018,1,1,,one report only
+14752,168,2014,2025,18,7,,"consistent, 2+ reports"
+14753,168,2014,2023,16,7,,"consistent, 2+ reports"
+14754,168,2018,2018,1,1,,one report only
+14755,168,2014,2023,20,7,,"consistent, 2+ reports"
+14756,168,2015,2023,7,5,,"consistent, 2+ reports"
+14758,168,2014,2026,35,14,,"consistent, 2+ reports"
+14765,77,2014,2023,15,2,,"consistent, 2+ reports"
+14766,77,2014,2023,10,3,,"consistent, 2+ reports"
+14767,77,2014,2023,17,4,,"consistent, 2+ reports"
+14768,77,2016,2026,12,11,,"consistent, 2+ reports"
+14769,77,2018,2025,7,6,,"consistent, 2+ reports"
+14782,13,2015,2018,2,2,,"consistent, 2+ reports"
+14783,13,2015,2018,2,2,,"consistent, 2+ reports"
+14786,161,2014,2019,7,3,"146 (2014-2014, n=1)",consistent except equipment-team list
+14787,161,2014,2024,12,3,"146 (2014-2014, n=1)",consistent except equipment-team list
+14788,161,2014,2015,7,2,"146 (2014-2014, n=1)",consistent except equipment-team list
+14804,7,2014,2014,1,1,,one report only
+14806,7,2017,2023,5,3,,"consistent, 2+ reports"
+14808,7,2023,2023,1,1,,one report only
+14809,7,2014,2023,4,2,,"consistent, 2+ reports"
+14811,7,2014,2023,10,5,,"consistent, 2+ reports"
+14812,7,2018,2023,5,4,,"consistent, 2+ reports"
+14813,7,2017,2023,4,3,,"consistent, 2+ reports"
+14890,38,2014,2026,31,16,,"consistent, 2+ reports"
+14891,38,2014,2025,10,9,,"consistent, 2+ reports"
+14892,38,2014,2015,3,3,,"consistent, 2+ reports"
+14893,38,2014,2026,13,13,,"consistent, 2+ reports"
+14894,38,2014,2018,7,6,,"consistent, 2+ reports"
+14895,38,2014,2015,2,2,,"consistent, 2+ reports"
+14896,38,2014,2026,20,15,,"consistent, 2+ reports"
+14897,38,2014,2015,2,2,,"consistent, 2+ reports"
+14898,38,2014,2015,2,2,,"consistent, 2+ reports"
+14899,38,2014,2015,2,2,,"consistent, 2+ reports"
+14900,38,2014,2026,46,16,,"consistent, 2+ reports"
+14949,154,2016,2026,11,11,,"consistent, 2+ reports"
+14979,183,2016,2026,20,13,,"consistent, 2+ reports"
+14987,183,2016,2026,13,11,,"consistent, 2+ reports"
+15001,190,2014,2024,46,9,,"consistent, 2+ reports"
+15002,190,2022,2022,1,1,,one report only
+15003,190,2019,2019,3,1,"40 (2024-2024, n=1)",conflict between tables or real transfer
+15004,190,2014,2025,5,2,,"consistent, 2+ reports"
+15005,190,2026,2026,1,1,,one report only
+15006,190,2014,2025,33,9,,"consistent, 2+ reports"
+15007,190,2017,2024,13,6,,"consistent, 2+ reports"
+15008,190,2014,2024,14,7,,"consistent, 2+ reports"
+15009,190,2014,2024,31,7,,"consistent, 2+ reports"
+15010,190,2014,2024,32,7,,"consistent, 2+ reports"
+15011,190,2014,2024,35,7,,"consistent, 2+ reports"
+15012,190,2014,2024,54,8,,"consistent, 2+ reports"
+15013,190,2014,2026,35,10,,"consistent, 2+ reports"
+15014,190,2014,2024,27,8,,"consistent, 2+ reports"
+15015,190,2014,2024,39,9,,"consistent, 2+ reports"
+15016,190,2014,2024,32,8,,"consistent, 2+ reports"
+15018,190,2019,2024,4,3,,"consistent, 2+ reports"
+15021,190,2014,2024,34,10,,"consistent, 2+ reports"
+15082,59,2016,2026,19,13,,"consistent, 2+ reports"
+15083,59,2021,2021,1,1,,one report only
+15084,59,2021,2021,1,1,,one report only
+15085,59,2014,2026,37,14,,"consistent, 2+ reports"
+15086,59,2016,2026,19,13,,"consistent, 2+ reports"
+15087,59,2021,2021,1,1,,one report only
+15088,59,2021,2021,1,1,,one report only
+15089,59,2021,2021,1,1,,one report only
+15090,59,2016,2026,19,13,,"consistent, 2+ reports"
+15091,59,2021,2021,1,1,,one report only
+15092,59,2021,2021,1,1,,one report only
+15094,175,2016,2026,22,13,,"consistent, 2+ reports"
+15100,175,2016,2026,18,13,,"consistent, 2+ reports"
+15103,175,2025,2026,2,2,,"consistent, 2+ reports"
+15130,15,2014,2026,41,14,,"consistent, 2+ reports"
+15131,15,2016,2026,18,13,,"consistent, 2+ reports"
+15132,15,2016,2026,18,13,,"consistent, 2+ reports"
+15165,136,2015,2026,12,7,,"consistent, 2+ reports"
+15166,136,2014,2026,27,10,,"consistent, 2+ reports"
+15167,136,2017,2026,7,6,,"consistent, 2+ reports"
+15168,136,2017,2026,7,6,,"consistent, 2+ reports"
+15169,136,2014,2026,12,7,,"consistent, 2+ reports"
+15170,136,2014,2026,34,10,,"consistent, 2+ reports"
+15171,136,2014,2026,42,15,,"consistent, 2+ reports"
+15172,136,2014,2026,32,10,,"consistent, 2+ reports"
+15173,136,2014,2026,21,10,,"consistent, 2+ reports"
+15174,136,2014,2026,36,11,,"consistent, 2+ reports"
+15175,136,2014,2026,27,10,,"consistent, 2+ reports"
+15176,136,2019,2026,7,6,,"consistent, 2+ reports"
+15177,136,2014,2026,27,10,,"consistent, 2+ reports"
+15178,136,2023,2026,3,2,,"consistent, 2+ reports"
+15179,136,2023,2026,2,2,,"consistent, 2+ reports"
+15180,136,2026,2026,1,1,,one report only
+15181,136,2026,2026,1,1,,one report only
+15182,136,2026,2026,1,1,,one report only
+15184,136,2026,2026,1,1,,one report only
+15197,190,2014,2024,35,9,,"consistent, 2+ reports"
+15198,27,2014,2026,32,14,,"consistent, 2+ reports"
+15199,27,2014,2026,33,14,,"consistent, 2+ reports"
+15200,27,2016,2026,13,11,,"consistent, 2+ reports"
+15201W,52,2016,2017,2,2,,"consistent, 2+ reports"
+15201R,52,2016,2017,2,2,,"consistent, 2+ reports"
+15202W,52,2016,2017,2,2,,"consistent, 2+ reports"
+15202R,52,2016,2017,2,2,,"consistent, 2+ reports"
+15203W,52,2016,2017,2,2,,"consistent, 2+ reports"
+15203R,52,2016,2017,2,2,,"consistent, 2+ reports"
+15204W,52,2016,2025,4,4,,"consistent, 2+ reports"
+15204R,52,2014,2024,23,4,,"consistent, 2+ reports"
+15206,52,2014,2017,10,3,,"consistent, 2+ reports"
+15207W,52,2016,2024,3,3,,"consistent, 2+ reports"
+15207R,52,2014,2026,10,5,,"consistent, 2+ reports"
+15245,2,2014,2014,1,1,,one report only
+15247,15,2024,2025,3,2,,"consistent, 2+ reports"
+15264,27,2016,2026,21,13,,"consistent, 2+ reports"
+15294,18,2014,2015,2,2,,"consistent, 2+ reports"
+15295,18,2014,2015,2,2,,"consistent, 2+ reports"
+15296,18,2014,2015,2,2,,"consistent, 2+ reports"
+15297,18,2014,2015,2,2,,"consistent, 2+ reports"
+15298,18,2014,2015,2,2,,"consistent, 2+ reports"
+15299,18,2014,2015,2,2,,"consistent, 2+ reports"
+15301,18,2014,2015,2,2,,"consistent, 2+ reports"
+15302,18,2014,2015,2,2,,"consistent, 2+ reports"
+15303,18,2014,2015,2,2,,"consistent, 2+ reports"
+15304,18,2014,2015,2,2,,"consistent, 2+ reports"
+15305,18,2014,2015,2,2,,"consistent, 2+ reports"
+15306,18,2014,2015,2,2,,"consistent, 2+ reports"
+15307,18,2014,2015,2,2,,"consistent, 2+ reports"
+15308,18,2014,2015,3,3,,"consistent, 2+ reports"
+15309,18,2014,2015,2,2,,"consistent, 2+ reports"
+15310,18,2014,2015,2,2,,"consistent, 2+ reports"
+15311,18,2014,2015,2,2,,"consistent, 2+ reports"
+15312,18,2014,2015,3,3,,"consistent, 2+ reports"
+15314,52,2016,2017,2,2,,"consistent, 2+ reports"
+15315,52,2016,2017,2,2,,"consistent, 2+ reports"
+15316,52,2016,2017,2,2,,"consistent, 2+ reports"
+15317,52,2016,2017,2,2,,"consistent, 2+ reports"
+15318,52,2016,2017,2,2,,"consistent, 2+ reports"
+15319,52,2016,2017,2,2,,"consistent, 2+ reports"
+15321,52,2016,2017,2,2,,"consistent, 2+ reports"
+15322,52,2016,2017,2,2,,"consistent, 2+ reports"
+15323,52,2014,2017,3,3,,"consistent, 2+ reports"
+15324,52,2016,2017,2,2,,"consistent, 2+ reports"
+15325,52,2016,2017,2,2,,"consistent, 2+ reports"
+15326,52,2016,2017,2,2,,"consistent, 2+ reports"
+15327,52,2015,2017,3,3,,"consistent, 2+ reports"
+15328,52,2016,2017,2,2,,"consistent, 2+ reports"
+15329,52,2016,2017,2,2,,"consistent, 2+ reports"
+15330,52,2016,2017,2,2,,"consistent, 2+ reports"
+15331,52,2014,2017,3,3,,"consistent, 2+ reports"
+15332,52,2016,2017,2,2,,"consistent, 2+ reports"
+15333,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15334,10,2014,2016,5,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15335,10,2014,2016,4,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15337,10,2014,2015,6,1,,one report only
+15338,10,2014,2015,2,1,,one report only
+15339,10,2014,2016,4,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15340,10,2014,2016,2,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15341,10,2015,2016,2,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15342,10,2014,2015,3,1,,one report only
+15343,10,2015,2015,1,1,,one report only
+15370,197,2014,2015,2,1,,one report only
+15371,197,2015,2015,1,1,,one report only
+15385,197,2015,2015,1,1,,one report only
+15401,12,2014,2014,3,2,,"consistent, 2+ reports"
+15402,12,2014,2014,2,2,,"consistent, 2+ reports"
+15403,12,2014,2015,2,2,,"consistent, 2+ reports"
+15404,12,2014,2014,1,1,,one report only
+15405,12,2014,2014,1,1,,one report only
+15406,12,2014,2014,1,1,,one report only
+15407,12,2014,2014,1,1,,one report only
+15408,12,2014,2014,1,1,,one report only
+15409,12,2014,2014,1,1,,one report only
+15410,12,2014,2014,1,1,,one report only
+15411,12,2014,2014,1,1,,one report only
+15422,197,2014,2015,2,1,,one report only
+15445,52,2016,2017,2,2,,"consistent, 2+ reports"
+15446,52,2016,2017,2,2,,"consistent, 2+ reports"
+15447,52,2016,2017,2,2,,"consistent, 2+ reports"
+15448,52,2016,2017,2,2,,"consistent, 2+ reports"
+15449,52,2016,2017,2,2,,"consistent, 2+ reports"
+15450,52,2016,2017,2,2,,"consistent, 2+ reports"
+15452,212,2014,2014,1,1,,one report only
+15454,212,2014,2015,4,1,,one report only
+15455,212,2015,2015,1,1,,one report only
+15457,212,2018,2023,5,4,,"consistent, 2+ reports"
+15458,212,2017,2025,11,6,,"consistent, 2+ reports"
+15459,212,2017,2025,7,6,,"consistent, 2+ reports"
+15461,212,2014,2015,12,1,,one report only
+15462,212,2014,2015,7,1,,one report only
+15467,212,2014,2014,1,1,,one report only
+15501,77,2016,2026,11,11,,"consistent, 2+ reports"
+15502,77,2016,2026,11,11,,"consistent, 2+ reports"
+15503,77,2016,2026,11,11,,"consistent, 2+ reports"
+15504,77,2016,2026,11,11,,"consistent, 2+ reports"
+15505,77,2021,2026,6,6,,"consistent, 2+ reports"
+15506,77,2016,2026,11,11,,"consistent, 2+ reports"
+15598,B,2014,2014,1,1,,one report only
+15601,18,2014,2015,2,2,,"consistent, 2+ reports"
+15603,18,2014,2015,2,2,,"consistent, 2+ reports"
+15604,18,2014,2015,2,2,,"consistent, 2+ reports"
+15605,18,2014,2015,2,2,,"consistent, 2+ reports"
+15606,18,2014,2015,2,2,,"consistent, 2+ reports"
+15607,18,2014,2015,2,2,,"consistent, 2+ reports"
+15609,18,2014,2015,2,2,,"consistent, 2+ reports"
+15610,18,2014,2015,2,2,,"consistent, 2+ reports"
+15611,18,2014,2015,2,2,,"consistent, 2+ reports"
+15613,18,2014,2015,2,2,,"consistent, 2+ reports"
+15614,18,2014,2015,2,2,,"consistent, 2+ reports"
+15615,18,2014,2015,2,2,,"consistent, 2+ reports"
+15616,18,2014,2015,2,2,,"consistent, 2+ reports"
+15619,18,2014,2015,2,2,,"consistent, 2+ reports"
+15620,18,2014,2015,2,2,,"consistent, 2+ reports"
+15621,18,2014,2015,2,2,,"consistent, 2+ reports"
+15622,18,2014,2015,2,2,,"consistent, 2+ reports"
+15623,18,2014,2015,2,2,,"consistent, 2+ reports"
+15624,18,2014,2015,2,2,,"consistent, 2+ reports"
+15631,136,2024,2024,1,1,,one report only
+15632,136,2017,2026,7,6,,"consistent, 2+ reports"
+15637,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15638,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15639,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15648,77,2016,2026,9,9,,"consistent, 2+ reports"
+15649,77,2016,2026,9,9,,"consistent, 2+ reports"
+15661,168,2018,2018,1,1,,one report only
+15662,168,2018,2018,1,1,,one report only
+15683,52,2016,2017,2,2,,"consistent, 2+ reports"
+15701,7,2014,2024,40,9,,"consistent, 2+ reports"
+15702,7,2014,2024,19,4,,"consistent, 2+ reports"
+15703,7,2014,2015,22,1,,one report only
+15705,7,2014,2026,35,11,,"consistent, 2+ reports"
+15706,7,2014,2023,26,4,,"consistent, 2+ reports"
+15707,7,2014,2025,33,6,,"consistent, 2+ reports"
+15708,7,2014,2015,13,1,,one report only
+15709,7,2014,2025,27,7,,"consistent, 2+ reports"
+15710,7,2014,2023,23,6,,"consistent, 2+ reports"
+15711,7,2014,2026,12,7,,"consistent, 2+ reports"
+15755,B,2014,2018,14,6,,"consistent, 2+ reports"
+15756,B,2014,2018,20,6,,"consistent, 2+ reports"
+15757,B,2014,2015,13,1,,one report only
+15758,B,2014,2015,6,1,,one report only
+15761,10,2014,2016,7,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15762,10,2014,2016,14,2,"52 (2017-2018, n=2)",consistent except equipment-team list
+15763,10,2014,2026,5,3,"52 (2017-2018, n=2)",consistent except equipment-team list
+15764,10,2014,2026,12,3,,"consistent, 2+ reports"
+15767,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15768,10,2016,2016,1,1,"52 (2017-2018, n=2)",equipment-team lists disagree; settled by group-mates in the outage log
+15769,10,2014,2015,9,1,,one report only
+15770,10,2014,2015,10,1,,one report only
+15777,10,2024,2024,1,1,,one report only
+15801,77,2014,2023,14,5,,"consistent, 2+ reports"
+15867,129,2014,2023,15,5,,"consistent, 2+ reports"
+15871,18,2014,2015,2,2,,"consistent, 2+ reports"
+15872,18,2014,2015,2,2,,"consistent, 2+ reports"
+15874,18,2014,2026,11,4,,"consistent, 2+ reports"
+15875,18,2014,2024,14,4,,"consistent, 2+ reports"
+15930,38,2014,2015,2,2,,"consistent, 2+ reports"
+15943,129,2014,2023,17,4,,"consistent, 2+ reports"
+15944,129,2014,2026,12,11,,"consistent, 2+ reports"
+15945,129,2014,2023,23,5,,"consistent, 2+ reports"
+15946,129,2014,2023,3,3,,"consistent, 2+ reports"
+15947,129,2014,2023,3,3,,"consistent, 2+ reports"
+15948,129,2014,2015,2,2,,"consistent, 2+ reports"
+15949,129,2014,2023,6,4,,"consistent, 2+ reports"
+15950,129,2014,2023,11,4,,"consistent, 2+ reports"
+15985,13,2015,2018,2,2,,"consistent, 2+ reports"
+15986,13,2014,2018,14,3,,"consistent, 2+ reports"
+15996,12,2014,2015,6,2,,"consistent, 2+ reports"
+15997,12,2014,2025,9,4,,"consistent, 2+ reports"
+15998,12,2014,2014,1,1,,one report only
+16000,223,2019,2026,4,4,,"consistent, 2+ reports"
+16001,223,2019,2025,3,3,,"consistent, 2+ reports"
+16002,223,2020,2020,1,1,,one report only
+16003,223,2020,2022,2,2,,"consistent, 2+ reports"
+16018,230,2026,2026,1,1,,one report only
+16079,13,2025,2025,1,1,,one report only
+16087,13,2026,2026,1,1,,one report only
+71167,71,2015,2015,1,1,,one report only
+92082,92,2014,2014,1,1,,one report only
+93075,93,2015,2015,3,1,,one report only
+93394,93,2015,2015,2,1,,one report only

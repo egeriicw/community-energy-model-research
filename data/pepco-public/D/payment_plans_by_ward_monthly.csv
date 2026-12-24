@@ -1,0 +1,3835 @@
+month,customer_class,ward,measure,value,source_id
+Oct-23,Non Low Income,All,customers,4998.0,D-202767
+Nov-23,Non Low Income,All,customers,5523.0,D-202767
+Dec-23,Non Low Income,All,customers,5213.0,D-202767
+Jan-24,Non Low Income,All,customers,5381.0,D-202767
+Feb-24,Non Low Income,All,customers,5500.0,D-202767
+Mar-24,Non Low Income,All,customers,5678.0,D-202767
+Oct-23,Non Low Income,Ward 1,customers,654.0,D-202767
+Nov-23,Non Low Income,Ward 1,customers,692.0,D-202767
+Dec-23,Non Low Income,Ward 1,customers,694.0,D-202767
+Jan-24,Non Low Income,Ward 1,customers,717.0,D-202767
+Feb-24,Non Low Income,Ward 1,customers,776.0,D-202767
+Mar-24,Non Low Income,Ward 1,customers,758.0,D-202767
+Oct-23,Non Low Income,Ward 2,customers,20.0,D-202767
+Nov-23,Non Low Income,Ward 2,customers,19.0,D-202767
+Dec-23,Non Low Income,Ward 2,customers,21.0,D-202767
+Jan-24,Non Low Income,Ward 2,customers,21.0,D-202767
+Feb-24,Non Low Income,Ward 2,customers,22.0,D-202767
+Mar-24,Non Low Income,Ward 2,customers,19.0,D-202767
+Oct-23,Non Low Income,Ward 3,customers,93.0,D-202767
+Nov-23,Non Low Income,Ward 3,customers,114.0,D-202767
+Dec-23,Non Low Income,Ward 3,customers,114.0,D-202767
+Jan-24,Non Low Income,Ward 3,customers,119.0,D-202767
+Feb-24,Non Low Income,Ward 3,customers,116.0,D-202767
+Mar-24,Non Low Income,Ward 3,customers,119.0,D-202767
+Oct-23,Non Low Income,Ward 4,customers,544.0,D-202767
+Nov-23,Non Low Income,Ward 4,customers,739.0,D-202767
+Dec-23,Non Low Income,Ward 4,customers,719.0,D-202767
+Jan-24,Non Low Income,Ward 4,customers,574.0,D-202767
+Feb-24,Non Low Income,Ward 4,customers,695.0,D-202767
+Mar-24,Non Low Income,Ward 4,customers,756.0,D-202767
+Oct-23,Non Low Income,Ward 5,customers,1197.0,D-202767
+Nov-23,Non Low Income,Ward 5,customers,1259.0,D-202767
+Dec-23,Non Low Income,Ward 5,customers,1187.0,D-202767
+Jan-24,Non Low Income,Ward 5,customers,1346.0,D-202767
+Feb-24,Non Low Income,Ward 5,customers,1306.0,D-202767
+Mar-24,Non Low Income,Ward 5,customers,1374.0,D-202767
+Oct-23,Non Low Income,Ward 6,customers,87.0,D-202767
+Nov-23,Non Low Income,Ward 6,customers,75.0,D-202767
+Dec-23,Non Low Income,Ward 6,customers,68.0,D-202767
+Jan-24,Non Low Income,Ward 6,customers,92.0,D-202767
+Feb-24,Non Low Income,Ward 6,customers,93.0,D-202767
+Mar-24,Non Low Income,Ward 6,customers,94.0,D-202767
+Oct-23,Non Low Income,Ward 7,customers,971.0,D-202767
+Nov-23,Non Low Income,Ward 7,customers,1062.0,D-202767
+Dec-23,Non Low Income,Ward 7,customers,978.0,D-202767
+Jan-24,Non Low Income,Ward 7,customers,1026.0,D-202767
+Feb-24,Non Low Income,Ward 7,customers,1046.0,D-202767
+Mar-24,Non Low Income,Ward 7,customers,1095.0,D-202767
+Oct-23,Non Low Income,Ward 8,customers,1391.0,D-202767
+Nov-23,Non Low Income,Ward 8,customers,1528.0,D-202767
+Dec-23,Non Low Income,Ward 8,customers,1316.0,D-202767
+Jan-24,Non Low Income,Ward 8,customers,1424.0,D-202767
+Feb-24,Non Low Income,Ward 8,customers,1377.0,D-202767
+Mar-24,Non Low Income,Ward 8,customers,1428.0,D-202767
+Oct-23,Non Low Income,Not Available,customers,41.0,D-202767
+Nov-23,Non Low Income,Not Available,customers,35.0,D-202767
+Dec-23,Non Low Income,Not Available,customers,116.0,D-202767
+Jan-24,Non Low Income,Not Available,customers,62.0,D-202767
+Feb-24,Non Low Income,Not Available,customers,69.0,D-202767
+Mar-24,Non Low Income,Not Available,customers,35.0,D-202767
+Oct-23,Low Income,All,customers,1619.0,D-202767
+Nov-23,Low Income,All,customers,1467.0,D-202767
+Dec-23,Low Income,All,customers,1371.0,D-202767
+Jan-24,Low Income,All,customers,1431.0,D-202767
+Feb-24,Low Income,All,customers,1529.0,D-202767
+Mar-24,Low Income,All,customers,1645.0,D-202767
+Oct-23,Low Income,Ward 1,customers,197.0,D-202767
+Nov-23,Low Income,Ward 1,customers,196.0,D-202767
+Dec-23,Low Income,Ward 1,customers,163.0,D-202767
+Jan-24,Low Income,Ward 1,customers,162.0,D-202767
+Feb-24,Low Income,Ward 1,customers,203.0,D-202767
+Mar-24,Low Income,Ward 1,customers,218.0,D-202767
+Oct-23,Low Income,Ward 2,customers,3.0,D-202767
+Nov-23,Low Income,Ward 2,customers,2.0,D-202767
+Dec-23,Low Income,Ward 2,customers,2.0,D-202767
+Jan-24,Low Income,Ward 2,customers,2.0,D-202767
+Feb-24,Low Income,Ward 2,customers,4.0,D-202767
+Mar-24,Low Income,Ward 2,customers,4.0,D-202767
+Oct-23,Low Income,Ward 3,customers,10.0,D-202767
+Nov-23,Low Income,Ward 3,customers,9.0,D-202767
+Dec-23,Low Income,Ward 3,customers,10.0,D-202767
+Jan-24,Low Income,Ward 3,customers,9.0,D-202767
+Feb-24,Low Income,Ward 3,customers,12.0,D-202767
+Mar-24,Low Income,Ward 3,customers,17.0,D-202767
+Oct-23,Low Income,Ward 4,customers,120.0,D-202767
+Nov-23,Low Income,Ward 4,customers,136.0,D-202767
+Dec-23,Low Income,Ward 4,customers,127.0,D-202767
+Jan-24,Low Income,Ward 4,customers,96.0,D-202767
+Feb-24,Low Income,Ward 4,customers,124.0,D-202767
+Mar-24,Low Income,Ward 4,customers,149.0,D-202767
+Oct-23,Low Income,Ward 5,customers,363.0,D-202767
+Nov-23,Low Income,Ward 5,customers,359.0,D-202767
+Dec-23,Low Income,Ward 5,customers,317.0,D-202767
+Jan-24,Low Income,Ward 5,customers,336.0,D-202767
+Feb-24,Low Income,Ward 5,customers,330.0,D-202767
+Mar-24,Low Income,Ward 5,customers,387.0,D-202767
+Oct-23,Low Income,Ward 6,customers,13.0,D-202767
+Nov-23,Low Income,Ward 6,customers,14.0,D-202767
+Dec-23,Low Income,Ward 6,customers,12.0,D-202767
+Jan-24,Low Income,Ward 6,customers,15.0,D-202767
+Feb-24,Low Income,Ward 6,customers,14.0,D-202767
+Mar-24,Low Income,Ward 6,customers,15.0,D-202767
+Oct-23,Low Income,Ward 7,customers,373.0,D-202767
+Nov-23,Low Income,Ward 7,customers,327.0,D-202767
+Dec-23,Low Income,Ward 7,customers,311.0,D-202767
+Jan-24,Low Income,Ward 7,customers,350.0,D-202767
+Feb-24,Low Income,Ward 7,customers,347.0,D-202767
+Mar-24,Low Income,Ward 7,customers,353.0,D-202767
+Oct-23,Low Income,Ward 8,customers,540.0,D-202767
+Nov-23,Low Income,Ward 8,customers,422.0,D-202767
+Dec-23,Low Income,Ward 8,customers,406.0,D-202767
+Jan-24,Low Income,Ward 8,customers,452.0,D-202767
+Feb-24,Low Income,Ward 8,customers,483.0,D-202767
+Mar-24,Low Income,Ward 8,customers,502.0,D-202767
+Oct-23,Low Income,Not Available,customers,0,D-202767
+Nov-23,Low Income,Not Available,customers,2.0,D-202767
+Dec-23,Low Income,Not Available,customers,23.0,D-202767
+Jan-24,Low Income,Not Available,customers,9.0,D-202767
+Feb-24,Low Income,Not Available,customers,12.0,D-202767
+Mar-24,Low Income,Not Available,customers,0,D-202767
+Oct-23,SCI,All,customers,194.0,D-202767
+Nov-23,SCI,All,customers,231.0,D-202767
+Dec-23,SCI,All,customers,213.0,D-202767
+Jan-24,SCI,All,customers,223.0,D-202767
+Feb-24,SCI,All,customers,221.0,D-202767
+Mar-24,SCI,All,customers,254.0,D-202767
+Oct-23,SCI,Ward 1,customers,44.0,D-202767
+Nov-23,SCI,Ward 1,customers,53.0,D-202767
+Dec-23,SCI,Ward 1,customers,43.0,D-202767
+Jan-24,SCI,Ward 1,customers,50.0,D-202767
+Feb-24,SCI,Ward 1,customers,54.0,D-202767
+Mar-24,SCI,Ward 1,customers,54.0,D-202767
+Oct-23,SCI,Ward 2,customers,9.0,D-202767
+Nov-23,SCI,Ward 2,customers,14.0,D-202767
+Dec-23,SCI,Ward 2,customers,5.0,D-202767
+Jan-24,SCI,Ward 2,customers,7.0,D-202767
+Feb-24,SCI,Ward 2,customers,5.0,D-202767
+Mar-24,SCI,Ward 2,customers,6.0,D-202767
+Oct-23,SCI,Ward 3,customers,15.0,D-202767
+Nov-23,SCI,Ward 3,customers,22.0,D-202767
+Dec-23,SCI,Ward 3,customers,20.0,D-202767
+Jan-24,SCI,Ward 3,customers,19.0,D-202767
+Feb-24,SCI,Ward 3,customers,14.0,D-202767
+Mar-24,SCI,Ward 3,customers,22.0,D-202767
+Oct-23,SCI,Ward 4,customers,28.0,D-202767
+Nov-23,SCI,Ward 4,customers,34.0,D-202767
+Dec-23,SCI,Ward 4,customers,36.0,D-202767
+Jan-24,SCI,Ward 4,customers,29.0,D-202767
+Feb-24,SCI,Ward 4,customers,33.0,D-202767
+Mar-24,SCI,Ward 4,customers,43.0,D-202767
+Oct-23,SCI,Ward 5,customers,49.0,D-202767
+Nov-23,SCI,Ward 5,customers,52.0,D-202767
+Dec-23,SCI,Ward 5,customers,54.0,D-202767
+Jan-24,SCI,Ward 5,customers,54.0,D-202767
+Feb-24,SCI,Ward 5,customers,58.0,D-202767
+Mar-24,SCI,Ward 5,customers,58.0,D-202767
+Oct-23,SCI,Ward 6,customers,1.0,D-202767
+Nov-23,SCI,Ward 6,customers,1.0,D-202767
+Dec-23,SCI,Ward 6,customers,2.0,D-202767
+Jan-24,SCI,Ward 6,customers,2.0,D-202767
+Feb-24,SCI,Ward 6,customers,2.0,D-202767
+Mar-24,SCI,Ward 6,customers,6.0,D-202767
+Oct-23,SCI,Ward 7,customers,26.0,D-202767
+Nov-23,SCI,Ward 7,customers,27.0,D-202767
+Dec-23,SCI,Ward 7,customers,27.0,D-202767
+Jan-24,SCI,Ward 7,customers,29.0,D-202767
+Feb-24,SCI,Ward 7,customers,27.0,D-202767
+Mar-24,SCI,Ward 7,customers,31.0,D-202767
+Oct-23,SCI,Ward 8,customers,17.0,D-202767
+Nov-23,SCI,Ward 8,customers,23.0,D-202767
+Dec-23,SCI,Ward 8,customers,19.0,D-202767
+Jan-24,SCI,Ward 8,customers,28.0,D-202767
+Feb-24,SCI,Ward 8,customers,24.0,D-202767
+Mar-24,SCI,Ward 8,customers,30.0,D-202767
+Oct-23,SCI,Not Available,customers,5.0,D-202767
+Nov-23,SCI,Not Available,customers,5.0,D-202767
+Dec-23,SCI,Not Available,customers,7.0,D-202767
+Jan-24,SCI,Not Available,customers,5.0,D-202767
+Feb-24,SCI,Not Available,customers,4.0,D-202767
+Mar-24,SCI,Not Available,customers,4.0,D-202767
+Oct-23,LCI,All,customers,21.0,D-202767
+Nov-23,LCI,All,customers,24.0,D-202767
+Dec-23,LCI,All,customers,28.0,D-202767
+Jan-24,LCI,All,customers,23.0,D-202767
+Feb-24,LCI,All,customers,30.0,D-202767
+Mar-24,LCI,All,customers,30.0,D-202767
+Oct-23,LCI,Ward 1,customers,7.0,D-202767
+Nov-23,LCI,Ward 1,customers,9.0,D-202767
+Dec-23,LCI,Ward 1,customers,7.0,D-202767
+Jan-24,LCI,Ward 1,customers,7.0,D-202767
+Feb-24,LCI,Ward 1,customers,13.0,D-202767
+Mar-24,LCI,Ward 1,customers,12.0,D-202767
+Oct-23,LCI,Ward 2,customers,4.0,D-202767
+Nov-23,LCI,Ward 2,customers,3.0,D-202767
+Dec-23,LCI,Ward 2,customers,4.0,D-202767
+Jan-24,LCI,Ward 2,customers,4.0,D-202767
+Feb-24,LCI,Ward 2,customers,2.0,D-202767
+Mar-24,LCI,Ward 2,customers,6.0,D-202767
+Oct-23,LCI,Ward 3,customers,1.0,D-202767
+Nov-23,LCI,Ward 3,customers,0,D-202767
+Dec-23,LCI,Ward 3,customers,2.0,D-202767
+Jan-24,LCI,Ward 3,customers,1.0,D-202767
+Feb-24,LCI,Ward 3,customers,3.0,D-202767
+Mar-24,LCI,Ward 3,customers,3.0,D-202767
+Oct-23,LCI,Ward 4,customers,1.0,D-202767
+Nov-23,LCI,Ward 4,customers,3.0,D-202767
+Dec-23,LCI,Ward 4,customers,5.0,D-202767
+Jan-24,LCI,Ward 4,customers,4.0,D-202767
+Feb-24,LCI,Ward 4,customers,2.0,D-202767
+Mar-24,LCI,Ward 4,customers,2.0,D-202767
+Oct-23,LCI,Ward 5,customers,4.0,D-202767
+Nov-23,LCI,Ward 5,customers,3.0,D-202767
+Dec-23,LCI,Ward 5,customers,4.0,D-202767
+Jan-24,LCI,Ward 5,customers,3.0,D-202767
+Feb-24,LCI,Ward 5,customers,3.0,D-202767
+Mar-24,LCI,Ward 5,customers,4.0,D-202767
+Oct-23,LCI,Ward 6,customers,0,D-202767
+Nov-23,LCI,Ward 6,customers,1.0,D-202767
+Dec-23,LCI,Ward 6,customers,2.0,D-202767
+Jan-24,LCI,Ward 6,customers,1.0,D-202767
+Feb-24,LCI,Ward 6,customers,2.0,D-202767
+Mar-24,LCI,Ward 6,customers,0,D-202767
+Oct-23,LCI,Ward 7,customers,1.0,D-202767
+Nov-23,LCI,Ward 7,customers,4.0,D-202767
+Dec-23,LCI,Ward 7,customers,3.0,D-202767
+Jan-24,LCI,Ward 7,customers,3.0,D-202767
+Feb-24,LCI,Ward 7,customers,1.0,D-202767
+Mar-24,LCI,Ward 7,customers,1.0,D-202767
+Oct-23,LCI,Ward 8,customers,3.0,D-202767
+Nov-23,LCI,Ward 8,customers,1.0,D-202767
+Dec-23,LCI,Ward 8,customers,1.0,D-202767
+Jan-24,LCI,Ward 8,customers,0,D-202767
+Feb-24,LCI,Ward 8,customers,3.0,D-202767
+Mar-24,LCI,Ward 8,customers,2.0,D-202767
+Oct-23,LCI,Not Available,customers,0,D-202767
+Nov-23,LCI,Not Available,customers,0,D-202767
+Dec-23,LCI,Not Available,customers,0,D-202767
+Jan-24,LCI,Not Available,customers,0,D-202767
+Feb-24,LCI,Not Available,customers,1.0,D-202767
+Mar-24,LCI,Not Available,customers,0,D-202767
+Oct-23,Non Low Income,All,usd,3476287.0,D-202767
+Nov-23,Non Low Income,All,usd,3777160.0,D-202767
+Dec-23,Non Low Income,All,usd,3518910.0,D-202767
+Jan-24,Non Low Income,All,usd,3586391.0,D-202767
+Feb-24,Non Low Income,All,usd,3674251.0,D-202767
+Mar-24,Non Low Income,All,usd,4055862.0,D-202767
+Oct-23,Non Low Income,Ward 1,usd,415346.36,D-202767
+Nov-23,Non Low Income,Ward 1,usd,426729.79,D-202767
+Dec-23,Non Low Income,Ward 1,usd,424908.99,D-202767
+Jan-24,Non Low Income,Ward 1,usd,460591.56,D-202767
+Feb-24,Non Low Income,Ward 1,usd,485829.0,D-202767
+Mar-24,Non Low Income,Ward 1,usd,502953.0,D-202767
+Oct-23,Non Low Income,Ward 2,usd,14726.81,D-202767
+Nov-23,Non Low Income,Ward 2,usd,12147.29,D-202767
+Dec-23,Non Low Income,Ward 2,usd,12907.66,D-202767
+Jan-24,Non Low Income,Ward 2,usd,13062.16,D-202767
+Feb-24,Non Low Income,Ward 2,usd,12583.0,D-202767
+Mar-24,Non Low Income,Ward 2,usd,14901.0,D-202767
+Oct-23,Non Low Income,Ward 3,usd,101419.89,D-202767
+Nov-23,Non Low Income,Ward 3,usd,112565.74,D-202767
+Dec-23,Non Low Income,Ward 3,usd,156738.58,D-202767
+Jan-24,Non Low Income,Ward 3,usd,131138.9,D-202767
+Feb-24,Non Low Income,Ward 3,usd,110272.0,D-202767
+Mar-24,Non Low Income,Ward 3,usd,113311.0,D-202767
+Oct-23,Non Low Income,Ward 4,usd,364586.91,D-202767
+Nov-23,Non Low Income,Ward 4,usd,472108.82,D-202767
+Dec-23,Non Low Income,Ward 4,usd,433227.59,D-202767
+Jan-24,Non Low Income,Ward 4,usd,340403.53,D-202767
+Feb-24,Non Low Income,Ward 4,usd,438228.0,D-202767
+Mar-24,Non Low Income,Ward 4,usd,501229.0,D-202767
+Oct-23,Non Low Income,Ward 5,usd,766314.27,D-202767
+Nov-23,Non Low Income,Ward 5,usd,789192.72,D-202767
+Dec-23,Non Low Income,Ward 5,usd,722314.9,D-202767
+Jan-24,Non Low Income,Ward 5,usd,835616.37,D-202767
+Feb-24,Non Low Income,Ward 5,usd,803096.0,D-202767
+Mar-24,Non Low Income,Ward 5,usd,916204.0,D-202767
+Oct-23,Non Low Income,Ward 6,usd,52512.24,D-202767
+Nov-23,Non Low Income,Ward 6,usd,44633.11,D-202767
+Dec-23,Non Low Income,Ward 6,usd,40130.34,D-202767
+Jan-24,Non Low Income,Ward 6,usd,55302.92,D-202767
+Feb-24,Non Low Income,Ward 6,usd,47872.0,D-202767
+Mar-24,Non Low Income,Ward 6,usd,65019.0,D-202767
+Oct-23,Non Low Income,Ward 7,usd,690268.26,D-202767
+Nov-23,Non Low Income,Ward 7,usd,736227.66,D-202767
+Dec-23,Non Low Income,Ward 7,usd,654337.14,D-202767
+Jan-24,Non Low Income,Ward 7,usd,656202.83,D-202767
+Feb-24,Non Low Income,Ward 7,usd,702780.0,D-202767
+Mar-24,Non Low Income,Ward 7,usd,781656.0,D-202767
+Oct-23,Non Low Income,Ward 8,usd,1047064.66,D-202767
+Nov-23,Non Low Income,Ward 8,usd,1159867.14,D-202767
+Dec-23,Non Low Income,Ward 8,usd,998640.97,D-202767
+Jan-24,Non Low Income,Ward 8,usd,1058089.36,D-202767
+Feb-24,Non Low Income,Ward 8,usd,1026361.0,D-202767
+Mar-24,Non Low Income,Ward 8,usd,1141377.0,D-202767
+Oct-23,Non Low Income,Not Available,usd,24048.05,D-202767
+Nov-23,Non Low Income,Not Available,usd,23688.03,D-202767
+Dec-23,Non Low Income,Not Available,usd,75704.29,D-202767
+Jan-24,Non Low Income,Not Available,usd,35983.46,D-202767
+Feb-24,Non Low Income,Not Available,usd,47231.0,D-202767
+Mar-24,Non Low Income,Not Available,usd,19210.0,D-202767
+Oct-23,Low Income,All,usd,1475101.63,D-202767
+Nov-23,Low Income,All,usd,1301167.76,D-202767
+Dec-23,Low Income,All,usd,1176121.88,D-202767
+Jan-24,Low Income,All,usd,1253698.0,D-202767
+Feb-24,Low Income,All,usd,1384720.2,D-202767
+Mar-24,Low Income,All,usd,1547166.03,D-202767
+Oct-23,Low Income,Ward 1,usd,154032.98,D-202767
+Nov-23,Low Income,Ward 1,usd,141111.86,D-202767
+Dec-23,Low Income,Ward 1,usd,118029.65,D-202767
+Jan-24,Low Income,Ward 1,usd,118649.0,D-202767
+Feb-24,Low Income,Ward 1,usd,149237.0,D-202767
+Mar-24,Low Income,Ward 1,usd,159951.0,D-202767
+Oct-23,Low Income,Ward 2,usd,1186.72,D-202767
+Nov-23,Low Income,Ward 2,usd,834.32,D-202767
+Dec-23,Low Income,Ward 2,usd,432.72,D-202767
+Jan-24,Low Income,Ward 2,usd,375.0,D-202767
+Feb-24,Low Income,Ward 2,usd,1195.0,D-202767
+Mar-24,Low Income,Ward 2,usd,2284.0,D-202767
+Oct-23,Low Income,Ward 3,usd,8746.21,D-202767
+Nov-23,Low Income,Ward 3,usd,4010.67,D-202767
+Dec-23,Low Income,Ward 3,usd,8117.16,D-202767
+Jan-24,Low Income,Ward 3,usd,7324.0,D-202767
+Feb-24,Low Income,Ward 3,usd,6316.0,D-202767
+Mar-24,Low Income,Ward 3,usd,18332.0,D-202767
+Oct-23,Low Income,Ward 4,usd,104504.05,D-202767
+Nov-23,Low Income,Ward 4,usd,107682.87,D-202767
+Dec-23,Low Income,Ward 4,usd,90550.8,D-202767
+Jan-24,Low Income,Ward 4,usd,74300.0,D-202767
+Feb-24,Low Income,Ward 4,usd,96365.0,D-202767
+Mar-24,Low Income,Ward 4,usd,123464.0,D-202767
+Oct-23,Low Income,Ward 5,usd,327398.73,D-202767
+Nov-23,Low Income,Ward 5,usd,290014.89,D-202767
+Dec-23,Low Income,Ward 5,usd,262770.22,D-202767
+Jan-24,Low Income,Ward 5,usd,259396.0,D-202767
+Feb-24,Low Income,Ward 5,usd,256875.0,D-202767
+Mar-24,Low Income,Ward 5,usd,312477.0,D-202767
+Oct-23,Low Income,Ward 6,usd,9340.93,D-202767
+Nov-23,Low Income,Ward 6,usd,7621.32,D-202767
+Dec-23,Low Income,Ward 6,usd,7114.6,D-202767
+Jan-24,Low Income,Ward 6,usd,7388.0,D-202767
+Feb-24,Low Income,Ward 6,usd,11998.0,D-202767
+Mar-24,Low Income,Ward 6,usd,13047.0,D-202767
+Oct-23,Low Income,Ward 7,usd,331118.05,D-202767
+Nov-23,Low Income,Ward 7,usd,314314.85,D-202767
+Dec-23,Low Income,Ward 7,usd,297211.54,D-202767
+Jan-24,Low Income,Ward 7,usd,343050.0,D-202767
+Feb-24,Low Income,Ward 7,usd,351420.0,D-202767
+Mar-24,Low Income,Ward 7,usd,342937.0,D-202767
+Oct-23,Low Income,Ward 8,usd,538773.96,D-202767
+Nov-23,Low Income,Ward 8,usd,432482.76,D-202767
+Dec-23,Low Income,Ward 8,usd,371144.17,D-202767
+Jan-24,Low Income,Ward 8,usd,430232.0,D-202767
+Feb-24,Low Income,Ward 8,usd,500537.0,D-202767
+Mar-24,Low Income,Ward 8,usd,574675.0,D-202767
+Oct-23,Low Income,Not Available,usd,0,D-202767
+Nov-23,Low Income,Not Available,usd,3094.22,D-202767
+Dec-23,Low Income,Not Available,usd,20751.02,D-202767
+Jan-24,Low Income,Not Available,usd,12983.0,D-202767
+Feb-24,Low Income,Not Available,usd,10777.0,D-202767
+Mar-24,Low Income,Not Available,usd,0,D-202767
+Oct-23,SCI,All,usd,633046.6,D-202767
+Nov-23,SCI,All,usd,830989.96,D-202767
+Dec-23,SCI,All,usd,739985.54,D-202767
+Jan-24,SCI,All,usd,713854.6,D-202767
+Feb-24,SCI,All,usd,725444.29,D-202767
+Mar-24,SCI,All,usd,864769.68,D-202767
+Oct-23,SCI,Ward 1,usd,118233.94,D-202767
+Nov-23,SCI,Ward 1,usd,208757.38,D-202767
+Dec-23,SCI,Ward 1,usd,148604.52,D-202767
+Jan-24,SCI,Ward 1,usd,186655.06,D-202767
+Feb-24,SCI,Ward 1,usd,183641.18,D-202767
+Mar-24,SCI,Ward 1,usd,140332.7,D-202767
+Oct-23,SCI,Ward 2,usd,26078.77,D-202767
+Nov-23,SCI,Ward 2,usd,91098.92,D-202767
+Dec-23,SCI,Ward 2,usd,22218.64,D-202767
+Jan-24,SCI,Ward 2,usd,34497.84,D-202767
+Feb-24,SCI,Ward 2,usd,15911.48,D-202767
+Mar-24,SCI,Ward 2,usd,31411.16,D-202767
+Oct-23,SCI,Ward 3,usd,64366.03,D-202767
+Nov-23,SCI,Ward 3,usd,100789.92,D-202767
+Dec-23,SCI,Ward 3,usd,99215.83,D-202767
+Jan-24,SCI,Ward 3,usd,85139.35,D-202767
+Feb-24,SCI,Ward 3,usd,67156.23,D-202767
+Mar-24,SCI,Ward 3,usd,172447.46,D-202767
+Oct-23,SCI,Ward 4,usd,65710.39,D-202767
+Nov-23,SCI,Ward 4,usd,89883.12,D-202767
+Dec-23,SCI,Ward 4,usd,89964.63,D-202767
+Jan-24,SCI,Ward 4,usd,43400.31,D-202767
+Feb-24,SCI,Ward 4,usd,87997.7,D-202767
+Mar-24,SCI,Ward 4,usd,103316.97,D-202767
+Oct-23,SCI,Ward 5,usd,236633.11,D-202767
+Nov-23,SCI,Ward 5,usd,217010.51,D-202767
+Dec-23,SCI,Ward 5,usd,211094.51,D-202767
+Jan-24,SCI,Ward 5,usd,244755.08,D-202767
+Feb-24,SCI,Ward 5,usd,209194.42,D-202767
+Mar-24,SCI,Ward 5,usd,242174.28,D-202767
+Oct-23,SCI,Ward 6,usd,10295.76,D-202767
+Nov-23,SCI,Ward 6,usd,9360.76,D-202767
+Dec-23,SCI,Ward 6,usd,12053.01,D-202767
+Jan-24,SCI,Ward 6,usd,10816.68,D-202767
+Feb-24,SCI,Ward 6,usd,26649.0,D-202767
+Mar-24,SCI,Ward 6,usd,38583.3,D-202767
+Oct-23,SCI,Ward 7,usd,77187.76,D-202767
+Nov-23,SCI,Ward 7,usd,74397.83,D-202767
+Dec-23,SCI,Ward 7,usd,68095.78,D-202767
+Jan-24,SCI,Ward 7,usd,62741.18,D-202767
+Feb-24,SCI,Ward 7,usd,79180.8,D-202767
+Mar-24,SCI,Ward 7,usd,92434.01,D-202767
+Oct-23,SCI,Ward 8,usd,30939.22,D-202767
+Nov-23,SCI,Ward 8,usd,36210.65,D-202767
+Dec-23,SCI,Ward 8,usd,81725.91,D-202767
+Jan-24,SCI,Ward 8,usd,42759.73,D-202767
+Feb-24,SCI,Ward 8,usd,52904.08,D-202767
+Mar-24,SCI,Ward 8,usd,41381.15,D-202767
+Oct-23,SCI,Not Available,usd,3601.62,D-202767
+Nov-23,SCI,Not Available,usd,3480.87,D-202767
+Dec-23,SCI,Not Available,usd,7012.71,D-202767
+Jan-24,SCI,Not Available,usd,3089.37,D-202767
+Feb-24,SCI,Not Available,usd,2809.4,D-202767
+Mar-24,SCI,Not Available,usd,2688.65,D-202767
+Oct-23,LCI,All,usd,683036.69,D-202767
+Nov-23,LCI,All,usd,2874713.75,D-202767
+Dec-23,LCI,All,usd,1284400.75,D-202767
+Jan-24,LCI,All,usd,2794779.63,D-202767
+Feb-24,LCI,All,usd,2687971.57,D-202767
+Mar-24,LCI,All,usd,2331793.61,D-202767
+Oct-23,LCI,Ward 1,usd,59830.64,D-202767
+Nov-23,LCI,Ward 1,usd,2462659.38,D-202767
+Dec-23,LCI,Ward 1,usd,180492.26,D-202767
+Jan-24,LCI,Ward 1,usd,1984192.07,D-202767
+Feb-24,LCI,Ward 1,usd,2179467.89,D-202767
+Mar-24,LCI,Ward 1,usd,1791286.71,D-202767
+Oct-23,LCI,Ward 2,usd,97004.24,D-202767
+Nov-23,LCI,Ward 2,usd,93740.25,D-202767
+Dec-23,LCI,Ward 2,usd,92869.37,D-202767
+Jan-24,LCI,Ward 2,usd,113843.04,D-202767
+Feb-24,LCI,Ward 2,usd,40308.06,D-202767
+Mar-24,LCI,Ward 2,usd,170920.18,D-202767
+Oct-23,LCI,Ward 3,usd,136345.09,D-202767
+Nov-23,LCI,Ward 3,usd,0,D-202767
+Dec-23,LCI,Ward 3,usd,17592.0,D-202767
+Jan-24,LCI,Ward 3,usd,8788.94,D-202767
+Feb-24,LCI,Ward 3,usd,148749.63,D-202767
+Mar-24,LCI,Ward 3,usd,158132.42,D-202767
+Oct-23,LCI,Ward 4,usd,108092.8,D-202767
+Nov-23,LCI,Ward 4,usd,109186.45,D-202767
+Dec-23,LCI,Ward 4,usd,109204.0,D-202767
+Jan-24,LCI,Ward 4,usd,73740.86,D-202767
+Feb-24,LCI,Ward 4,usd,48415.79,D-202767
+Mar-24,LCI,Ward 4,usd,44336.21,D-202767
+Oct-23,LCI,Ward 5,usd,104113.52,D-202767
+Nov-23,LCI,Ward 5,usd,84796.44,D-202767
+Dec-23,LCI,Ward 5,usd,633348.63,D-202767
+Jan-24,LCI,Ward 5,usd,553778.55,D-202767
+Feb-24,LCI,Ward 5,usd,74731.12,D-202767
+Mar-24,LCI,Ward 5,usd,103236.88,D-202767
+Oct-23,LCI,Ward 6,usd,0,D-202767
+Nov-23,LCI,Ward 6,usd,19214.84,D-202767
+Dec-23,LCI,Ward 6,usd,50948.8,D-202767
+Jan-24,LCI,Ward 6,usd,8587.62,D-202767
+Feb-24,LCI,Ward 6,usd,80937.94,D-202767
+Mar-24,LCI,Ward 6,usd,0,D-202767
+Oct-23,LCI,Ward 7,usd,10796.8,D-202767
+Nov-23,LCI,Ward 7,usd,93765.15,D-202767
+Dec-23,LCI,Ward 7,usd,52200.28,D-202767
+Jan-24,LCI,Ward 7,usd,51848.55,D-202767
+Feb-24,LCI,Ward 7,usd,3521.22,D-202767
+Mar-24,LCI,Ward 7,usd,3169.49,D-202767
+Oct-23,LCI,Ward 8,usd,166853.6,D-202767
+Nov-23,LCI,Ward 8,usd,11351.24,D-202767
+Dec-23,LCI,Ward 8,usd,147745.41,D-202767
+Jan-24,LCI,Ward 8,usd,0,D-202767
+Feb-24,LCI,Ward 8,usd,88553.39,D-202767
+Mar-24,LCI,Ward 8,usd,60711.72,D-202767
+Oct-23,LCI,Not Available,usd,0,D-202767
+Nov-23,LCI,Not Available,usd,0,D-202767
+Dec-23,LCI,Not Available,usd,0,D-202767
+Jan-24,LCI,Not Available,usd,0,D-202767
+Feb-24,LCI,Not Available,usd,23286.53,D-202767
+Mar-24,LCI,Not Available,usd,0,D-202767
+Jan-24,Non Low Income,All,customers,5381.0,D-211522
+Feb-24,Non Low Income,All,customers,5500.0,D-211522
+Mar-24,Non Low Income,All,customers,5678.0,D-211522
+Apr-24,Non Low Income,All,customers,5323.0,D-211522
+May-24,Non Low Income,All,customers,5193.0,D-211522
+Jun-24,Non Low Income,All,customers,4915.0,D-211522
+Jul-24,Non Low Income,All,customers,4480.0,D-211522
+Aug-24,Non Low Income,All,customers,5075.0,D-211522
+Sep-24,Non Low Income,All,customers,6590.0,D-211522
+Jan-24,Non Low Income,Ward 1,customers,717.0,D-211522
+Feb-24,Non Low Income,Ward 1,customers,776.0,D-211522
+Mar-24,Non Low Income,Ward 1,customers,758.0,D-211522
+Apr-24,Non Low Income,Ward 1,customers,747.0,D-211522
+May-24,Non Low Income,Ward 1,customers,748.0,D-211522
+Jun-24,Non Low Income,Ward 1,customers,655.0,D-211522
+Jul-24,Non Low Income,Ward 1,customers,612.0,D-211522
+Aug-24,Non Low Income,Ward 1,customers,684.0,D-211522
+Sep-24,Non Low Income,Ward 1,customers,827.0,D-211522
+Jan-24,Non Low Income,Ward 2,customers,21.0,D-211522
+Feb-24,Non Low Income,Ward 2,customers,22.0,D-211522
+Mar-24,Non Low Income,Ward 2,customers,19.0,D-211522
+Apr-24,Non Low Income,Ward 2,customers,23.0,D-211522
+May-24,Non Low Income,Ward 2,customers,24.0,D-211522
+Jun-24,Non Low Income,Ward 2,customers,17.0,D-211522
+Jul-24,Non Low Income,Ward 2,customers,18.0,D-211522
+Aug-24,Non Low Income,Ward 2,customers,18.0,D-211522
+Sep-24,Non Low Income,Ward 2,customers,23.0,D-211522
+Jan-24,Non Low Income,Ward 3,customers,119.0,D-211522
+Feb-24,Non Low Income,Ward 3,customers,116.0,D-211522
+Mar-24,Non Low Income,Ward 3,customers,119.0,D-211522
+Apr-24,Non Low Income,Ward 3,customers,114.0,D-211522
+May-24,Non Low Income,Ward 3,customers,109.0,D-211522
+Jun-24,Non Low Income,Ward 3,customers,97.0,D-211522
+Jul-24,Non Low Income,Ward 3,customers,82.0,D-211522
+Aug-24,Non Low Income,Ward 3,customers,96.0,D-211522
+Sep-24,Non Low Income,Ward 3,customers,131.0,D-211522
+Jan-24,Non Low Income,Ward 4,customers,574.0,D-211522
+Feb-24,Non Low Income,Ward 4,customers,695.0,D-211522
+Mar-24,Non Low Income,Ward 4,customers,756.0,D-211522
+Apr-24,Non Low Income,Ward 4,customers,616.0,D-211522
+May-24,Non Low Income,Ward 4,customers,624.0,D-211522
+Jun-24,Non Low Income,Ward 4,customers,666.0,D-211522
+Jul-24,Non Low Income,Ward 4,customers,498.0,D-211522
+Aug-24,Non Low Income,Ward 4,customers,644.0,D-211522
+Sep-24,Non Low Income,Ward 4,customers,759.0,D-211522
+Jan-24,Non Low Income,Ward 5,customers,1346.0,D-211522
+Feb-24,Non Low Income,Ward 5,customers,1306.0,D-211522
+Mar-24,Non Low Income,Ward 5,customers,1374.0,D-211522
+Apr-24,Non Low Income,Ward 5,customers,1371.0,D-211522
+May-24,Non Low Income,Ward 5,customers,1312.0,D-211522
+Jun-24,Non Low Income,Ward 5,customers,1191.0,D-211522
+Jul-24,Non Low Income,Ward 5,customers,1155.0,D-211522
+Aug-24,Non Low Income,Ward 5,customers,1315.0,D-211522
+Sep-24,Non Low Income,Ward 5,customers,1579.0,D-211522
+Jan-24,Non Low Income,Ward 6,customers,92.0,D-211522
+Feb-24,Non Low Income,Ward 6,customers,93.0,D-211522
+Mar-24,Non Low Income,Ward 6,customers,94.0,D-211522
+Apr-24,Non Low Income,Ward 6,customers,96.0,D-211522
+May-24,Non Low Income,Ward 6,customers,97.0,D-211522
+Jun-24,Non Low Income,Ward 6,customers,91.0,D-211522
+Jul-24,Non Low Income,Ward 6,customers,93.0,D-211522
+Aug-24,Non Low Income,Ward 6,customers,106.0,D-211522
+Sep-24,Non Low Income,Ward 6,customers,130.0,D-211522
+Jan-24,Non Low Income,Ward 7,customers,1026.0,D-211522
+Feb-24,Non Low Income,Ward 7,customers,1046.0,D-211522
+Mar-24,Non Low Income,Ward 7,customers,1095.0,D-211522
+Apr-24,Non Low Income,Ward 7,customers,988.0,D-211522
+May-24,Non Low Income,Ward 7,customers,985.0,D-211522
+Jun-24,Non Low Income,Ward 7,customers,914.0,D-211522
+Jul-24,Non Low Income,Ward 7,customers,833.0,D-211522
+Aug-24,Non Low Income,Ward 7,customers,914.0,D-211522
+Sep-24,Non Low Income,Ward 7,customers,1245.0,D-211522
+Jan-24,Non Low Income,Ward 8,customers,1424.0,D-211522
+Feb-24,Non Low Income,Ward 8,customers,1377.0,D-211522
+Mar-24,Non Low Income,Ward 8,customers,1428.0,D-211522
+Apr-24,Non Low Income,Ward 8,customers,1334.0,D-211522
+May-24,Non Low Income,Ward 8,customers,1262.0,D-211522
+Jun-24,Non Low Income,Ward 8,customers,1248.0,D-211522
+Jul-24,Non Low Income,Ward 8,customers,1155.0,D-211522
+Aug-24,Non Low Income,Ward 8,customers,1266.0,D-211522
+Sep-24,Non Low Income,Ward 8,customers,1862.0,D-211522
+Jan-24,Non Low Income,Not Available,customers,62.0,D-211522
+Feb-24,Non Low Income,Not Available,customers,69.0,D-211522
+Mar-24,Non Low Income,Not Available,customers,35.0,D-211522
+Apr-24,Non Low Income,Not Available,customers,34.0,D-211522
+May-24,Non Low Income,Not Available,customers,32.0,D-211522
+Jun-24,Non Low Income,Not Available,customers,36.0,D-211522
+Jul-24,Non Low Income,Not Available,customers,34.0,D-211522
+Aug-24,Non Low Income,Not Available,customers,32.0,D-211522
+Sep-24,Non Low Income,Not Available,customers,34.0,D-211522
+Jan-24,Low Income,All,customers,1431.0,D-211522
+Feb-24,Low Income,All,customers,1529.0,D-211522
+Mar-24,Low Income,All,customers,1645.0,D-211522
+Apr-24,Low Income,All,customers,1871.0,D-211522
+May-24,Low Income,All,customers,1779.0,D-211522
+Jun-24,Low Income,All,customers,1513.0,D-211522
+Jul-24,Low Income,All,customers,1710.0,D-211522
+Aug-24,Low Income,All,customers,1972.0,D-211522
+Sep-24,Low Income,All,customers,2488.0,D-211522
+Jan-24,Low Income,Ward 1,customers,162.0,D-211522
+Feb-24,Low Income,Ward 1,customers,203.0,D-211522
+Mar-24,Low Income,Ward 1,customers,218.0,D-211522
+Apr-24,Low Income,Ward 1,customers,238.0,D-211522
+May-24,Low Income,Ward 1,customers,240.0,D-211522
+Jun-24,Low Income,Ward 1,customers,221.0,D-211522
+Jul-24,Low Income,Ward 1,customers,249.0,D-211522
+Aug-24,Low Income,Ward 1,customers,268.0,D-211522
+Sep-24,Low Income,Ward 1,customers,388.0,D-211522
+Jan-24,Low Income,Ward 2,customers,2.0,D-211522
+Feb-24,Low Income,Ward 2,customers,4.0,D-211522
+Mar-24,Low Income,Ward 2,customers,4.0,D-211522
+Apr-24,Low Income,Ward 2,customers,3.0,D-211522
+May-24,Low Income,Ward 2,customers,4.0,D-211522
+Jun-24,Low Income,Ward 2,customers,3.0,D-211522
+Jul-24,Low Income,Ward 2,customers,3.0,D-211522
+Aug-24,Low Income,Ward 2,customers,2.0,D-211522
+Sep-24,Low Income,Ward 2,customers,4.0,D-211522
+Jan-24,Low Income,Ward 3,customers,9.0,D-211522
+Feb-24,Low Income,Ward 3,customers,12.0,D-211522
+Mar-24,Low Income,Ward 3,customers,17.0,D-211522
+Apr-24,Low Income,Ward 3,customers,12.0,D-211522
+May-24,Low Income,Ward 3,customers,14.0,D-211522
+Jun-24,Low Income,Ward 3,customers,13.0,D-211522
+Jul-24,Low Income,Ward 3,customers,7.0,D-211522
+Aug-24,Low Income,Ward 3,customers,14.0,D-211522
+Sep-24,Low Income,Ward 3,customers,21.0,D-211522
+Jan-24,Low Income,Ward 4,customers,96.0,D-211522
+Feb-24,Low Income,Ward 4,customers,124.0,D-211522
+Mar-24,Low Income,Ward 4,customers,149.0,D-211522
+Apr-24,Low Income,Ward 4,customers,162.0,D-211522
+May-24,Low Income,Ward 4,customers,159.0,D-211522
+Jun-24,Low Income,Ward 4,customers,172.0,D-211522
+Jul-24,Low Income,Ward 4,customers,137.0,D-211522
+Aug-24,Low Income,Ward 4,customers,171.0,D-211522
+Sep-24,Low Income,Ward 4,customers,208.0,D-211522
+Jan-24,Low Income,Ward 5,customers,336.0,D-211522
+Feb-24,Low Income,Ward 5,customers,330.0,D-211522
+Mar-24,Low Income,Ward 5,customers,387.0,D-211522
+Apr-24,Low Income,Ward 5,customers,431.0,D-211522
+May-24,Low Income,Ward 5,customers,435.0,D-211522
+Jun-24,Low Income,Ward 5,customers,391.0,D-211522
+Jul-24,Low Income,Ward 5,customers,437.0,D-211522
+Aug-24,Low Income,Ward 5,customers,463.0,D-211522
+Sep-24,Low Income,Ward 5,customers,667.0,D-211522
+Jan-24,Low Income,Ward 6,customers,15.0,D-211522
+Feb-24,Low Income,Ward 6,customers,14.0,D-211522
+Mar-24,Low Income,Ward 6,customers,15.0,D-211522
+Apr-24,Low Income,Ward 6,customers,23.0,D-211522
+May-24,Low Income,Ward 6,customers,19.0,D-211522
+Jun-24,Low Income,Ward 6,customers,15.0,D-211522
+Jul-24,Low Income,Ward 6,customers,13.0,D-211522
+Aug-24,Low Income,Ward 6,customers,14.0,D-211522
+Sep-24,Low Income,Ward 6,customers,29.0,D-211522
+Jan-24,Low Income,Ward 7,customers,350.0,D-211522
+Feb-24,Low Income,Ward 7,customers,347.0,D-211522
+Mar-24,Low Income,Ward 7,customers,353.0,D-211522
+Apr-24,Low Income,Ward 7,customers,417.0,D-211522
+May-24,Low Income,Ward 7,customers,378.0,D-211522
+Jun-24,Low Income,Ward 7,customers,325.0,D-211522
+Jul-24,Low Income,Ward 7,customers,343.0,D-211522
+Aug-24,Low Income,Ward 7,customers,434.0,D-211522
+Sep-24,Low Income,Ward 7,customers,509.0,D-211522
+Jan-24,Low Income,Ward 8,customers,452.0,D-211522
+Feb-24,Low Income,Ward 8,customers,483.0,D-211522
+Mar-24,Low Income,Ward 8,customers,502.0,D-211522
+Apr-24,Low Income,Ward 8,customers,585.0,D-211522
+May-24,Low Income,Ward 8,customers,530.0,D-211522
+Jun-24,Low Income,Ward 8,customers,373.0,D-211522
+Jul-24,Low Income,Ward 8,customers,521.0,D-211522
+Aug-24,Low Income,Ward 8,customers,606.0,D-211522
+Sep-24,Low Income,Ward 8,customers,662.0,D-211522
+Jan-24,Low Income,Not Available,customers,9.0,D-211522
+Feb-24,Low Income,Not Available,customers,12.0,D-211522
+Mar-24,Low Income,Not Available,customers,0,D-211522
+Apr-24,Low Income,Not Available,customers,0,D-211522
+May-24,Low Income,Not Available,customers,0,D-211522
+Jun-24,Low Income,Not Available,customers,0,D-211522
+Jul-24,Low Income,Not Available,customers,0,D-211522
+Aug-24,Low Income,Not Available,customers,0,D-211522
+Sep-24,Low Income,Not Available,customers,0,D-211522
+Jan-24,SCI,All,customers,223.0,D-211522
+Feb-24,SCI,All,customers,221.0,D-211522
+Mar-24,SCI,All,customers,254.0,D-211522
+Apr-24,SCI,All,customers,261.0,D-211522
+May-24,SCI,All,customers,252.0,D-211522
+Jun-24,SCI,All,customers,228.0,D-211522
+Jul-24,SCI,All,customers,212.0,D-211522
+Aug-24,SCI,All,customers,213.0,D-211522
+Sep-24,SCI,All,customers,192.0,D-211522
+Jan-24,SCI,Ward 1,customers,50.0,D-211522
+Feb-24,SCI,Ward 1,customers,54.0,D-211522
+Mar-24,SCI,Ward 1,customers,54.0,D-211522
+Apr-24,SCI,Ward 1,customers,56.0,D-211522
+May-24,SCI,Ward 1,customers,64.0,D-211522
+Jun-24,SCI,Ward 1,customers,66.0,D-211522
+Jul-24,SCI,Ward 1,customers,65.0,D-211522
+Aug-24,SCI,Ward 1,customers,48.0,D-211522
+Sep-24,SCI,Ward 1,customers,38.0,D-211522
+Jan-24,SCI,Ward 2,customers,7.0,D-211522
+Feb-24,SCI,Ward 2,customers,5.0,D-211522
+Mar-24,SCI,Ward 2,customers,6.0,D-211522
+Apr-24,SCI,Ward 2,customers,19.0,D-211522
+May-24,SCI,Ward 2,customers,6.0,D-211522
+Jun-24,SCI,Ward 2,customers,9.0,D-211522
+Jul-24,SCI,Ward 2,customers,7.0,D-211522
+Aug-24,SCI,Ward 2,customers,8.0,D-211522
+Sep-24,SCI,Ward 2,customers,8.0,D-211522
+Jan-24,SCI,Ward 3,customers,19.0,D-211522
+Feb-24,SCI,Ward 3,customers,14.0,D-211522
+Mar-24,SCI,Ward 3,customers,22.0,D-211522
+Apr-24,SCI,Ward 3,customers,26.0,D-211522
+May-24,SCI,Ward 3,customers,23.0,D-211522
+Jun-24,SCI,Ward 3,customers,16.0,D-211522
+Jul-24,SCI,Ward 3,customers,11.0,D-211522
+Aug-24,SCI,Ward 3,customers,13.0,D-211522
+Sep-24,SCI,Ward 3,customers,18.0,D-211522
+Jan-24,SCI,Ward 4,customers,29.0,D-211522
+Feb-24,SCI,Ward 4,customers,33.0,D-211522
+Mar-24,SCI,Ward 4,customers,43.0,D-211522
+Apr-24,SCI,Ward 4,customers,32.0,D-211522
+May-24,SCI,Ward 4,customers,33.0,D-211522
+Jun-24,SCI,Ward 4,customers,32.0,D-211522
+Jul-24,SCI,Ward 4,customers,25.0,D-211522
+Aug-24,SCI,Ward 4,customers,35.0,D-211522
+Sep-24,SCI,Ward 4,customers,27.0,D-211522
+Jan-24,SCI,Ward 5,customers,54.0,D-211522
+Feb-24,SCI,Ward 5,customers,58.0,D-211522
+Mar-24,SCI,Ward 5,customers,58.0,D-211522
+Apr-24,SCI,Ward 5,customers,65.0,D-211522
+May-24,SCI,Ward 5,customers,59.0,D-211522
+Jun-24,SCI,Ward 5,customers,54.0,D-211522
+Jul-24,SCI,Ward 5,customers,55.0,D-211522
+Aug-24,SCI,Ward 5,customers,55.0,D-211522
+Sep-24,SCI,Ward 5,customers,52.0,D-211522
+Jan-24,SCI,Ward 6,customers,2.0,D-211522
+Feb-24,SCI,Ward 6,customers,2.0,D-211522
+Mar-24,SCI,Ward 6,customers,6.0,D-211522
+Apr-24,SCI,Ward 6,customers,4.0,D-211522
+May-24,SCI,Ward 6,customers,3.0,D-211522
+Jun-24,SCI,Ward 6,customers,3.0,D-211522
+Jul-24,SCI,Ward 6,customers,3.0,D-211522
+Aug-24,SCI,Ward 6,customers,2.0,D-211522
+Sep-24,SCI,Ward 6,customers,1.0,D-211522
+Jan-24,SCI,Ward 7,customers,29.0,D-211522
+Feb-24,SCI,Ward 7,customers,27.0,D-211522
+Mar-24,SCI,Ward 7,customers,31.0,D-211522
+Apr-24,SCI,Ward 7,customers,31.0,D-211522
+May-24,SCI,Ward 7,customers,37.0,D-211522
+Jun-24,SCI,Ward 7,customers,30.0,D-211522
+Jul-24,SCI,Ward 7,customers,25.0,D-211522
+Aug-24,SCI,Ward 7,customers,29.0,D-211522
+Sep-24,SCI,Ward 7,customers,28.0,D-211522
+Jan-24,SCI,Ward 8,customers,28.0,D-211522
+Feb-24,SCI,Ward 8,customers,24.0,D-211522
+Mar-24,SCI,Ward 8,customers,30.0,D-211522
+Apr-24,SCI,Ward 8,customers,24.0,D-211522
+May-24,SCI,Ward 8,customers,24.0,D-211522
+Jun-24,SCI,Ward 8,customers,15.0,D-211522
+Jul-24,SCI,Ward 8,customers,18.0,D-211522
+Aug-24,SCI,Ward 8,customers,20.0,D-211522
+Sep-24,SCI,Ward 8,customers,17.0,D-211522
+Jan-24,SCI,Not Available,customers,5.0,D-211522
+Feb-24,SCI,Not Available,customers,4.0,D-211522
+Mar-24,SCI,Not Available,customers,4.0,D-211522
+Apr-24,SCI,Not Available,customers,4.0,D-211522
+May-24,SCI,Not Available,customers,3.0,D-211522
+Jun-24,SCI,Not Available,customers,3.0,D-211522
+Jul-24,SCI,Not Available,customers,3.0,D-211522
+Aug-24,SCI,Not Available,customers,3.0,D-211522
+Sep-24,SCI,Not Available,customers,3.0,D-211522
+Jan-24,LCI,All,customers,23.0,D-211522
+Feb-24,LCI,All,customers,30.0,D-211522
+Mar-24,LCI,All,customers,30.0,D-211522
+Apr-24,LCI,All,customers,31.0,D-211522
+May-24,LCI,All,customers,31.0,D-211522
+Jun-24,LCI,All,customers,41.0,D-211522
+Jul-24,LCI,All,customers,41.0,D-211522
+Aug-24,LCI,All,customers,47.0,D-211522
+Sep-24,LCI,All,customers,33.0,D-211522
+Jan-24,LCI,Ward 1,customers,7.0,D-211522
+Feb-24,LCI,Ward 1,customers,13.0,D-211522
+Mar-24,LCI,Ward 1,customers,12.0,D-211522
+Apr-24,LCI,Ward 1,customers,12.0,D-211522
+May-24,LCI,Ward 1,customers,8.0,D-211522
+Jun-24,LCI,Ward 1,customers,12.0,D-211522
+Jul-24,LCI,Ward 1,customers,11.0,D-211522
+Aug-24,LCI,Ward 1,customers,12.0,D-211522
+Sep-24,LCI,Ward 1,customers,9.0,D-211522
+Jan-24,LCI,Ward 2,customers,4.0,D-211522
+Feb-24,LCI,Ward 2,customers,2.0,D-211522
+Mar-24,LCI,Ward 2,customers,6.0,D-211522
+Apr-24,LCI,Ward 2,customers,4.0,D-211522
+May-24,LCI,Ward 2,customers,2.0,D-211522
+Jun-24,LCI,Ward 2,customers,7.0,D-211522
+Jul-24,LCI,Ward 2,customers,5.0,D-211522
+Aug-24,LCI,Ward 2,customers,4.0,D-211522
+Sep-24,LCI,Ward 2,customers,5.0,D-211522
+Jan-24,LCI,Ward 3,customers,1.0,D-211522
+Feb-24,LCI,Ward 3,customers,3.0,D-211522
+Mar-24,LCI,Ward 3,customers,3.0,D-211522
+Apr-24,LCI,Ward 3,customers,3.0,D-211522
+May-24,LCI,Ward 3,customers,4.0,D-211522
+Jun-24,LCI,Ward 3,customers,4.0,D-211522
+Jul-24,LCI,Ward 3,customers,5.0,D-211522
+Aug-24,LCI,Ward 3,customers,7.0,D-211522
+Sep-24,LCI,Ward 3,customers,6.0,D-211522
+Jan-24,LCI,Ward 4,customers,4.0,D-211522
+Feb-24,LCI,Ward 4,customers,2.0,D-211522
+Mar-24,LCI,Ward 4,customers,2.0,D-211522
+Apr-24,LCI,Ward 4,customers,1.0,D-211522
+May-24,LCI,Ward 4,customers,5.0,D-211522
+Jun-24,LCI,Ward 4,customers,7.0,D-211522
+Jul-24,LCI,Ward 4,customers,4.0,D-211522
+Aug-24,LCI,Ward 4,customers,5.0,D-211522
+Sep-24,LCI,Ward 4,customers,2.0,D-211522
+Jan-24,LCI,Ward 5,customers,3.0,D-211522
+Feb-24,LCI,Ward 5,customers,3.0,D-211522
+Mar-24,LCI,Ward 5,customers,4.0,D-211522
+Apr-24,LCI,Ward 5,customers,6.0,D-211522
+May-24,LCI,Ward 5,customers,6.0,D-211522
+Jun-24,LCI,Ward 5,customers,7.0,D-211522
+Jul-24,LCI,Ward 5,customers,10.0,D-211522
+Aug-24,LCI,Ward 5,customers,10.0,D-211522
+Sep-24,LCI,Ward 5,customers,7.0,D-211522
+Jan-24,LCI,Ward 6,customers,1.0,D-211522
+Feb-24,LCI,Ward 6,customers,2.0,D-211522
+Mar-24,LCI,Ward 6,customers,0,D-211522
+Apr-24,LCI,Ward 6,customers,1.0,D-211522
+May-24,LCI,Ward 6,customers,2.0,D-211522
+Jun-24,LCI,Ward 6,customers,0,D-211522
+Jul-24,LCI,Ward 6,customers,1.0,D-211522
+Aug-24,LCI,Ward 6,customers,1.0,D-211522
+Sep-24,LCI,Ward 6,customers,2.0,D-211522
+Jan-24,LCI,Ward 7,customers,3.0,D-211522
+Feb-24,LCI,Ward 7,customers,1.0,D-211522
+Mar-24,LCI,Ward 7,customers,1.0,D-211522
+Apr-24,LCI,Ward 7,customers,2.0,D-211522
+May-24,LCI,Ward 7,customers,3.0,D-211522
+Jun-24,LCI,Ward 7,customers,2.0,D-211522
+Jul-24,LCI,Ward 7,customers,2.0,D-211522
+Aug-24,LCI,Ward 7,customers,3.0,D-211522
+Sep-24,LCI,Ward 7,customers,2.0,D-211522
+Jan-24,LCI,Ward 8,customers,0,D-211522
+Feb-24,LCI,Ward 8,customers,3.0,D-211522
+Mar-24,LCI,Ward 8,customers,2.0,D-211522
+Apr-24,LCI,Ward 8,customers,2.0,D-211522
+May-24,LCI,Ward 8,customers,1.0,D-211522
+Jun-24,LCI,Ward 8,customers,2.0,D-211522
+Jul-24,LCI,Ward 8,customers,3.0,D-211522
+Aug-24,LCI,Ward 8,customers,5.0,D-211522
+Sep-24,LCI,Ward 8,customers,0,D-211522
+Jan-24,LCI,Not Available,customers,0,D-211522
+Feb-24,LCI,Not Available,customers,1.0,D-211522
+Mar-24,LCI,Not Available,customers,0,D-211522
+Apr-24,LCI,Not Available,customers,0,D-211522
+May-24,LCI,Not Available,customers,0,D-211522
+Jun-24,LCI,Not Available,customers,0,D-211522
+Jul-24,LCI,Not Available,customers,0,D-211522
+Aug-24,LCI,Not Available,customers,0,D-211522
+Sep-24,LCI,Not Available,customers,0,D-211522
+Jan-24,Non Low Income,All,usd,3586391.0,D-211522
+Feb-24,Non Low Income,All,usd,3674251.0,D-211522
+Mar-24,Non Low Income,All,usd,4055862.0,D-211522
+Apr-24,Non Low Income,All,usd,3664972.0,D-211522
+May-24,Non Low Income,All,usd,3578427.0,D-211522
+Jun-24,Non Low Income,All,usd,3297601.0,D-211522
+Jul-24,Non Low Income,All,usd,3225605.0,D-211522
+Aug-24,Non Low Income,All,usd,3443130.0,D-211522
+Sep-24,Non Low Income,All,usd,4146891.0,D-211522
+Jan-24,Non Low Income,Ward 1,usd,460592.0,D-211522
+Feb-24,Non Low Income,Ward 1,usd,485829.0,D-211522
+Mar-24,Non Low Income,Ward 1,usd,502953.0,D-211522
+Apr-24,Non Low Income,Ward 1,usd,471070.0,D-211522
+May-24,Non Low Income,Ward 1,usd,484480.0,D-211522
+Jun-24,Non Low Income,Ward 1,usd,423515.0,D-211522
+Jul-24,Non Low Income,Ward 1,usd,372729.0,D-211522
+Aug-24,Non Low Income,Ward 1,usd,420624.0,D-211522
+Sep-24,Non Low Income,Ward 1,usd,453819.0,D-211522
+Jan-24,Non Low Income,Ward 2,usd,13062.0,D-211522
+Feb-24,Non Low Income,Ward 2,usd,12583.0,D-211522
+Mar-24,Non Low Income,Ward 2,usd,14901.0,D-211522
+Apr-24,Non Low Income,Ward 2,usd,18342.0,D-211522
+May-24,Non Low Income,Ward 2,usd,13062.0,D-211522
+Jun-24,Non Low Income,Ward 2,usd,8924.0,D-211522
+Jul-24,Non Low Income,Ward 2,usd,13878.0,D-211522
+Aug-24,Non Low Income,Ward 2,usd,10820.0,D-211522
+Sep-24,Non Low Income,Ward 2,usd,13070.0,D-211522
+Jan-24,Non Low Income,Ward 3,usd,131139.0,D-211522
+Feb-24,Non Low Income,Ward 3,usd,110272.0,D-211522
+Mar-24,Non Low Income,Ward 3,usd,113311.0,D-211522
+Apr-24,Non Low Income,Ward 3,usd,113076.0,D-211522
+May-24,Non Low Income,Ward 3,usd,97874.0,D-211522
+Jun-24,Non Low Income,Ward 3,usd,80686.0,D-211522
+Jul-24,Non Low Income,Ward 3,usd,110423.0,D-211522
+Aug-24,Non Low Income,Ward 3,usd,81444.0,D-211522
+Sep-24,Non Low Income,Ward 3,usd,146832.0,D-211522
+Jan-24,Non Low Income,Ward 4,usd,340404.0,D-211522
+Feb-24,Non Low Income,Ward 4,usd,438228.0,D-211522
+Mar-24,Non Low Income,Ward 4,usd,501229.0,D-211522
+Apr-24,Non Low Income,Ward 4,usd,398856.0,D-211522
+May-24,Non Low Income,Ward 4,usd,376758.0,D-211522
+Jun-24,Non Low Income,Ward 4,usd,412476.0,D-211522
+Jul-24,Non Low Income,Ward 4,usd,277865.0,D-211522
+Aug-24,Non Low Income,Ward 4,usd,392462.0,D-211522
+Sep-24,Non Low Income,Ward 4,usd,434208.0,D-211522
+Jan-24,Non Low Income,Ward 5,usd,835616.0,D-211522
+Feb-24,Non Low Income,Ward 5,usd,803096.0,D-211522
+Mar-24,Non Low Income,Ward 5,usd,916204.0,D-211522
+Apr-24,Non Low Income,Ward 5,usd,909730.0,D-211522
+May-24,Non Low Income,Ward 5,usd,855975.0,D-211522
+Jun-24,Non Low Income,Ward 5,usd,722384.0,D-211522
+Jul-24,Non Low Income,Ward 5,usd,714771.0,D-211522
+Aug-24,Non Low Income,Ward 5,usd,827927.0,D-211522
+Sep-24,Non Low Income,Ward 5,usd,903006.0,D-211522
+Jan-24,Non Low Income,Ward 6,usd,55303.0,D-211522
+Feb-24,Non Low Income,Ward 6,usd,47872.0,D-211522
+Mar-24,Non Low Income,Ward 6,usd,65019.0,D-211522
+Apr-24,Non Low Income,Ward 6,usd,63756.0,D-211522
+May-24,Non Low Income,Ward 6,usd,86965.0,D-211522
+Jun-24,Non Low Income,Ward 6,usd,85574.0,D-211522
+Jul-24,Non Low Income,Ward 6,usd,335024.0,D-211522
+Aug-24,Non Low Income,Ward 6,usd,73201.0,D-211522
+Sep-24,Non Low Income,Ward 6,usd,58878.0,D-211522
+Jan-24,Non Low Income,Ward 7,usd,656203.0,D-211522
+Feb-24,Non Low Income,Ward 7,usd,702780.0,D-211522
+Mar-24,Non Low Income,Ward 7,usd,781656.0,D-211522
+Apr-24,Non Low Income,Ward 7,usd,681566.0,D-211522
+May-24,Non Low Income,Ward 7,usd,684207.0,D-211522
+Jun-24,Non Low Income,Ward 7,usd,605254.0,D-211522
+Jul-24,Non Low Income,Ward 7,usd,532958.0,D-211522
+Aug-24,Non Low Income,Ward 7,usd,609470.0,D-211522
+Sep-24,Non Low Income,Ward 7,usd,792093.0,D-211522
+Jan-24,Non Low Income,Ward 8,usd,1058089.0,D-211522
+Feb-24,Non Low Income,Ward 8,usd,1026361.0,D-211522
+Mar-24,Non Low Income,Ward 8,usd,1141377.0,D-211522
+Apr-24,Non Low Income,Ward 8,usd,990077.0,D-211522
+May-24,Non Low Income,Ward 8,usd,963990.0,D-211522
+Jun-24,Non Low Income,Ward 8,usd,935017.0,D-211522
+Jul-24,Non Low Income,Ward 8,usd,851652.0,D-211522
+Aug-24,Non Low Income,Ward 8,usd,1010885.0,D-211522
+Sep-24,Non Low Income,Ward 8,usd,1324853.0,D-211522
+Jan-24,Non Low Income,Not Available,usd,35983.0,D-211522
+Feb-24,Non Low Income,Not Available,usd,47231.0,D-211522
+Mar-24,Non Low Income,Not Available,usd,19210.0,D-211522
+Apr-24,Non Low Income,Not Available,usd,18499.0,D-211522
+May-24,Non Low Income,Not Available,usd,15117.0,D-211522
+Jun-24,Non Low Income,Not Available,usd,23770.0,D-211522
+Jul-24,Non Low Income,Not Available,usd,16304.0,D-211522
+Aug-24,Non Low Income,Not Available,usd,16296.0,D-211522
+Sep-24,Non Low Income,Not Available,usd,20131.0,D-211522
+Jan-24,Low Income,All,usd,1253698.0,D-211522
+Feb-24,Low Income,All,usd,1384720.0,D-211522
+Mar-24,Low Income,All,usd,1547166.0,D-211522
+Apr-24,Low Income,All,usd,1715745.0,D-211522
+May-24,Low Income,All,usd,1659542.0,D-211522
+Jun-24,Low Income,All,usd,1341542.0,D-211522
+Jul-24,Low Income,All,usd,1566251.0,D-211522
+Aug-24,Low Income,All,usd,1827538.0,D-211522
+Sep-24,Low Income,All,usd,1870617.0,D-211522
+Jan-24,Low Income,Ward 1,usd,118649.0,D-211522
+Feb-24,Low Income,Ward 1,usd,149237.0,D-211522
+Mar-24,Low Income,Ward 1,usd,159951.0,D-211522
+Apr-24,Low Income,Ward 1,usd,168244.0,D-211522
+May-24,Low Income,Ward 1,usd,200826.0,D-211522
+Jun-24,Low Income,Ward 1,usd,182874.0,D-211522
+Jul-24,Low Income,Ward 1,usd,196934.0,D-211522
+Aug-24,Low Income,Ward 1,usd,212353.0,D-211522
+Sep-24,Low Income,Ward 1,usd,257109.0,D-211522
+Jan-24,Low Income,Ward 2,usd,375.0,D-211522
+Feb-24,Low Income,Ward 2,usd,1195.0,D-211522
+Mar-24,Low Income,Ward 2,usd,2284.0,D-211522
+Apr-24,Low Income,Ward 2,usd,418.0,D-211522
+May-24,Low Income,Ward 2,usd,2517.0,D-211522
+Jun-24,Low Income,Ward 2,usd,601.0,D-211522
+Jul-24,Low Income,Ward 2,usd,1738.0,D-211522
+Aug-24,Low Income,Ward 2,usd,527.0,D-211522
+Sep-24,Low Income,Ward 2,usd,2534.0,D-211522
+Jan-24,Low Income,Ward 3,usd,7324.0,D-211522
+Feb-24,Low Income,Ward 3,usd,6316.0,D-211522
+Mar-24,Low Income,Ward 3,usd,18332.0,D-211522
+Apr-24,Low Income,Ward 3,usd,7131.0,D-211522
+May-24,Low Income,Ward 3,usd,8167.0,D-211522
+Jun-24,Low Income,Ward 3,usd,12808.0,D-211522
+Jul-24,Low Income,Ward 3,usd,2435.0,D-211522
+Aug-24,Low Income,Ward 3,usd,14308.0,D-211522
+Sep-24,Low Income,Ward 3,usd,9430.0,D-211522
+Jan-24,Low Income,Ward 4,usd,74300.0,D-211522
+Feb-24,Low Income,Ward 4,usd,96365.0,D-211522
+Mar-24,Low Income,Ward 4,usd,123464.0,D-211522
+Apr-24,Low Income,Ward 4,usd,134103.0,D-211522
+May-24,Low Income,Ward 4,usd,135328.0,D-211522
+Jun-24,Low Income,Ward 4,usd,130613.0,D-211522
+Jul-24,Low Income,Ward 4,usd,100859.0,D-211522
+Aug-24,Low Income,Ward 4,usd,120416.0,D-211522
+Sep-24,Low Income,Ward 4,usd,142283.0,D-211522
+Jan-24,Low Income,Ward 5,usd,259396.0,D-211522
+Feb-24,Low Income,Ward 5,usd,256875.0,D-211522
+Mar-24,Low Income,Ward 5,usd,312477.0,D-211522
+Apr-24,Low Income,Ward 5,usd,343392.0,D-211522
+May-24,Low Income,Ward 5,usd,350190.0,D-211522
+Jun-24,Low Income,Ward 5,usd,307453.0,D-211522
+Jul-24,Low Income,Ward 5,usd,329418.0,D-211522
+Aug-24,Low Income,Ward 5,usd,371811.0,D-211522
+Sep-24,Low Income,Ward 5,usd,449480.0,D-211522
+Jan-24,Low Income,Ward 6,usd,7388.0,D-211522
+Feb-24,Low Income,Ward 6,usd,11998.0,D-211522
+Mar-24,Low Income,Ward 6,usd,13047.0,D-211522
+Apr-24,Low Income,Ward 6,usd,17069.0,D-211522
+May-24,Low Income,Ward 6,usd,12252.0,D-211522
+Jun-24,Low Income,Ward 6,usd,12263.0,D-211522
+Jul-24,Low Income,Ward 6,usd,7497.0,D-211522
+Aug-24,Low Income,Ward 6,usd,9642.0,D-211522
+Sep-24,Low Income,Ward 6,usd,16057.0,D-211522
+Jan-24,Low Income,Ward 7,usd,343050.0,D-211522
+Feb-24,Low Income,Ward 7,usd,351420.0,D-211522
+Mar-24,Low Income,Ward 7,usd,342937.0,D-211522
+Apr-24,Low Income,Ward 7,usd,408778.0,D-211522
+May-24,Low Income,Ward 7,usd,395650.0,D-211522
+Jun-24,Low Income,Ward 7,usd,315048.0,D-211522
+Jul-24,Low Income,Ward 7,usd,347794.0,D-211522
+Aug-24,Low Income,Ward 7,usd,449390.0,D-211522
+Sep-24,Low Income,Ward 7,usd,417192.0,D-211522
+Jan-24,Low Income,Ward 8,usd,430232.0,D-211522
+Feb-24,Low Income,Ward 8,usd,500537.0,D-211522
+Mar-24,Low Income,Ward 8,usd,574675.0,D-211522
+Apr-24,Low Income,Ward 8,usd,636610.0,D-211522
+May-24,Low Income,Ward 8,usd,554612.0,D-211522
+Jun-24,Low Income,Ward 8,usd,379881.0,D-211522
+Jul-24,Low Income,Ward 8,usd,579577.0,D-211522
+Aug-24,Low Income,Ward 8,usd,649092.0,D-211522
+Sep-24,Low Income,Ward 8,usd,576531.0,D-211522
+Jan-24,Low Income,Not Available,usd,12983.0,D-211522
+Feb-24,Low Income,Not Available,usd,10777.0,D-211522
+Mar-24,Low Income,Not Available,usd,0,D-211522
+Apr-24,Low Income,Not Available,usd,0,D-211522
+May-24,Low Income,Not Available,usd,0,D-211522
+Jun-24,Low Income,Not Available,usd,0,D-211522
+Jul-24,Low Income,Not Available,usd,0,D-211522
+Aug-24,Low Income,Not Available,usd,0,D-211522
+Sep-24,Low Income,Not Available,usd,0,D-211522
+Jan-24,SCI,All,usd,713855.0,D-211522
+Feb-24,SCI,All,usd,725444.0,D-211522
+Mar-24,SCI,All,usd,864770.0,D-211522
+Apr-24,SCI,All,usd,848786.0,D-211522
+May-24,SCI,All,usd,774872.0,D-211522
+Jun-24,SCI,All,usd,846265.0,D-211522
+Jul-24,SCI,All,usd,776090.0,D-211522
+Aug-24,SCI,All,usd,709178.0,D-211522
+Sep-24,SCI,All,usd,630300.0,D-211522
+Jan-24,SCI,Ward 1,usd,186655.0,D-211522
+Feb-24,SCI,Ward 1,usd,183641.0,D-211522
+Mar-24,SCI,Ward 1,usd,140333.0,D-211522
+Apr-24,SCI,Ward 1,usd,156762.0,D-211522
+May-24,SCI,Ward 1,usd,214939.0,D-211522
+Jun-24,SCI,Ward 1,usd,351521.0,D-211522
+Jul-24,SCI,Ward 1,usd,367206.0,D-211522
+Aug-24,SCI,Ward 1,usd,182069.0,D-211522
+Sep-24,SCI,Ward 1,usd,144566.0,D-211522
+Jan-24,SCI,Ward 2,usd,34498.0,D-211522
+Feb-24,SCI,Ward 2,usd,15911.0,D-211522
+Mar-24,SCI,Ward 2,usd,31411.0,D-211522
+Apr-24,SCI,Ward 2,usd,119332.0,D-211522
+May-24,SCI,Ward 2,usd,17674.0,D-211522
+Jun-24,SCI,Ward 2,usd,29020.0,D-211522
+Jul-24,SCI,Ward 2,usd,18580.0,D-211522
+Aug-24,SCI,Ward 2,usd,23465.0,D-211522
+Sep-24,SCI,Ward 2,usd,84599.0,D-211522
+Jan-24,SCI,Ward 3,usd,85139.0,D-211522
+Feb-24,SCI,Ward 3,usd,67156.0,D-211522
+Mar-24,SCI,Ward 3,usd,172447.0,D-211522
+Apr-24,SCI,Ward 3,usd,177367.0,D-211522
+May-24,SCI,Ward 3,usd,114520.0,D-211522
+Jun-24,SCI,Ward 3,usd,85918.0,D-211522
+Jul-24,SCI,Ward 3,usd,41774.0,D-211522
+Aug-24,SCI,Ward 3,usd,54459.0,D-211522
+Sep-24,SCI,Ward 3,usd,78944.0,D-211522
+Jan-24,SCI,Ward 4,usd,43400.0,D-211522
+Feb-24,SCI,Ward 4,usd,87998.0,D-211522
+Mar-24,SCI,Ward 4,usd,103317.0,D-211522
+Apr-24,SCI,Ward 4,usd,72180.0,D-211522
+May-24,SCI,Ward 4,usd,76509.0,D-211522
+Jun-24,SCI,Ward 4,usd,81445.0,D-211522
+Jul-24,SCI,Ward 4,usd,66830.0,D-211522
+Aug-24,SCI,Ward 4,usd,123441.0,D-211522
+Sep-24,SCI,Ward 4,usd,66345.0,D-211522
+Jan-24,SCI,Ward 5,usd,244755.0,D-211522
+Feb-24,SCI,Ward 5,usd,209194.0,D-211522
+Mar-24,SCI,Ward 5,usd,242174.0,D-211522
+Apr-24,SCI,Ward 5,usd,197628.0,D-211522
+May-24,SCI,Ward 5,usd,190474.0,D-211522
+Jun-24,SCI,Ward 5,usd,187441.0,D-211522
+Jul-24,SCI,Ward 5,usd,176990.0,D-211522
+Aug-24,SCI,Ward 5,usd,223202.0,D-211522
+Sep-24,SCI,Ward 5,usd,165194.0,D-211522
+Jan-24,SCI,Ward 6,usd,10817.0,D-211522
+Feb-24,SCI,Ward 6,usd,26649.0,D-211522
+Mar-24,SCI,Ward 6,usd,38583.0,D-211522
+Apr-24,SCI,Ward 6,usd,25536.0,D-211522
+May-24,SCI,Ward 6,usd,16778.0,D-211522
+Jun-24,SCI,Ward 6,usd,19192.0,D-211522
+Jul-24,SCI,Ward 6,usd,13816.0,D-211522
+Aug-24,SCI,Ward 6,usd,6259.0,D-211522
+Sep-24,SCI,Ward 6,usd,2529.0,D-211522
+Jan-24,SCI,Ward 7,usd,62741.0,D-211522
+Feb-24,SCI,Ward 7,usd,79181.0,D-211522
+Mar-24,SCI,Ward 7,usd,92434.0,D-211522
+Apr-24,SCI,Ward 7,usd,57095.0,D-211522
+May-24,SCI,Ward 7,usd,109527.0,D-211522
+Jun-24,SCI,Ward 7,usd,69474.0,D-211522
+Jul-24,SCI,Ward 7,usd,58200.0,D-211522
+Aug-24,SCI,Ward 7,usd,55039.0,D-211522
+Sep-24,SCI,Ward 7,usd,51614.0,D-211522
+Jan-24,SCI,Ward 8,usd,42760.0,D-211522
+Feb-24,SCI,Ward 8,usd,52904.0,D-211522
+Mar-24,SCI,Ward 8,usd,41381.0,D-211522
+Apr-24,SCI,Ward 8,usd,40319.0,D-211522
+May-24,SCI,Ward 8,usd,32004.0,D-211522
+Jun-24,SCI,Ward 8,usd,19809.0,D-211522
+Jul-24,SCI,Ward 8,usd,30247.0,D-211522
+Aug-24,SCI,Ward 8,usd,38799.0,D-211522
+Sep-24,SCI,Ward 8,usd,34064.0,D-211522
+Jan-24,SCI,Not Available,usd,3089.0,D-211522
+Feb-24,SCI,Not Available,usd,2809.0,D-211522
+Mar-24,SCI,Not Available,usd,2689.0,D-211522
+Apr-24,SCI,Not Available,usd,2568.0,D-211522
+May-24,SCI,Not Available,usd,2446.0,D-211522
+Jun-24,SCI,Not Available,usd,2446.0,D-211522
+Jul-24,SCI,Not Available,usd,2446.0,D-211522
+Aug-24,SCI,Not Available,usd,2446.0,D-211522
+Sep-24,SCI,Not Available,usd,2446.0,D-211522
+Jan-24,LCI,All,usd,2794780.0,D-211522
+Feb-24,LCI,All,usd,2687972.0,D-211522
+Mar-24,LCI,All,usd,2331794.0,D-211522
+Apr-24,LCI,All,usd,2131140.0,D-211522
+May-24,LCI,All,usd,912102.0,D-211522
+Jun-24,LCI,All,usd,1077867.0,D-211522
+Jul-24,LCI,All,usd,1311039.0,D-211522
+Aug-24,LCI,All,usd,1493795.0,D-211522
+Sep-24,LCI,All,usd,1199442.0,D-211522
+Jan-24,LCI,Ward 1,usd,1984192.0,D-211522
+Feb-24,LCI,Ward 1,usd,2179468.0,D-211522
+Mar-24,LCI,Ward 1,usd,1791287.0,D-211522
+Apr-24,LCI,Ward 1,usd,1342387.0,D-211522
+May-24,LCI,Ward 1,usd,166706.0,D-211522
+Jun-24,LCI,Ward 1,usd,103664.0,D-211522
+Jul-24,LCI,Ward 1,usd,169174.0,D-211522
+Aug-24,LCI,Ward 1,usd,256021.0,D-211522
+Sep-24,LCI,Ward 1,usd,150652.0,D-211522
+Jan-24,LCI,Ward 2,usd,113843.0,D-211522
+Feb-24,LCI,Ward 2,usd,40308.0,D-211522
+Mar-24,LCI,Ward 2,usd,170920.0,D-211522
+Apr-24,LCI,Ward 2,usd,53354.0,D-211522
+May-24,LCI,Ward 2,usd,25866.0,D-211522
+Jun-24,LCI,Ward 2,usd,172543.0,D-211522
+Jul-24,LCI,Ward 2,usd,85332.0,D-211522
+Aug-24,LCI,Ward 2,usd,132568.0,D-211522
+Sep-24,LCI,Ward 2,usd,110454.0,D-211522
+Jan-24,LCI,Ward 3,usd,8789.0,D-211522
+Feb-24,LCI,Ward 3,usd,148750.0,D-211522
+Mar-24,LCI,Ward 3,usd,158132.0,D-211522
+Apr-24,LCI,Ward 3,usd,133810.0,D-211522
+May-24,LCI,Ward 3,usd,129352.0,D-211522
+Jun-24,LCI,Ward 3,usd,125537.0,D-211522
+Jul-24,LCI,Ward 3,usd,325581.0,D-211522
+Aug-24,LCI,Ward 3,usd,405469.0,D-211522
+Sep-24,LCI,Ward 3,usd,371916.0,D-211522
+Jan-24,LCI,Ward 4,usd,73741.0,D-211522
+Feb-24,LCI,Ward 4,usd,48416.0,D-211522
+Mar-24,LCI,Ward 4,usd,44336.0,D-211522
+Apr-24,LCI,Ward 4,usd,5438.0,D-211522
+May-24,LCI,Ward 4,usd,40205.0,D-211522
+Jun-24,LCI,Ward 4,usd,77964.0,D-211522
+Jul-24,LCI,Ward 4,usd,19587.0,D-211522
+Aug-24,LCI,Ward 4,usd,69000.0,D-211522
+Sep-24,LCI,Ward 4,usd,11401.0,D-211522
+Jan-24,LCI,Ward 5,usd,553779.0,D-211522
+Feb-24,LCI,Ward 5,usd,74731.0,D-211522
+Mar-24,LCI,Ward 5,usd,103237.0,D-211522
+Apr-24,LCI,Ward 5,usd,533995.0,D-211522
+May-24,LCI,Ward 5,usd,491684.0,D-211522
+Jun-24,LCI,Ward 5,usd,514245.0,D-211522
+Jul-24,LCI,Ward 5,usd,533844.0,D-211522
+Aug-24,LCI,Ward 5,usd,472234.0,D-211522
+Sep-24,LCI,Ward 5,usd,445338.0,D-211522
+Jan-24,LCI,Ward 6,usd,8588.0,D-211522
+Feb-24,LCI,Ward 6,usd,80938.0,D-211522
+Mar-24,LCI,Ward 6,usd,0,D-211522
+Apr-24,LCI,Ward 6,usd,3085.0,D-211522
+May-24,LCI,Ward 6,usd,29742.0,D-211522
+Jun-24,LCI,Ward 6,usd,0,D-211522
+Jul-24,LCI,Ward 6,usd,14840.0,D-211522
+Aug-24,LCI,Ward 6,usd,7717.0,D-211522
+Sep-24,LCI,Ward 6,usd,93154.0,D-211522
+Jan-24,LCI,Ward 7,usd,51849.0,D-211522
+Feb-24,LCI,Ward 7,usd,3521.0,D-211522
+Mar-24,LCI,Ward 7,usd,3169.0,D-211522
+Apr-24,LCI,Ward 7,usd,13547.0,D-211522
+May-24,LCI,Ward 7,usd,24788.0,D-211522
+Jun-24,LCI,Ward 7,usd,11897.0,D-211522
+Jul-24,LCI,Ward 7,usd,5046.0,D-211522
+Aug-24,LCI,Ward 7,usd,23528.0,D-211522
+Sep-24,LCI,Ward 7,usd,16527.0,D-211522
+Jan-24,LCI,Ward 8,usd,0,D-211522
+Feb-24,LCI,Ward 8,usd,88553.0,D-211522
+Mar-24,LCI,Ward 8,usd,60712.0,D-211522
+Apr-24,LCI,Ward 8,usd,45526.0,D-211522
+May-24,LCI,Ward 8,usd,3759.0,D-211522
+Jun-24,LCI,Ward 8,usd,72018.0,D-211522
+Jul-24,LCI,Ward 8,usd,157636.0,D-211522
+Aug-24,LCI,Ward 8,usd,127260.0,D-211522
+Sep-24,LCI,Ward 8,usd,0,D-211522
+Jan-24,LCI,Not Available,usd,0,D-211522
+Feb-24,LCI,Not Available,usd,23287.0,D-211522
+Mar-24,LCI,Not Available,usd,0,D-211522
+Apr-24,LCI,Not Available,usd,0,D-211522
+May-24,LCI,Not Available,usd,0,D-211522
+Jun-24,LCI,Not Available,usd,0,D-211522
+Jul-24,LCI,Not Available,usd,0,D-211522
+Aug-24,LCI,Not Available,usd,0,D-211522
+Sep-24,LCI,Not Available,usd,0,D-211522
+Jan-24,Non Low Income,All,customers,5381.0,D-219988
+Feb-24,Non Low Income,All,customers,5500.0,D-219988
+Mar-24,Non Low Income,All,customers,5678.0,D-219988
+Apr-24,Non Low Income,All,customers,5323.0,D-219988
+May-24,Non Low Income,All,customers,5193.0,D-219988
+Jun-24,Non Low Income,All,customers,4915.0,D-219988
+Jul-24,Non Low Income,All,customers,4480.0,D-219988
+Aug-24,Non Low Income,All,customers,5075.0,D-219988
+Sep-24,Non Low Income,All,customers,6590.0,D-219988
+Oct-24,Non Low Income,All,customers,6192.0,D-219988
+Nov-24,Non Low Income,All,customers,6355.0,D-219988
+Dec-24,Non Low Income,All,customers,5488.0,D-219988
+Jan-24,Non Low Income,Ward 1,customers,717.0,D-219988
+Feb-24,Non Low Income,Ward 1,customers,776.0,D-219988
+Mar-24,Non Low Income,Ward 1,customers,758.0,D-219988
+Apr-24,Non Low Income,Ward 1,customers,747.0,D-219988
+May-24,Non Low Income,Ward 1,customers,748.0,D-219988
+Jun-24,Non Low Income,Ward 1,customers,655.0,D-219988
+Jul-24,Non Low Income,Ward 1,customers,612.0,D-219988
+Aug-24,Non Low Income,Ward 1,customers,684.0,D-219988
+Sep-24,Non Low Income,Ward 1,customers,827.0,D-219988
+Oct-24,Non Low Income,Ward 1,customers,770.0,D-219988
+Nov-24,Non Low Income,Ward 1,customers,734.0,D-219988
+Dec-24,Non Low Income,Ward 1,customers,662.0,D-219988
+Jan-24,Non Low Income,Ward 2,customers,21.0,D-219988
+Feb-24,Non Low Income,Ward 2,customers,22.0,D-219988
+Mar-24,Non Low Income,Ward 2,customers,19.0,D-219988
+Apr-24,Non Low Income,Ward 2,customers,23.0,D-219988
+May-24,Non Low Income,Ward 2,customers,24.0,D-219988
+Jun-24,Non Low Income,Ward 2,customers,17.0,D-219988
+Jul-24,Non Low Income,Ward 2,customers,18.0,D-219988
+Aug-24,Non Low Income,Ward 2,customers,18.0,D-219988
+Sep-24,Non Low Income,Ward 2,customers,23.0,D-219988
+Oct-24,Non Low Income,Ward 2,customers,13.0,D-219988
+Nov-24,Non Low Income,Ward 2,customers,23.0,D-219988
+Dec-24,Non Low Income,Ward 2,customers,18.0,D-219988
+Jan-24,Non Low Income,Ward 3,customers,119.0,D-219988
+Feb-24,Non Low Income,Ward 3,customers,116.0,D-219988
+Mar-24,Non Low Income,Ward 3,customers,119.0,D-219988
+Apr-24,Non Low Income,Ward 3,customers,114.0,D-219988
+May-24,Non Low Income,Ward 3,customers,109.0,D-219988
+Jun-24,Non Low Income,Ward 3,customers,97.0,D-219988
+Jul-24,Non Low Income,Ward 3,customers,82.0,D-219988
+Aug-24,Non Low Income,Ward 3,customers,96.0,D-219988
+Sep-24,Non Low Income,Ward 3,customers,131.0,D-219988
+Oct-24,Non Low Income,Ward 3,customers,122.0,D-219988
+Nov-24,Non Low Income,Ward 3,customers,120.0,D-219988
+Dec-24,Non Low Income,Ward 3,customers,117.0,D-219988
+Jan-24,Non Low Income,Ward 4,customers,574.0,D-219988
+Feb-24,Non Low Income,Ward 4,customers,695.0,D-219988
+Mar-24,Non Low Income,Ward 4,customers,756.0,D-219988
+Apr-24,Non Low Income,Ward 4,customers,616.0,D-219988
+May-24,Non Low Income,Ward 4,customers,624.0,D-219988
+Jun-24,Non Low Income,Ward 4,customers,666.0,D-219988
+Jul-24,Non Low Income,Ward 4,customers,498.0,D-219988
+Aug-24,Non Low Income,Ward 4,customers,644.0,D-219988
+Sep-24,Non Low Income,Ward 4,customers,759.0,D-219988
+Oct-24,Non Low Income,Ward 4,customers,689.0,D-219988
+Nov-24,Non Low Income,Ward 4,customers,764.0,D-219988
+Dec-24,Non Low Income,Ward 4,customers,687.0,D-219988
+Jan-24,Non Low Income,Ward 5,customers,1346.0,D-219988
+Feb-24,Non Low Income,Ward 5,customers,1306.0,D-219988
+Mar-24,Non Low Income,Ward 5,customers,1374.0,D-219988
+Apr-24,Non Low Income,Ward 5,customers,1371.0,D-219988
+May-24,Non Low Income,Ward 5,customers,1312.0,D-219988
+Jun-24,Non Low Income,Ward 5,customers,1191.0,D-219988
+Jul-24,Non Low Income,Ward 5,customers,1155.0,D-219988
+Aug-24,Non Low Income,Ward 5,customers,1315.0,D-219988
+Sep-24,Non Low Income,Ward 5,customers,1579.0,D-219988
+Oct-24,Non Low Income,Ward 5,customers,1557.0,D-219988
+Nov-24,Non Low Income,Ward 5,customers,1534.0,D-219988
+Dec-24,Non Low Income,Ward 5,customers,1294.0,D-219988
+Jan-24,Non Low Income,Ward 6,customers,92.0,D-219988
+Feb-24,Non Low Income,Ward 6,customers,93.0,D-219988
+Mar-24,Non Low Income,Ward 6,customers,94.0,D-219988
+Apr-24,Non Low Income,Ward 6,customers,96.0,D-219988
+May-24,Non Low Income,Ward 6,customers,97.0,D-219988
+Jun-24,Non Low Income,Ward 6,customers,91.0,D-219988
+Jul-24,Non Low Income,Ward 6,customers,93.0,D-219988
+Aug-24,Non Low Income,Ward 6,customers,106.0,D-219988
+Sep-24,Non Low Income,Ward 6,customers,130.0,D-219988
+Oct-24,Non Low Income,Ward 6,customers,134.0,D-219988
+Nov-24,Non Low Income,Ward 6,customers,128.0,D-219988
+Dec-24,Non Low Income,Ward 6,customers,107.0,D-219988
+Jan-24,Non Low Income,Ward 7,customers,1026.0,D-219988
+Feb-24,Non Low Income,Ward 7,customers,1046.0,D-219988
+Mar-24,Non Low Income,Ward 7,customers,1095.0,D-219988
+Apr-24,Non Low Income,Ward 7,customers,988.0,D-219988
+May-24,Non Low Income,Ward 7,customers,985.0,D-219988
+Jun-24,Non Low Income,Ward 7,customers,914.0,D-219988
+Jul-24,Non Low Income,Ward 7,customers,833.0,D-219988
+Aug-24,Non Low Income,Ward 7,customers,914.0,D-219988
+Sep-24,Non Low Income,Ward 7,customers,1245.0,D-219988
+Oct-24,Non Low Income,Ward 7,customers,1215.0,D-219988
+Nov-24,Non Low Income,Ward 7,customers,1189.0,D-219988
+Dec-24,Non Low Income,Ward 7,customers,1035.0,D-219988
+Jan-24,Non Low Income,Ward 8,customers,1424.0,D-219988
+Feb-24,Non Low Income,Ward 8,customers,1377.0,D-219988
+Mar-24,Non Low Income,Ward 8,customers,1428.0,D-219988
+Apr-24,Non Low Income,Ward 8,customers,1334.0,D-219988
+May-24,Non Low Income,Ward 8,customers,1262.0,D-219988
+Jun-24,Non Low Income,Ward 8,customers,1248.0,D-219988
+Jul-24,Non Low Income,Ward 8,customers,1155.0,D-219988
+Aug-24,Non Low Income,Ward 8,customers,1266.0,D-219988
+Sep-24,Non Low Income,Ward 8,customers,1862.0,D-219988
+Oct-24,Non Low Income,Ward 8,customers,1654.0,D-219988
+Nov-24,Non Low Income,Ward 8,customers,1827.0,D-219988
+Dec-24,Non Low Income,Ward 8,customers,1530.0,D-219988
+Jan-24,Non Low Income,Not Available,customers,62.0,D-219988
+Feb-24,Non Low Income,Not Available,customers,69.0,D-219988
+Mar-24,Non Low Income,Not Available,customers,35.0,D-219988
+Apr-24,Non Low Income,Not Available,customers,34.0,D-219988
+May-24,Non Low Income,Not Available,customers,32.0,D-219988
+Jun-24,Non Low Income,Not Available,customers,36.0,D-219988
+Jul-24,Non Low Income,Not Available,customers,34.0,D-219988
+Aug-24,Non Low Income,Not Available,customers,32.0,D-219988
+Sep-24,Non Low Income,Not Available,customers,34.0,D-219988
+Oct-24,Non Low Income,Not Available,customers,38.0,D-219988
+Nov-24,Non Low Income,Not Available,customers,36.0,D-219988
+Dec-24,Non Low Income,Not Available,customers,38.0,D-219988
+Jan-24,Low Income,All,customers,1431.0,D-219988
+Feb-24,Low Income,All,customers,1529.0,D-219988
+Mar-24,Low Income,All,customers,1645.0,D-219988
+Apr-24,Low Income,All,customers,1871.0,D-219988
+May-24,Low Income,All,customers,1779.0,D-219988
+Jun-24,Low Income,All,customers,1513.0,D-219988
+Jul-24,Low Income,All,customers,1710.0,D-219988
+Aug-24,Low Income,All,customers,1972.0,D-219988
+Sep-24,Low Income,All,customers,2488.0,D-219988
+Oct-24,Low Income,All,customers,2332.0,D-219988
+Nov-24,Low Income,All,customers,1946.0,D-219988
+Dec-24,Low Income,All,customers,1811.0,D-219988
+Jan-24,Low Income,Ward 1,customers,162.0,D-219988
+Feb-24,Low Income,Ward 1,customers,203.0,D-219988
+Mar-24,Low Income,Ward 1,customers,218.0,D-219988
+Apr-24,Low Income,Ward 1,customers,238.0,D-219988
+May-24,Low Income,Ward 1,customers,240.0,D-219988
+Jun-24,Low Income,Ward 1,customers,221.0,D-219988
+Jul-24,Low Income,Ward 1,customers,249.0,D-219988
+Aug-24,Low Income,Ward 1,customers,268.0,D-219988
+Sep-24,Low Income,Ward 1,customers,388.0,D-219988
+Oct-24,Low Income,Ward 1,customers,331.0,D-219988
+Nov-24,Low Income,Ward 1,customers,288.0,D-219988
+Dec-24,Low Income,Ward 1,customers,223.0,D-219988
+Jan-24,Low Income,Ward 2,customers,2.0,D-219988
+Feb-24,Low Income,Ward 2,customers,4.0,D-219988
+Mar-24,Low Income,Ward 2,customers,4.0,D-219988
+Apr-24,Low Income,Ward 2,customers,3.0,D-219988
+May-24,Low Income,Ward 2,customers,4.0,D-219988
+Jun-24,Low Income,Ward 2,customers,3.0,D-219988
+Jul-24,Low Income,Ward 2,customers,3.0,D-219988
+Aug-24,Low Income,Ward 2,customers,2.0,D-219988
+Sep-24,Low Income,Ward 2,customers,4.0,D-219988
+Oct-24,Low Income,Ward 2,customers,2.0,D-219988
+Nov-24,Low Income,Ward 2,customers,2.0,D-219988
+Dec-24,Low Income,Ward 2,customers,2.0,D-219988
+Jan-24,Low Income,Ward 3,customers,9.0,D-219988
+Feb-24,Low Income,Ward 3,customers,12.0,D-219988
+Mar-24,Low Income,Ward 3,customers,17.0,D-219988
+Apr-24,Low Income,Ward 3,customers,12.0,D-219988
+May-24,Low Income,Ward 3,customers,14.0,D-219988
+Jun-24,Low Income,Ward 3,customers,13.0,D-219988
+Jul-24,Low Income,Ward 3,customers,7.0,D-219988
+Aug-24,Low Income,Ward 3,customers,14.0,D-219988
+Sep-24,Low Income,Ward 3,customers,21.0,D-219988
+Oct-24,Low Income,Ward 3,customers,16.0,D-219988
+Nov-24,Low Income,Ward 3,customers,9.0,D-219988
+Dec-24,Low Income,Ward 3,customers,8.0,D-219988
+Jan-24,Low Income,Ward 4,customers,96.0,D-219988
+Feb-24,Low Income,Ward 4,customers,124.0,D-219988
+Mar-24,Low Income,Ward 4,customers,149.0,D-219988
+Apr-24,Low Income,Ward 4,customers,162.0,D-219988
+May-24,Low Income,Ward 4,customers,159.0,D-219988
+Jun-24,Low Income,Ward 4,customers,172.0,D-219988
+Jul-24,Low Income,Ward 4,customers,137.0,D-219988
+Aug-24,Low Income,Ward 4,customers,171.0,D-219988
+Sep-24,Low Income,Ward 4,customers,208.0,D-219988
+Oct-24,Low Income,Ward 4,customers,189.0,D-219988
+Nov-24,Low Income,Ward 4,customers,200.0,D-219988
+Dec-24,Low Income,Ward 4,customers,166.0,D-219988
+Jan-24,Low Income,Ward 5,customers,336.0,D-219988
+Feb-24,Low Income,Ward 5,customers,330.0,D-219988
+Mar-24,Low Income,Ward 5,customers,387.0,D-219988
+Apr-24,Low Income,Ward 5,customers,431.0,D-219988
+May-24,Low Income,Ward 5,customers,435.0,D-219988
+Jun-24,Low Income,Ward 5,customers,391.0,D-219988
+Jul-24,Low Income,Ward 5,customers,437.0,D-219988
+Aug-24,Low Income,Ward 5,customers,463.0,D-219988
+Sep-24,Low Income,Ward 5,customers,667.0,D-219988
+Oct-24,Low Income,Ward 5,customers,550.0,D-219988
+Nov-24,Low Income,Ward 5,customers,496.0,D-219988
+Dec-24,Low Income,Ward 5,customers,379.0,D-219988
+Jan-24,Low Income,Ward 6,customers,15.0,D-219988
+Feb-24,Low Income,Ward 6,customers,14.0,D-219988
+Mar-24,Low Income,Ward 6,customers,15.0,D-219988
+Apr-24,Low Income,Ward 6,customers,23.0,D-219988
+May-24,Low Income,Ward 6,customers,19.0,D-219988
+Jun-24,Low Income,Ward 6,customers,15.0,D-219988
+Jul-24,Low Income,Ward 6,customers,13.0,D-219988
+Aug-24,Low Income,Ward 6,customers,14.0,D-219988
+Sep-24,Low Income,Ward 6,customers,29.0,D-219988
+Oct-24,Low Income,Ward 6,customers,25.0,D-219988
+Nov-24,Low Income,Ward 6,customers,27.0,D-219988
+Dec-24,Low Income,Ward 6,customers,23.0,D-219988
+Jan-24,Low Income,Ward 7,customers,350.0,D-219988
+Feb-24,Low Income,Ward 7,customers,347.0,D-219988
+Mar-24,Low Income,Ward 7,customers,353.0,D-219988
+Apr-24,Low Income,Ward 7,customers,417.0,D-219988
+May-24,Low Income,Ward 7,customers,378.0,D-219988
+Jun-24,Low Income,Ward 7,customers,325.0,D-219988
+Jul-24,Low Income,Ward 7,customers,343.0,D-219988
+Aug-24,Low Income,Ward 7,customers,434.0,D-219988
+Sep-24,Low Income,Ward 7,customers,509.0,D-219988
+Oct-24,Low Income,Ward 7,customers,520.0,D-219988
+Nov-24,Low Income,Ward 7,customers,417.0,D-219988
+Dec-24,Low Income,Ward 7,customers,379.0,D-219988
+Jan-24,Low Income,Ward 8,customers,452.0,D-219988
+Feb-24,Low Income,Ward 8,customers,483.0,D-219988
+Mar-24,Low Income,Ward 8,customers,502.0,D-219988
+Apr-24,Low Income,Ward 8,customers,585.0,D-219988
+May-24,Low Income,Ward 8,customers,530.0,D-219988
+Jun-24,Low Income,Ward 8,customers,373.0,D-219988
+Jul-24,Low Income,Ward 8,customers,521.0,D-219988
+Aug-24,Low Income,Ward 8,customers,606.0,D-219988
+Sep-24,Low Income,Ward 8,customers,662.0,D-219988
+Oct-24,Low Income,Ward 8,customers,699.0,D-219988
+Nov-24,Low Income,Ward 8,customers,507.0,D-219988
+Dec-24,Low Income,Ward 8,customers,631.0,D-219988
+Jan-24,Low Income,Not Available,customers,9.0,D-219988
+Feb-24,Low Income,Not Available,customers,12.0,D-219988
+Mar-24,Low Income,Not Available,customers,0,D-219988
+Apr-24,Low Income,Not Available,customers,0,D-219988
+May-24,Low Income,Not Available,customers,0,D-219988
+Jun-24,Low Income,Not Available,customers,0,D-219988
+Jul-24,Low Income,Not Available,customers,0,D-219988
+Aug-24,Low Income,Not Available,customers,0,D-219988
+Sep-24,Low Income,Not Available,customers,0,D-219988
+Oct-24,Low Income,Not Available,customers,0,D-219988
+Nov-24,Low Income,Not Available,customers,0,D-219988
+Dec-24,Low Income,Not Available,customers,0,D-219988
+Jan-24,SCI,All,customers,223.0,D-219988
+Feb-24,SCI,All,customers,221.0,D-219988
+Mar-24,SCI,All,customers,254.0,D-219988
+Apr-24,SCI,All,customers,261.0,D-219988
+May-24,SCI,All,customers,252.0,D-219988
+Jun-24,SCI,All,customers,228.0,D-219988
+Jul-24,SCI,All,customers,212.0,D-219988
+Aug-24,SCI,All,customers,213.0,D-219988
+Sep-24,SCI,All,customers,192.0,D-219988
+Oct-24,SCI,All,customers,200.0,D-219988
+Nov-24,SCI,All,customers,218.0,D-219988
+Dec-24,SCI,All,customers,189.0,D-219988
+Jan-24,SCI,Ward 1,customers,50.0,D-219988
+Feb-24,SCI,Ward 1,customers,54.0,D-219988
+Mar-24,SCI,Ward 1,customers,54.0,D-219988
+Apr-24,SCI,Ward 1,customers,56.0,D-219988
+May-24,SCI,Ward 1,customers,64.0,D-219988
+Jun-24,SCI,Ward 1,customers,66.0,D-219988
+Jul-24,SCI,Ward 1,customers,65.0,D-219988
+Aug-24,SCI,Ward 1,customers,48.0,D-219988
+Sep-24,SCI,Ward 1,customers,38.0,D-219988
+Oct-24,SCI,Ward 1,customers,40.0,D-219988
+Nov-24,SCI,Ward 1,customers,51.0,D-219988
+Dec-24,SCI,Ward 1,customers,43.0,D-219988
+Jan-24,SCI,Ward 2,customers,7.0,D-219988
+Feb-24,SCI,Ward 2,customers,5.0,D-219988
+Mar-24,SCI,Ward 2,customers,6.0,D-219988
+Apr-24,SCI,Ward 2,customers,19.0,D-219988
+May-24,SCI,Ward 2,customers,6.0,D-219988
+Jun-24,SCI,Ward 2,customers,9.0,D-219988
+Jul-24,SCI,Ward 2,customers,7.0,D-219988
+Aug-24,SCI,Ward 2,customers,8.0,D-219988
+Sep-24,SCI,Ward 2,customers,8.0,D-219988
+Oct-24,SCI,Ward 2,customers,9.0,D-219988
+Nov-24,SCI,Ward 2,customers,4.0,D-219988
+Dec-24,SCI,Ward 2,customers,4.0,D-219988
+Jan-24,SCI,Ward 3,customers,19.0,D-219988
+Feb-24,SCI,Ward 3,customers,14.0,D-219988
+Mar-24,SCI,Ward 3,customers,22.0,D-219988
+Apr-24,SCI,Ward 3,customers,26.0,D-219988
+May-24,SCI,Ward 3,customers,23.0,D-219988
+Jun-24,SCI,Ward 3,customers,16.0,D-219988
+Jul-24,SCI,Ward 3,customers,11.0,D-219988
+Aug-24,SCI,Ward 3,customers,13.0,D-219988
+Sep-24,SCI,Ward 3,customers,18.0,D-219988
+Oct-24,SCI,Ward 3,customers,18.0,D-219988
+Nov-24,SCI,Ward 3,customers,17.0,D-219988
+Dec-24,SCI,Ward 3,customers,12.0,D-219988
+Jan-24,SCI,Ward 4,customers,29.0,D-219988
+Feb-24,SCI,Ward 4,customers,33.0,D-219988
+Mar-24,SCI,Ward 4,customers,43.0,D-219988
+Apr-24,SCI,Ward 4,customers,32.0,D-219988
+May-24,SCI,Ward 4,customers,33.0,D-219988
+Jun-24,SCI,Ward 4,customers,32.0,D-219988
+Jul-24,SCI,Ward 4,customers,25.0,D-219988
+Aug-24,SCI,Ward 4,customers,35.0,D-219988
+Sep-24,SCI,Ward 4,customers,27.0,D-219988
+Oct-24,SCI,Ward 4,customers,32.0,D-219988
+Nov-24,SCI,Ward 4,customers,43.0,D-219988
+Dec-24,SCI,Ward 4,customers,39.0,D-219988
+Jan-24,SCI,Ward 5,customers,54.0,D-219988
+Feb-24,SCI,Ward 5,customers,58.0,D-219988
+Mar-24,SCI,Ward 5,customers,58.0,D-219988
+Apr-24,SCI,Ward 5,customers,65.0,D-219988
+May-24,SCI,Ward 5,customers,59.0,D-219988
+Jun-24,SCI,Ward 5,customers,54.0,D-219988
+Jul-24,SCI,Ward 5,customers,55.0,D-219988
+Aug-24,SCI,Ward 5,customers,55.0,D-219988
+Sep-24,SCI,Ward 5,customers,52.0,D-219988
+Oct-24,SCI,Ward 5,customers,56.0,D-219988
+Nov-24,SCI,Ward 5,customers,50.0,D-219988
+Dec-24,SCI,Ward 5,customers,44.0,D-219988
+Jan-24,SCI,Ward 6,customers,2.0,D-219988
+Feb-24,SCI,Ward 6,customers,2.0,D-219988
+Mar-24,SCI,Ward 6,customers,6.0,D-219988
+Apr-24,SCI,Ward 6,customers,4.0,D-219988
+May-24,SCI,Ward 6,customers,3.0,D-219988
+Jun-24,SCI,Ward 6,customers,3.0,D-219988
+Jul-24,SCI,Ward 6,customers,3.0,D-219988
+Aug-24,SCI,Ward 6,customers,2.0,D-219988
+Sep-24,SCI,Ward 6,customers,1.0,D-219988
+Oct-24,SCI,Ward 6,customers,1.0,D-219988
+Nov-24,SCI,Ward 6,customers,3.0,D-219988
+Dec-24,SCI,Ward 6,customers,2.0,D-219988
+Jan-24,SCI,Ward 7,customers,29.0,D-219988
+Feb-24,SCI,Ward 7,customers,27.0,D-219988
+Mar-24,SCI,Ward 7,customers,31.0,D-219988
+Apr-24,SCI,Ward 7,customers,31.0,D-219988
+May-24,SCI,Ward 7,customers,37.0,D-219988
+Jun-24,SCI,Ward 7,customers,30.0,D-219988
+Jul-24,SCI,Ward 7,customers,25.0,D-219988
+Aug-24,SCI,Ward 7,customers,29.0,D-219988
+Sep-24,SCI,Ward 7,customers,28.0,D-219988
+Oct-24,SCI,Ward 7,customers,20.0,D-219988
+Nov-24,SCI,Ward 7,customers,22.0,D-219988
+Dec-24,SCI,Ward 7,customers,23.0,D-219988
+Jan-24,SCI,Ward 8,customers,28.0,D-219988
+Feb-24,SCI,Ward 8,customers,24.0,D-219988
+Mar-24,SCI,Ward 8,customers,30.0,D-219988
+Apr-24,SCI,Ward 8,customers,24.0,D-219988
+May-24,SCI,Ward 8,customers,24.0,D-219988
+Jun-24,SCI,Ward 8,customers,15.0,D-219988
+Jul-24,SCI,Ward 8,customers,18.0,D-219988
+Aug-24,SCI,Ward 8,customers,20.0,D-219988
+Sep-24,SCI,Ward 8,customers,17.0,D-219988
+Oct-24,SCI,Ward 8,customers,21.0,D-219988
+Nov-24,SCI,Ward 8,customers,25.0,D-219988
+Dec-24,SCI,Ward 8,customers,19.0,D-219988
+Jan-24,SCI,Not Available,customers,5.0,D-219988
+Feb-24,SCI,Not Available,customers,4.0,D-219988
+Mar-24,SCI,Not Available,customers,4.0,D-219988
+Apr-24,SCI,Not Available,customers,4.0,D-219988
+May-24,SCI,Not Available,customers,3.0,D-219988
+Jun-24,SCI,Not Available,customers,3.0,D-219988
+Jul-24,SCI,Not Available,customers,3.0,D-219988
+Aug-24,SCI,Not Available,customers,3.0,D-219988
+Sep-24,SCI,Not Available,customers,3.0,D-219988
+Oct-24,SCI,Not Available,customers,3.0,D-219988
+Nov-24,SCI,Not Available,customers,3.0,D-219988
+Dec-24,SCI,Not Available,customers,3.0,D-219988
+Jan-24,LCI,All,customers,23.0,D-219988
+Feb-24,LCI,All,customers,30.0,D-219988
+Mar-24,LCI,All,customers,30.0,D-219988
+Apr-24,LCI,All,customers,31.0,D-219988
+May-24,LCI,All,customers,31.0,D-219988
+Jun-24,LCI,All,customers,41.0,D-219988
+Jul-24,LCI,All,customers,41.0,D-219988
+Aug-24,LCI,All,customers,47.0,D-219988
+Sep-24,LCI,All,customers,33.0,D-219988
+Oct-24,LCI,All,customers,33.0,D-219988
+Nov-24,LCI,All,customers,30.0,D-219988
+Dec-24,LCI,All,customers,30.0,D-219988
+Jan-24,LCI,Ward 1,customers,7.0,D-219988
+Feb-24,LCI,Ward 1,customers,13.0,D-219988
+Mar-24,LCI,Ward 1,customers,12.0,D-219988
+Apr-24,LCI,Ward 1,customers,12.0,D-219988
+May-24,LCI,Ward 1,customers,8.0,D-219988
+Jun-24,LCI,Ward 1,customers,12.0,D-219988
+Jul-24,LCI,Ward 1,customers,11.0,D-219988
+Aug-24,LCI,Ward 1,customers,12.0,D-219988
+Sep-24,LCI,Ward 1,customers,9.0,D-219988
+Oct-24,LCI,Ward 1,customers,8.0,D-219988
+Nov-24,LCI,Ward 1,customers,7.0,D-219988
+Dec-24,LCI,Ward 1,customers,4.0,D-219988
+Jan-24,LCI,Ward 2,customers,4.0,D-219988
+Feb-24,LCI,Ward 2,customers,2.0,D-219988
+Mar-24,LCI,Ward 2,customers,6.0,D-219988
+Apr-24,LCI,Ward 2,customers,4.0,D-219988
+May-24,LCI,Ward 2,customers,2.0,D-219988
+Jun-24,LCI,Ward 2,customers,7.0,D-219988
+Jul-24,LCI,Ward 2,customers,5.0,D-219988
+Aug-24,LCI,Ward 2,customers,4.0,D-219988
+Sep-24,LCI,Ward 2,customers,5.0,D-219988
+Oct-24,LCI,Ward 2,customers,4.0,D-219988
+Nov-24,LCI,Ward 2,customers,3.0,D-219988
+Dec-24,LCI,Ward 2,customers,6.0,D-219988
+Jan-24,LCI,Ward 3,customers,1.0,D-219988
+Feb-24,LCI,Ward 3,customers,3.0,D-219988
+Mar-24,LCI,Ward 3,customers,3.0,D-219988
+Apr-24,LCI,Ward 3,customers,3.0,D-219988
+May-24,LCI,Ward 3,customers,4.0,D-219988
+Jun-24,LCI,Ward 3,customers,4.0,D-219988
+Jul-24,LCI,Ward 3,customers,5.0,D-219988
+Aug-24,LCI,Ward 3,customers,7.0,D-219988
+Sep-24,LCI,Ward 3,customers,6.0,D-219988
+Oct-24,LCI,Ward 3,customers,3.0,D-219988
+Nov-24,LCI,Ward 3,customers,5.0,D-219988
+Dec-24,LCI,Ward 3,customers,5.0,D-219988
+Jan-24,LCI,Ward 4,customers,4.0,D-219988
+Feb-24,LCI,Ward 4,customers,2.0,D-219988
+Mar-24,LCI,Ward 4,customers,2.0,D-219988
+Apr-24,LCI,Ward 4,customers,1.0,D-219988
+May-24,LCI,Ward 4,customers,5.0,D-219988
+Jun-24,LCI,Ward 4,customers,7.0,D-219988
+Jul-24,LCI,Ward 4,customers,4.0,D-219988
+Aug-24,LCI,Ward 4,customers,5.0,D-219988
+Sep-24,LCI,Ward 4,customers,2.0,D-219988
+Oct-24,LCI,Ward 4,customers,5.0,D-219988
+Nov-24,LCI,Ward 4,customers,5.0,D-219988
+Dec-24,LCI,Ward 4,customers,6.0,D-219988
+Jan-24,LCI,Ward 5,customers,3.0,D-219988
+Feb-24,LCI,Ward 5,customers,3.0,D-219988
+Mar-24,LCI,Ward 5,customers,4.0,D-219988
+Apr-24,LCI,Ward 5,customers,6.0,D-219988
+May-24,LCI,Ward 5,customers,6.0,D-219988
+Jun-24,LCI,Ward 5,customers,7.0,D-219988
+Jul-24,LCI,Ward 5,customers,10.0,D-219988
+Aug-24,LCI,Ward 5,customers,10.0,D-219988
+Sep-24,LCI,Ward 5,customers,7.0,D-219988
+Oct-24,LCI,Ward 5,customers,9.0,D-219988
+Nov-24,LCI,Ward 5,customers,5.0,D-219988
+Dec-24,LCI,Ward 5,customers,6.0,D-219988
+Jan-24,LCI,Ward 6,customers,1.0,D-219988
+Feb-24,LCI,Ward 6,customers,2.0,D-219988
+Mar-24,LCI,Ward 6,customers,1.0,D-219988
+Apr-24,LCI,Ward 6,customers,2.0,D-219988
+May-24,LCI,Ward 6,customers,1.0,D-219988
+Jun-24,LCI,Ward 6,customers,1.0,D-219988
+Jul-24,LCI,Ward 6,customers,2.0,D-219988
+Aug-24,LCI,Ward 6,customers,2.0,D-219988
+Sep-24,LCI,Ward 6,customers,1.0,D-219988
+Jan-24,LCI,Ward 7,customers,3.0,D-219988
+Feb-24,LCI,Ward 7,customers,1.0,D-219988
+Mar-24,LCI,Ward 7,customers,1.0,D-219988
+Apr-24,LCI,Ward 7,customers,2.0,D-219988
+May-24,LCI,Ward 7,customers,3.0,D-219988
+Jun-24,LCI,Ward 7,customers,2.0,D-219988
+Jul-24,LCI,Ward 7,customers,2.0,D-219988
+Aug-24,LCI,Ward 7,customers,3.0,D-219988
+Sep-24,LCI,Ward 7,customers,2.0,D-219988
+Jan-24,LCI,Ward 8,customers,3.0,D-219988
+Feb-24,LCI,Ward 8,customers,2.0,D-219988
+Mar-24,LCI,Ward 8,customers,2.0,D-219988
+Apr-24,LCI,Ward 8,customers,1.0,D-219988
+May-24,LCI,Ward 8,customers,2.0,D-219988
+Jun-24,LCI,Ward 8,customers,3.0,D-219988
+Jul-24,LCI,Ward 8,customers,5.0,D-219988
+Aug-24,LCI,Ward 8,customers,1.0,D-219988
+Sep-24,LCI,Ward 8,customers,4.0,D-219988
+Jan-24,LCI,Not Available,customers,0,D-219988
+Feb-24,LCI,Not Available,customers,1.0,D-219988
+Mar-24,LCI,Not Available,customers,0,D-219988
+Apr-24,LCI,Not Available,customers,0,D-219988
+May-24,LCI,Not Available,customers,0,D-219988
+Jun-24,LCI,Not Available,customers,0,D-219988
+Jul-24,LCI,Not Available,customers,0,D-219988
+Aug-24,LCI,Not Available,customers,0,D-219988
+Sep-24,LCI,Not Available,customers,0,D-219988
+Jan-24,Non Low Income,All,usd,3586391.0,D-219988
+Feb-24,Non Low Income,All,usd,3674251.0,D-219988
+Mar-24,Non Low Income,All,usd,4055862.0,D-219988
+Apr-24,Non Low Income,All,usd,3664972.0,D-219988
+May-24,Non Low Income,All,usd,3578427.0,D-219988
+Jun-24,Non Low Income,All,usd,3297601.0,D-219988
+Jul-24,Non Low Income,All,usd,3225605.0,D-219988
+Aug-24,Non Low Income,All,usd,3443130.0,D-219988
+Sep-24,Non Low Income,All,usd,4146891.0,D-219988
+Oct-24,Non Low Income,All,usd,3799820.0,D-219988
+Nov-24,Non Low Income,All,usd,3807033.0,D-219988
+Dec-24,Non Low Income,All,usd,3219419.0,D-219988
+Jan-24,Non Low Income,Ward 1,usd,460592.0,D-219988
+Feb-24,Non Low Income,Ward 1,usd,485829.0,D-219988
+Mar-24,Non Low Income,Ward 1,usd,502953.0,D-219988
+Apr-24,Non Low Income,Ward 1,usd,471070.0,D-219988
+May-24,Non Low Income,Ward 1,usd,484480.0,D-219988
+Jun-24,Non Low Income,Ward 1,usd,423515.0,D-219988
+Jul-24,Non Low Income,Ward 1,usd,372729.0,D-219988
+Aug-24,Non Low Income,Ward 1,usd,420624.0,D-219988
+Sep-24,Non Low Income,Ward 1,usd,453819.0,D-219988
+Oct-24,Non Low Income,Ward 1,usd,402297.11,D-219988
+Nov-24,Non Low Income,Ward 1,usd,369956.65,D-219988
+Dec-24,Non Low Income,Ward 1,usd,465559.86,D-219988
+Jan-24,Non Low Income,Ward 2,usd,13062.0,D-219988
+Feb-24,Non Low Income,Ward 2,usd,12583.0,D-219988
+Mar-24,Non Low Income,Ward 2,usd,14901.0,D-219988
+Apr-24,Non Low Income,Ward 2,usd,18342.0,D-219988
+May-24,Non Low Income,Ward 2,usd,13062.0,D-219988
+Jun-24,Non Low Income,Ward 2,usd,8924.0,D-219988
+Jul-24,Non Low Income,Ward 2,usd,13878.0,D-219988
+Aug-24,Non Low Income,Ward 2,usd,10820.0,D-219988
+Sep-24,Non Low Income,Ward 2,usd,13070.0,D-219988
+Oct-24,Non Low Income,Ward 2,usd,9147.08,D-219988
+Nov-24,Non Low Income,Ward 2,usd,18056.87,D-219988
+Dec-24,Non Low Income,Ward 2,usd,8402.91,D-219988
+Jan-24,Non Low Income,Ward 3,usd,131139.0,D-219988
+Feb-24,Non Low Income,Ward 3,usd,110272.0,D-219988
+Mar-24,Non Low Income,Ward 3,usd,113311.0,D-219988
+Apr-24,Non Low Income,Ward 3,usd,113076.0,D-219988
+May-24,Non Low Income,Ward 3,usd,97874.0,D-219988
+Jun-24,Non Low Income,Ward 3,usd,80686.0,D-219988
+Jul-24,Non Low Income,Ward 3,usd,110423.0,D-219988
+Aug-24,Non Low Income,Ward 3,usd,81444.0,D-219988
+Sep-24,Non Low Income,Ward 3,usd,146832.0,D-219988
+Oct-24,Non Low Income,Ward 3,usd,219817.76,D-219988
+Nov-24,Non Low Income,Ward 3,usd,207191.24,D-219988
+Dec-24,Non Low Income,Ward 3,usd,172515.35,D-219988
+Jan-24,Non Low Income,Ward 4,usd,340404.0,D-219988
+Feb-24,Non Low Income,Ward 4,usd,438228.0,D-219988
+Mar-24,Non Low Income,Ward 4,usd,501229.0,D-219988
+Apr-24,Non Low Income,Ward 4,usd,398856.0,D-219988
+May-24,Non Low Income,Ward 4,usd,376758.0,D-219988
+Jun-24,Non Low Income,Ward 4,usd,412476.0,D-219988
+Jul-24,Non Low Income,Ward 4,usd,277865.0,D-219988
+Aug-24,Non Low Income,Ward 4,usd,392462.0,D-219988
+Sep-24,Non Low Income,Ward 4,usd,434208.0,D-219988
+Oct-24,Non Low Income,Ward 4,usd,368143.39,D-219988
+Nov-24,Non Low Income,Ward 4,usd,412381.49,D-219988
+Dec-24,Non Low Income,Ward 4,usd,331892.16,D-219988
+Jan-24,Non Low Income,Ward 5,usd,835616.0,D-219988
+Feb-24,Non Low Income,Ward 5,usd,803096.0,D-219988
+Mar-24,Non Low Income,Ward 5,usd,916204.0,D-219988
+Apr-24,Non Low Income,Ward 5,usd,909730.0,D-219988
+May-24,Non Low Income,Ward 5,usd,855975.0,D-219988
+Jun-24,Non Low Income,Ward 5,usd,722384.0,D-219988
+Jul-24,Non Low Income,Ward 5,usd,714771.0,D-219988
+Aug-24,Non Low Income,Ward 5,usd,827927.0,D-219988
+Sep-24,Non Low Income,Ward 5,usd,903006.0,D-219988
+Oct-24,Non Low Income,Ward 5,usd,888449.69,D-219988
+Nov-24,Non Low Income,Ward 5,usd,835259.41,D-219988
+Dec-24,Non Low Income,Ward 5,usd,669234.83,D-219988
+Jan-24,Non Low Income,Ward 6,usd,55303.0,D-219988
+Feb-24,Non Low Income,Ward 6,usd,47872.0,D-219988
+Mar-24,Non Low Income,Ward 6,usd,65019.0,D-219988
+Apr-24,Non Low Income,Ward 6,usd,63756.0,D-219988
+May-24,Non Low Income,Ward 6,usd,86965.0,D-219988
+Jun-24,Non Low Income,Ward 6,usd,85574.0,D-219988
+Jul-24,Non Low Income,Ward 6,usd,335024.0,D-219988
+Aug-24,Non Low Income,Ward 6,usd,73201.0,D-219988
+Sep-24,Non Low Income,Ward 6,usd,58878.0,D-219988
+Oct-24,Non Low Income,Ward 6,usd,86993.05,D-219988
+Nov-24,Non Low Income,Ward 6,usd,61345.17,D-219988
+Dec-24,Non Low Income,Ward 6,usd,49379.28,D-219988
+Jan-24,Non Low Income,Ward 7,usd,656203.0,D-219988
+Feb-24,Non Low Income,Ward 7,usd,702780.0,D-219988
+Mar-24,Non Low Income,Ward 7,usd,781656.0,D-219988
+Apr-24,Non Low Income,Ward 7,usd,681566.0,D-219988
+May-24,Non Low Income,Ward 7,usd,684207.0,D-219988
+Jun-24,Non Low Income,Ward 7,usd,605254.0,D-219988
+Jul-24,Non Low Income,Ward 7,usd,532958.0,D-219988
+Aug-24,Non Low Income,Ward 7,usd,609470.0,D-219988
+Sep-24,Non Low Income,Ward 7,usd,792093.0,D-219988
+Oct-24,Non Low Income,Ward 7,usd,720714.37,D-219988
+Nov-24,Non Low Income,Ward 7,usd,688451.37,D-219988
+Dec-24,Non Low Income,Ward 7,usd,553936.26,D-219988
+Jan-24,Non Low Income,Ward 8,usd,1058089.0,D-219988
+Feb-24,Non Low Income,Ward 8,usd,1026361.0,D-219988
+Mar-24,Non Low Income,Ward 8,usd,1141377.0,D-219988
+Apr-24,Non Low Income,Ward 8,usd,990077.0,D-219988
+May-24,Non Low Income,Ward 8,usd,963990.0,D-219988
+Jun-24,Non Low Income,Ward 8,usd,935017.0,D-219988
+Jul-24,Non Low Income,Ward 8,usd,851652.0,D-219988
+Aug-24,Non Low Income,Ward 8,usd,1010885.0,D-219988
+Sep-24,Non Low Income,Ward 8,usd,1324853.0,D-219988
+Oct-24,Non Low Income,Ward 8,usd,1085101.65,D-219988
+Nov-24,Non Low Income,Ward 8,usd,1196278.33,D-219988
+Dec-24,Non Low Income,Ward 8,usd,949950.84,D-219988
+Jan-24,Non Low Income,Not Available,usd,35983.0,D-219988
+Feb-24,Non Low Income,Not Available,usd,47231.0,D-219988
+Mar-24,Non Low Income,Not Available,usd,19210.0,D-219988
+Apr-24,Non Low Income,Not Available,usd,18499.0,D-219988
+May-24,Non Low Income,Not Available,usd,15117.0,D-219988
+Jun-24,Non Low Income,Not Available,usd,23770.0,D-219988
+Jul-24,Non Low Income,Not Available,usd,16304.0,D-219988
+Aug-24,Non Low Income,Not Available,usd,16296.0,D-219988
+Sep-24,Non Low Income,Not Available,usd,20131.0,D-219988
+Oct-24,Non Low Income,Not Available,usd,19156.15,D-219988
+Nov-24,Non Low Income,Not Available,usd,18112.89,D-219988
+Dec-24,Non Low Income,Not Available,usd,18547.51,D-219988
+Jan-24,Low Income,All,usd,1253698.0,D-219988
+Feb-24,Low Income,All,usd,1384720.0,D-219988
+Mar-24,Low Income,All,usd,1547166.0,D-219988
+Apr-24,Low Income,All,usd,1715745.0,D-219988
+May-24,Low Income,All,usd,1659542.0,D-219988
+Jun-24,Low Income,All,usd,1341542.0,D-219988
+Jul-24,Low Income,All,usd,1566251.0,D-219988
+Aug-24,Low Income,All,usd,1827538.0,D-219988
+Sep-24,Low Income,All,usd,1870617.0,D-219988
+Oct-24,Low Income,All,usd,1691638.01,D-219988
+Nov-24,Low Income,All,usd,1325622.83,D-219988
+Dec-24,Low Income,All,usd,1318631.6,D-219988
+Jan-24,Low Income,Ward 1,usd,118649.0,D-219988
+Feb-24,Low Income,Ward 1,usd,149237.0,D-219988
+Mar-24,Low Income,Ward 1,usd,159951.0,D-219988
+Apr-24,Low Income,Ward 1,usd,168244.0,D-219988
+May-24,Low Income,Ward 1,usd,200826.0,D-219988
+Jun-24,Low Income,Ward 1,usd,182874.0,D-219988
+Jul-24,Low Income,Ward 1,usd,196934.0,D-219988
+Aug-24,Low Income,Ward 1,usd,212353.0,D-219988
+Sep-24,Low Income,Ward 1,usd,257109.0,D-219988
+Oct-24,Low Income,Ward 1,usd,207110.47,D-219988
+Nov-24,Low Income,Ward 1,usd,171413.23,D-219988
+Dec-24,Low Income,Ward 1,usd,130147.2,D-219988
+Jan-24,Low Income,Ward 2,usd,375.0,D-219988
+Feb-24,Low Income,Ward 2,usd,1195.0,D-219988
+Mar-24,Low Income,Ward 2,usd,2284.0,D-219988
+Apr-24,Low Income,Ward 2,usd,418.0,D-219988
+May-24,Low Income,Ward 2,usd,2517.0,D-219988
+Jun-24,Low Income,Ward 2,usd,601.0,D-219988
+Jul-24,Low Income,Ward 2,usd,1738.0,D-219988
+Aug-24,Low Income,Ward 2,usd,527.0,D-219988
+Sep-24,Low Income,Ward 2,usd,2534.0,D-219988
+Oct-24,Low Income,Ward 2,usd,513.39,D-219988
+Nov-24,Low Income,Ward 2,usd,800.35,D-219988
+Dec-24,Low Income,Ward 2,usd,1990.66,D-219988
+Jan-24,Low Income,Ward 3,usd,7324.0,D-219988
+Feb-24,Low Income,Ward 3,usd,6316.0,D-219988
+Mar-24,Low Income,Ward 3,usd,18332.0,D-219988
+Apr-24,Low Income,Ward 3,usd,7131.0,D-219988
+May-24,Low Income,Ward 3,usd,8167.0,D-219988
+Jun-24,Low Income,Ward 3,usd,12808.0,D-219988
+Jul-24,Low Income,Ward 3,usd,2435.0,D-219988
+Aug-24,Low Income,Ward 3,usd,14308.0,D-219988
+Sep-24,Low Income,Ward 3,usd,9430.0,D-219988
+Oct-24,Low Income,Ward 3,usd,14278.05,D-219988
+Nov-24,Low Income,Ward 3,usd,5728.1,D-219988
+Dec-24,Low Income,Ward 3,usd,7000.63,D-219988
+Jan-24,Low Income,Ward 4,usd,74300.0,D-219988
+Feb-24,Low Income,Ward 4,usd,96365.0,D-219988
+Mar-24,Low Income,Ward 4,usd,123464.0,D-219988
+Apr-24,Low Income,Ward 4,usd,134103.0,D-219988
+May-24,Low Income,Ward 4,usd,135328.0,D-219988
+Jun-24,Low Income,Ward 4,usd,130613.0,D-219988
+Jul-24,Low Income,Ward 4,usd,100859.0,D-219988
+Aug-24,Low Income,Ward 4,usd,120416.0,D-219988
+Sep-24,Low Income,Ward 4,usd,142283.0,D-219988
+Oct-24,Low Income,Ward 4,usd,103609.85,D-219988
+Nov-24,Low Income,Ward 4,usd,112896.82,D-219988
+Dec-24,Low Income,Ward 4,usd,104670.6,D-219988
+Jan-24,Low Income,Ward 5,usd,259396.0,D-219988
+Feb-24,Low Income,Ward 5,usd,256875.0,D-219988
+Mar-24,Low Income,Ward 5,usd,312477.0,D-219988
+Apr-24,Low Income,Ward 5,usd,343392.0,D-219988
+May-24,Low Income,Ward 5,usd,350190.0,D-219988
+Jun-24,Low Income,Ward 5,usd,307453.0,D-219988
+Jul-24,Low Income,Ward 5,usd,329418.0,D-219988
+Aug-24,Low Income,Ward 5,usd,371811.0,D-219988
+Sep-24,Low Income,Ward 5,usd,449480.0,D-219988
+Oct-24,Low Income,Ward 5,usd,387989.77,D-219988
+Nov-24,Low Income,Ward 5,usd,296022.04,D-219988
+Dec-24,Low Income,Ward 5,usd,246432.41,D-219988
+Jan-24,Low Income,Ward 6,usd,7388.0,D-219988
+Feb-24,Low Income,Ward 6,usd,11998.0,D-219988
+Mar-24,Low Income,Ward 6,usd,13047.0,D-219988
+Apr-24,Low Income,Ward 6,usd,17069.0,D-219988
+May-24,Low Income,Ward 6,usd,12252.0,D-219988
+Jun-24,Low Income,Ward 6,usd,12263.0,D-219988
+Jul-24,Low Income,Ward 6,usd,7497.0,D-219988
+Aug-24,Low Income,Ward 6,usd,9642.0,D-219988
+Sep-24,Low Income,Ward 6,usd,16057.0,D-219988
+Oct-24,Low Income,Ward 6,usd,11063.42,D-219988
+Nov-24,Low Income,Ward 6,usd,18099.93,D-219988
+Dec-24,Low Income,Ward 6,usd,15205.09,D-219988
+Jan-24,Low Income,Ward 7,usd,343050.0,D-219988
+Feb-24,Low Income,Ward 7,usd,351420.0,D-219988
+Mar-24,Low Income,Ward 7,usd,342937.0,D-219988
+Apr-24,Low Income,Ward 7,usd,408778.0,D-219988
+May-24,Low Income,Ward 7,usd,395650.0,D-219988
+Jun-24,Low Income,Ward 7,usd,315048.0,D-219988
+Jul-24,Low Income,Ward 7,usd,347794.0,D-219988
+Aug-24,Low Income,Ward 7,usd,449390.0,D-219988
+Sep-24,Low Income,Ward 7,usd,417192.0,D-219988
+Oct-24,Low Income,Ward 7,usd,379076.39,D-219988
+Nov-24,Low Income,Ward 7,usd,304043.29,D-219988
+Dec-24,Low Income,Ward 7,usd,292782.09,D-219988
+Jan-24,Low Income,Ward 8,usd,430232.0,D-219988
+Feb-24,Low Income,Ward 8,usd,500537.0,D-219988
+Mar-24,Low Income,Ward 8,usd,574675.0,D-219988
+Apr-24,Low Income,Ward 8,usd,636610.0,D-219988
+May-24,Low Income,Ward 8,usd,554612.0,D-219988
+Jun-24,Low Income,Ward 8,usd,379881.0,D-219988
+Jul-24,Low Income,Ward 8,usd,579577.0,D-219988
+Aug-24,Low Income,Ward 8,usd,649092.0,D-219988
+Sep-24,Low Income,Ward 8,usd,576531.0,D-219988
+Oct-24,Low Income,Ward 8,usd,587996.67,D-219988
+Nov-24,Low Income,Ward 8,usd,416619.07,D-219988
+Dec-24,Low Income,Ward 8,usd,520402.92,D-219988
+Jan-24,Low Income,Not Available,usd,12983.0,D-219988
+Feb-24,Low Income,Not Available,usd,10777.0,D-219988
+Mar-24,Low Income,Not Available,usd,0,D-219988
+Apr-24,Low Income,Not Available,usd,0,D-219988
+May-24,Low Income,Not Available,usd,0,D-219988
+Jun-24,Low Income,Not Available,usd,0,D-219988
+Jul-24,Low Income,Not Available,usd,0,D-219988
+Aug-24,Low Income,Not Available,usd,0,D-219988
+Sep-24,Low Income,Not Available,usd,0,D-219988
+Oct-24,Low Income,Not Available,usd,0,D-219988
+Nov-24,Low Income,Not Available,usd,0,D-219988
+Dec-24,Low Income,Not Available,usd,0,D-219988
+Jan-24,SCI,All,usd,713855.0,D-219988
+Feb-24,SCI,All,usd,725444.0,D-219988
+Mar-24,SCI,All,usd,864770.0,D-219988
+Apr-24,SCI,All,usd,848786.0,D-219988
+May-24,SCI,All,usd,774872.0,D-219988
+Jun-24,SCI,All,usd,846265.0,D-219988
+Jul-24,SCI,All,usd,776090.0,D-219988
+Aug-24,SCI,All,usd,709178.0,D-219988
+Sep-24,SCI,All,usd,630300.0,D-219988
+Oct-24,SCI,All,usd,601768.12,D-219988
+Nov-24,SCI,All,usd,650830.86,D-219988
+Dec-24,SCI,All,usd,621998.7,D-219988
+Jan-24,SCI,Ward 1,usd,186655.0,D-219988
+Feb-24,SCI,Ward 1,usd,183641.0,D-219988
+Mar-24,SCI,Ward 1,usd,140333.0,D-219988
+Apr-24,SCI,Ward 1,usd,156762.0,D-219988
+May-24,SCI,Ward 1,usd,214939.0,D-219988
+Jun-24,SCI,Ward 1,usd,351521.0,D-219988
+Jul-24,SCI,Ward 1,usd,367206.0,D-219988
+Aug-24,SCI,Ward 1,usd,182069.0,D-219988
+Sep-24,SCI,Ward 1,usd,144566.0,D-219988
+Oct-24,SCI,Ward 1,usd,160034.49,D-219988
+Nov-24,SCI,Ward 1,usd,201062.27,D-219988
+Dec-24,SCI,Ward 1,usd,142133.71,D-219988
+Jan-24,SCI,Ward 2,usd,34498.0,D-219988
+Feb-24,SCI,Ward 2,usd,15911.0,D-219988
+Mar-24,SCI,Ward 2,usd,31411.0,D-219988
+Apr-24,SCI,Ward 2,usd,119332.0,D-219988
+May-24,SCI,Ward 2,usd,17674.0,D-219988
+Jun-24,SCI,Ward 2,usd,29020.0,D-219988
+Jul-24,SCI,Ward 2,usd,18580.0,D-219988
+Aug-24,SCI,Ward 2,usd,23465.0,D-219988
+Sep-24,SCI,Ward 2,usd,84599.0,D-219988
+Oct-24,SCI,Ward 2,usd,41339.07,D-219988
+Nov-24,SCI,Ward 2,usd,16164.32,D-219988
+Dec-24,SCI,Ward 2,usd,73148.91,D-219988
+Jan-24,SCI,Ward 3,usd,85139.0,D-219988
+Feb-24,SCI,Ward 3,usd,67156.0,D-219988
+Mar-24,SCI,Ward 3,usd,172447.0,D-219988
+Apr-24,SCI,Ward 3,usd,177367.0,D-219988
+May-24,SCI,Ward 3,usd,114520.0,D-219988
+Jun-24,SCI,Ward 3,usd,85918.0,D-219988
+Jul-24,SCI,Ward 3,usd,41774.0,D-219988
+Aug-24,SCI,Ward 3,usd,54459.0,D-219988
+Sep-24,SCI,Ward 3,usd,78944.0,D-219988
+Oct-24,SCI,Ward 3,usd,79968.26,D-219988
+Nov-24,SCI,Ward 3,usd,71002.66,D-219988
+Dec-24,SCI,Ward 3,usd,54230.0,D-219988
+Jan-24,SCI,Ward 4,usd,43400.0,D-219988
+Feb-24,SCI,Ward 4,usd,87998.0,D-219988
+Mar-24,SCI,Ward 4,usd,103317.0,D-219988
+Apr-24,SCI,Ward 4,usd,72180.0,D-219988
+May-24,SCI,Ward 4,usd,76509.0,D-219988
+Jun-24,SCI,Ward 4,usd,81445.0,D-219988
+Jul-24,SCI,Ward 4,usd,66830.0,D-219988
+Aug-24,SCI,Ward 4,usd,123441.0,D-219988
+Sep-24,SCI,Ward 4,usd,66345.0,D-219988
+Oct-24,SCI,Ward 4,usd,102628.04,D-219988
+Nov-24,SCI,Ward 4,usd,128429.31,D-219988
+Dec-24,SCI,Ward 4,usd,122571.97,D-219988
+Jan-24,SCI,Ward 5,usd,244755.0,D-219988
+Feb-24,SCI,Ward 5,usd,209194.0,D-219988
+Mar-24,SCI,Ward 5,usd,242174.0,D-219988
+Apr-24,SCI,Ward 5,usd,197628.0,D-219988
+May-24,SCI,Ward 5,usd,190474.0,D-219988
+Jun-24,SCI,Ward 5,usd,187441.0,D-219988
+Jul-24,SCI,Ward 5,usd,176990.0,D-219988
+Aug-24,SCI,Ward 5,usd,223202.0,D-219988
+Sep-24,SCI,Ward 5,usd,165194.0,D-219988
+Oct-24,SCI,Ward 5,usd,143921.84,D-219988
+Nov-24,SCI,Ward 5,usd,117123.39,D-219988
+Dec-24,SCI,Ward 5,usd,133769.25,D-219988
+Jan-24,SCI,Ward 6,usd,10817.0,D-219988
+Feb-24,SCI,Ward 6,usd,26649.0,D-219988
+Mar-24,SCI,Ward 6,usd,38583.0,D-219988
+Apr-24,SCI,Ward 6,usd,25536.0,D-219988
+May-24,SCI,Ward 6,usd,16778.0,D-219988
+Jun-24,SCI,Ward 6,usd,19192.0,D-219988
+Jul-24,SCI,Ward 6,usd,13816.0,D-219988
+Aug-24,SCI,Ward 6,usd,6259.0,D-219988
+Sep-24,SCI,Ward 6,usd,2529.0,D-219988
+Oct-24,SCI,Ward 6,usd,5770.64,D-219988
+Nov-24,SCI,Ward 6,usd,18034.51,D-219988
+Dec-24,SCI,Ward 6,usd,15321.1,D-219988
+Jan-24,SCI,Ward 7,usd,62741.0,D-219988
+Feb-24,SCI,Ward 7,usd,79181.0,D-219988
+Mar-24,SCI,Ward 7,usd,92434.0,D-219988
+Apr-24,SCI,Ward 7,usd,57095.0,D-219988
+May-24,SCI,Ward 7,usd,109527.0,D-219988
+Jun-24,SCI,Ward 7,usd,69474.0,D-219988
+Jul-24,SCI,Ward 7,usd,58200.0,D-219988
+Aug-24,SCI,Ward 7,usd,55039.0,D-219988
+Sep-24,SCI,Ward 7,usd,51614.0,D-219988
+Oct-24,SCI,Ward 7,usd,35010.37,D-219988
+Nov-24,SCI,Ward 7,usd,35540.97,D-219988
+Dec-24,SCI,Ward 7,usd,48371.7,D-219988
+Jan-24,SCI,Ward 8,usd,42760.0,D-219988
+Feb-24,SCI,Ward 8,usd,52904.0,D-219988
+Mar-24,SCI,Ward 8,usd,41381.0,D-219988
+Apr-24,SCI,Ward 8,usd,40319.0,D-219988
+May-24,SCI,Ward 8,usd,32004.0,D-219988
+Jun-24,SCI,Ward 8,usd,19809.0,D-219988
+Jul-24,SCI,Ward 8,usd,30247.0,D-219988
+Aug-24,SCI,Ward 8,usd,38799.0,D-219988
+Sep-24,SCI,Ward 8,usd,34064.0,D-219988
+Oct-24,SCI,Ward 8,usd,30649.45,D-219988
+Nov-24,SCI,Ward 8,usd,61027.47,D-219988
+Dec-24,SCI,Ward 8,usd,30006.1,D-219988
+Jan-24,SCI,Not Available,usd,3089.0,D-219988
+Feb-24,SCI,Not Available,usd,2809.0,D-219988
+Mar-24,SCI,Not Available,usd,2689.0,D-219988
+Apr-24,SCI,Not Available,usd,2568.0,D-219988
+May-24,SCI,Not Available,usd,2446.0,D-219988
+Jun-24,SCI,Not Available,usd,2446.0,D-219988
+Jul-24,SCI,Not Available,usd,2446.0,D-219988
+Aug-24,SCI,Not Available,usd,2446.0,D-219988
+Sep-24,SCI,Not Available,usd,2446.0,D-219988
+Oct-24,SCI,Not Available,usd,2445.96,D-219988
+Nov-24,SCI,Not Available,usd,2445.96,D-219988
+Dec-24,SCI,Not Available,usd,2445.96,D-219988
+Jan-24,LCI,All,usd,2794780.0,D-219988
+Feb-24,LCI,All,usd,2687972.0,D-219988
+Mar-24,LCI,All,usd,2331794.0,D-219988
+Apr-24,LCI,All,usd,2131140.0,D-219988
+May-24,LCI,All,usd,912102.0,D-219988
+Jun-24,LCI,All,usd,1077867.0,D-219988
+Jul-24,LCI,All,usd,1311039.0,D-219988
+Aug-24,LCI,All,usd,1493795.0,D-219988
+Sep-24,LCI,All,usd,1199442.0,D-219988
+Oct-24,LCI,All,usd,1006995.29,D-219988
+Nov-24,LCI,All,usd,967096.47,D-219988
+Dec-24,LCI,All,usd,829782.93,D-219988
+Jan-24,LCI,Ward 1,usd,1984192.0,D-219988
+Feb-24,LCI,Ward 1,usd,2179468.0,D-219988
+Mar-24,LCI,Ward 1,usd,1791287.0,D-219988
+Apr-24,LCI,Ward 1,usd,1342387.0,D-219988
+May-24,LCI,Ward 1,usd,166706.0,D-219988
+Jun-24,LCI,Ward 1,usd,103664.0,D-219988
+Jul-24,LCI,Ward 1,usd,169174.0,D-219988
+Aug-24,LCI,Ward 1,usd,256021.0,D-219988
+Sep-24,LCI,Ward 1,usd,150652.0,D-219988
+Oct-24,LCI,Ward 1,usd,151690.29,D-219988
+Nov-24,LCI,Ward 1,usd,133845.85,D-219988
+Dec-24,LCI,Ward 1,usd,84227.28,D-219988
+Jan-24,LCI,Ward 2,usd,113843.0,D-219988
+Feb-24,LCI,Ward 2,usd,40308.0,D-219988
+Mar-24,LCI,Ward 2,usd,170920.0,D-219988
+Apr-24,LCI,Ward 2,usd,53354.0,D-219988
+May-24,LCI,Ward 2,usd,25866.0,D-219988
+Jun-24,LCI,Ward 2,usd,172543.0,D-219988
+Jul-24,LCI,Ward 2,usd,85332.0,D-219988
+Aug-24,LCI,Ward 2,usd,132568.0,D-219988
+Sep-24,LCI,Ward 2,usd,110454.0,D-219988
+Oct-24,LCI,Ward 2,usd,31099.11,D-219988
+Nov-24,LCI,Ward 2,usd,17617.25,D-219988
+Dec-24,LCI,Ward 2,usd,109955.6,D-219988
+Jan-24,LCI,Ward 3,usd,8789.0,D-219988
+Feb-24,LCI,Ward 3,usd,148750.0,D-219988
+Mar-24,LCI,Ward 3,usd,158132.0,D-219988
+Apr-24,LCI,Ward 3,usd,133810.0,D-219988
+May-24,LCI,Ward 3,usd,129352.0,D-219988
+Jun-24,LCI,Ward 3,usd,125537.0,D-219988
+Jul-24,LCI,Ward 3,usd,325581.0,D-219988
+Aug-24,LCI,Ward 3,usd,405469.0,D-219988
+Sep-24,LCI,Ward 3,usd,371916.0,D-219988
+Oct-24,LCI,Ward 3,usd,236798.48,D-219988
+Nov-24,LCI,Ward 3,usd,250291.51,D-219988
+Dec-24,LCI,Ward 3,usd,208670.59,D-219988
+Jan-24,LCI,Ward 4,usd,73741.0,D-219988
+Feb-24,LCI,Ward 4,usd,48416.0,D-219988
+Mar-24,LCI,Ward 4,usd,44336.0,D-219988
+Apr-24,LCI,Ward 4,usd,5438.0,D-219988
+May-24,LCI,Ward 4,usd,40205.0,D-219988
+Jun-24,LCI,Ward 4,usd,77964.0,D-219988
+Jul-24,LCI,Ward 4,usd,19587.0,D-219988
+Aug-24,LCI,Ward 4,usd,69000.0,D-219988
+Sep-24,LCI,Ward 4,usd,11401.0,D-219988
+Oct-24,LCI,Ward 4,usd,44240.33,D-219988
+Nov-24,LCI,Ward 4,usd,51780.7,D-219988
+Dec-24,LCI,Ward 4,usd,47519.4,D-219988
+Jan-24,LCI,Ward 5,usd,553779.0,D-219988
+Feb-24,LCI,Ward 5,usd,74731.0,D-219988
+Mar-24,LCI,Ward 5,usd,103237.0,D-219988
+Apr-24,LCI,Ward 5,usd,533995.0,D-219988
+May-24,LCI,Ward 5,usd,491684.0,D-219988
+Jun-24,LCI,Ward 5,usd,514245.0,D-219988
+Jul-24,LCI,Ward 5,usd,533844.0,D-219988
+Aug-24,LCI,Ward 5,usd,472234.0,D-219988
+Sep-24,LCI,Ward 5,usd,445338.0,D-219988
+Oct-24,LCI,Ward 5,usd,424289.48,D-219988
+Nov-24,LCI,Ward 5,usd,377367.05,D-219988
+Dec-24,LCI,Ward 5,usd,364561.86,D-219988
+Jan-24,LCI,Ward 6,usd,8588.0,D-219988
+Feb-24,LCI,Ward 6,usd,80938.0,D-219988
+Mar-24,LCI,Ward 6,usd,3085.0,D-219988
+Apr-24,LCI,Ward 6,usd,29742.0,D-219988
+May-24,LCI,Ward 6,usd,14840.0,D-219988
+Jun-24,LCI,Ward 6,usd,7717.0,D-219988
+Jul-24,LCI,Ward 6,usd,93154.0,D-219988
+Aug-24,LCI,Ward 6,usd,91867.64,D-219988
+Sep-24,LCI,Ward 6,usd,6260.84,D-219988
+Jan-24,LCI,Ward 7,usd,51849.0,D-219988
+Feb-24,LCI,Ward 7,usd,3521.0,D-219988
+Mar-24,LCI,Ward 7,usd,3169.0,D-219988
+Apr-24,LCI,Ward 7,usd,13547.0,D-219988
+May-24,LCI,Ward 7,usd,24788.0,D-219988
+Jun-24,LCI,Ward 7,usd,11897.0,D-219988
+Jul-24,LCI,Ward 7,usd,5046.0,D-219988
+Aug-24,LCI,Ward 7,usd,23528.0,D-219988
+Sep-24,LCI,Ward 7,usd,8587.36,D-219988
+Jan-24,LCI,Ward 8,usd,88553.0,D-219988
+Feb-24,LCI,Ward 8,usd,60712.0,D-219988
+Mar-24,LCI,Ward 8,usd,45526.0,D-219988
+Apr-24,LCI,Ward 8,usd,3759.0,D-219988
+May-24,LCI,Ward 8,usd,72018.0,D-219988
+Jun-24,LCI,Ward 8,usd,157636.0,D-219988
+Jul-24,LCI,Ward 8,usd,127260.0,D-219988
+Aug-24,LCI,Ward 8,usd,16477.62,D-219988
+Sep-24,LCI,Ward 8,usd,135126.12,D-219988
+Jan-24,LCI,Not Available,usd,0,D-219988
+Feb-24,LCI,Not Available,usd,23287.0,D-219988
+Mar-24,LCI,Not Available,usd,0,D-219988
+Apr-24,LCI,Not Available,usd,0,D-219988
+May-24,LCI,Not Available,usd,0,D-219988
+Jun-24,LCI,Not Available,usd,0,D-219988
+Jul-24,LCI,Not Available,usd,0,D-219988
+Aug-24,LCI,Not Available,usd,0,D-219988
+Sep-24,LCI,Not Available,usd,0,D-219988
+Jan-25,Non Low Income,All,customers,4972.0,D-229766
+Feb-25,Non Low Income,All,customers,5593.0,D-229766
+Mar-25,Non Low Income,All,customers,5193.0,D-229766
+Apr-25,Non Low Income,All,customers,6110.0,D-229766
+May-25,Non Low Income,All,customers,7251.0,D-229766
+Jun-25,Non Low Income,All,customers,6618.0,D-229766
+Jul-25,Non Low Income,All,customers,6841.0,D-229766
+Aug-25,Non Low Income,All,customers,6913.0,D-229766
+Sep-25,Non Low Income,All,customers,7509.0,D-229766
+Oct-25,Non Low Income,All,customers,0,D-229766
+Nov-25,Non Low Income,All,customers,0,D-229766
+Dec-25,Non Low Income,All,customers,0,D-229766
+Jan-25,Non Low Income,Ward 1,customers,675.0,D-229766
+Feb-25,Non Low Income,Ward 1,customers,757.0,D-229766
+Mar-25,Non Low Income,Ward 1,customers,710.0,D-229766
+Apr-25,Non Low Income,Ward 1,customers,709.0,D-229766
+May-25,Non Low Income,Ward 1,customers,976.0,D-229766
+Jun-25,Non Low Income,Ward 1,customers,896.0,D-229766
+Jul-25,Non Low Income,Ward 1,customers,895.0,D-229766
+Aug-25,Non Low Income,Ward 1,customers,908.0,D-229766
+Sep-25,Non Low Income,Ward 1,customers,976.0,D-229766
+Jan-25,Non Low Income,Ward 2,customers,14.0,D-229766
+Feb-25,Non Low Income,Ward 2,customers,27.0,D-229766
+Mar-25,Non Low Income,Ward 2,customers,16.0,D-229766
+Apr-25,Non Low Income,Ward 2,customers,26.0,D-229766
+May-25,Non Low Income,Ward 2,customers,31.0,D-229766
+Jun-25,Non Low Income,Ward 2,customers,26.0,D-229766
+Jul-25,Non Low Income,Ward 2,customers,25.0,D-229766
+Aug-25,Non Low Income,Ward 2,customers,19.0,D-229766
+Sep-25,Non Low Income,Ward 2,customers,27.0,D-229766
+Jan-25,Non Low Income,Ward 3,customers,118.0,D-229766
+Feb-25,Non Low Income,Ward 3,customers,127.0,D-229766
+Mar-25,Non Low Income,Ward 3,customers,110.0,D-229766
+Apr-25,Non Low Income,Ward 3,customers,108.0,D-229766
+May-25,Non Low Income,Ward 3,customers,170.0,D-229766
+Jun-25,Non Low Income,Ward 3,customers,143.0,D-229766
+Jul-25,Non Low Income,Ward 3,customers,153.0,D-229766
+Aug-25,Non Low Income,Ward 3,customers,130.0,D-229766
+Sep-25,Non Low Income,Ward 3,customers,150.0,D-229766
+Jan-25,Non Low Income,Ward 4,customers,596.0,D-229766
+Feb-25,Non Low Income,Ward 4,customers,778.0,D-229766
+Mar-25,Non Low Income,Ward 4,customers,663.0,D-229766
+Apr-25,Non Low Income,Ward 4,customers,694.0,D-229766
+May-25,Non Low Income,Ward 4,customers,955.0,D-229766
+Jun-25,Non Low Income,Ward 4,customers,842.0,D-229766
+Jul-25,Non Low Income,Ward 4,customers,860.0,D-229766
+Aug-25,Non Low Income,Ward 4,customers,958.0,D-229766
+Sep-25,Non Low Income,Ward 4,customers,862.0,D-229766
+Jan-25,Non Low Income,Ward 5,customers,1259.0,D-229766
+Feb-25,Non Low Income,Ward 5,customers,1338.0,D-229766
+Mar-25,Non Low Income,Ward 5,customers,1316.0,D-229766
+Apr-25,Non Low Income,Ward 5,customers,1485.0,D-229766
+May-25,Non Low Income,Ward 5,customers,1844.0,D-229766
+Jun-25,Non Low Income,Ward 5,customers,1705.0,D-229766
+Jul-25,Non Low Income,Ward 5,customers,1808.0,D-229766
+Aug-25,Non Low Income,Ward 5,customers,1737.0,D-229766
+Sep-25,Non Low Income,Ward 5,customers,1945.0,D-229766
+Jan-25,Non Low Income,Ward 6,customers,101.0,D-229766
+Feb-25,Non Low Income,Ward 6,customers,96.0,D-229766
+Mar-25,Non Low Income,Ward 6,customers,91.0,D-229766
+Apr-25,Non Low Income,Ward 6,customers,157.0,D-229766
+May-25,Non Low Income,Ward 6,customers,167.0,D-229766
+Jun-25,Non Low Income,Ward 6,customers,135.0,D-229766
+Jul-25,Non Low Income,Ward 6,customers,133.0,D-229766
+Aug-25,Non Low Income,Ward 6,customers,141.0,D-229766
+Sep-25,Non Low Income,Ward 6,customers,171.0,D-229766
+Jan-25,Non Low Income,Ward 7,customers,946.0,D-229766
+Feb-25,Non Low Income,Ward 7,customers,1060.0,D-229766
+Mar-25,Non Low Income,Ward 7,customers,1006.0,D-229766
+Apr-25,Non Low Income,Ward 7,customers,1215.0,D-229766
+May-25,Non Low Income,Ward 7,customers,1392.0,D-229766
+Jun-25,Non Low Income,Ward 7,customers,1193.0,D-229766
+Jul-25,Non Low Income,Ward 7,customers,1304.0,D-229766
+Aug-25,Non Low Income,Ward 7,customers,1311.0,D-229766
+Sep-25,Non Low Income,Ward 7,customers,1433.0,D-229766
+Jan-25,Non Low Income,Ward 8,customers,1227.0,D-229766
+Feb-25,Non Low Income,Ward 8,customers,1372.0,D-229766
+Mar-25,Non Low Income,Ward 8,customers,1237.0,D-229766
+Apr-25,Non Low Income,Ward 8,customers,1678.0,D-229766
+May-25,Non Low Income,Ward 8,customers,1669.0,D-229766
+Jun-25,Non Low Income,Ward 8,customers,1604.0,D-229766
+Jul-25,Non Low Income,Ward 8,customers,1596.0,D-229766
+Aug-25,Non Low Income,Ward 8,customers,1662.0,D-229766
+Sep-25,Non Low Income,Ward 8,customers,1905.0,D-229766
+Jan-25,Non Low Income,Not Available,customers,36.0,D-229766
+Feb-25,Non Low Income,Not Available,customers,38.0,D-229766
+Mar-25,Non Low Income,Not Available,customers,44.0,D-229766
+Apr-25,Non Low Income,Not Available,customers,38.0,D-229766
+May-25,Non Low Income,Not Available,customers,47.0,D-229766
+Jun-25,Non Low Income,Not Available,customers,74.0,D-229766
+Jul-25,Non Low Income,Not Available,customers,67.0,D-229766
+Aug-25,Non Low Income,Not Available,customers,47.0,D-229766
+Sep-25,Non Low Income,Not Available,customers,40.0,D-229766
+Jan-25,Low Income,All,customers,1801.0,D-229766
+Feb-25,Low Income,All,customers,1685.0,D-229766
+Mar-25,Low Income,All,customers,1476.0,D-229766
+Apr-25,Low Income,All,customers,1916.0,D-229766
+May-25,Low Income,All,customers,2742.0,D-229766
+Jun-25,Low Income,All,customers,2555.0,D-229766
+Jul-25,Low Income,All,customers,2545.0,D-229766
+Aug-25,Low Income,All,customers,2288.0,D-229766
+Sep-25,Low Income,All,customers,0,D-229766
+Jan-25,Low Income,Ward 1,customers,209.0,D-229766
+Feb-25,Low Income,Ward 1,customers,212.0,D-229766
+Mar-25,Low Income,Ward 1,customers,198.0,D-229766
+Apr-25,Low Income,Ward 1,customers,229.0,D-229766
+May-25,Low Income,Ward 1,customers,425.0,D-229766
+Jun-25,Low Income,Ward 1,customers,382.0,D-229766
+Jul-25,Low Income,Ward 1,customers,368.0,D-229766
+Aug-25,Low Income,Ward 1,customers,292.0,D-229766
+Sep-25,Low Income,Ward 1,customers,289.0,D-229766
+Jan-25,Low Income,Ward 2,customers,2.0,D-229766
+Feb-25,Low Income,Ward 2,customers,0,D-229766
+Mar-25,Low Income,Ward 2,customers,0,D-229766
+Apr-25,Low Income,Ward 2,customers,0,D-229766
+May-25,Low Income,Ward 2,customers,0,D-229766
+Jun-25,Low Income,Ward 2,customers,0,D-229766
+Jul-25,Low Income,Ward 2,customers,1.0,D-229766
+Aug-25,Low Income,Ward 2,customers,1.0,D-229766
+Sep-25,Low Income,Ward 2,customers,1.0,D-229766
+Jan-25,Low Income,Ward 3,customers,12.0,D-229766
+Feb-25,Low Income,Ward 3,customers,15.0,D-229766
+Mar-25,Low Income,Ward 3,customers,7.0,D-229766
+Apr-25,Low Income,Ward 3,customers,9.0,D-229766
+May-25,Low Income,Ward 3,customers,23.0,D-229766
+Jun-25,Low Income,Ward 3,customers,23.0,D-229766
+Jul-25,Low Income,Ward 3,customers,27.0,D-229766
+Aug-25,Low Income,Ward 3,customers,26.0,D-229766
+Sep-25,Low Income,Ward 3,customers,21.0,D-229766
+Jan-25,Low Income,Ward 4,customers,156.0,D-229766
+Feb-25,Low Income,Ward 4,customers,177.0,D-229766
+Mar-25,Low Income,Ward 4,customers,120.0,D-229766
+Apr-25,Low Income,Ward 4,customers,132.0,D-229766
+May-25,Low Income,Ward 4,customers,222.0,D-229766
+Jun-25,Low Income,Ward 4,customers,192.0,D-229766
+Jul-25,Low Income,Ward 4,customers,202.0,D-229766
+Aug-25,Low Income,Ward 4,customers,210.0,D-229766
+Sep-25,Low Income,Ward 4,customers,191.0,D-229766
+Jan-25,Low Income,Ward 5,customers,425.0,D-229766
+Feb-25,Low Income,Ward 5,customers,374.0,D-229766
+Mar-25,Low Income,Ward 5,customers,326.0,D-229766
+Apr-25,Low Income,Ward 5,customers,366.0,D-229766
+May-25,Low Income,Ward 5,customers,668.0,D-229766
+Jun-25,Low Income,Ward 5,customers,647.0,D-229766
+Jul-25,Low Income,Ward 5,customers,658.0,D-229766
+Aug-25,Low Income,Ward 5,customers,568.0,D-229766
+Sep-25,Low Income,Ward 5,customers,563.0,D-229766
+Jan-25,Low Income,Ward 6,customers,16.0,D-229766
+Feb-25,Low Income,Ward 6,customers,22.0,D-229766
+Mar-25,Low Income,Ward 6,customers,20.0,D-229766
+Apr-25,Low Income,Ward 6,customers,34.0,D-229766
+May-25,Low Income,Ward 6,customers,48.0,D-229766
+Jun-25,Low Income,Ward 6,customers,26.0,D-229766
+Jul-25,Low Income,Ward 6,customers,43.0,D-229766
+Aug-25,Low Income,Ward 6,customers,34.0,D-229766
+Sep-25,Low Income,Ward 6,customers,46.0,D-229766
+Jan-25,Low Income,Ward 7,customers,376.0,D-229766
+Feb-25,Low Income,Ward 7,customers,360.0,D-229766
+Mar-25,Low Income,Ward 7,customers,343.0,D-229766
+Apr-25,Low Income,Ward 7,customers,432.0,D-229766
+May-25,Low Income,Ward 7,customers,553.0,D-229766
+Jun-25,Low Income,Ward 7,customers,523.0,D-229766
+Jul-25,Low Income,Ward 7,customers,549.0,D-229766
+Aug-25,Low Income,Ward 7,customers,487.0,D-229766
+Sep-25,Low Income,Ward 7,customers,466.0,D-229766
+Jan-25,Low Income,Ward 8,customers,605.0,D-229766
+Feb-25,Low Income,Ward 8,customers,525.0,D-229766
+Mar-25,Low Income,Ward 8,customers,461.0,D-229766
+Apr-25,Low Income,Ward 8,customers,714.0,D-229766
+May-25,Low Income,Ward 8,customers,802.0,D-229766
+Jun-25,Low Income,Ward 8,customers,759.0,D-229766
+Jul-25,Low Income,Ward 8,customers,693.0,D-229766
+Aug-25,Low Income,Ward 8,customers,670.0,D-229766
+Sep-25,Low Income,Ward 8,customers,724.0,D-229766
+Jan-25,Low Income,Not Available,customers,0,D-229766
+Feb-25,Low Income,Not Available,customers,0,D-229766
+Mar-25,Low Income,Not Available,customers,1.0,D-229766
+Apr-25,Low Income,Not Available,customers,0,D-229766
+May-25,Low Income,Not Available,customers,1.0,D-229766
+Jun-25,Low Income,Not Available,customers,3.0,D-229766
+Jul-25,Low Income,Not Available,customers,4.0,D-229766
+Aug-25,Low Income,Not Available,customers,0,D-229766
+Sep-25,Low Income,Not Available,customers,0,D-229766
+Jan-25,SCI,All,customers,191.0,D-229766
+Feb-25,SCI,All,customers,192.0,D-229766
+Mar-25,SCI,All,customers,163.0,D-229766
+Apr-25,SCI,All,customers,180.0,D-229766
+May-25,SCI,All,customers,285.0,D-229766
+Jun-25,SCI,All,customers,238.0,D-229766
+Jul-25,SCI,All,customers,234.0,D-229766
+Aug-25,SCI,All,customers,298.0,D-229766
+Sep-25,SCI,All,customers,0,D-229766
+Jan-25,SCI,Ward 1,customers,44.0,D-229766
+Feb-25,SCI,Ward 1,customers,49.0,D-229766
+Mar-25,SCI,Ward 1,customers,40.0,D-229766
+Apr-25,SCI,Ward 1,customers,38.0,D-229766
+May-25,SCI,Ward 1,customers,55.0,D-229766
+Jun-25,SCI,Ward 1,customers,55.0,D-229766
+Jul-25,SCI,Ward 1,customers,47.0,D-229766
+Aug-25,SCI,Ward 1,customers,58.0,D-229766
+Sep-25,SCI,Ward 1,customers,63.0,D-229766
+Jan-25,SCI,Ward 2,customers,5.0,D-229766
+Feb-25,SCI,Ward 2,customers,5.0,D-229766
+Mar-25,SCI,Ward 2,customers,4.0,D-229766
+Apr-25,SCI,Ward 2,customers,9.0,D-229766
+May-25,SCI,Ward 2,customers,7.0,D-229766
+Jun-25,SCI,Ward 2,customers,6.0,D-229766
+Jul-25,SCI,Ward 2,customers,4.0,D-229766
+Aug-25,SCI,Ward 2,customers,8.0,D-229766
+Sep-25,SCI,Ward 2,customers,8.0,D-229766
+Jan-25,SCI,Ward 3,customers,20.0,D-229766
+Feb-25,SCI,Ward 3,customers,18.0,D-229766
+Mar-25,SCI,Ward 3,customers,16.0,D-229766
+Apr-25,SCI,Ward 3,customers,17.0,D-229766
+May-25,SCI,Ward 3,customers,26.0,D-229766
+Jun-25,SCI,Ward 3,customers,25.0,D-229766
+Jul-25,SCI,Ward 3,customers,24.0,D-229766
+Aug-25,SCI,Ward 3,customers,22.0,D-229766
+Sep-25,SCI,Ward 3,customers,29.0,D-229766
+Jan-25,SCI,Ward 4,customers,32.0,D-229766
+Feb-25,SCI,Ward 4,customers,31.0,D-229766
+Mar-25,SCI,Ward 4,customers,24.0,D-229766
+Apr-25,SCI,Ward 4,customers,21.0,D-229766
+May-25,SCI,Ward 4,customers,33.0,D-229766
+Jun-25,SCI,Ward 4,customers,30.0,D-229766
+Jul-25,SCI,Ward 4,customers,30.0,D-229766
+Aug-25,SCI,Ward 4,customers,33.0,D-229766
+Sep-25,SCI,Ward 4,customers,32.0,D-229766
+Jan-25,SCI,Ward 5,customers,42.0,D-229766
+Feb-25,SCI,Ward 5,customers,41.0,D-229766
+Mar-25,SCI,Ward 5,customers,32.0,D-229766
+Apr-25,SCI,Ward 5,customers,42.0,D-229766
+May-25,SCI,Ward 5,customers,56.0,D-229766
+Jun-25,SCI,Ward 5,customers,49.0,D-229766
+Jul-25,SCI,Ward 5,customers,55.0,D-229766
+Aug-25,SCI,Ward 5,customers,53.0,D-229766
+Sep-25,SCI,Ward 5,customers,61.0,D-229766
+Jan-25,SCI,Ward 6,customers,0,D-229766
+Feb-25,SCI,Ward 6,customers,1.0,D-229766
+Mar-25,SCI,Ward 6,customers,2.0,D-229766
+Apr-25,SCI,Ward 6,customers,3.0,D-229766
+May-25,SCI,Ward 6,customers,5.0,D-229766
+Jun-25,SCI,Ward 6,customers,1.0,D-229766
+Jul-25,SCI,Ward 6,customers,1.0,D-229766
+Aug-25,SCI,Ward 6,customers,0,D-229766
+Sep-25,SCI,Ward 6,customers,1.0,D-229766
+Jan-25,SCI,Ward 7,customers,20.0,D-229766
+Feb-25,SCI,Ward 7,customers,17.0,D-229766
+Mar-25,SCI,Ward 7,customers,20.0,D-229766
+Apr-25,SCI,Ward 7,customers,16.0,D-229766
+May-25,SCI,Ward 7,customers,28.0,D-229766
+Jun-25,SCI,Ward 7,customers,26.0,D-229766
+Jul-25,SCI,Ward 7,customers,31.0,D-229766
+Aug-25,SCI,Ward 7,customers,29.0,D-229766
+Sep-25,SCI,Ward 7,customers,33.0,D-229766
+Jan-25,SCI,Ward 8,customers,25.0,D-229766
+Feb-25,SCI,Ward 8,customers,27.0,D-229766
+Mar-25,SCI,Ward 8,customers,22.0,D-229766
+Apr-25,SCI,Ward 8,customers,31.0,D-229766
+May-25,SCI,Ward 8,customers,71.0,D-229766
+Jun-25,SCI,Ward 8,customers,43.0,D-229766
+Jul-25,SCI,Ward 8,customers,38.0,D-229766
+Aug-25,SCI,Ward 8,customers,92.0,D-229766
+Sep-25,SCI,Ward 8,customers,90.0,D-229766
+Jan-25,SCI,Not Available,customers,3.0,D-229766
+Feb-25,SCI,Not Available,customers,3.0,D-229766
+Mar-25,SCI,Not Available,customers,3.0,D-229766
+Apr-25,SCI,Not Available,customers,3.0,D-229766
+May-25,SCI,Not Available,customers,4.0,D-229766
+Jun-25,SCI,Not Available,customers,3.0,D-229766
+Jul-25,SCI,Not Available,customers,4.0,D-229766
+Aug-25,SCI,Not Available,customers,3.0,D-229766
+Sep-25,SCI,Not Available,customers,3.0,D-229766
+Jan-25,LCI,All,customers,29.0,D-229766
+Feb-25,LCI,All,customers,28.0,D-229766
+Mar-25,LCI,All,customers,22.0,D-229766
+Apr-25,LCI,All,customers,22.0,D-229766
+May-25,LCI,All,customers,30.0,D-229766
+Jun-25,LCI,All,customers,24.0,D-229766
+Jul-25,LCI,All,customers,29.0,D-229766
+Aug-25,LCI,All,customers,33.0,D-229766
+Sep-25,LCI,All,customers,0,D-229766
+Jan-25,LCI,Ward 1,customers,7.0,D-229766
+Feb-25,LCI,Ward 1,customers,5.0,D-229766
+Mar-25,LCI,Ward 1,customers,6.0,D-229766
+Apr-25,LCI,Ward 1,customers,3.0,D-229766
+May-25,LCI,Ward 1,customers,5.0,D-229766
+Jun-25,LCI,Ward 1,customers,2.0,D-229766
+Jul-25,LCI,Ward 1,customers,3.0,D-229766
+Aug-25,LCI,Ward 1,customers,3.0,D-229766
+Sep-25,LCI,Ward 1,customers,6.0,D-229766
+Jan-25,LCI,Ward 2,customers,3.0,D-229766
+Feb-25,LCI,Ward 2,customers,3.0,D-229766
+Mar-25,LCI,Ward 2,customers,2.0,D-229766
+Apr-25,LCI,Ward 2,customers,4.0,D-229766
+May-25,LCI,Ward 2,customers,4.0,D-229766
+Jun-25,LCI,Ward 2,customers,4.0,D-229766
+Jul-25,LCI,Ward 2,customers,5.0,D-229766
+Aug-25,LCI,Ward 2,customers,6.0,D-229766
+Sep-25,LCI,Ward 2,customers,9.0,D-229766
+Jan-25,LCI,Ward 3,customers,6.0,D-229766
+Feb-25,LCI,Ward 3,customers,6.0,D-229766
+Mar-25,LCI,Ward 3,customers,5.0,D-229766
+Apr-25,LCI,Ward 3,customers,4.0,D-229766
+May-25,LCI,Ward 3,customers,4.0,D-229766
+Jun-25,LCI,Ward 3,customers,3.0,D-229766
+Jul-25,LCI,Ward 3,customers,4.0,D-229766
+Aug-25,LCI,Ward 3,customers,4.0,D-229766
+Sep-25,LCI,Ward 3,customers,3.0,D-229766
+Jan-25,LCI,Ward 4,customers,4.0,D-229766
+Feb-25,LCI,Ward 4,customers,4.0,D-229766
+Mar-25,LCI,Ward 4,customers,2.0,D-229766
+Apr-25,LCI,Ward 4,customers,2.0,D-229766
+May-25,LCI,Ward 4,customers,5.0,D-229766
+Jun-25,LCI,Ward 4,customers,3.0,D-229766
+Jul-25,LCI,Ward 4,customers,2.0,D-229766
+Aug-25,LCI,Ward 4,customers,2.0,D-229766
+Sep-25,LCI,Ward 4,customers,2.0,D-229766
+Jan-25,LCI,Ward 5,customers,4.0,D-229766
+Feb-25,LCI,Ward 5,customers,4.0,D-229766
+Mar-25,LCI,Ward 5,customers,3.0,D-229766
+Apr-25,LCI,Ward 5,customers,5.0,D-229766
+May-25,LCI,Ward 5,customers,9.0,D-229766
+Jun-25,LCI,Ward 5,customers,7.0,D-229766
+Jul-25,LCI,Ward 5,customers,8.0,D-229766
+Aug-25,LCI,Ward 5,customers,9.0,D-229766
+Sep-25,LCI,Ward 5,customers,7.0,D-229766
+Jan-25,LCI,Ward 6,customers,1.0,D-229766
+Feb-25,LCI,Ward 6,customers,0,D-229766
+Mar-25,LCI,Ward 6,customers,0,D-229766
+Apr-25,LCI,Ward 6,customers,0,D-229766
+May-25,LCI,Ward 6,customers,0,D-229766
+Jun-25,LCI,Ward 6,customers,0,D-229766
+Jul-25,LCI,Ward 6,customers,0,D-229766
+Aug-25,LCI,Ward 6,customers,0,D-229766
+Sep-25,LCI,Ward 6,customers,0,D-229766
+Jan-25,LCI,Ward 7,customers,1.0,D-229766
+Feb-25,LCI,Ward 7,customers,3.0,D-229766
+Mar-25,LCI,Ward 7,customers,1.0,D-229766
+Apr-25,LCI,Ward 7,customers,2.0,D-229766
+May-25,LCI,Ward 7,customers,1.0,D-229766
+Jun-25,LCI,Ward 7,customers,2.0,D-229766
+Jul-25,LCI,Ward 7,customers,4.0,D-229766
+Aug-25,LCI,Ward 7,customers,3.0,D-229766
+Sep-25,LCI,Ward 7,customers,3.0,D-229766
+Jan-25,LCI,Ward 8,customers,3.0,D-229766
+Feb-25,LCI,Ward 8,customers,3.0,D-229766
+Mar-25,LCI,Ward 8,customers,3.0,D-229766
+Apr-25,LCI,Ward 8,customers,2.0,D-229766
+May-25,LCI,Ward 8,customers,2.0,D-229766
+Jun-25,LCI,Ward 8,customers,3.0,D-229766
+Jul-25,LCI,Ward 8,customers,3.0,D-229766
+Aug-25,LCI,Ward 8,customers,5.0,D-229766
+Sep-25,LCI,Ward 8,customers,3.0,D-229766
+Jan-25,LCI,Not Available,customers,0,D-229766
+Feb-25,LCI,Not Available,customers,0,D-229766
+Mar-25,LCI,Not Available,customers,0,D-229766
+Apr-25,LCI,Not Available,customers,0,D-229766
+May-25,LCI,Not Available,customers,0,D-229766
+Jun-25,LCI,Not Available,customers,0,D-229766
+Jul-25,LCI,Not Available,customers,0,D-229766
+Aug-25,LCI,Not Available,customers,1.0,D-229766
+Sep-25,LCI,Not Available,customers,1.0,D-229766
+Jan-25,Non Low Income,All,usd,3110010.0,D-229766
+Feb-25,Non Low Income,All,usd,3695054.0,D-229766
+Mar-25,Non Low Income,All,usd,3432149.0,D-229766
+Apr-25,Non Low Income,All,usd,4483329.0,D-229766
+May-25,Non Low Income,All,usd,5295056.0,D-229766
+Jun-25,Non Low Income,All,usd,4458716.0,D-229766
+Jul-25,Non Low Income,All,usd,4806771.0,D-229766
+Aug-25,Non Low Income,All,usd,4780417.0,D-229766
+Sep-25,Non Low Income,All,usd,5406682.0,D-229766
+Oct-25,Non Low Income,All,usd,0,D-229766
+Nov-25,Non Low Income,All,usd,0,D-229766
+Dec-25,Non Low Income,All,usd,0,D-229766
+Jan-25,Non Low Income,Ward 1,usd,526536.0,D-229766
+Feb-25,Non Low Income,Ward 1,usd,633480.0,D-229766
+Mar-25,Non Low Income,Ward 1,usd,452210.0,D-229766
+Apr-25,Non Low Income,Ward 1,usd,534130.0,D-229766
+May-25,Non Low Income,Ward 1,usd,682307.0,D-229766
+Jun-25,Non Low Income,Ward 1,usd,591411.0,D-229766
+Jul-25,Non Low Income,Ward 1,usd,548182.0,D-229766
+Aug-25,Non Low Income,Ward 1,usd,572632.0,D-229766
+Sep-25,Non Low Income,Ward 1,usd,618023.0,D-229766
+Jan-25,Non Low Income,Ward 2,usd,8263.0,D-229766
+Feb-25,Non Low Income,Ward 2,usd,15343.0,D-229766
+Mar-25,Non Low Income,Ward 2,usd,9162.0,D-229766
+Apr-25,Non Low Income,Ward 2,usd,18945.0,D-229766
+May-25,Non Low Income,Ward 2,usd,25777.0,D-229766
+Jun-25,Non Low Income,Ward 2,usd,15701.0,D-229766
+Jul-25,Non Low Income,Ward 2,usd,12795.0,D-229766
+Aug-25,Non Low Income,Ward 2,usd,15561.0,D-229766
+Sep-25,Non Low Income,Ward 2,usd,24526.0,D-229766
+Jan-25,Non Low Income,Ward 3,usd,168833.0,D-229766
+Feb-25,Non Low Income,Ward 3,usd,173680.0,D-229766
+Mar-25,Non Low Income,Ward 3,usd,178312.0,D-229766
+Apr-25,Non Low Income,Ward 3,usd,161470.0,D-229766
+May-25,Non Low Income,Ward 3,usd,218079.0,D-229766
+Jun-25,Non Low Income,Ward 3,usd,192747.0,D-229766
+Jul-25,Non Low Income,Ward 3,usd,424527.0,D-229766
+Aug-25,Non Low Income,Ward 3,usd,381469.0,D-229766
+Sep-25,Non Low Income,Ward 3,usd,388858.0,D-229766
+Jan-25,Non Low Income,Ward 4,usd,314871.0,D-229766
+Feb-25,Non Low Income,Ward 4,usd,454774.0,D-229766
+Mar-25,Non Low Income,Ward 4,usd,414475.0,D-229766
+Apr-25,Non Low Income,Ward 4,usd,462188.0,D-229766
+May-25,Non Low Income,Ward 4,usd,621865.0,D-229766
+Jun-25,Non Low Income,Ward 4,usd,548582.0,D-229766
+Jul-25,Non Low Income,Ward 4,usd,550990.0,D-229766
+Aug-25,Non Low Income,Ward 4,usd,614515.0,D-229766
+Sep-25,Non Low Income,Ward 4,usd,613636.0,D-229766
+Jan-25,Non Low Income,Ward 5,usd,687438.0,D-229766
+Feb-25,Non Low Income,Ward 5,usd,794161.0,D-229766
+Mar-25,Non Low Income,Ward 5,usd,839043.0,D-229766
+Apr-25,Non Low Income,Ward 5,usd,990270.0,D-229766
+May-25,Non Low Income,Ward 5,usd,1264917.0,D-229766
+Jun-25,Non Low Income,Ward 5,usd,1094668.0,D-229766
+Jul-25,Non Low Income,Ward 5,usd,1152558.0,D-229766
+Aug-25,Non Low Income,Ward 5,usd,1131149.0,D-229766
+Sep-25,Non Low Income,Ward 5,usd,1304797.0,D-229766
+Jan-25,Non Low Income,Ward 6,usd,75443.0,D-229766
+Feb-25,Non Low Income,Ward 6,usd,73353.0,D-229766
+Mar-25,Non Low Income,Ward 6,usd,48942.0,D-229766
+Apr-25,Non Low Income,Ward 6,usd,188970.0,D-229766
+May-25,Non Low Income,Ward 6,usd,121543.0,D-229766
+Jun-25,Non Low Income,Ward 6,usd,74978.0,D-229766
+Jul-25,Non Low Income,Ward 6,usd,71224.0,D-229766
+Aug-25,Non Low Income,Ward 6,usd,78221.0,D-229766
+Sep-25,Non Low Income,Ward 6,usd,91935.0,D-229766
+Jan-25,Non Low Income,Ward 7,usd,536020.0,D-229766
+Feb-25,Non Low Income,Ward 7,usd,655337.0,D-229766
+Mar-25,Non Low Income,Ward 7,usd,660160.0,D-229766
+Apr-25,Non Low Income,Ward 7,usd,860583.0,D-229766
+May-25,Non Low Income,Ward 7,usd,1002607.0,D-229766
+Jun-25,Non Low Income,Ward 7,usd,779654.0,D-229766
+Jul-25,Non Low Income,Ward 7,usd,928448.0,D-229766
+Aug-25,Non Low Income,Ward 7,usd,866356.0,D-229766
+Sep-25,Non Low Income,Ward 7,usd,996175.0,D-229766
+Jan-25,Non Low Income,Ward 8,usd,774848.0,D-229766
+Feb-25,Non Low Income,Ward 8,usd,874398.0,D-229766
+Mar-25,Non Low Income,Ward 8,usd,805135.0,D-229766
+Apr-25,Non Low Income,Ward 8,usd,1244360.0,D-229766
+May-25,Non Low Income,Ward 8,usd,1331980.0,D-229766
+Jun-25,Non Low Income,Ward 8,usd,1116093.0,D-229766
+Jul-25,Non Low Income,Ward 8,usd,1078469.0,D-229766
+Aug-25,Non Low Income,Ward 8,usd,1095363.0,D-229766
+Sep-25,Non Low Income,Ward 8,usd,1348351.0,D-229766
+Jan-25,Non Low Income,Not Available,usd,17760.0,D-229766
+Feb-25,Non Low Income,Not Available,usd,20528.0,D-229766
+Mar-25,Non Low Income,Not Available,usd,24710.0,D-229766
+Apr-25,Non Low Income,Not Available,usd,22414.0,D-229766
+May-25,Non Low Income,Not Available,usd,25981.0,D-229766
+Jun-25,Non Low Income,Not Available,usd,44881.0,D-229766
+Jul-25,Non Low Income,Not Available,usd,39579.0,D-229766
+Aug-25,Non Low Income,Not Available,usd,25151.0,D-229766
+Sep-25,Non Low Income,Not Available,usd,20382.0,D-229766
+Jan-25,Low Income,All,usd,1411221.0,D-229766
+Feb-25,Low Income,All,usd,1389823.0,D-229766
+Mar-25,Low Income,All,usd,1308398.0,D-229766
+Apr-25,Low Income,All,usd,1746653.0,D-229766
+May-25,Low Income,All,usd,2439077.0,D-229766
+Jun-25,Low Income,All,usd,2117552.0,D-229766
+Jul-25,Low Income,All,usd,2005069.0,D-229766
+Aug-25,Low Income,All,usd,1797358.0,D-229766
+Sep-25,Low Income,All,usd,0,D-229766
+Jan-25,Low Income,Ward 1,usd,161866.0,D-229766
+Feb-25,Low Income,Ward 1,usd,162685.0,D-229766
+Mar-25,Low Income,Ward 1,usd,140370.0,D-229766
+Apr-25,Low Income,Ward 1,usd,169206.0,D-229766
+May-25,Low Income,Ward 1,usd,343809.0,D-229766
+Jun-25,Low Income,Ward 1,usd,276318.0,D-229766
+Jul-25,Low Income,Ward 1,usd,257977.0,D-229766
+Aug-25,Low Income,Ward 1,usd,203605.0,D-229766
+Sep-25,Low Income,Ward 1,usd,209027.0,D-229766
+Jan-25,Low Income,Ward 2,usd,1944.0,D-229766
+Feb-25,Low Income,Ward 2,usd,0,D-229766
+Mar-25,Low Income,Ward 2,usd,0,D-229766
+Apr-25,Low Income,Ward 2,usd,0,D-229766
+May-25,Low Income,Ward 2,usd,0,D-229766
+Jun-25,Low Income,Ward 2,usd,0,D-229766
+Jul-25,Low Income,Ward 2,usd,353.0,D-229766
+Aug-25,Low Income,Ward 2,usd,353.0,D-229766
+Sep-25,Low Income,Ward 2,usd,74.0,D-229766
+Jan-25,Low Income,Ward 3,usd,9006.0,D-229766
+Feb-25,Low Income,Ward 3,usd,10645.0,D-229766
+Mar-25,Low Income,Ward 3,usd,5756.0,D-229766
+Apr-25,Low Income,Ward 3,usd,8002.0,D-229766
+May-25,Low Income,Ward 3,usd,21501.0,D-229766
+Jun-25,Low Income,Ward 3,usd,20578.0,D-229766
+Jul-25,Low Income,Ward 3,usd,26424.0,D-229766
+Aug-25,Low Income,Ward 3,usd,21151.0,D-229766
+Sep-25,Low Income,Ward 3,usd,20056.0,D-229766
+Jan-25,Low Income,Ward 4,usd,127562.0,D-229766
+Feb-25,Low Income,Ward 4,usd,139773.0,D-229766
+Mar-25,Low Income,Ward 4,usd,91043.0,D-229766
+Apr-25,Low Income,Ward 4,usd,110493.0,D-229766
+May-25,Low Income,Ward 4,usd,180540.0,D-229766
+Jun-25,Low Income,Ward 4,usd,141586.0,D-229766
+Jul-25,Low Income,Ward 4,usd,144652.0,D-229766
+Aug-25,Low Income,Ward 4,usd,152739.0,D-229766
+Sep-25,Low Income,Ward 4,usd,135534.0,D-229766
+Jan-25,Low Income,Ward 5,usd,318202.0,D-229766
+Feb-25,Low Income,Ward 5,usd,280971.0,D-229766
+Mar-25,Low Income,Ward 5,usd,269717.0,D-229766
+Apr-25,Low Income,Ward 5,usd,289600.0,D-229766
+May-25,Low Income,Ward 5,usd,551810.0,D-229766
+Jun-25,Low Income,Ward 5,usd,500515.0,D-229766
+Jul-25,Low Income,Ward 5,usd,475997.0,D-229766
+Aug-25,Low Income,Ward 5,usd,426357.0,D-229766
+Sep-25,Low Income,Ward 5,usd,389829.0,D-229766
+Jan-25,Low Income,Ward 6,usd,12065.0,D-229766
+Feb-25,Low Income,Ward 6,usd,15692.0,D-229766
+Mar-25,Low Income,Ward 6,usd,17629.0,D-229766
+Apr-25,Low Income,Ward 6,usd,24077.0,D-229766
+May-25,Low Income,Ward 6,usd,31037.0,D-229766
+Jun-25,Low Income,Ward 6,usd,15814.0,D-229766
+Jul-25,Low Income,Ward 6,usd,27239.0,D-229766
+Aug-25,Low Income,Ward 6,usd,20009.0,D-229766
+Sep-25,Low Income,Ward 6,usd,30345.0,D-229766
+Jan-25,Low Income,Ward 7,usd,262406.0,D-229766
+Feb-25,Low Income,Ward 7,usd,311216.0,D-229766
+Mar-25,Low Income,Ward 7,usd,320922.0,D-229766
+Apr-25,Low Income,Ward 7,usd,420764.0,D-229766
+May-25,Low Income,Ward 7,usd,523803.0,D-229766
+Jun-25,Low Income,Ward 7,usd,457621.0,D-229766
+Jul-25,Low Income,Ward 7,usd,458234.0,D-229766
+Aug-25,Low Income,Ward 7,usd,404281.0,D-229766
+Sep-25,Low Income,Ward 7,usd,363601.0,D-229766
+Jan-25,Low Income,Ward 8,usd,518170.0,D-229766
+Feb-25,Low Income,Ward 8,usd,468840.0,D-229766
+Mar-25,Low Income,Ward 8,usd,461713.0,D-229766
+Apr-25,Low Income,Ward 8,usd,724512.0,D-229766
+May-25,Low Income,Ward 8,usd,786009.0,D-229766
+Jun-25,Low Income,Ward 8,usd,702114.0,D-229766
+Jul-25,Low Income,Ward 8,usd,611095.0,D-229766
+Aug-25,Low Income,Ward 8,usd,568863.0,D-229766
+Sep-25,Low Income,Ward 8,usd,602890.0,D-229766
+Jan-25,Low Income,Not Available,usd,0,D-229766
+Feb-25,Low Income,Not Available,usd,0,D-229766
+Mar-25,Low Income,Not Available,usd,1247.0,D-229766
+Apr-25,Low Income,Not Available,usd,0,D-229766
+May-25,Low Income,Not Available,usd,568.0,D-229766
+Jun-25,Low Income,Not Available,usd,3005.0,D-229766
+Jul-25,Low Income,Not Available,usd,3098.0,D-229766
+Aug-25,Low Income,Not Available,usd,0,D-229766
+Sep-25,Low Income,Not Available,usd,0,D-229766
+Jan-25,SCI,All,usd,518979.0,D-229766
+Feb-25,SCI,All,usd,512268.0,D-229766
+Mar-25,SCI,All,usd,494759.0,D-229766
+Apr-25,SCI,All,usd,497936.0,D-229766
+May-25,SCI,All,usd,799307.0,D-229766
+Jun-25,SCI,All,usd,692128.0,D-229766
+Jul-25,SCI,All,usd,809775.0,D-229766
+Aug-25,SCI,All,usd,901923.0,D-229766
+Sep-25,SCI,All,usd,0,D-229766
+Jan-25,SCI,Ward 1,usd,140095.18,D-229766
+Feb-25,SCI,Ward 1,usd,154416.0,D-229766
+Mar-25,SCI,Ward 1,usd,116279.0,D-229766
+Apr-25,SCI,Ward 1,usd,113461.0,D-229766
+May-25,SCI,Ward 1,usd,234053.0,D-229766
+Jun-25,SCI,Ward 1,usd,241967.0,D-229766
+Jul-25,SCI,Ward 1,usd,227693.0,D-229766
+Aug-25,SCI,Ward 1,usd,242258.0,D-229766
+Sep-25,SCI,Ward 1,usd,280260.0,D-229766
+Jan-25,SCI,Ward 2,usd,21799.58,D-229766
+Feb-25,SCI,Ward 2,usd,22868.0,D-229766
+Mar-25,SCI,Ward 2,usd,16602.0,D-229766
+Apr-25,SCI,Ward 2,usd,15583.0,D-229766
+May-25,SCI,Ward 2,usd,27923.0,D-229766
+Jun-25,SCI,Ward 2,usd,20603.0,D-229766
+Jul-25,SCI,Ward 2,usd,8526.0,D-229766
+Aug-25,SCI,Ward 2,usd,55858.0,D-229766
+Sep-25,SCI,Ward 2,usd,32011.0,D-229766
+Jan-25,SCI,Ward 3,usd,68190.63,D-229766
+Feb-25,SCI,Ward 3,usd,72088.0,D-229766
+Mar-25,SCI,Ward 3,usd,66009.0,D-229766
+Apr-25,SCI,Ward 3,usd,104926.0,D-229766
+May-25,SCI,Ward 3,usd,175203.0,D-229766
+Jun-25,SCI,Ward 3,usd,130013.0,D-229766
+Jul-25,SCI,Ward 3,usd,123599.0,D-229766
+Aug-25,SCI,Ward 3,usd,91676.0,D-229766
+Sep-25,SCI,Ward 3,usd,113177.0,D-229766
+Jan-25,Non Low Income,All,usd,3110010.0,D-229766
+Feb-25,Non Low Income,All,usd,3695054.0,D-229766
+Mar-25,Non Low Income,All,usd,3432149.0,D-229766
+Apr-25,Non Low Income,All,usd,4483329.0,D-229766
+May-25,Non Low Income,All,usd,5295056.0,D-229766
+Jun-25,Non Low Income,All,usd,4458716.0,D-229766
+Jul-25,Non Low Income,All,usd,4806771.0,D-229766
+Aug-25,Non Low Income,All,usd,4780417.0,D-229766
+Sep-25,Non Low Income,All,usd,5406682.0,D-229766
+Oct-25,Non Low Income,All,usd,0,D-229766
+Nov-25,Non Low Income,All,usd,0,D-229766
+Dec-25,Non Low Income,All,usd,0,D-229766
+Jan-25,Non Low Income,Ward 4,usd,57287.28,D-229766
+Feb-25,Non Low Income,Ward 4,usd,59987.0,D-229766
+Mar-25,Non Low Income,Ward 4,usd,44071.0,D-229766
+Apr-25,Non Low Income,Ward 4,usd,46873.0,D-229766
+May-25,Non Low Income,Ward 4,usd,61483.0,D-229766
+Jun-25,Non Low Income,Ward 4,usd,53647.0,D-229766
+Jul-25,Non Low Income,Ward 4,usd,56018.0,D-229766
+Aug-25,Non Low Income,Ward 4,usd,58754.0,D-229766
+Sep-25,Non Low Income,Ward 4,usd,77951.0,D-229766
+Jan-25,Non Low Income,Ward 5,usd,132514.56,D-229766
+Feb-25,Non Low Income,Ward 5,usd,112962.0,D-229766
+Mar-25,Non Low Income,Ward 5,usd,145630.0,D-229766
+Apr-25,Non Low Income,Ward 5,usd,131502.0,D-229766
+May-25,Non Low Income,Ward 5,usd,139008.0,D-229766
+Jun-25,Non Low Income,Ward 5,usd,152196.0,D-229766
+Jul-25,Non Low Income,Ward 5,usd,184936.0,D-229766
+Aug-25,Non Low Income,Ward 5,usd,167637.0,D-229766
+Sep-25,Non Low Income,Ward 5,usd,190190.0,D-229766
+Jan-25,Non Low Income,Ward 6,usd,0,D-229766
+Feb-25,Non Low Income,Ward 6,usd,815.0,D-229766
+Mar-25,Non Low Income,Ward 6,usd,7251.0,D-229766
+Apr-25,Non Low Income,Ward 6,usd,9138.0,D-229766
+May-25,Non Low Income,Ward 6,usd,20422.0,D-229766
+Jun-25,Non Low Income,Ward 6,usd,165.0,D-229766
+Jul-25,Non Low Income,Ward 6,usd,8286.0,D-229766
+Aug-25,Non Low Income,Ward 6,usd,0,D-229766
+Sep-25,Non Low Income,Ward 6,usd,5651.0,D-229766
+Jan-25,Non Low Income,Ward 7,usd,54322.49,D-229766
+Feb-25,Non Low Income,Ward 7,usd,43002.0,D-229766
+Mar-25,Non Low Income,Ward 7,usd,49972.0,D-229766
+Apr-25,Non Low Income,Ward 7,usd,26393.0,D-229766
+May-25,Non Low Income,Ward 7,usd,67212.0,D-229766
+Jun-25,Non Low Income,Ward 7,usd,42163.0,D-229766
+Jul-25,Non Low Income,Ward 7,usd,151258.0,D-229766
+Aug-25,Non Low Income,Ward 7,usd,135694.0,D-229766
+Sep-25,Non Low Income,Ward 7,usd,132519.0,D-229766
+Jan-25,Non Low Income,Ward 8,usd,42323.58,D-229766
+Feb-25,Non Low Income,Ward 8,usd,43683.0,D-229766
+Mar-25,Non Low Income,Ward 8,usd,46500.0,D-229766
+Apr-25,Non Low Income,Ward 8,usd,47615.0,D-229766
+May-25,Non Low Income,Ward 8,usd,69164.0,D-229766
+Jun-25,Non Low Income,Ward 8,usd,48929.0,D-229766
+Jul-25,Non Low Income,Ward 8,usd,46629.0,D-229766
+Aug-25,Non Low Income,Ward 8,usd,147599.0,D-229766
+Sep-25,Non Low Income,Ward 8,usd,111202.0,D-229766
+Jan-25,Non Low Income,Not Available,usd,2445.96,D-229766
+Feb-25,Non Low Income,Not Available,usd,2446.0,D-229766
+Mar-25,Non Low Income,Not Available,usd,2446.0,D-229766
+Apr-25,Non Low Income,Not Available,usd,2446.0,D-229766
+May-25,Non Low Income,Not Available,usd,4839.0,D-229766
+Jun-25,Non Low Income,Not Available,usd,2446.0,D-229766
+Jul-25,Non Low Income,Not Available,usd,2831.0,D-229766
+Aug-25,Non Low Income,Not Available,usd,2446.0,D-229766
+Sep-25,Non Low Income,Not Available,usd,2446.0,D-229766
+Jan-25,LCI,All,usd,773642.0,D-229766
+Feb-25,LCI,All,usd,634036.0,D-229766
+Mar-25,LCI,All,usd,552003.0,D-229766
+Apr-25,LCI,All,usd,555665.0,D-229766
+May-25,LCI,All,usd,1283565.0,D-229766
+Jun-25,LCI,All,usd,767361.0,D-229766
+Jul-25,LCI,All,usd,936974.0,D-229766
+Aug-25,LCI,All,usd,1645730.0,D-229766
+Sep-25,LCI,All,usd,0,D-229766
+Jan-25,LCI,Ward 1,usd,114825.86,D-229766
+Feb-25,LCI,Ward 1,usd,43755.0,D-229766
+Mar-25,LCI,Ward 1,usd,90742.0,D-229766
+Apr-25,LCI,Ward 1,usd,76059.0,D-229766
+May-25,LCI,Ward 1,usd,151698.0,D-229766
+Jun-25,LCI,Ward 1,usd,70763.0,D-229766
+Jul-25,LCI,Ward 1,usd,39892.0,D-229766
+Aug-25,LCI,Ward 1,usd,116091.0,D-229766
+Sep-25,LCI,Ward 1,usd,121244.0,D-229766
+Jan-25,LCI,Ward 2,usd,40256.56,D-229766
+Feb-25,LCI,Ward 2,usd,39744.0,D-229766
+Mar-25,LCI,Ward 2,usd,31359.0,D-229766
+Apr-25,LCI,Ward 2,usd,109661.0,D-229766
+May-25,LCI,Ward 2,usd,147167.0,D-229766
+Jun-25,LCI,Ward 2,usd,65990.0,D-229766
+Jul-25,LCI,Ward 2,usd,91085.0,D-229766
+Aug-25,LCI,Ward 2,usd,545538.0,D-229766
+Sep-25,LCI,Ward 2,usd,747496.0,D-229766
+Jan-25,LCI,Ward 3,usd,214085.93,D-229766
+Feb-25,LCI,Ward 3,usd,160252.0,D-229766
+Mar-25,LCI,Ward 3,usd,116368.0,D-229766
+Apr-25,LCI,Ward 3,usd,91511.0,D-229766
+May-25,LCI,Ward 3,usd,336628.0,D-229766
+Jun-25,LCI,Ward 3,usd,131486.0,D-229766
+Jul-25,LCI,Ward 3,usd,151188.0,D-229766
+Aug-25,LCI,Ward 3,usd,195858.0,D-229766
+Sep-25,LCI,Ward 3,usd,89396.0,D-229766
+Jan-25,LCI,Ward 4,usd,24054.46,D-229766
+Feb-25,LCI,Ward 4,usd,14438.0,D-229766
+Mar-25,LCI,Ward 4,usd,4532.0,D-229766
+Apr-25,LCI,Ward 4,usd,22210.0,D-229766
+May-25,LCI,Ward 4,usd,114767.0,D-229766
+Jun-25,LCI,Ward 4,usd,18132.0,D-229766
+Jul-25,LCI,Ward 4,usd,12510.0,D-229766
+Aug-25,LCI,Ward 4,usd,25463.0,D-229766
+Sep-25,LCI,Ward 4,usd,24290.0,D-229766
+Jan-25,LCI,Ward 5,usd,258317.01,D-229766
+Feb-25,LCI,Ward 5,usd,269668.0,D-229766
+Mar-25,LCI,Ward 5,usd,218578.0,D-229766
+Apr-25,LCI,Ward 5,usd,223943.0,D-229766
+May-25,LCI,Ward 5,usd,519918.0,D-229766
+Jun-25,LCI,Ward 5,usd,434968.0,D-229766
+Jul-25,LCI,Ward 5,usd,392303.0,D-229766
+Aug-25,LCI,Ward 5,usd,442035.0,D-229766
+Sep-25,LCI,Ward 5,usd,172051.0,D-229766
+Jan-25,LCI,Ward 6,usd,5218.48,D-229766
+Feb-25,LCI,Ward 6,usd,0,D-229766
+Mar-25,LCI,Ward 6,usd,0,D-229766
+Apr-25,LCI,Ward 6,usd,0,D-229766
+May-25,LCI,Ward 6,usd,0,D-229766
+Jun-25,LCI,Ward 6,usd,0,D-229766
+Jul-25,LCI,Ward 6,usd,0,D-229766
+Aug-25,LCI,Ward 6,usd,0,D-229766
+Sep-25,LCI,Ward 6,usd,0,D-229766
+Jan-25,LCI,Ward 7,usd,7488.82,D-229766
+Feb-25,LCI,Ward 7,usd,19153.0,D-229766
+Mar-25,LCI,Ward 7,usd,12662.0,D-229766
+Apr-25,LCI,Ward 7,usd,17503.0,D-229766
+May-25,LCI,Ward 7,usd,1924.0,D-229766
+Jun-25,LCI,Ward 7,usd,7333.0,D-229766
+Jul-25,LCI,Ward 7,usd,68152.0,D-229766
+Aug-25,LCI,Ward 7,usd,63057.0,D-229766
+Sep-25,LCI,Ward 7,usd,60254.14,D-229766
+Jan-25,LCI,Ward 8,usd,109394.64,D-229766
+Feb-25,LCI,Ward 8,usd,87025.0,D-229766
+Mar-25,LCI,Ward 8,usd,77762.0,D-229766
+Apr-25,LCI,Ward 8,usd,14776.0,D-229766
+May-25,LCI,Ward 8,usd,11464.0,D-229766
+Jun-25,LCI,Ward 8,usd,38690.0,D-229766
+Jul-25,LCI,Ward 8,usd,181844.0,D-229766
+Aug-25,LCI,Ward 8,usd,234075.0,D-229766
+Sep-25,LCI,Ward 8,usd,154019.1,D-229766
+Jan-25,LCI,Not Available,usd,0,D-229766
+Feb-25,LCI,Not Available,usd,0,D-229766
+Mar-25,LCI,Not Available,usd,0,D-229766
+Apr-25,LCI,Not Available,usd,0,D-229766
+May-25,LCI,Not Available,usd,0,D-229766
+Jun-25,LCI,Not Available,usd,0,D-229766
+Jul-25,LCI,Not Available,usd,0,D-229766
+Aug-25,LCI,Not Available,usd,23612.0,D-229766
+Sep-25,LCI,Not Available,usd,514.61,D-229766
+Oct-25,Non Low Income,All,customers,7286.0,D-239662
+Nov-25,Non Low Income,All,customers,7370.0,D-239662
+Dec-25,Non Low Income,All,customers,6894.0,D-239662
+Jan-26,Non Low Income,All,customers,7267.0,D-239662
+Feb-26,Non Low Income,All,customers,7458.0,D-239662
+Mar-26,Non Low Income,All,customers,8277.0,D-239662
+Oct-25,Non Low Income,Ward 1,customers,949.0,D-239662
+Nov-25,Non Low Income,Ward 1,customers,877.0,D-239662
+Dec-25,Non Low Income,Ward 1,customers,854.0,D-239662
+Jan-26,Non Low Income,Ward 1,customers,889.0,D-239662
+Feb-26,Non Low Income,Ward 1,customers,916.0,D-239662
+Mar-26,Non Low Income,Ward 1,customers,1075.0,D-239662
+Oct-25,Non Low Income,Ward 2,customers,17.0,D-239662
+Nov-25,Non Low Income,Ward 2,customers,16.0,D-239662
+Dec-25,Non Low Income,Ward 2,customers,18.0,D-239662
+Jan-26,Non Low Income,Ward 2,customers,19.0,D-239662
+Feb-26,Non Low Income,Ward 2,customers,18.0,D-239662
+Mar-26,Non Low Income,Ward 2,customers,27.0,D-239662
+Oct-25,Non Low Income,Ward 3,customers,146.0,D-239662
+Nov-25,Non Low Income,Ward 3,customers,143.0,D-239662
+Dec-25,Non Low Income,Ward 3,customers,122.0,D-239662
+Jan-26,Non Low Income,Ward 3,customers,160.0,D-239662
+Feb-26,Non Low Income,Ward 3,customers,179.0,D-239662
+Mar-26,Non Low Income,Ward 3,customers,195.0,D-239662
+Oct-25,Non Low Income,Ward 4,customers,892.0,D-239662
+Nov-25,Non Low Income,Ward 4,customers,1075.0,D-239662
+Dec-25,Non Low Income,Ward 4,customers,786.0,D-239662
+Jan-26,Non Low Income,Ward 4,customers,1003.0,D-239662
+Feb-26,Non Low Income,Ward 4,customers,1031.0,D-239662
+Mar-26,Non Low Income,Ward 4,customers,942.0,D-239662
+Oct-25,Non Low Income,Ward 5,customers,1815.0,D-239662
+Nov-25,Non Low Income,Ward 5,customers,1815.0,D-239662
+Dec-25,Non Low Income,Ward 5,customers,1811.0,D-239662
+Jan-26,Non Low Income,Ward 5,customers,1865.0,D-239662
+Feb-26,Non Low Income,Ward 5,customers,1842.0,D-239662
+Mar-26,Non Low Income,Ward 5,customers,2166.0,D-239662
+Oct-25,Non Low Income,Ward 6,customers,162.0,D-239662
+Nov-25,Non Low Income,Ward 6,customers,176.0,D-239662
+Dec-25,Non Low Income,Ward 6,customers,182.0,D-239662
+Jan-26,Non Low Income,Ward 6,customers,174.0,D-239662
+Feb-26,Non Low Income,Ward 6,customers,154.0,D-239662
+Mar-26,Non Low Income,Ward 6,customers,205.0,D-239662
+Oct-25,Non Low Income,Ward 7,customers,1454.0,D-239662
+Nov-25,Non Low Income,Ward 7,customers,1414.0,D-239662
+Dec-25,Non Low Income,Ward 7,customers,1381.0,D-239662
+Jan-26,Non Low Income,Ward 7,customers,1378.0,D-239662
+Feb-26,Non Low Income,Ward 7,customers,1454.0,D-239662
+Mar-26,Non Low Income,Ward 7,customers,1643.0,D-239662
+Oct-25,Non Low Income,Ward 8,customers,1817.0,D-239662
+Nov-25,Non Low Income,Ward 8,customers,1814.0,D-239662
+Dec-25,Non Low Income,Ward 8,customers,1706.0,D-239662
+Jan-26,Non Low Income,Ward 8,customers,1741.0,D-239662
+Feb-26,Non Low Income,Ward 8,customers,1826.0,D-239662
+Mar-26,Non Low Income,Ward 8,customers,1983.0,D-239662
+Oct-25,Non Low Income,Not Available,customers,34.0,D-239662
+Nov-25,Non Low Income,Not Available,customers,40.0,D-239662
+Dec-25,Non Low Income,Not Available,customers,34.0,D-239662
+Jan-26,Non Low Income,Not Available,customers,38.0,D-239662
+Feb-26,Non Low Income,Not Available,customers,38.0,D-239662
+Mar-26,Non Low Income,Not Available,customers,41.0,D-239662
+Oct-25,Low Income,All,customers,2090.0,D-239662
+Nov-25,Low Income,All,customers,2222.0,D-239662
+Dec-25,Low Income,All,customers,1892.0,D-239662
+Jan-26,Low Income,All,customers,1910.0,D-239662
+Feb-26,Low Income,All,customers,2067.0,D-239662
+Mar-26,Low Income,All,customers,2481.0,D-239662
+Oct-25,Low Income,Ward 1,customers,272.0,D-239662
+Nov-25,Low Income,Ward 1,customers,276.0,D-239662
+Dec-25,Low Income,Ward 1,customers,254.0,D-239662
+Jan-26,Low Income,Ward 1,customers,243.0,D-239662
+Feb-26,Low Income,Ward 1,customers,269.0,D-239662
+Mar-26,Low Income,Ward 1,customers,309.0,D-239662
+Oct-25,Low Income,Ward 2,customers,0.0,D-239662
+Nov-25,Low Income,Ward 2,customers,0.0,D-239662
+Dec-25,Low Income,Ward 2,customers,1.0,D-239662
+Jan-26,Low Income,Ward 2,customers,2.0,D-239662
+Feb-26,Low Income,Ward 2,customers,2.0,D-239662
+Mar-26,Low Income,Ward 2,customers,2.0,D-239662
+Oct-25,Low Income,Ward 3,customers,17.0,D-239662
+Nov-25,Low Income,Ward 3,customers,21.0,D-239662
+Dec-25,Low Income,Ward 3,customers,15.0,D-239662
+Jan-26,Low Income,Ward 3,customers,15.0,D-239662
+Feb-26,Low Income,Ward 3,customers,22.0,D-239662
+Mar-26,Low Income,Ward 3,customers,21.0,D-239662
+Oct-25,Low Income,Ward 4,customers,176.0,D-239662
+Nov-25,Low Income,Ward 4,customers,212.0,D-239662
+Dec-25,Low Income,Ward 4,customers,137.0,D-239662
+Jan-26,Low Income,Ward 4,customers,160.0,D-239662
+Feb-26,Low Income,Ward 4,customers,193.0,D-239662
+Mar-26,Low Income,Ward 4,customers,218.0,D-239662
+Oct-25,Low Income,Ward 5,customers,512.0,D-239662
+Nov-25,Low Income,Ward 5,customers,549.0,D-239662
+Dec-25,Low Income,Ward 5,customers,478.0,D-239662
+Jan-26,Low Income,Ward 5,customers,481.0,D-239662
+Feb-26,Low Income,Ward 5,customers,495.0,D-239662
+Mar-26,Low Income,Ward 5,customers,630.0,D-239662
+Oct-25,Low Income,Ward 6,customers,41.0,D-239662
+Nov-25,Low Income,Ward 6,customers,40.0,D-239662
+Dec-25,Low Income,Ward 6,customers,33.0,D-239662
+Jan-26,Low Income,Ward 6,customers,47.0,D-239662
+Feb-26,Low Income,Ward 6,customers,40.0,D-239662
+Mar-26,Low Income,Ward 6,customers,48.0,D-239662
+Oct-25,Low Income,Ward 7,customers,453.0,D-239662
+Nov-25,Low Income,Ward 7,customers,468.0,D-239662
+Dec-25,Low Income,Ward 7,customers,428.0,D-239662
+Jan-26,Low Income,Ward 7,customers,420.0,D-239662
+Feb-26,Low Income,Ward 7,customers,472.0,D-239662
+Mar-26,Low Income,Ward 7,customers,551.0,D-239662
+Oct-25,Low Income,Ward 8,customers,619.0,D-239662
+Nov-25,Low Income,Ward 8,customers,656.0,D-239662
+Dec-25,Low Income,Ward 8,customers,545.0,D-239662
+Jan-26,Low Income,Ward 8,customers,542.0,D-239662
+Feb-26,Low Income,Ward 8,customers,574.0,D-239662
+Mar-26,Low Income,Ward 8,customers,700.0,D-239662
+Oct-25,Low Income,Not Available,customers,0,D-239662
+Nov-25,Low Income,Not Available,customers,0,D-239662
+Dec-25,Low Income,Not Available,customers,1.0,D-239662
+Jan-26,Low Income,Not Available,customers,0,D-239662
+Feb-26,Low Income,Not Available,customers,0,D-239662
+Mar-26,Low Income,Not Available,customers,2.0,D-239662
+Oct-25,SCI,All,customers,322.0,D-239662
+Nov-25,SCI,All,customers,256.0,D-239662
+Dec-25,SCI,All,customers,244.0,D-239662
+Jan-26,SCI,All,customers,250.0,D-239662
+Feb-26,SCI,All,customers,249.0,D-239662
+Mar-26,SCI,All,customers,255.0,D-239662
+Oct-25,SCI,Ward 1,customers,66.0,D-239662
+Nov-25,SCI,Ward 1,customers,63.0,D-239662
+Dec-25,SCI,Ward 1,customers,59.0,D-239662
+Jan-26,SCI,Ward 1,customers,54.0,D-239662
+Feb-26,SCI,Ward 1,customers,59.0,D-239662
+Mar-26,SCI,Ward 1,customers,57.0,D-239662
+Oct-25,SCI,Ward 2,customers,4.0,D-239662
+Nov-25,SCI,Ward 2,customers,3.0,D-239662
+Dec-25,SCI,Ward 2,customers,4.0,D-239662
+Jan-26,SCI,Ward 2,customers,6.0,D-239662
+Feb-26,SCI,Ward 2,customers,9.0,D-239662
+Mar-26,SCI,Ward 2,customers,8.0,D-239662
+Oct-25,SCI,Ward 3,customers,34.0,D-239662
+Nov-25,SCI,Ward 3,customers,24.0,D-239662
+Dec-25,SCI,Ward 3,customers,17.0,D-239662
+Jan-26,SCI,Ward 3,customers,19.0,D-239662
+Feb-26,SCI,Ward 3,customers,22.0,D-239662
+Mar-26,SCI,Ward 3,customers,24.0,D-239662
+Oct-25,SCI,Ward 4,customers,35.0,D-239662
+Nov-25,SCI,Ward 4,customers,40.0,D-239662
+Dec-25,SCI,Ward 4,customers,24.0,D-239662
+Jan-26,SCI,Ward 4,customers,35.0,D-239662
+Feb-26,SCI,Ward 4,customers,35.0,D-239662
+Mar-26,SCI,Ward 4,customers,31.0,D-239662
+Oct-25,SCI,Ward 5,customers,58.0,D-239662
+Nov-25,SCI,Ward 5,customers,60.0,D-239662
+Dec-25,SCI,Ward 5,customers,66.0,D-239662
+Jan-26,SCI,Ward 5,customers,55.0,D-239662
+Feb-26,SCI,Ward 5,customers,56.0,D-239662
+Mar-26,SCI,Ward 5,customers,72.0,D-239662
+Oct-25,SCI,Ward 6,customers,1.0,D-239662
+Nov-25,SCI,Ward 6,customers,1.0,D-239662
+Dec-25,SCI,Ward 6,customers,2.0,D-239662
+Jan-26,SCI,Ward 6,customers,2.0,D-239662
+Feb-26,SCI,Ward 6,customers,5.0,D-239662
+Mar-26,SCI,Ward 6,customers,3.0,D-239662
+Oct-25,SCI,Ward 7,customers,34.0,D-239662
+Nov-25,SCI,Ward 7,customers,24.0,D-239662
+Dec-25,SCI,Ward 7,customers,29.0,D-239662
+Jan-26,SCI,Ward 7,customers,38.0,D-239662
+Feb-26,SCI,Ward 7,customers,29.0,D-239662
+Mar-26,SCI,Ward 7,customers,25.0,D-239662
+Oct-25,SCI,Ward 8,customers,86.0,D-239662
+Nov-25,SCI,Ward 8,customers,37.0,D-239662
+Dec-25,SCI,Ward 8,customers,39.0,D-239662
+Jan-26,SCI,Ward 8,customers,36.0,D-239662
+Feb-26,SCI,Ward 8,customers,30.0,D-239662
+Mar-26,SCI,Ward 8,customers,31.0,D-239662
+Oct-25,SCI,Not Available,customers,4.0,D-239662
+Nov-25,SCI,Not Available,customers,4.0,D-239662
+Dec-25,SCI,Not Available,customers,4.0,D-239662
+Jan-26,SCI,Not Available,customers,5.0,D-239662
+Feb-26,SCI,Not Available,customers,4.0,D-239662
+Mar-26,SCI,Not Available,customers,4.0,D-239662
+Oct-25,LCI,All,customers,42.0,D-239662
+Nov-25,LCI,All,customers,35.0,D-239662
+Dec-25,LCI,All,customers,24.0,D-239662
+Jan-26,LCI,All,customers,31.0,D-239662
+Feb-26,LCI,All,customers,30.0,D-239662
+Mar-26,LCI,All,customers,33.0,D-239662
+Oct-25,LCI,Ward 1,customers,8.0,D-239662
+Nov-25,LCI,Ward 1,customers,5.0,D-239662
+Dec-25,LCI,Ward 1,customers,7.0,D-239662
+Jan-26,LCI,Ward 1,customers,8.0,D-239662
+Feb-26,LCI,Ward 1,customers,7.0,D-239662
+Mar-26,LCI,Ward 1,customers,8.0,D-239662
+Oct-25,LCI,Ward 2,customers,10.0,D-239662
+Nov-25,LCI,Ward 2,customers,6.0,D-239662
+Dec-25,LCI,Ward 2,customers,4.0,D-239662
+Jan-26,LCI,Ward 2,customers,7.0,D-239662
+Feb-26,LCI,Ward 2,customers,4.0,D-239662
+Mar-26,LCI,Ward 2,customers,9.0,D-239662
+Oct-25,LCI,Ward 3,customers,2.0,D-239662
+Nov-25,LCI,Ward 3,customers,2.0,D-239662
+Dec-25,LCI,Ward 3,customers,1.0,D-239662
+Jan-26,LCI,Ward 3,customers,2.0,D-239662
+Feb-26,LCI,Ward 3,customers,1.0,D-239662
+Mar-26,LCI,Ward 3,customers,2.0,D-239662
+Oct-25,LCI,Ward 4,customers,2.0,D-239662
+Nov-25,LCI,Ward 4,customers,1.0,D-239662
+Dec-25,LCI,Ward 4,customers,2.0,D-239662
+Jan-26,LCI,Ward 4,customers,3.0,D-239662
+Feb-26,LCI,Ward 4,customers,5.0,D-239662
+Mar-26,LCI,Ward 4,customers,2.0,D-239662
+Oct-25,LCI,Ward 5,customers,10.0,D-239662
+Nov-25,LCI,Ward 5,customers,11.0,D-239662
+Dec-25,LCI,Ward 5,customers,5.0,D-239662
+Jan-26,LCI,Ward 5,customers,5.0,D-239662
+Feb-26,LCI,Ward 5,customers,6.0,D-239662
+Mar-26,LCI,Ward 5,customers,7.0,D-239662
+Oct-25,LCI,Ward 6,customers,1.0,D-239662
+Nov-25,LCI,Ward 6,customers,1.0,D-239662
+Dec-25,LCI,Ward 6,customers,1.0,D-239662
+Jan-26,LCI,Ward 6,customers,1.0,D-239662
+Feb-26,LCI,Ward 6,customers,2.0,D-239662
+Mar-26,LCI,Ward 6,customers,2.0,D-239662
+Oct-25,LCI,Ward 7,customers,6.0,D-239662
+Nov-25,LCI,Ward 7,customers,5.0,D-239662
+Dec-25,LCI,Ward 7,customers,2.0,D-239662
+Jan-26,LCI,Ward 7,customers,2.0,D-239662
+Feb-26,LCI,Ward 7,customers,3.0,D-239662
+Mar-26,LCI,Ward 7,customers,1.0,D-239662
+Oct-25,LCI,Ward 8,customers,3.0,D-239662
+Nov-25,LCI,Ward 8,customers,4.0,D-239662
+Dec-25,LCI,Ward 8,customers,2.0,D-239662
+Jan-26,LCI,Ward 8,customers,3.0,D-239662
+Feb-26,LCI,Ward 8,customers,2.0,D-239662
+Mar-26,LCI,Ward 8,customers,1.0,D-239662
+Oct-25,LCI,Not Available,customers,0,D-239662
+Nov-25,LCI,Not Available,customers,0,D-239662
+Dec-25,LCI,Not Available,customers,0,D-239662
+Jan-26,LCI,Not Available,customers,0,D-239662
+Feb-26,LCI,Not Available,customers,0,D-239662
+Mar-26,LCI,Not Available,customers,1.0,D-239662
+Oct-25,Non Low Income,All,usd,5018568.0,D-239662
+Nov-25,Non Low Income,All,usd,5012746.0,D-239662
+Dec-25,Non Low Income,All,usd,4390768.0,D-239662
+Jan-26,Non Low Income,All,usd,4800957.0,D-239662
+Feb-26,Non Low Income,All,usd,5192730.0,D-239662
+Mar-26,Non Low Income,All,usd,6638408.0,D-239662
+Oct-25,Non Low Income,Ward 1,usd,557634.0,D-239662
+Nov-25,Non Low Income,Ward 1,usd,480718.0,D-239662
+Dec-25,Non Low Income,Ward 1,usd,469470.0,D-239662
+Jan-26,Non Low Income,Ward 1,usd,496388.0,D-239662
+Feb-26,Non Low Income,Ward 1,usd,570077.0,D-239662
+Mar-26,Non Low Income,Ward 1,usd,790123.0,D-239662
+Oct-25,Non Low Income,Ward 2,usd,14915.0,D-239662
+Nov-25,Non Low Income,Ward 2,usd,9179.0,D-239662
+Dec-25,Non Low Income,Ward 2,usd,10471.0,D-239662
+Jan-26,Non Low Income,Ward 2,usd,12961.0,D-239662
+Feb-26,Non Low Income,Ward 2,usd,10577.0,D-239662
+Mar-26,Non Low Income,Ward 2,usd,20932.0,D-239662
+Oct-25,Non Low Income,Ward 3,usd,322126.0,D-239662
+Nov-25,Non Low Income,Ward 3,usd,316624.0,D-239662
+Dec-25,Non Low Income,Ward 3,usd,301224.0,D-239662
+Jan-26,Non Low Income,Ward 3,usd,315356.0,D-239662
+Feb-26,Non Low Income,Ward 3,usd,291767.0,D-239662
+Mar-26,Non Low Income,Ward 3,usd,231684.0,D-239662
+Oct-25,Non Low Income,Ward 4,usd,612415.0,D-239662
+Nov-25,Non Low Income,Ward 4,usd,728962.0,D-239662
+Dec-25,Non Low Income,Ward 4,usd,509970.0,D-239662
+Jan-26,Non Low Income,Ward 4,usd,664454.0,D-239662
+Feb-26,Non Low Income,Ward 4,usd,757749.0,D-239662
+Mar-26,Non Low Income,Ward 4,usd,763792.0,D-239662
+Oct-25,Non Low Income,Ward 5,usd,1140816.0,D-239662
+Nov-25,Non Low Income,Ward 5,usd,1181678.0,D-239662
+Dec-25,Non Low Income,Ward 5,usd,1069073.0,D-239662
+Jan-26,Non Low Income,Ward 5,usd,1150601.0,D-239662
+Feb-26,Non Low Income,Ward 5,usd,1176951.0,D-239662
+Mar-26,Non Low Income,Ward 5,usd,1710730.0,D-239662
+Oct-25,Non Low Income,Ward 6,usd,87075.0,D-239662
+Nov-25,Non Low Income,Ward 6,usd,93162.0,D-239662
+Dec-25,Non Low Income,Ward 6,usd,87429.0,D-239662
+Jan-26,Non Low Income,Ward 6,usd,89256.0,D-239662
+Feb-26,Non Low Income,Ward 6,usd,81509.0,D-239662
+Mar-26,Non Low Income,Ward 6,usd,130564.0,D-239662
+Oct-25,Non Low Income,Ward 7,usd,966873.0,D-239662
+Nov-25,Non Low Income,Ward 7,usd,917529.0,D-239662
+Dec-25,Non Low Income,Ward 7,usd,884357.0,D-239662
+Jan-26,Non Low Income,Ward 7,usd,900964.0,D-239662
+Feb-26,Non Low Income,Ward 7,usd,1059620.0,D-239662
+Mar-26,Non Low Income,Ward 7,usd,1332562.0,D-239662
+Oct-25,Non Low Income,Ward 8,usd,1293567.0,D-239662
+Nov-25,Non Low Income,Ward 8,usd,1265822.0,D-239662
+Dec-25,Non Low Income,Ward 8,usd,1040164.0,D-239662
+Jan-26,Non Low Income,Ward 8,usd,1151144.0,D-239662
+Feb-26,Non Low Income,Ward 8,usd,1225388.0,D-239662
+Mar-26,Non Low Income,Ward 8,usd,1636322.0,D-239662
+Oct-25,Non Low Income,Not Available,usd,23146.0,D-239662
+Nov-25,Non Low Income,Not Available,usd,19072.0,D-239662
+Dec-25,Non Low Income,Not Available,usd,18611.0,D-239662
+Jan-26,Non Low Income,Not Available,usd,19831.0,D-239662
+Feb-26,Non Low Income,Not Available,usd,19092.0,D-239662
+Mar-26,Non Low Income,Not Available,usd,21700.0,D-239662
+Oct-25,Low Income,All,usd,1529742.0,D-239662
+Nov-25,Low Income,All,usd,1641140.0,D-239662
+Dec-25,Low Income,All,usd,1305952.0,D-239662
+Jan-26,Low Income,All,usd,1487342.0,D-239662
+Feb-26,Low Income,All,usd,1733068.0,D-239662
+Mar-26,Low Income,All,usd,2531408.0,D-239662
+Oct-25,Low Income,Ward 1,usd,182533.0,D-239662
+Nov-25,Low Income,Ward 1,usd,186063.0,D-239662
+Dec-25,Low Income,Ward 1,usd,159846.0,D-239662
+Jan-26,Low Income,Ward 1,usd,164787.0,D-239662
+Feb-26,Low Income,Ward 1,usd,225199.0,D-239662
+Mar-26,Low Income,Ward 1,usd,276510.0,D-239662
+Oct-25,Low Income,Ward 2,usd,0,D-239662
+Nov-25,Low Income,Ward 2,usd,0,D-239662
+Dec-25,Low Income,Ward 2,usd,633.0,D-239662
+Jan-26,Low Income,Ward 2,usd,1100.0,D-239662
+Feb-26,Low Income,Ward 2,usd,814.0,D-239662
+Mar-26,Low Income,Ward 2,usd,737.0,D-239662
+Oct-25,Low Income,Ward 3,usd,12458.0,D-239662
+Nov-25,Low Income,Ward 3,usd,14639.0,D-239662
+Dec-25,Low Income,Ward 3,usd,10153.0,D-239662
+Jan-26,Low Income,Ward 3,usd,13308.0,D-239662
+Feb-26,Low Income,Ward 3,usd,18471.0,D-239662
+Mar-26,Low Income,Ward 3,usd,16850.0,D-239662
+Oct-25,Low Income,Ward 4,usd,120145.0,D-239662
+Nov-25,Low Income,Ward 4,usd,145803.0,D-239662
+Dec-25,Low Income,Ward 4,usd,88160.0,D-239662
+Jan-26,Low Income,Ward 4,usd,122150.0,D-239662
+Feb-26,Low Income,Ward 4,usd,165626.0,D-239662
+Mar-26,Low Income,Ward 4,usd,201710.0,D-239662
+Oct-25,Low Income,Ward 5,usd,359110.0,D-239662
+Nov-25,Low Income,Ward 5,usd,394446.0,D-239662
+Dec-25,Low Income,Ward 5,usd,323083.0,D-239662
+Jan-26,Low Income,Ward 5,usd,358333.0,D-239662
+Feb-26,Low Income,Ward 5,usd,378511.0,D-239662
+Mar-26,Low Income,Ward 5,usd,616183.0,D-239662
+Oct-25,Low Income,Ward 6,usd,23327.0,D-239662
+Nov-25,Low Income,Ward 6,usd,25234.0,D-239662
+Dec-25,Low Income,Ward 6,usd,18614.0,D-239662
+Jan-26,Low Income,Ward 6,usd,32314.0,D-239662
+Feb-26,Low Income,Ward 6,usd,23324.0,D-239662
+Mar-26,Low Income,Ward 6,usd,35813.0,D-239662
+Oct-25,Low Income,Ward 7,usd,323257.0,D-239662
+Nov-25,Low Income,Ward 7,usd,335773.0,D-239662
+Dec-25,Low Income,Ward 7,usd,310262.0,D-239662
+Jan-26,Low Income,Ward 7,usd,293068.0,D-239662
+Feb-26,Low Income,Ward 7,usd,413846.0,D-239662
+Mar-26,Low Income,Ward 7,usd,558656.0,D-239662
+Oct-25,Low Income,Ward 8,usd,508912.0,D-239662
+Nov-25,Low Income,Ward 8,usd,539182.0,D-239662
+Dec-25,Low Income,Ward 8,usd,394310.0,D-239662
+Jan-26,Low Income,Ward 8,usd,502282.0,D-239662
+Feb-26,Low Income,Ward 8,usd,507277.0,D-239662
+Mar-26,Low Income,Ward 8,usd,821660.0,D-239662
+Oct-25,Low Income,Not Available,usd,0,D-239662
+Nov-25,Low Income,Not Available,usd,0,D-239662
+Dec-25,Low Income,Not Available,usd,890.0,D-239662
+Jan-26,Low Income,Not Available,usd,0,D-239662
+Feb-26,Low Income,Not Available,usd,0,D-239662
+Mar-26,Low Income,Not Available,usd,3289.0,D-239662
+Oct-25,SCI,All,usd,1056021.0,D-239662
+Nov-25,SCI,All,usd,853503.0,D-239662
+Dec-25,SCI,All,usd,890222.0,D-239662
+Jan-26,SCI,All,usd,1514738.0,D-239662
+Feb-26,SCI,All,usd,1496720.0,D-239662
+Mar-26,SCI,All,usd,1414250.0,D-239662
+Oct-25,SCI,Ward 1,usd,260244.0,D-239662
+Nov-25,SCI,Ward 1,usd,158050.0,D-239662
+Dec-25,SCI,Ward 1,usd,236596.0,D-239662
+Jan-26,SCI,Ward 1,usd,171047.0,D-239662
+Feb-26,SCI,Ward 1,usd,168448.0,D-239662
+Mar-26,SCI,Ward 1,usd,208103.0,D-239662
+Oct-25,SCI,Ward 2,usd,11070.0,D-239662
+Nov-25,SCI,Ward 2,usd,9903.0,D-239662
+Dec-25,SCI,Ward 2,usd,7143.0,D-239662
+Jan-26,SCI,Ward 2,usd,32414.0,D-239662
+Feb-26,SCI,Ward 2,usd,114557.0,D-239662
+Mar-26,SCI,Ward 2,usd,66498.0,D-239662
+Oct-25,SCI,Ward 3,usd,250045.0,D-239662
+Nov-25,SCI,Ward 3,usd,168255.0,D-239662
+Dec-25,SCI,Ward 3,usd,110781.0,D-239662
+Jan-26,SCI,Ward 3,usd,95742.0,D-239662
+Feb-26,SCI,Ward 3,usd,115530.0,D-239662
+Mar-26,SCI,Ward 3,usd,178928.0,D-239662
+Oct-25,SCI,Ward 4,usd,90636.0,D-239662
+Nov-25,SCI,Ward 4,usd,101314.0,D-239662
+Dec-25,SCI,Ward 4,usd,37977.0,D-239662
+Jan-26,SCI,Ward 4,usd,55407.0,D-239662
+Feb-26,SCI,Ward 4,usd,62964.0,D-239662
+Mar-26,SCI,Ward 4,usd,54978.0,D-239662
+Oct-25,SCI,Ward 5,usd,157874.0,D-239662
+Nov-25,SCI,Ward 5,usd,210729.0,D-239662
+Dec-25,SCI,Ward 5,usd,216232.0,D-239662
+Jan-26,SCI,Ward 5,usd,205246.0,D-239662
+Feb-26,SCI,Ward 5,usd,216383.0,D-239662
+Mar-26,SCI,Ward 5,usd,229554.0,D-239662
+Oct-25,SCI,Ward 6,usd,2375.0,D-239662
+Nov-25,SCI,Ward 6,usd,6591.0,D-239662
+Dec-25,SCI,Ward 6,usd,8638.0,D-239662
+Jan-26,SCI,Ward 6,usd,8090.0,D-239662
+Feb-26,SCI,Ward 6,usd,15360.0,D-239662
+Mar-26,SCI,Ward 6,usd,6170.0,D-239662
+Oct-25,SCI,Ward 7,usd,162968.0,D-239662
+Nov-25,SCI,Ward 7,usd,109114.0,D-239662
+Dec-25,SCI,Ward 7,usd,151225.0,D-239662
+Jan-26,SCI,Ward 7,usd,183782.0,D-239662
+Feb-26,SCI,Ward 7,usd,104946.0,D-239662
+Mar-26,SCI,Ward 7,usd,41624.0,D-239662
+Oct-25,SCI,Ward 8,usd,117781.0,D-239662
+Nov-25,SCI,Ward 8,usd,86517.0,D-239662
+Dec-25,SCI,Ward 8,usd,118599.0,D-239662
+Jan-26,SCI,Ward 8,usd,759078.0,D-239662
+Feb-26,SCI,Ward 8,usd,695502.0,D-239662
+Mar-26,SCI,Ward 8,usd,624356.0,D-239662
+Oct-25,SCI,Not Available,usd,3030.0,D-239662
+Nov-25,SCI,Not Available,usd,3030.0,D-239662
+Dec-25,SCI,Not Available,usd,3030.0,D-239662
+Jan-26,SCI,Not Available,usd,3934.0,D-239662
+Feb-26,SCI,Not Available,usd,3030.0,D-239662
+Mar-26,SCI,Not Available,usd,4040.0,D-239662
+Oct-25,LCI,All,usd,1882401.0,D-239662
+Nov-25,LCI,All,usd,1110497.0,D-239662
+Dec-25,LCI,All,usd,1644402.0,D-239662
+Jan-26,LCI,All,usd,1666590.0,D-239662
+Feb-26,LCI,All,usd,1576982.0,D-239662
+Mar-26,LCI,All,usd,1354617.0,D-239662
+Oct-25,LCI,Ward 1,usd,154110.0,D-239662
+Nov-25,LCI,Ward 1,usd,88900.0,D-239662
+Dec-25,LCI,Ward 1,usd,219173.0,D-239662
+Jan-26,LCI,Ward 1,usd,75402.0,D-239662
+Feb-26,LCI,Ward 1,usd,156175.0,D-239662
+Mar-26,LCI,Ward 1,usd,168450.0,D-239662
+Oct-25,LCI,Ward 2,usd,813005.0,D-239662
+Nov-25,LCI,Ward 2,usd,190993.0,D-239662
+Dec-25,LCI,Ward 2,usd,885154.0,D-239662
+Jan-26,LCI,Ward 2,usd,873098.0,D-239662
+Feb-26,LCI,Ward 2,usd,611981.0,D-239662
+Mar-26,LCI,Ward 2,usd,487862.0,D-239662
+Oct-25,LCI,Ward 3,usd,45167.0,D-239662
+Nov-25,LCI,Ward 3,usd,45167.0,D-239662
+Dec-25,LCI,Ward 3,usd,7309.0,D-239662
+Jan-26,LCI,Ward 3,usd,222124.0,D-239662
+Feb-26,LCI,Ward 3,usd,2477.0,D-239662
+Mar-26,LCI,Ward 3,usd,376885.0,D-239662
+Oct-25,LCI,Ward 4,usd,21095.0,D-239662
+Nov-25,LCI,Ward 4,usd,19177.0,D-239662
+Dec-25,LCI,Ward 4,usd,18671.0,D-239662
+Jan-26,LCI,Ward 4,usd,20389.0,D-239662
+Feb-26,LCI,Ward 4,usd,37881.0,D-239662
+Mar-26,LCI,Ward 4,usd,5355.0,D-239662
+Oct-25,LCI,Ward 5,usd,601507.0,D-239662
+Nov-25,LCI,Ward 5,usd,536598.0,D-239662
+Dec-25,LCI,Ward 5,usd,339088.0,D-239662
+Jan-26,LCI,Ward 5,usd,229214.0,D-239662
+Feb-26,LCI,Ward 5,usd,458610.0,D-239662
+Mar-26,LCI,Ward 5,usd,173183.0,D-239662
+Oct-25,LCI,Ward 6,usd,7463.0,D-239662
+Nov-25,LCI,Ward 6,usd,7463.0,D-239662
+Dec-25,LCI,Ward 6,usd,6842.0,D-239662
+Jan-26,LCI,Ward 6,usd,6221.0,D-239662
+Feb-26,LCI,Ward 6,usd,18051.0,D-239662
+Mar-26,LCI,Ward 6,usd,13776.0,D-239662
+Oct-25,LCI,Ward 7,usd,85785.0,D-239662
+Nov-25,LCI,Ward 7,usd,77432.0,D-239662
+Dec-25,LCI,Ward 7,usd,52162.0,D-239662
+Jan-26,LCI,Ward 7,usd,49679.0,D-239662
+Feb-26,LCI,Ward 7,usd,196056.0,D-239662
+Mar-26,LCI,Ward 7,usd,24690.0,D-239662
+Oct-25,LCI,Ward 8,usd,154270.0,D-239662
+Nov-25,LCI,Ward 8,usd,144768.0,D-239662
+Dec-25,LCI,Ward 8,usd,116005.0,D-239662
+Jan-26,LCI,Ward 8,usd,190465.0,D-239662
+Feb-26,LCI,Ward 8,usd,95753.0,D-239662
+Mar-26,LCI,Ward 8,usd,85620.0,D-239662
+Oct-25,LCI,Not Available,usd,0,D-239662
+Nov-25,LCI,Not Available,usd,0,D-239662
+Dec-25,LCI,Not Available,usd,0,D-239662
+Jan-26,LCI,Not Available,usd,0,D-239662
+Feb-26,LCI,Not Available,usd,0,D-239662
+Mar-26,LCI,Not Available,usd,18796.0,D-239662
+Apr-26,Non Low Income,All,customers,9017.0,D-249984
+May-26,Non Low Income,All,customers,7848.0,D-249984
+Jun-26,Non Low Income,All,customers,7356.0,D-249984
+Jul-26,Non Low Income,All,customers,6956.0,D-249984
+Aug-26,Non Low Income,All,customers,8542.0,D-249984
+Sep-26,Non Low Income,All,customers,9132.0,D-249984
+Apr-26,Non Low Income,Ward 1,customers,1275.0,D-249984
+May-26,Non Low Income,Ward 1,customers,1111.0,D-249984
+Jun-26,Non Low Income,Ward 1,customers,1019.0,D-249984
+Jul-26,Non Low Income,Ward 1,customers,999.0,D-249984
+Aug-26,Non Low Income,Ward 1,customers,1139.0,D-249984
+Sep-26,Non Low Income,Ward 1,customers,1283.0,D-249984
+Apr-26,Non Low Income,Ward 2,customers,28.0,D-249984
+May-26,Non Low Income,Ward 2,customers,20.0,D-249984
+Jun-26,Non Low Income,Ward 2,customers,19.0,D-249984
+Jul-26,Non Low Income,Ward 2,customers,17.0,D-249984
+Aug-26,Non Low Income,Ward 2,customers,22.0,D-249984
+Sep-26,Non Low Income,Ward 2,customers,23.0,D-249984
+Apr-26,Non Low Income,Ward 3,customers,203.0,D-249984
+May-26,Non Low Income,Ward 3,customers,178.0,D-249984
+Jun-26,Non Low Income,Ward 3,customers,145.0,D-249984
+Jul-26,Non Low Income,Ward 3,customers,165.0,D-249984
+Aug-26,Non Low Income,Ward 3,customers,165.0,D-249984
+Sep-26,Non Low Income,Ward 3,customers,152.0,D-249984
+Apr-26,Non Low Income,Ward 4,customers,1125.0,D-249984
+May-26,Non Low Income,Ward 4,customers,1117.0,D-249984
+Jun-26,Non Low Income,Ward 4,customers,783.0,D-249984
+Jul-26,Non Low Income,Ward 4,customers,886.0,D-249984
+Aug-26,Non Low Income,Ward 4,customers,983.0,D-249984
+Sep-26,Non Low Income,Ward 4,customers,1057.0,D-249984
+Apr-26,Non Low Income,Ward 5,customers,2236.0,D-249984
+May-26,Non Low Income,Ward 5,customers,1903.0,D-249984
+Jun-26,Non Low Income,Ward 5,customers,1902.0,D-249984
+Jul-26,Non Low Income,Ward 5,customers,1741.0,D-249984
+Aug-26,Non Low Income,Ward 5,customers,2202.0,D-249984
+Sep-26,Non Low Income,Ward 5,customers,2303.0,D-249984
+Apr-26,Non Low Income,Ward 6,customers,213.0,D-249984
+May-26,Non Low Income,Ward 6,customers,180.0,D-249984
+Jun-26,Non Low Income,Ward 6,customers,168.0,D-249984
+Jul-26,Non Low Income,Ward 6,customers,166.0,D-249984
+Aug-26,Non Low Income,Ward 6,customers,227.0,D-249984
+Sep-26,Non Low Income,Ward 6,customers,237.0,D-249984
+Apr-26,Non Low Income,Ward 7,customers,1714.0,D-249984
+May-26,Non Low Income,Ward 7,customers,1485.0,D-249984
+Jun-26,Non Low Income,Ward 7,customers,1460.0,D-249984
+Jul-26,Non Low Income,Ward 7,customers,1306.0,D-249984
+Aug-26,Non Low Income,Ward 7,customers,1647.0,D-249984
+Sep-26,Non Low Income,Ward 7,customers,1751.0,D-249984
+Apr-26,Non Low Income,Ward 8,customers,2177.0,D-249984
+May-26,Non Low Income,Ward 8,customers,1806.0,D-249984
+Jun-26,Non Low Income,Ward 8,customers,1814.0,D-249984
+Jul-26,Non Low Income,Ward 8,customers,1640.0,D-249984
+Aug-26,Non Low Income,Ward 8,customers,2115.0,D-249984
+Sep-26,Non Low Income,Ward 8,customers,2283.0,D-249984
+Apr-26,Non Low Income,Not Available,customers,46.0,D-249984
+May-26,Non Low Income,Not Available,customers,48.0,D-249984
+Jun-26,Non Low Income,Not Available,customers,46.0,D-249984
+Jul-26,Non Low Income,Not Available,customers,36.0,D-249984
+Aug-26,Non Low Income,Not Available,customers,42.0,D-249984
+Sep-26,Non Low Income,Not Available,customers,43.0,D-249984
+Apr-26,Low Income,All,customers,2851.0,D-249984
+May-26,Low Income,All,customers,2553.0,D-249984
+Jun-26,Low Income,All,customers,2019.0,D-249984
+Jul-26,Low Income,All,customers,2237.0,D-249984
+Aug-26,Low Income,All,customers,2562.0,D-249984
+Sep-26,Low Income,All,customers,2850.0,D-249984
+Apr-26,Low Income,Ward 1,customers,396.0,D-249984
+May-26,Low Income,Ward 1,customers,384.0,D-249984
+Jun-26,Low Income,Ward 1,customers,296.0,D-249984
+Jul-26,Low Income,Ward 1,customers,314.0,D-249984
+Aug-26,Low Income,Ward 1,customers,364.0,D-249984
+Sep-26,Low Income,Ward 1,customers,422.0,D-249984
+Apr-26,Low Income,Ward 2,customers,2.0,D-249984
+May-26,Low Income,Ward 2,customers,0,D-249984
+Jun-26,Low Income,Ward 2,customers,1.0,D-249984
+Jul-26,Low Income,Ward 2,customers,0,D-249984
+Aug-26,Low Income,Ward 2,customers,1.0,D-249984
+Sep-26,Low Income,Ward 2,customers,1.0,D-249984
+Apr-26,Low Income,Ward 3,customers,27.0,D-249984
+May-26,Low Income,Ward 3,customers,25.0,D-249984
+Jun-26,Low Income,Ward 3,customers,16.0,D-249984
+Jul-26,Low Income,Ward 3,customers,16.0,D-249984
+Aug-26,Low Income,Ward 3,customers,16.0,D-249984
+Sep-26,Low Income,Ward 3,customers,23.0,D-249984
+Apr-26,Low Income,Ward 4,customers,246.0,D-249984
+May-26,Low Income,Ward 4,customers,247.0,D-249984
+Jun-26,Low Income,Ward 4,customers,176.0,D-249984
+Jul-26,Low Income,Ward 4,customers,206.0,D-249984
+Aug-26,Low Income,Ward 4,customers,224.0,D-249984
+Sep-26,Low Income,Ward 4,customers,224.0,D-249984
+Apr-26,Low Income,Ward 5,customers,714.0,D-249984
+May-26,Low Income,Ward 5,customers,630.0,D-249984
+Jun-26,Low Income,Ward 5,customers,511.0,D-249984
+Jul-26,Low Income,Ward 5,customers,583.0,D-249984
+Aug-26,Low Income,Ward 5,customers,675.0,D-249984
+Sep-26,Low Income,Ward 5,customers,716.0,D-249984
+Apr-26,Low Income,Ward 6,customers,46.0,D-249984
+May-26,Low Income,Ward 6,customers,43.0,D-249984
+Jun-26,Low Income,Ward 6,customers,27.0,D-249984
+Jul-26,Low Income,Ward 6,customers,33.0,D-249984
+Aug-26,Low Income,Ward 6,customers,43.0,D-249984
+Sep-26,Low Income,Ward 6,customers,54.0,D-249984
+Apr-26,Low Income,Ward 7,customers,596.0,D-249984
+May-26,Low Income,Ward 7,customers,483.0,D-249984
+Jun-26,Low Income,Ward 7,customers,422.0,D-249984
+Jul-26,Low Income,Ward 7,customers,459.0,D-249984
+Aug-26,Low Income,Ward 7,customers,476.0,D-249984
+Sep-26,Low Income,Ward 7,customers,580.0,D-249984
+Apr-26,Low Income,Ward 8,customers,823.0,D-249984
+May-26,Low Income,Ward 8,customers,739.0,D-249984
+Jun-26,Low Income,Ward 8,customers,570.0,D-249984
+Jul-26,Low Income,Ward 8,customers,626.0,D-249984
+Aug-26,Low Income,Ward 8,customers,763.0,D-249984
+Sep-26,Low Income,Ward 8,customers,829.0,D-249984
+Apr-26,Low Income,Not Available,customers,1.0,D-249984
+May-26,Low Income,Not Available,customers,2.0,D-249984
+Jun-26,Low Income,Not Available,customers,0,D-249984
+Jul-26,Low Income,Not Available,customers,0,D-249984
+Aug-26,Low Income,Not Available,customers,0,D-249984
+Sep-26,Low Income,Not Available,customers,1.0,D-249984
+Apr-26,SCI,All,customers,286.0,D-249984
+May-26,SCI,All,customers,278.0,D-249984
+Jun-26,SCI,All,customers,240.0,D-249984
+Jul-26,SCI,All,customers,226.0,D-249984
+Aug-26,SCI,All,customers,231.0,D-249984
+Sep-26,SCI,All,customers,259.0,D-249984
+Apr-26,SCI,Ward 1,customers,86.0,D-249984
+May-26,SCI,Ward 1,customers,70.0,D-249984
+Jun-26,SCI,Ward 1,customers,58.0,D-249984
+Jul-26,SCI,Ward 1,customers,56.0,D-249984
+Aug-26,SCI,Ward 1,customers,54.0,D-249984
+Sep-26,SCI,Ward 1,customers,58.0,D-249984
+Apr-26,SCI,Ward 2,customers,4.0,D-249984
+May-26,SCI,Ward 2,customers,3.0,D-249984
+Jun-26,SCI,Ward 2,customers,6.0,D-249984
+Jul-26,SCI,Ward 2,customers,4.0,D-249984
+Aug-26,SCI,Ward 2,customers,8.0,D-249984
+Sep-26,SCI,Ward 2,customers,5.0,D-249984
+Apr-26,SCI,Ward 3,customers,20.0,D-249984
+May-26,SCI,Ward 3,customers,22.0,D-249984
+Jun-26,SCI,Ward 3,customers,15.0,D-249984
+Jul-26,SCI,Ward 3,customers,21.0,D-249984
+Aug-26,SCI,Ward 3,customers,23.0,D-249984
+Sep-26,SCI,Ward 3,customers,30.0,D-249984
+Apr-26,SCI,Ward 4,customers,38.0,D-249984
+May-26,SCI,Ward 4,customers,36.0,D-249984
+Jun-26,SCI,Ward 4,customers,23.0,D-249984
+Jul-26,SCI,Ward 4,customers,27.0,D-249984
+Aug-26,SCI,Ward 4,customers,35.0,D-249984
+Sep-26,SCI,Ward 4,customers,34.0,D-249984
+Apr-26,SCI,Ward 5,customers,68.0,D-249984
+May-26,SCI,Ward 5,customers,71.0,D-249984
+Jun-26,SCI,Ward 5,customers,66.0,D-249984
+Jul-26,SCI,Ward 5,customers,57.0,D-249984
+Aug-26,SCI,Ward 5,customers,52.0,D-249984
+Sep-26,SCI,Ward 5,customers,63.0,D-249984
+Apr-26,SCI,Ward 6,customers,2.0,D-249984
+May-26,SCI,Ward 6,customers,3.0,D-249984
+Jun-26,SCI,Ward 6,customers,4.0,D-249984
+Jul-26,SCI,Ward 6,customers,6.0,D-249984
+Aug-26,SCI,Ward 6,customers,6.0,D-249984
+Sep-26,SCI,Ward 6,customers,5.0,D-249984
+Apr-26,SCI,Ward 7,customers,26.0,D-249984
+May-26,SCI,Ward 7,customers,22.0,D-249984
+Jun-26,SCI,Ward 7,customers,25.0,D-249984
+Jul-26,SCI,Ward 7,customers,20.0,D-249984
+Aug-26,SCI,Ward 7,customers,21.0,D-249984
+Sep-26,SCI,Ward 7,customers,32.0,D-249984
+Apr-26,SCI,Ward 8,customers,38.0,D-249984
+May-26,SCI,Ward 8,customers,47.0,D-249984
+Jun-26,SCI,Ward 8,customers,39.0,D-249984
+Jul-26,SCI,Ward 8,customers,31.0,D-249984
+Aug-26,SCI,Ward 8,customers,28.0,D-249984
+Sep-26,SCI,Ward 8,customers,28.0,D-249984
+Apr-26,SCI,Not Available,customers,4.0,D-249984
+May-26,SCI,Not Available,customers,4.0,D-249984
+Jun-26,SCI,Not Available,customers,4.0,D-249984
+Jul-26,SCI,Not Available,customers,4.0,D-249984
+Aug-26,SCI,Not Available,customers,4.0,D-249984
+Sep-26,SCI,Not Available,customers,4.0,D-249984
+Apr-26,LCI,All,customers,40.0,D-249984
+May-26,LCI,All,customers,35.0,D-249984
+Jun-26,LCI,All,customers,37.0,D-249984
+Jul-26,LCI,All,customers,42.0,D-249984
+Aug-26,LCI,All,customers,39.0,D-249984
+Sep-26,LCI,All,customers,42.0,D-249984
+Apr-26,LCI,Ward 1,customers,12.0,D-249984
+May-26,LCI,Ward 1,customers,8.0,D-249984
+Jun-26,LCI,Ward 1,customers,9.0,D-249984
+Jul-26,LCI,Ward 1,customers,10.0,D-249984
+Aug-26,LCI,Ward 1,customers,12.0,D-249984
+Sep-26,LCI,Ward 1,customers,13.0,D-249984
+Apr-26,LCI,Ward 2,customers,8.0,D-249984
+May-26,LCI,Ward 2,customers,7.0,D-249984
+Jun-26,LCI,Ward 2,customers,8.0,D-249984
+Jul-26,LCI,Ward 2,customers,10.0,D-249984
+Aug-26,LCI,Ward 2,customers,7.0,D-249984
+Sep-26,LCI,Ward 2,customers,7.0,D-249984
+Apr-26,LCI,Ward 3,customers,3.0,D-249984
+May-26,LCI,Ward 3,customers,3.0,D-249984
+Jun-26,LCI,Ward 3,customers,4.0,D-249984
+Jul-26,LCI,Ward 3,customers,5.0,D-249984
+Aug-26,LCI,Ward 3,customers,6.0,D-249984
+Sep-26,LCI,Ward 3,customers,5.0,D-249984
+Apr-26,LCI,Ward 4,customers,1.0,D-249984
+May-26,LCI,Ward 4,customers,1.0,D-249984
+Jun-26,LCI,Ward 4,customers,1.0,D-249984
+Jul-26,LCI,Ward 4,customers,1.0,D-249984
+Aug-26,LCI,Ward 4,customers,1.0,D-249984
+Sep-26,LCI,Ward 4,customers,1.0,D-249984
+Apr-26,LCI,Ward 5,customers,10.0,D-249984
+May-26,LCI,Ward 5,customers,9.0,D-249984
+Jun-26,LCI,Ward 5,customers,11.0,D-249984
+Jul-26,LCI,Ward 5,customers,11.0,D-249984
+Aug-26,LCI,Ward 5,customers,8.0,D-249984
+Sep-26,LCI,Ward 5,customers,10.0,D-249984
+Apr-26,LCI,Ward 6,customers,4.0,D-249984
+May-26,LCI,Ward 6,customers,3.0,D-249984
+Jun-26,LCI,Ward 6,customers,2.0,D-249984
+Jul-26,LCI,Ward 6,customers,2.0,D-249984
+Aug-26,LCI,Ward 6,customers,2.0,D-249984
+Sep-26,LCI,Ward 6,customers,1.0,D-249984
+Apr-26,LCI,Ward 7,customers,1.0,D-249984
+May-26,LCI,Ward 7,customers,1.0,D-249984
+Jun-26,LCI,Ward 7,customers,1.0,D-249984
+Jul-26,LCI,Ward 7,customers,1.0,D-249984
+Aug-26,LCI,Ward 7,customers,1.0,D-249984
+Sep-26,LCI,Ward 7,customers,3.0,D-249984
+Apr-26,LCI,Ward 8,customers,1.0,D-249984
+May-26,LCI,Ward 8,customers,3.0,D-249984
+Jun-26,LCI,Ward 8,customers,1.0,D-249984
+Jul-26,LCI,Ward 8,customers,2.0,D-249984
+Aug-26,LCI,Ward 8,customers,2.0,D-249984
+Sep-26,LCI,Ward 8,customers,2.0,D-249984
+Apr-26,LCI,Not Available,customers,0,D-249984
+May-26,LCI,Not Available,customers,0,D-249984
+Jun-26,LCI,Not Available,customers,0,D-249984
+Jul-26,LCI,Not Available,customers,0,D-249984
+Aug-26,LCI,Not Available,customers,0,D-249984
+Sep-26,LCI,Not Available,customers,0,D-249984
+Apr-26,Non Low Income,All,usd,7706540.0,D-249984
+May-26,Non Low Income,All,usd,6868226.0,D-249984
+Jun-26,Non Low Income,All,usd,6629363.0,D-249984
+Jul-26,Non Low Income,All,usd,6197030.0,D-249984
+Aug-26,Non Low Income,All,usd,7345924.0,D-249984
+Sep-26,Non Low Income,All,usd,8095633.0,D-249984
+Apr-26,Non Low Income,Ward 1,usd,1001627.0,D-249984
+May-26,Non Low Income,Ward 1,usd,876410.0,D-249984
+Jun-26,Non Low Income,Ward 1,usd,829451.0,D-249984
+Jul-26,Non Low Income,Ward 1,usd,845185.0,D-249984
+Aug-26,Non Low Income,Ward 1,usd,952937.0,D-249984
+Sep-26,Non Low Income,Ward 1,usd,1103472.0,D-249984
+Apr-26,Non Low Income,Ward 2,usd,24706.0,D-249984
+May-26,Non Low Income,Ward 2,usd,22140.0,D-249984
+Jun-26,Non Low Income,Ward 2,usd,18659.0,D-249984
+Jul-26,Non Low Income,Ward 2,usd,17172.0,D-249984
+Aug-26,Non Low Income,Ward 2,usd,13985.0,D-249984
+Sep-26,Non Low Income,Ward 2,usd,17046.0,D-249984
+Apr-26,Non Low Income,Ward 3,usd,260226.0,D-249984
+May-26,Non Low Income,Ward 3,usd,236332.0,D-249984
+Jun-26,Non Low Income,Ward 3,usd,192587.0,D-249984
+Jul-26,Non Low Income,Ward 3,usd,223767.0,D-249984
+Aug-26,Non Low Income,Ward 3,usd,184913.0,D-249984
+Sep-26,Non Low Income,Ward 3,usd,146338.0,D-249984
+Apr-26,Non Low Income,Ward 4,usd,924997.0,D-249984
+May-26,Non Low Income,Ward 4,usd,929122.0,D-249984
+Jun-26,Non Low Income,Ward 4,usd,642575.0,D-249984
+Jul-26,Non Low Income,Ward 4,usd,744243.0,D-249984
+Aug-26,Non Low Income,Ward 4,usd,796148.0,D-249984
+Sep-26,Non Low Income,Ward 4,usd,928304.0,D-249984
+Apr-26,Non Low Income,Ward 5,usd,1927972.0,D-249984
+May-26,Non Low Income,Ward 5,usd,1663741.0,D-249984
+Jun-26,Non Low Income,Ward 5,usd,1723140.0,D-249984
+Jul-26,Non Low Income,Ward 5,usd,1582449.0,D-249984
+Aug-26,Non Low Income,Ward 5,usd,1863677.0,D-249984
+Sep-26,Non Low Income,Ward 5,usd,2047634.0,D-249984
+Apr-26,Non Low Income,Ward 6,usd,150930.0,D-249984
+May-26,Non Low Income,Ward 6,usd,130378.0,D-249984
+Jun-26,Non Low Income,Ward 6,usd,122176.0,D-249984
+Jul-26,Non Low Income,Ward 6,usd,123543.0,D-249984
+Aug-26,Non Low Income,Ward 6,usd,155479.0,D-249984
+Sep-26,Non Low Income,Ward 6,usd,159965.0,D-249984
+Apr-26,Non Low Income,Ward 7,usd,1475744.0,D-249984
+May-26,Non Low Income,Ward 7,usd,1276918.0,D-249984
+Jun-26,Non Low Income,Ward 7,usd,1335279.0,D-249984
+Jul-26,Non Low Income,Ward 7,usd,1098255.0,D-249984
+Aug-26,Non Low Income,Ward 7,usd,1400177.0,D-249984
+Sep-26,Non Low Income,Ward 7,usd,1538172.0,D-249984
+Apr-26,Non Low Income,Ward 8,usd,1907879.0,D-249984
+May-26,Non Low Income,Ward 8,usd,1709206.0,D-249984
+Jun-26,Non Low Income,Ward 8,usd,1739511.0,D-249984
+Jul-26,Non Low Income,Ward 8,usd,1542888.0,D-249984
+Aug-26,Non Low Income,Ward 8,usd,1953913.0,D-249984
+Sep-26,Non Low Income,Ward 8,usd,2130777.0,D-249984
+Apr-26,Non Low Income,Not Available,usd,32459.0,D-249984
+May-26,Non Low Income,Not Available,usd,23979.0,D-249984
+Jun-26,Non Low Income,Not Available,usd,25985.0,D-249984
+Jul-26,Non Low Income,Not Available,usd,19528.0,D-249984
+Aug-26,Non Low Income,Not Available,usd,24696.0,D-249984
+Sep-26,Non Low Income,Not Available,usd,23926.0,D-249984
+Apr-26,Low Income,All,usd,3039644.0,D-249984
+May-26,Low Income,All,usd,2738602.0,D-249984
+Jun-26,Low Income,All,usd,2276673.0,D-249984
+Jul-26,Low Income,All,usd,2592884.0,D-249984
+Aug-26,Low Income,All,usd,2719919.0,D-249984
+Sep-26,Low Income,All,usd,3206793.0,D-249984
+Apr-26,Low Income,Ward 1,usd,375183.0,D-249984
+May-26,Low Income,Ward 1,usd,364186.0,D-249984
+Jun-26,Low Income,Ward 1,usd,301415.0,D-249984
+Jul-26,Low Income,Ward 1,usd,341280.0,D-249984
+Aug-26,Low Income,Ward 1,usd,367527.0,D-249984
+Sep-26,Low Income,Ward 1,usd,439253.0,D-249984
+Apr-26,Low Income,Ward 2,usd,598.0,D-249984
+May-26,Low Income,Ward 2,usd,0,D-249984
+Jun-26,Low Income,Ward 2,usd,870.0,D-249984
+Jul-26,Low Income,Ward 2,usd,0,D-249984
+Aug-26,Low Income,Ward 2,usd,971.0,D-249984
+Sep-26,Low Income,Ward 2,usd,628.0,D-249984
+Apr-26,Low Income,Ward 3,usd,23384.0,D-249984
+May-26,Low Income,Ward 3,usd,25209.0,D-249984
+Jun-26,Low Income,Ward 3,usd,14815.0,D-249984
+Jul-26,Low Income,Ward 3,usd,15614.0,D-249984
+Aug-26,Low Income,Ward 3,usd,14341.0,D-249984
+Sep-26,Low Income,Ward 3,usd,23235.0,D-249984
+Apr-26,Low Income,Ward 4,usd,238947.0,D-249984
+May-26,Low Income,Ward 4,usd,236558.0,D-249984
+Jun-26,Low Income,Ward 4,usd,175585.0,D-249984
+Jul-26,Low Income,Ward 4,usd,216690.0,D-249984
+Aug-26,Low Income,Ward 4,usd,229859.0,D-249984
+Sep-26,Low Income,Ward 4,usd,234789.0,D-249984
+Apr-26,Low Income,Ward 5,usd,720296.0,D-249984
+May-26,Low Income,Ward 5,usd,660778.0,D-249984
+Jun-26,Low Income,Ward 5,usd,563718.0,D-249984
+Jul-26,Low Income,Ward 5,usd,658449.0,D-249984
+Aug-26,Low Income,Ward 5,usd,696619.0,D-249984
+Sep-26,Low Income,Ward 5,usd,791477.0,D-249984
+Apr-26,Low Income,Ward 6,usd,33854.0,D-249984
+May-26,Low Income,Ward 6,usd,34299.0,D-249984
+Jun-26,Low Income,Ward 6,usd,29116.0,D-249984
+Jul-26,Low Income,Ward 6,usd,38688.0,D-249984
+Aug-26,Low Income,Ward 6,usd,37316.0,D-249984
+Sep-26,Low Income,Ward 6,usd,58466.0,D-249984
+Apr-26,Low Income,Ward 7,usd,692952.0,D-249984
+May-26,Low Income,Ward 7,usd,527739.0,D-249984
+Jun-26,Low Income,Ward 7,usd,496037.0,D-249984
+Jul-26,Low Income,Ward 7,usd,560062.0,D-249984
+Aug-26,Low Income,Ward 7,usd,506304.0,D-249984
+Sep-26,Low Income,Ward 7,usd,669286.0,D-249984
+Apr-26,Low Income,Ward 8,usd,951934.0,D-249984
+May-26,Low Income,Ward 8,usd,886678.0,D-249984
+Jun-26,Low Income,Ward 8,usd,695117.0,D-249984
+Jul-26,Low Income,Ward 8,usd,762101.0,D-249984
+Aug-26,Low Income,Ward 8,usd,866983.0,D-249984
+Sep-26,Low Income,Ward 8,usd,989653.0,D-249984
+Apr-26,Low Income,Not Available,usd,2496.0,D-249984
+May-26,Low Income,Not Available,usd,3156.0,D-249984
+Jun-26,Low Income,Not Available,usd,0,D-249984
+Jul-26,Low Income,Not Available,usd,0,D-249984
+Aug-26,Low Income,Not Available,usd,0,D-249984
+Sep-26,Low Income,Not Available,usd,5.0,D-249984
+Apr-26,SCI,All,usd,1610089.0,D-249984
+May-26,SCI,All,usd,1198277.0,D-249984
+Jun-26,SCI,All,usd,907825.0,D-249984
+Jul-26,SCI,All,usd,829537.0,D-249984
+Aug-26,SCI,All,usd,1108235.0,D-249984
+Sep-26,SCI,All,usd,1001476.0,D-249984
+Apr-26,SCI,Ward 1,usd,350577.0,D-249984
+May-26,SCI,Ward 1,usd,358676.0,D-249984
+Jun-26,SCI,Ward 1,usd,241308.0,D-249984
+Jul-26,SCI,Ward 1,usd,226354.0,D-249984
+Aug-26,SCI,Ward 1,usd,421492.0,D-249984
+Sep-26,SCI,Ward 1,usd,315370.0,D-249984
+Apr-26,SCI,Ward 2,usd,14426.0,D-249984
+May-26,SCI,Ward 2,usd,12635.0,D-249984
+Jun-26,SCI,Ward 2,usd,18558.0,D-249984
+Jul-26,SCI,Ward 2,usd,14441.0,D-249984
+Aug-26,SCI,Ward 2,usd,34908.0,D-249984
+Sep-26,SCI,Ward 2,usd,14716.0,D-249984
+Apr-26,SCI,Ward 3,usd,132194.0,D-249984
+May-26,SCI,Ward 3,usd,166636.0,D-249984
+Jun-26,SCI,Ward 3,usd,102172.0,D-249984
+Jul-26,SCI,Ward 3,usd,135110.0,D-249984
+Aug-26,SCI,Ward 3,usd,166350.0,D-249984
+Sep-26,SCI,Ward 3,usd,139903.0,D-249984
+Apr-26,SCI,Ward 4,usd,213277.0,D-249984
+May-26,SCI,Ward 4,usd,105721.0,D-249984
+Jun-26,SCI,Ward 4,usd,82464.0,D-249984
+Jul-26,SCI,Ward 4,usd,87046.0,D-249984
+Aug-26,SCI,Ward 4,usd,112910.0,D-249984
+Sep-26,SCI,Ward 4,usd,105087.0,D-249984
+Apr-26,SCI,Ward 5,usd,277505.0,D-249984
+May-26,SCI,Ward 5,usd,261284.0,D-249984
+Jun-26,SCI,Ward 5,usd,193313.0,D-249984
+Jul-26,SCI,Ward 5,usd,144810.0,D-249984
+Aug-26,SCI,Ward 5,usd,183978.0,D-249984
+Sep-26,SCI,Ward 5,usd,257847.0,D-249984
+Apr-26,SCI,Ward 6,usd,5202.0,D-249984
+May-26,SCI,Ward 6,usd,8103.0,D-249984
+Jun-26,SCI,Ward 6,usd,26279.0,D-249984
+Jul-26,SCI,Ward 6,usd,28160.0,D-249984
+Aug-26,SCI,Ward 6,usd,25253.0,D-249984
+Sep-26,SCI,Ward 6,usd,24985.0,D-249984
+Apr-26,SCI,Ward 7,usd,35881.0,D-249984
+May-26,SCI,Ward 7,usd,42910.0,D-249984
+Jun-26,SCI,Ward 7,usd,36969.0,D-249984
+Jul-26,SCI,Ward 7,usd,25853.0,D-249984
+Aug-26,SCI,Ward 7,usd,45898.0,D-249984
+Sep-26,SCI,Ward 7,usd,43186.0,D-249984
+Apr-26,SCI,Ward 8,usd,577508.0,D-249984
+May-26,SCI,Ward 8,usd,238962.0,D-249984
+Jun-26,SCI,Ward 8,usd,203569.0,D-249984
+Jul-26,SCI,Ward 8,usd,164795.0,D-249984
+Aug-26,SCI,Ward 8,usd,114680.0,D-249984
+Sep-26,SCI,Ward 8,usd,97902.0,D-249984
+Apr-26,SCI,Not Available,usd,3520.0,D-249984
+May-26,SCI,Not Available,usd,3351.0,D-249984
+Jun-26,SCI,Not Available,usd,3193.0,D-249984
+Jul-26,SCI,Not Available,usd,2967.0,D-249984
+Aug-26,SCI,Not Available,usd,2765.0,D-249984
+Sep-26,SCI,Not Available,usd,2481.0,D-249984
+Apr-26,LCI,All,usd,1886222.0,D-249984
+May-26,LCI,All,usd,1365673.0,D-249984
+Jun-26,LCI,All,usd,1581060.0,D-249984
+Jul-26,LCI,All,usd,1534007.0,D-249984
+Aug-26,LCI,All,usd,1638869.0,D-249984
+Sep-26,LCI,All,usd,1267502.0,D-249984
+Apr-26,LCI,Ward 1,usd,332885.0,D-249984
+May-26,LCI,Ward 1,usd,215334.0,D-249984
+Jun-26,LCI,Ward 1,usd,261141.0,D-249984
+Jul-26,LCI,Ward 1,usd,252218.0,D-249984
+Aug-26,LCI,Ward 1,usd,441300.0,D-249984
+Sep-26,LCI,Ward 1,usd,391800.0,D-249984
+Apr-26,LCI,Ward 2,usd,622267.0,D-249984
+May-26,LCI,Ward 2,usd,319749.0,D-249984
+Jun-26,LCI,Ward 2,usd,398330.0,D-249984
+Jul-26,LCI,Ward 2,usd,420415.0,D-249984
+Aug-26,LCI,Ward 2,usd,357923.0,D-249984
+Sep-26,LCI,Ward 2,usd,178057.0,D-249984
+Apr-26,LCI,Ward 3,usd,356686.0,D-249984
+May-26,LCI,Ward 3,usd,322424.0,D-249984
+Jun-26,LCI,Ward 3,usd,471565.0,D-249984
+Jul-26,LCI,Ward 3,usd,419389.0,D-249984
+Aug-26,LCI,Ward 3,usd,419741.0,D-249984
+Sep-26,LCI,Ward 3,usd,294902.0,D-249984
+Apr-26,LCI,Ward 4,usd,1941.0,D-249984
+May-26,LCI,Ward 4,usd,1726.0,D-249984
+Jun-26,LCI,Ward 4,usd,1511.0,D-249984
+Jul-26,LCI,Ward 4,usd,1297.0,D-249984
+Aug-26,LCI,Ward 4,usd,1082.0,D-249984
+Sep-26,LCI,Ward 4,usd,867.0,D-249984
+Apr-26,LCI,Ward 5,usd,457301.0,D-249984
+May-26,LCI,Ward 5,usd,299103.0,D-249984
+Jun-26,LCI,Ward 5,usd,365410.0,D-249984
+Jul-26,LCI,Ward 5,usd,354169.0,D-249984
+Aug-26,LCI,Ward 5,usd,252692.0,D-249984
+Sep-26,LCI,Ward 5,usd,249915.0,D-249984
+Apr-26,LCI,Ward 6,usd,17507.0,D-249984
+May-26,LCI,Ward 6,usd,16453.0,D-249984
+Jun-26,LCI,Ward 6,usd,10815.0,D-249984
+Jul-26,LCI,Ward 6,usd,9828.0,D-249984
+Aug-26,LCI,Ward 6,usd,8841.0,D-249984
+Sep-26,LCI,Ward 6,usd,1253.0,D-249984
+Apr-26,LCI,Ward 7,usd,20576.0,D-249984
+May-26,LCI,Ward 7,usd,16461.0,D-249984
+Jun-26,LCI,Ward 7,usd,12347.0,D-249984
+Jul-26,LCI,Ward 7,usd,8233.0,D-249984
+Aug-26,LCI,Ward 7,usd,4119.0,D-249984
+Sep-26,LCI,Ward 7,usd,43299.36,D-249984
+Apr-26,LCI,Ward 8,usd,77060.0,D-249984
+May-26,LCI,Ward 8,usd,174423.0,D-249984
+Jun-26,LCI,Ward 8,usd,59939.0,D-249984
+Jul-26,LCI,Ward 8,usd,68458.0,D-249984
+Aug-26,LCI,Ward 8,usd,153171.0,D-249984
+Sep-26,LCI,Ward 8,usd,107408.52,D-249984
+Apr-26,LCI,Not Available,usd,0,D-249984
+May-26,LCI,Not Available,usd,0,D-249984
+Jun-26,LCI,Not Available,usd,0,D-249984
+Jul-26,LCI,Not Available,usd,0,D-249984
+Aug-26,LCI,Not Available,usd,0,D-249984
+Sep-26,LCI,Not Available,usd,0,D-249984

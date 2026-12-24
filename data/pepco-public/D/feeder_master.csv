@@ -1,0 +1,503 @@
+feeder,substation_name,substation_number,substation_source,main_ward,main_ward_share,n_located_outages,customers_latest,customers_median,customers_confidence,customers_year,dlc_devices_2026Q3,dlc_shed_kw_2026Q3,last_year_in_index,saifi_2026,saidi_2026,last_year_with_outage
+00029,GEORGETOWN,12,DLC table (PTM report Att. C),2,1.0,2,90,90,high,2026,3,2.55,2026,3.133,847.3,2026
+00030,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,5,4.39,,,,
+00031,HARVARD13,,DLC table (PTM report Att. C),1,1.0,1,,,,,1,1.105,,,,
+00036,,,,,,,,,,,,,2022,,,
+00037,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,5,4.25,,,,
+00038,,,,2,1.0,1,10,10,medium,2026,,,2026,7.8,1932.5,2026
+00043,GEORGETOWN,,DLC table (PTM report Att. C),2,1.0,2,44,44,high,2026,2,1.7,2026,1.136,961.2,2025
+00052,MACARTHUR BLVD,,DLC table (PTM report Att. C),,,,118,126,medium,2025,6,5.1,2025,,,2025
+00053,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,7,6.485,2022,,,2022
+00056,,,,,,,55,55,medium,2025,,,2025,,,2025
+00058,,,,,,,1,1,medium,2023,,,2023,,,2023
+00059,GEORGETOWN,,DLC table (PTM report Att. C),,,,2,2,medium,2025,8,6.8,2025,,,2025
+00060,FULTON STREET,,DLC table (PTM report Att. C),3,1.0,2,128,128,medium,2026,19,16.685,2026,0.477,96.4,2026
+00063,VEAZEY - WEST,,DLC table (PTM report Att. C),3,1.0,2,109,109,high,2026,19,17.425,2026,0.963,214.9,2025
+00064,WESLEY,61,DLC table (PTM report Att. C),3,1.0,4,250,252,medium,2026,47,40.37,2026,0.084,49.2,2026
+00065,VEAZEY - WEST,,DLC table (PTM report Att. C),3,1.0,4,455,460,low (changed or reconfigured),2026,38,33.625,2026,0.011,0.4,2026
+00066,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,1,1.105,2022,,,
+00074,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,4,3.68,,,,
+00075,WESLEY,61,DLC table (PTM report Att. C),3,1.0,6,296,296,high,2026,67,58.72,2026,0.453,216.8,2026
+00076,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,13,11.19,,,,
+00082,VEAZEY - EAST,,DLC table (PTM report Att. C),,,,488,523,high,2025,65,58.105,2026,0.061,2.8,2026
+00084,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,11,10.255,,,,
+00086,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,9,7.905,,,,
+00087,WESLEY,,DLC table (PTM report Att. C),3,1.0,3,327,360,medium,2026,18,16.485,2026,0.609,21.9,2026
+00090,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,0,0.0,2022,,,2019
+00091,,,,,,,27,27,high,2026,,,2026,6.815,1835.8,2026
+00096,ANACOSTIA,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+00097,FORT CHAPLIN,,DLC table (PTM report Att. C),7,1.0,1,720,794,low (changed or reconfigured),2026,38,34.11,2026,0.993,69.1,2026
+00099,RANDLE HIGHLANDS,,DLC table (PTM report Att. C),7,1.0,2,404,403,high,2026,41,35.27,2026,1.094,11.6,2026
+00101,VEAZEY - EAST,,DLC table (PTM report Att. C),3,1.0,1,229,224,high,2026,35,30.96,2026,1.153,101.4,2026
+00102,VEAZEY - WEST,90,DLC table (PTM report Att. C),3,1.0,3,348,330,high,2026,40,36.205,2026,0.017,3.8,2026
+00117,NEBRASKA,,DLC table (PTM report Att. C),8,1.0,1,274,281,high,2025,63,55.22,2025,,,2025
+00118,RANDLE HIGHLANDS,71,DLC table (PTM report Att. C),7,1.0,6,440,490,medium,2026,33,29.235,2026,1.236,138.1,2026
+00119,CHESAPEAKE STREET SE,181,DLC table (PTM report Att. C),8,1.0,2,279,317,medium,2026,140,119.955,2026,0.011,2.4,2026
+00120,CHESAPEAKE STREET SE,,DLC table (PTM report Att. C),8,1.0,2,465,551,medium,2026,247,212.155,2026,1.071,46.8,2026
+00122,FORT CARROLL,,DLC table (PTM report Att. C),3,1.0,1,,,,,5,4.25,,,,
+00128,VEAZEY - EAST,146,DLC table (PTM report Att. C),3,1.0,3,479,520,medium,2026,73,66.805,2026,1.038,145.2,2026
+00132,WESLEY,,DLC table (PTM report Att. C),3,1.0,8,249,250,high,2026,66,56.1,2026,1.502,211.1,2026
+00133,NEBRASKA,,DLC table (PTM report Att. C),,,,433,444,high,2026,90,79.61,2026,0.007,1.8,2026
+00138,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+00139,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,6,5.495,,,,
+00140,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,18,16.205,,,,
+00141,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,22,19.21,,,,
+00144,WESTMORELAND,93,DLC table (PTM report Att. C),3,1.0,6,255,255,high,2026,,,2026,0.145,39.6,2026
+00147,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,4,3.4,,,,
+00152,RANDLE HIGHLANDS,58,DLC table (PTM report Att. C),7,1.0,1,,,,,8,7.45,,,,2023
+00164,CHESAPEAKE STREET SE,181,DLC table (PTM report Att. C),8,1.0,3,218,218,medium,2025,63,53.945,2025,,,2024
+00165,CHESAPEAKE STREET SE,,DLC table (PTM report Att. C),,,,390,390,medium,2026,90,76.78,2026,0.159,27.3,2026
+00167,FORT CHAPLIN,,DLC table (PTM report Att. C),7,1.0,7,487,504,medium,2026,21,18.245,2026,0.961,100.4,2026
+00177,ANACOSTIA,,DLC table (PTM report Att. C),,,,,,,,48,41.565,,,,
+00178,CONGRESS HEIGHTS,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+00181,PALISADES,,DLC table (PTM report Att. C),,,,253,253,high,2026,22,18.7,2026,0.079,18.3,2026
+00183,CHESAPEAKE STREET SE,,DLC table (PTM report Att. C),,,,431,493,low (changed or reconfigured),2026,34,30.455,2026,0.051,0.8,2026
+00199,FULTON STREET,,DLC table (PTM report Att. C),3,1.0,2,83,82,high,2026,3,2.69,2026,0.012,1.4,2026
+00205,FORT CHAPLIN,,DLC table (PTM report Att. C),,,,479,486,high,2026,56,49.015,2026,0.094,7.2,2026
+00208,G STREET,28,DLC table (PTM report Att. C),6,1.0,6,635,804,low (changed or reconfigured),2026,38,33.46,2026,0.063,6.1,2026
+00209,G STREET,28,DLC table (PTM report Att. C),,,,250,338,low (changed or reconfigured),2021,10,8.5,2024,,,2024
+00210,G STREET,,DLC table (PTM report Att. C),6,1.0,3,234,234,medium,2025,9,8.185,2026,0.004,0.3,2026
+00211,G STREET,28,DLC table (PTM report Att. C),6,1.0,7,496,503,medium,2026,12,10.455,2026,1.913,206.3,2026
+00212,G STREET,,DLC table (PTM report Att. C),,,,508,508,medium,2026,16,14.25,2026,0.059,7.7,2026
+00223,G STREET,28,DLC table (PTM report Att. C),6,1.0,5,527,467,medium,2026,8,6.94,2026,1.034,257.7,2026
+00227,G STREET,,DLC table (PTM report Att. C),6,1.0,1,422,429,high,2025,18,16.32,2025,,,2025
+00228,G STREET,28,DLC table (PTM report Att. C),6,0.75,4,241,237,high,2026,18,16.065,2026,0.079,12.0,2026
+00229,G STREET,28,DLC table (PTM report Att. C),7,0.67,3,542,704,medium,2026,18,16.46,2026,0.437,60.1,2026
+00230,12TH STREET SW,,DLC table (PTM report Att. C),,,,,,,,10,9.52,,,,
+00233,12TH STREET SW,,DLC table (PTM report Att. C),7,0.5,2,19,20,low (changed or reconfigured),2023,6,5.1,2025,,,2025
+00244,FORT DAVIS,,DLC table (PTM report Att. C),7,1.0,1,318,335,medium,2025,61,54.335,2026,0.003,0.3,2026
+00292,WESLEY,,DLC table (PTM report Att. C),3,1.0,1,125,125,high,2026,25,22.015,2026,1.032,283.1,2026
+00294,CONGRESS HEIGHTS,,DLC table (PTM report Att. C),,,,,,,,6,5.24,,,,
+00308,HARRISON,,DLC table (PTM report Att. C),,,,167,167,high,2026,95,84.675,2026,0.108,13.6,2026
+00309,VEAZEY - EAST,,DLC table (PTM report Att. C),3,1.0,5,492,496,high,2025,63,56.685,2025,,,2025
+00323,CHESAPEAKE STREET SE,181,DLC table (PTM report Att. C),8,1.0,5,514,571,medium,2026,263,224.315,2026,0.037,6.5,2026
+00324,CHESAPEAKE STREET SE,181,DLC table (PTM report Att. C),,,,246,245,high,2024,50,42.5,2026,0.004,0.2,2026
+00325,FORT CARROLL,,DLC table (PTM report Att. C),8,1.0,1,,,,,28,24.705,,,,
+00327,FORT DUPONT,,DLC table (PTM report Att. C),,,,305,305,medium,2024,,,2024,,,2024
+00328,FORT DUPONT,58,DLC table (PTM report Att. C),7,1.0,6,385,401,high,2025,,,2026,3.034,395.4,2026
+00329,CHESAPEAKE STREET SE,,DLC table (PTM report Att. C),8,1.0,1,295,310,high,2024,7,6.205,2025,,,2026
+00333,CHESAPEAKE STREET SE,181,DLC table (PTM report Att. C),8,1.0,4,532,532,medium,2026,14,11.9,2026,1.579,112.3,2026
+00343,CONGRESS HEIGHTS,,DLC table (PTM report Att. C),4,1.0,1,,,,,51,44.765,,,,
+00345,TWINING CITY,,DLC table (PTM report Att. C),,,,314,305,high,2026,14,12.665,2026,0.086,14.6,2026
+00347,TWINING CITY,,DLC table (PTM report Att. C),7,1.0,1,593,605,high,2024,128,110.24,2026,0.002,0.1,2026
+00348,TWINING CITY,150,DLC table (PTM report Att. C),8,1.0,2,236,236,high,2026,7,5.95,2026,0.004,1.4,2026
+00349,TWINING CITY,,DLC table (PTM report Att. C),,,,530,580,medium,2026,30,25.64,2026,0.066,27.5,2026
+00365,53RD STREET,58,DLC table (PTM report Att. C),7,1.0,2,,,,,4,3.54,,,,2023
+00366,SEAT PLEASANT,,DLC table (PTM report Att. C),7,1.0,1,513,508,high,2026,,,2026,0.992,26.4,2026
+00367,53RD STREET,,DLC table (PTM report Att. C),7,1.0,4,460,500,low (changed or reconfigured),2026,45,39.805,2026,3.072,158.4,2026
+00368,53RD STREET,,DLC table (PTM report Att. C),7,1.0,3,377,585,low (changed or reconfigured),2026,69,59.975,2026,1.526,67.9,2026
+00369,53RD STREET,,DLC table (PTM report Att. C),,,,529,529,medium,2025,25,22.41,2026,0.006,0.6,2026
+00370,12TH STREET SW,,DLC table (PTM report Att. C),,,,,,,,13,11.305,,,,
+00372,SEAT PLEASANT,,DLC table (PTM report Att. C),,,,800,833,high,2026,,,2026,0.025,2.1,2026
+00380,RANDLE HIGHLANDS,71,DLC table (PTM report Att. C),7,1.0,3,217,233,high,2026,17,14.45,2026,0.24,78.2,2026
+00383,53RD STREET,48,DLC table (PTM report Att. C),7,1.0,7,388,380,low (changed or reconfigured),2026,93,80.21,2026,0.147,39.0,2026
+00385,53RD STREET,,DLC table (PTM report Att. C),7,1.0,2,786,804,high,2026,162,139.88,2026,1.601,93.0,2026
+00386,53RD STREET,,DLC table (PTM report Att. C),7,1.0,1,429,453,high,2026,39,34.17,2026,0.028,1.4,2026
+00387,53RD STREET,,DLC table (PTM report Att. C),,,,787,790,low (changed or reconfigured),2026,255,220.675,2026,0.075,14.1,2026
+00388,53RD STREET,,DLC table (PTM report Att. C),,,,611,618,high,2026,189,162.345,2026,0.054,10.4,2026
+00394,VEAZEY - WEST,,DLC table (PTM report Att. C),,,,269,269,medium,2026,69,60.6,2026,0.067,10.0,2026
+00411,CONGRESS HEIGHTS,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+00413,,,,,,,60,67,high,2025,,,2025,,,2025
+00414,QUESADA,,DLC table (PTM report Att. C),3,1.0,1,237,254,low (changed or reconfigured),2025,115,100.12,2025,,,2025
+00416,QUESADA,,DLC table (PTM report Att. C),,,,,,,,44,38.33,,,,
+00451,FORT DAVIS,100,DLC table (PTM report Att. C),7,1.0,6,216,216,medium,2022,17,15.47,2022,,,2022
+00467,OLIVER STREET,,DLC table (PTM report Att. C),3,1.0,1,429,430,high,2026,92,80.34,2026,1.105,73.2,2026
+00476,QUESADA,,DLC table (PTM report Att. C),3,1.0,3,308,311,low (changed or reconfigured),2026,149,128.79,2026,1.029,167.5,2026
+00479,TWINING CITY,,DLC table (PTM report Att. C),,,,816,863,low (changed or reconfigured),2025,39,33.94,2026,0.002,3.3,2026
+00480,CONGRESS HEIGHTS,,DLC table (PTM report Att. C),,,,,,,,213,182.325,,,,
+00481,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,28,24.055,2022,,,2021
+00482,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+00484,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,25,21.39,,,,
+00485,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,2021
+00488,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,9,8.16,,,,
+00489,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,16,16,medium,2025,2,1.955,2025,,,2025
+00490,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,5,4.25,2022,,,2022
+00491,NORTH CAPITAL,,DLC table (PTM report Att. C),,,,,,,,24,20.655,,,,
+00494,TWINING CITY,,DLC table (PTM report Att. C),,,,325,325,medium,2024,60,52.02,2026,0.003,0.2,2025
+00495,TWINING CITY,150,DLC table (PTM report Att. C),7,0.5,4,567,594,high,2026,144,124.72,2026,1.085,150.2,2026
+00496,TWINING CITY,,DLC table (PTM report Att. C),,,,498,498,medium,2026,71,61.88,2026,0.02,1.7,2026
+00499,TWINING CITY,,DLC table (PTM report Att. C),8,1.0,1,232,236,high,2022,9,8.16,2026,0.005,0.8,2025
+14001,12TH & IRVING NE,133,DLC table (PTM report Att. C),1,1.0,1,672,672,high,2026,12,11.105,2026,0.119,10.7,2026
+14002,,,,,,,,,,,,,2025,,,2025
+14003,12TH & IRVING NE,133,via substation number in outage reports,1,0.67,3,928,934,low (changed or reconfigured),2026,,,2026,0.138,19.1,2026
+14004,12TH & IRVING NE,,DLC table (PTM report Att. C),8,0.38,8,2581,2581,medium,2020,125,109.08,2026,0.18,75.2,2026
+14005,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,1,464,463,high,2026,108,93.75,2026,0.084,7.2,2026
+14006,12TH & IRVING NE,,DLC table (PTM report Att. C),,,,1343,1375,high,2026,333,289.755,2026,0.067,3.9,2026
+14007,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,5,867,871,medium,2026,149,129.53,2026,0.518,65.0,2026
+14008,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,3,969,1010,high,2026,194,166.76,2026,1.037,53.1,2026
+14009,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,9,1569,1631,low (changed or reconfigured),2026,80,69.275,2026,0.353,7.2,2026
+14010,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,1,,,,,323,274.805,2026,0.001,0.3,2026
+14013,12TH & IRVING NE,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+14014,12TH & IRVING NE,133,DLC table (PTM report Att. C),5,1.0,4,1551,1554,low (changed or reconfigured),2026,75,65.33,2026,0.069,7.7,2026
+14015,12TH & IRVING NE,133,DLC table (PTM report Att. C),5,1.0,3,1021,1021,high,2026,333,289.675,2026,0.048,6.1,2026
+14016,12TH & IRVING NE,133,DLC table (PTM report Att. C),5,1.0,7,379,528,low (changed or reconfigured),2026,39,33.94,2026,0.628,27.2,2026
+14017,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,1,1244,1535,medium,2026,492,419.13,2026,0.045,2.1,2026
+14019,12TH & IRVING NE,133,via substation number in outage reports,5,0.83,6,509,510,high,2025,,,2026,0.002,0.6,2026
+14020,,,,,,,19,21,high,2024,,,2024,,,2024
+14021,,,,,,,25,30,low (changed or reconfigured),2026,,,2026,0.92,88.9,2026
+14022,12TH & IRVING NE,133,via substation number in outage reports,5,1.0,6,2301,2314,high,2026,,,2026,0.763,85.1,2026
+14023,12TH & IRVING NE,,DLC table (PTM report Att. C),5,0.5,2,524,524,medium,2026,234,199.18,2026,0.103,10.3,2026
+14024,12TH & IRVING NE,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+14031,SUITLAND,,DLC table (PTM report Att. C),,,,1236,1259,high,2026,,,2026,2.1,21.5,2026
+14032,SUITLAND,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14033,SUITLAND,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14035,SUITLAND,,DLC table (PTM report Att. C),7,1.0,1,1340,1354,medium,2026,,,2026,1.313,35.9,2026
+14054,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,79,69.38,2022,,,2020
+14055,BENNING,7,DLC table (PTM report Att. C),,,,120,120,high,2022,75,64.795,2022,,,2022
+14057,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,24,21.05,2022,,,2020
+14058,,,,7,1.0,1,64,61,high,2026,,,2026,0.953,5.8,2026
+14093,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,4,1045,1055,high,2024,111,96.975,2026,1.328,235.5,2026
+14102,TUXEDO,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14120,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,8,6.8,,,,
+14132,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,3,1022,1084,high,2026,52,45.36,2026,1.14,92.0,2026
+14133,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,7,292,320,high,2026,17,16.77,2026,0.209,21.4,2026
+14135,VAN NESS,,DLC table (PTM report Att. C),3,1.0,12,448,684,low (changed or reconfigured),2026,120,106.435,2026,2.252,133.4,2026
+14136,VAN NESS,,DLC table (PTM report Att. C),,,,1287,1335,high,2026,21,19.035,2026,0.08,9.0,2026
+14145,VAN NESS,,DLC table (PTM report Att. C),,,,632,642,medium,2026,94,83.71,2026,0.003,2.3,2026
+14146,VAN NESS,129,DLC table (PTM report Att. C),3,0.67,6,572,572,medium,2026,76,67.34,2026,0.306,153.5,2026
+14150,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,1,722,801,medium,2026,40,35.81,2026,1.414,200.4,2026
+14151,BENNING,7,DLC table (PTM report Att. C),5,0.75,4,1626,1624,high,2026,4,3.4,2026,2.197,134.6,2026
+14152,BENNING,7,via substation number in outage reports,7,1.0,1,303,303,low (changed or reconfigured),2026,,,2026,1.023,53.3,2026
+14158,,,,,,,5,5,medium,2024,,,2024,,,2024
+14159,,,,,,,,,,,,,2022,,,2019
+14200,12TH & IRVING NE,,DLC table (PTM report Att. C),5,1.0,5,1541,1410,medium,2026,315,271.7,2026,0.159,30.0,2026
+14261,BEECH ROAD,,DLC table (PTM report Att. C),,,,1307,1317,high,2025,,,2026,1.201,26.9,2026
+14263,LINDEN,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14271,LINDEN,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14292,GREEN MEADOWS,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14301,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,153,132.0,2026,0.002,0.7,2026
+14302,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,7,6.715,,,,2021
+14304,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,106,90.1,,,,2020
+14305,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14306,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14321,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,2,387,387,medium,2023,89,75.905,2024,,,2024
+14322,VAN NESS,,DLC table (PTM report Att. C),,,,342,342,medium,2026,4,3.4,2026,0.003,6.0,2026
+14325,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,1,1.105,,,,2021
+14327,VAN NESS,,DLC table (PTM report Att. C),,,,,,,,1,0.99,,,,2022
+14328,VAN NESS,,DLC table (PTM report Att. C),,,,259,259,medium,2025,12,10.965,2025,,,2025
+14329,,,,,,,116,119,high,2025,,,2025,,,2025
+14360,O STREET,,DLC table (PTM report Att. C),,,,,,,,49,43.065,2026,0,0.0,2025
+14361,O STREET,,DLC table (PTM report Att. C),,,,,,,,9,8.415,2022,,,2022
+14362,O STREET,,DLC table (PTM report Att. C),,,,,,,,10,9.265,2023,,,2023
+14363,O STREET,,DLC table (PTM report Att. C),,,,,,,,56,48.11,,,,
+14364,O STREET,,DLC table (PTM report Att. C),,,,,,,,9,7.65,,,,2022
+14365,O STREET,,DLC table (PTM report Att. C),,,,,,,,4,3.54,,,,2021
+14368,,,,,,,,,,,,,2026,0.006,0.1,2026
+14371,,,,,,,,,,,,,2022,,,2019
+14372,O STREET,,DLC table (PTM report Att. C),,,,,,,,25,23.315,2026,0,0.1,2026
+14373,O STREET,,DLC table (PTM report Att. C),,,,,,,,133,113.05,2024,,,2024
+14375,O STREET,,DLC table (PTM report Att. C),,,,,,,,5,4.53,2026,0.001,0.1,2026
+14376,O STREET,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14377,O STREET,,DLC table (PTM report Att. C),,,,,,,,2,1.84,,,,2019
+14390,,,,,,,6,6,medium,2023,,,2023,,,2023
+14394,O STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.55,,,,2019
+14398,O STREET,,DLC table (PTM report Att. C),,,,,,,,10,9.01,,,,
+14399,O STREET,,DLC table (PTM report Att. C),,,,199,199,medium,2026,4,3.91,2026,0.01,1.8,2026
+14400,O STREET,,DLC table (PTM report Att. C),,,,,,,,68,59.75,,,,
+14401,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,18,16.46,2022,,,2019
+14402,,,,,,,,,,,,,2022,,,2019
+14404,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,14,12.41,2022,,,2019
+14406,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14407,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14408,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,13,11.445,,,,
+14411,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,160,136.0,,,,
+14412,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,1,0.99,,,,
+14414,NEW JERSEY AVENUE,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14421,22ND STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.805,2025,,,2025
+14422,22ND STREET,,DLC table (PTM report Att. C),,,,,,,,11,9.35,2026,0.002,0.1,2026
+14423,22ND STREET,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14424,,,,,,,27,27,medium,2025,,,2025,,,2025
+14426,,,,,,,,,,,,,2026,0.004,0.5,2025
+14427,O STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.55,,,,
+14428,O STREET,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14429,O STREET,,DLC table (PTM report Att. C),,,,,,,,11,9.49,2026,0.001,0.2,2025
+14431,22ND STREET,,DLC table (PTM report Att. C),,,,73,73,medium,2025,1,0.85,2025,,,2025
+14432,,,,,,,11,11,medium,2025,,,2025,,,2025
+14433,,,,,,,13,13,medium,2025,,,2025,,,2025
+14434,,,,,,,53,53,medium,2025,,,2025,,,2025
+14435,,,,2,1.0,1,16,16,medium,2025,,,2025,,,2025
+14436,,,,,,,22,22,medium,2025,,,2025,,,2025
+14452,FOUR CORNERS,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14503,,,,,,,,,,,,,2022,,,
+14505,,,,,,,104,104,medium,2025,,,2025,,,2026
+14506,,,,,,,76,76,medium,2024,,,2024,,,2024
+14516,,,,,,,159,159,medium,2024,,,2024,,,2024
+14517,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.55,2022,,,2019
+14520,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14524,CHAMPLAIN,,DLC table (PTM report Att. C),,,,,,,,11,9.86,2024,,,2024
+14525,CHAMPLAIN,,DLC table (PTM report Att. C),,,,382,382,medium,2024,4,3.4,2024,,,2024
+14526,CHAMPLAIN,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14527,CHAMPLAIN,,DLC table (PTM report Att. C),,,,221,221,medium,2024,4,3.4,2024,,,2024
+14528,CHAMPLAIN,,DLC table (PTM report Att. C),,,,434,434,medium,2024,520,444.345,2024,,,2024
+14529,,,,,,,,,,,,,2022,,,
+14531,BENNING,,DLC table (PTM report Att. C),,,,,,,,2,1.7,2025,,,2025
+14535,BENNING,,DLC table (PTM report Att. C),6,1.0,1,2111,2111,medium,2021,385,328.55,2026,0.002,0.4,2026
+14536,BENNING,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,
+14538,BENNING,,DLC table (PTM report Att. C),,,,,,,,142,120.84,,,,2021
+14541,22ND STREET,,DLC table (PTM report Att. C),,,,365,365,medium,2025,7,6.23,2025,,,2025
+14542,22ND STREET,,DLC table (PTM report Att. C),,,,394,391,high,2025,10,8.755,2025,,,2025
+14543,,,,,,,13,13,medium,2025,,,2025,,,2025
+14544,22ND STREET,,DLC table (PTM report Att. C),,,,133,133,medium,2025,0,0.0,2025,,,2025
+14545,,,,,,,45,45,medium,2025,,,2025,,,2025
+14546,,,,,,,5,5,medium,2025,,,2025,,,2025
+14549,,,,,,,39,39,medium,2025,,,2025,,,2025
+14551,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,5,4.505,2026,0.003,0.5,2025
+14555,GEORGETOWN,,DLC table (PTM report Att. C),2,1.0,2,,,,,18,15.555,2026,0.001,0.5,2026
+14556,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,13,11.955,2022,,,
+14557,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,2,1.84,,,,2022
+14558,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+14559,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,11,9.35,2022,,,2025
+14560,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,11,9.35,2026,0.003,0.4,2026
+14563,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,39,33.405,,,,
+14571,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,24,21.19,,,,2022
+14573,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,62,52.84,,,,
+14574,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,4,3.54,2024,,,2023
+14575,,,,,,,,,,,,,2025,,,2025
+14581,22ND STREET,,DLC table (PTM report Att. C),2,0.5,2,1346,1362,high,2025,20,18.555,2026,0.001,0.0,2026
+14582,22ND STREET,,DLC table (PTM report Att. C),,,,39,39,medium,2025,2,1.7,2025,,,2025
+14583,22ND STREET,,DLC table (PTM report Att. C),2,1.0,1,245,245,medium,2025,3,3.085,2025,,,2025
+14584,22ND STREET,,DLC table (PTM report Att. C),,,,49,49,high,2026,2,1.7,2026,0.02,3.2,2026
+14585,,,,,,,42,42,medium,2025,,,2025,,,2025
+14586,,,,,,,11,11,medium,2025,,,2025,,,2025
+14607,NINTH STREET,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+14619,TENTH STREET,52,via substation number in outage reports,,,,6,6,medium,2023,,,2023,,,2023
+14672,,,,,,,2,2,medium,2026,,,2026,0.5,157.3,2025
+14700,ANACOSTIA13,,DLC table (PTM report Att. C),,,,,,,,276,237.735,,,,
+14701,ANACOSTIA13,,DLC table (PTM report Att. C),,,,,,,,61,52.385,2022,,,2020
+14702,ANACOSTIA13,,DLC table (PTM report Att. C),,,,1491,1291,low (changed or reconfigured),2024,130,112.055,2024,,,2024
+14708,BENNING,7,via substation number in outage reports,5,0.5,2,263,262,high,2025,,,2025,,,2025
+14709,,,,,,,16,16,high,2023,,,2023,,,2023
+14711,BENNING,7,DLC table (PTM report Att. C),5,1.0,1,1710,1820,medium,2025,19,16.15,2026,0.001,0.4,2026
+14712,BENNING,,DLC table (PTM report Att. C),5,1.0,2,1401,1407,high,2026,49,43.6,2026,0.167,56.3,2026
+14713,BENNING,7,DLC table (PTM report Att. C),5,1.0,6,2158,2158,high,2026,100,89.665,2026,0.19,21.9,2026
+14715,BENNING,,DLC table (PTM report Att. C),,,,,,,,5,4.25,2026,0.001,0.3,2026
+14716,,,,,,,,,,,,,2022,,,2021
+14717,BENNING,7,DLC table (PTM report Att. C),7,1.0,7,1921,1801,high,2025,517,449.405,2026,1.141,10.5,2026
+14718,,,,,,,1,1,medium,2023,,,2023,,,2022
+14722,HARVARD13,,DLC table (PTM report Att. C),,,,259,259,medium,2022,64,55.955,2022,,,2022
+14723,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,2,1.7,2022,,,2019
+14724,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,5,4.76,,,,
+14725,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,5,4.25,,,,2020
+14726,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,2,1.7,2022,,,2019
+14729,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,58,51.505,2022,,,2020
+14731,CHAMPLAIN,25,DLC table (PTM report Att. C),1,1.0,4,2625,2625,medium,2024,48,45.16,2024,,,2024
+14732,CHAMPLAIN,,DLC table (PTM report Att. C),,,,,,,,41,36.43,2024,,,2024
+14733,CHAMPLAIN,,DLC table (PTM report Att. C),,,,1426,1432,high,2024,37,32.38,2024,,,2024
+14736,CHAMPLAIN,,DLC table (PTM report Att. C),,,,1818,1818,medium,2023,42,36.885,2024,,,2024
+14752,NAVAL RESEARCH,168,DLC table (PTM report Att. C),8,1.0,5,1344,1381,high,2026,86,74.285,2026,0.122,77.9,2026
+14753,NAVAL RESEARCH,,DLC table (PTM report Att. C),8,1.0,4,711,822,medium,2026,76,66.205,2026,0.045,5.6,2026
+14755,NAVAL RESEARCH,168,DLC table (PTM report Att. C),8,1.0,6,1826,1917,high,2026,140,120.81,2026,0.317,58.4,2026
+14758,NAVAL RESEARCH,168,DLC table (PTM report Att. C),8,1.0,10,2008,2119,medium,2026,345,294.41,2026,1.408,77.1,2026
+14765,LITTLE FALLS,77,DLC table (PTM report Att. C),3,1.0,6,816,838,high,2026,113,98.28,2026,0.12,20.5,2026
+14766,LITTLE FALLS,,DLC table (PTM report Att. C),3,1.0,6,560,572,high,2026,149,128.51,2026,0.168,18.1,2026
+14767,LITTLE FALLS,77,DLC table (PTM report Att. C),3,1.0,8,955,966,high,2026,196,171.315,2026,0.289,80.8,2026
+14768,LITTLE FALLS,77,DLC table (PTM report Att. C),3,1.0,2,,,,,0,0.0,,,,2023
+14769,LITTLE FALLS,77,DLC table (PTM report Att. C),3,1.0,1,,,,,0,0.0,,,,2023
+14786,NEW JERSEY AVENUE,161,DLC table (PTM report Att. C),2,0.5,6,689,804,low (changed or reconfigured),2026,33,29.095,2026,0.222,68.8,2026
+14787,NEW JERSEY AVENUE,161,DLC table (PTM report Att. C),5,0.6,5,1653,1878,medium,2026,60,53.995,2026,0.874,75.5,2026
+14788,NEW JERSEY AVENUE,161,DLC table (PTM report Att. C),6,1.0,2,1033,868,medium,2026,47,41.505,2026,0.215,18.9,2026
+14804,,,,,,,4,4,low (changed or reconfigured),2025,,,2025,,,2025
+14806,BENNING,7,DLC table (PTM report Att. C),7,1.0,2,1824,1586,medium,2026,28,23.8,2026,0.017,2.5,2026
+14809,BENNING,7,DLC table (PTM report Att. C),,,,35,35,medium,2021,1,0.85,2022,,,2021
+14811,BENNING,7,via substation number in outage reports,,,,101,117,medium,2026,,,2026,0.257,6.3,2026
+14888,MIDDLEBROOK,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14890,HARRISON,,DLC table (PTM report Att. C),3,1.0,5,912,833,medium,2026,91,79.975,2026,1.899,207.8,2026
+14892,,,,,,,313,313,medium,2025,,,2025,,,2025
+14893,,,,,,,,,,,,,2022,,,2019
+14894,HARRISON,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,2022
+14896,HARRISON,168,DLC table (PTM report Att. C),3,1.0,5,,,,,76,66.41,,,,2023
+14900,HARRISON,136,DLC table (PTM report Att. C),3,0.5,6,1323,1315,high,2026,172,154.205,2026,0.527,33.8,2026
+14949,WOODACRES,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14952,WOODACRES,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14979,GRANT AVENUE,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14986,GRANT AVENUE,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+14987,GRANT AVENUE,,DLC table (PTM report Att. C),,,,1913,1974,high,2026,,,2026,0.04,3.0,2026
+15001,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,10,1109,1213,low (changed or reconfigured),2026,72,67.535,2026,0.156,98.2,2026
+15002,FORT SLOCUM,190,via substation number in outage reports,4,1.0,5,1163,1163,medium,2024,,,2025,,,2025
+15003,POTOMAC,,DLC table (PTM report Att. C),4,1.0,3,2043,2043,medium,2026,,,2026,0.138,14.5,2026
+15004,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,8,1223,1362,medium,2024,6,5.1,2025,,,2025
+15005,FORT SLOCUM,190,via substation number in outage reports,4,1.0,7,2743,2634,high,2024,,,2025,,,2025
+15006,FORT SLOCUM,,DLC table (PTM report Att. C),4,1.0,2,2653,2653,low (changed or reconfigured),2026,137,120.12,2026,0.049,3.3,2026
+15007,FORT SLOCUM,190,via substation number in outage reports,4,1.0,1,281,282,high,2024,,,2024,,,2024
+15009,FORT SLOCUM,,DLC table (PTM report Att. C),,,,1346,1389,high,2026,110,97.96,2026,0.104,18.7,2026
+15010,FORT SLOCUM,,DLC table (PTM report Att. C),4,1.0,5,1838,1852,high,2026,70,62.38,2026,0.198,18.2,2026
+15011,FORT SLOCUM,,DLC table (PTM report Att. C),3,1.0,2,1411,1489,high,2026,52,47.17,2026,0.018,8.2,2026
+15012,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,5,2971,2938,high,2026,66,59.44,2026,0.034,4.0,2026
+15013,FORT SLOCUM,190,DLC table (PTM report Att. C),4,0.71,7,1946,2016,high,2026,258,220.205,2026,1.704,145.1,2026
+15014,FORT SLOCUM,,DLC table (PTM report Att. C),4,1.0,3,1250,1421,medium,2026,451,389.825,2026,0.012,0.6,2026
+15015,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,2,2400,2410,high,2026,127,111.85,2026,0.015,1.8,2026
+15016,FORT SLOCUM,190,DLC table (PTM report Att. C),,,,756,751,high,2024,659,574.755,2025,,,2025
+15018,POTOMAC,190,DLC table (PTM report Att. C),4,0.67,3,1978,1978,high,2026,,,2026,0.091,13.6,2026
+15021,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,5,2136,2195,high,2026,101,90.12,2026,0.433,42.8,2026
+15082,ST BARNABA ROAD,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15085,ST BARNABA ROAD,,DLC table (PTM report Att. C),8,1.0,2,1621,1929,medium,2026,,,2026,0.826,63.1,2026
+15086,ST BARNABA ROAD,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15090,ST BARNABA ROAD,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15094,BLADENSBURG,,DLC table (PTM report Att. C),,,,2330,2466,medium,2026,,,2026,0.091,20.2,2026
+15100,BLADENSBURG,,DLC table (PTM report Att. C),,,,1214,1214,medium,2026,,,2026,0.145,23.7,2026
+15103,,,,,,,246,246,medium,2026,,,2026,0.732,72.0,2026
+15130,WALKER MILL RD,,DLC table (PTM report Att. C),,,,1893,1894,high,2026,,,2026,0.06,18.2,2026
+15131,WALKER MILL RD,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15132,WALKER MILL RD,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15165,POTOMAC,,DLC table (PTM report Att. C),8,1.0,1,317,348,medium,2026,,,2026,0.978,36.1,2026
+15166,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,0.86,7,1895,864,low (changed or reconfigured),2026,83,71.225,2026,2.866,70.9,2026
+15170,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,0.6,10,1740,1740,high,2026,453,389.69,2026,1.62,41.6,2026
+15171,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,1.0,17,1664,1785,high,2026,253,219.575,2026,2.255,204.9,2026
+15172,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,1.0,6,1451,1581,medium,2026,577,495.09,2026,0.051,12.5,2026
+15173,ALABAMA AVENUE,,DLC table (PTM report Att. C),8,1.0,2,1826,1993,medium,2026,89,78.76,2026,0.046,5.6,2026
+15174,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,1.0,9,2545,2586,low (changed or reconfigured),2026,140,120.695,2026,1.346,37.3,2026
+15175,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,1.0,6,901,2097,low (changed or reconfigured),2026,53,45.56,2026,0.071,7.7,2026
+15176,ALABAMA AVENUE,136,DLC table (PTM report Att. C),8,0.5,6,1333,1387,medium,2026,7,5.95,2026,0.009,1.4,2026
+15177,ALABAMA AVENUE,,DLC table (PTM report Att. C),8,1.0,3,1696,1148,low (changed or reconfigured),2026,335,288.0,2026,1.518,415.3,2026
+15178,POTOMAC,136,DLC table (PTM report Att. C),8,1.0,7,1118,1110,high,2026,,,2026,0.102,13.3,2026
+15179,,,,7,0.8,5,811,811,low (changed or reconfigured),2026,,,2026,0.979,132.0,2026
+15180,,,,,,,1,1,medium,2024,,,2024,,,2023
+15184,,,,8,1.0,2,1,1,medium,2026,,,2026,1,680.4,2026
+15197,FORT SLOCUM,190,DLC table (PTM report Att. C),4,1.0,9,1383,1383,high,2026,64,56.745,2026,2.205,97.1,2026
+15198,TAKOMA,27,DLC table (PTM report Att. C),4,1.0,1,1713,1716,high,2026,,,2026,0.254,18.7,2026
+15199,TAKOMA,27,DLC table (PTM report Att. C),4,1.0,6,2014,2031,low (changed or reconfigured),2026,,,2026,0.036,4.8,2026
+15200,TAKOMA,27,DLC table (PTM report Att. C),4,1.0,1,1727,2103,low (changed or reconfigured),2026,,,2026,0.044,3.2,2026
+15204R,TENTH STREET,,DLC table (PTM report Att. C),,,,2284,2284,medium,2024,112,97.775,2024,,,2024
+15204W,TENTH STREET,52,DLC table (PTM report Att. C),2,0.67,6,1029,1102,high,2026,114,98.34,2026,3.834,605.1,2026
+15206,TENTH STREET,52,DLC table (PTM report Att. C),1,0.67,3,1735,1735,high,2024,40,36.205,2025,,,2025
+15207,TENTH STREET,52,via substation number in outage reports,,,,,,,,,,,,,
+15207R,TENTH STREET,,DLC table (PTM report Att. C),1,1.0,2,1632,1632,medium,2025,27,24.39,2025,,,2025
+15207W,TENTH STREET,52,DLC table (PTM report Att. C),1,0.5,2,959,1113,medium,2025,184,157.305,2026,1.294,191.3,2026
+15247,POTOMAC,,DLC table (PTM report Att. C),,,,662,694,medium,2026,,,2026,1.082,43.3,2026
+15264,TAKOMA,27,DLC table (PTM report Att. C),4,0.33,3,,,,,,,,,,2023
+15294,,,,,,,86,82,high,2026,,,2026,0.07,13.8,2026
+15295,,,,6,1.0,1,84,84,high,2026,,,2026,0.274,100.6,2026
+15306,SOUTHWEST,,DLC table (PTM report Att. C),,,,,,,,0,0.0,2022,,,2022
+15309,SOUTHWEST,,DLC table (PTM report Att. C),,,,,,,,7,5.95,,,,
+15321,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,1,0.85,2022,,,2019
+15322,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.55,,,,2021
+15323,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,10,8.5,,,,
+15324,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,188,160.335,2022,,,2021
+15325,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,3,2.69,,,,
+15327,,,,,,,,,,,,,2022,,,
+15328,TENTH STREET,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,2021
+15333,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,4,3.4,2022,,,2020
+15334,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,14,11.9,2026,0.001,0.1,2025
+15335,FLORIDA AVENUE,10,DLC table (PTM report Att. C),1,1.0,4,,,,,119,101.66,2026,0.001,0.4,2026
+15336,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,1,,,,,6,5.355,2026,0.001,0.5,2026
+15337,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,2,1545,1545,medium,2025,96,83.015,2025,,,2025
+15338,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,1,,,,,18,15.95,2025,,,2024
+15339,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,44,39.21,2026,0.001,0.1,2026
+15340,FLORIDA AVENUE,,DLC table (PTM report Att. C),3,1.0,1,,,,,1,0.85,2025,,,2026
+15341,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,54,46.435,2022,,,2026
+15342,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,69,58.79,2025,,,2025
+15343,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,,,,,125,106.25,,,,2021
+15344,FLORIDA AVENUE,,DLC table (PTM report Att. C),,,,107,107,medium,2025,6,5.495,2025,,,2024
+15354,,,,,,,,,,,,,2024,,,2024
+15376,,,,,,,1,1,medium,2020,,,2022,,,2026
+15379,,197,,2,1.0,1,19,19,medium,2025,,,2025,,,2026
+15387,,,,,,,,,,,,,2022,,,2026
+15401,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,25,22.435,2025,,,2025
+15402,,,,,,,6,6,medium,2023,,,2023,,,2022
+15403,,,,2,1.0,1,,,,,,,2025,,,2025
+15405,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,17,16.375,,,,
+15406,GEORGETOWN,,DLC table (PTM report Att. C),,,,,,,,1,0.85,2022,,,
+15422,,,,,,,,,,,,,2022,,,2026
+15432,,,,,,,,,,,,,2026,0.002,0.2,2026
+15451,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,115,98.005,2025,,,2025
+15452,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,33,28.98,2024,,,2024
+15453,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+15454,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,317,270.1,2025,,,2025
+15455,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,242,206.21,,,,
+15456,NORTHEAST,212,via substation number in outage reports,,,,657,657,medium,2025,,,2025,,,2025
+15458,,,,,,,,,,,,,2022,,,2020
+15461,NORTHEAST,212,DLC table (PTM report Att. C),5,1.0,1,1762,1837,low (changed or reconfigured),2025,59,52.98,2026,0.002,0.2,2026
+15462,NORTHEAST,212,DLC table (PTM report Att. C),5,1.0,2,447,474,medium,2026,155,132.91,2026,0.2,10.1,2026
+15463,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,6,5.61,2025,,,2024
+15464,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,1,0.85,,,,2021
+15465,,,,,,,,,,,,,2024,,,2023
+15466,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,111,94.745,2023,,,2023
+15467,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,44,37.935,,,,
+15468,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,75,63.75,,,,
+15469,NORTHEAST,,DLC table (PTM report Att. C),,,,,,,,2,1.84,2025,,,2025
+15471,,,,,,,,,,,,,2025,,,2024
+15472,,,,,,,,,,,,,2026,0.001,0.2,2026
+15473,POTOMAC,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15474,,,,,,,,,,,,,2026,0.003,0.4,2026
+15477,,,,,,,,,,,,,2025,,,2025
+15478,,,,,,,,,,,,,2022,,,
+15480,,,,,,,,,,,,,2026,0.005,0.4,2026
+15501,LITTLE FALLS,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+15504,LITTLE FALLS,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+15506,LITTLE FALLS,,DLC table (PTM report Att. C),,,,,,,,0,0.0,,,,
+15596,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,3,3.06,,,,
+15597,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,2,1.7,,,,
+15693,,,,,,,456,456,medium,2026,,,2026,0.004,2.1,2026
+15701,BENNING,7,DLC table (PTM report Att. C),5,1.0,6,2424,2548,medium,2026,99,86.66,2026,1.076,30.2,2026
+15702,BENNING,7,DLC table (PTM report Att. C),6,0.75,4,2719,2763,high,2026,56,48.925,2026,2.804,213.8,2026
+15703,BENNING,7,DLC table (PTM report Att. C),5,1.0,7,2781,2761,medium,2026,96,84.135,2026,0.539,148.4,2026
+15705,BENNING,7,DLC table (PTM report Att. C),7,1.0,6,1409,1426,high,2026,365,316.075,2026,0.044,5.3,2026
+15706,BENNING,,DLC table (PTM report Att. C),7,1.0,2,1850,1850,high,2026,173,149.88,2026,0.004,0.8,2026
+15707,BENNING,7,DLC table (PTM report Att. C),7,1.0,7,2005,2147,medium,2026,253,220.02,2026,2.244,28.6,2026
+15708,BENNING,,DLC table (PTM report Att. C),,,,2316,2316,high,2026,78,68.505,2026,0.079,20.7,2026
+15709,BENNING,7,DLC table (PTM report Att. C),7,1.0,4,1887,2012,medium,2026,457,393.65,2026,0.38,36.9,2026
+15710,BENNING,7,DLC table (PTM report Att. C),7,0.62,8,1103,1165,medium,2026,563,485.19,2026,0.039,6.5,2026
+15711,BENNING,7,DLC table (PTM report Att. C),7,1.0,9,1696,1759,medium,2026,5,4.25,2026,0.046,9.8,2026
+15755,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,36,33.2,,,,
+15756,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,14,12.55,,,,
+15757,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,20,18.67,,,,
+15758,BUZZARD POINT,,DLC table (PTM report Att. C),,,,,,,,58,53.455,,,,
+15761,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,3,1579,1579,medium,2024,47,40.905,2026,0.003,0.9,2026
+15762,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,2,2475,2593,medium,2026,210,180.36,2026,0.002,1.3,2026
+15763,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,1,2278,2278,medium,2020,55,48.98,2026,0.003,0.8,2026
+15764,FLORIDA AVENUE,10,DLC table (PTM report Att. C),1,0.67,6,2045,2006,high,2026,55,48.725,2026,0.019,10.0,2026
+15769,FLORIDA AVENUE,,DLC table (PTM report Att. C),1,1.0,2,1706,1833,high,2026,33,29.095,2026,0.279,39.7,2026
+15770,FLORIDA AVENUE,10,DLC table (PTM report Att. C),1,1.0,4,819,895,medium,2026,27,24.62,2026,0.227,39.3,2026
+15776,,,,,,,3,3,medium,2023,,,2023,,,2022
+15777,FLORIDA AVENUE,10,via substation number in outage reports,,,,47,1786,low (changed or reconfigured),2025,,,2025,,,2025
+15778,,,,1,0.67,3,2146,2193,high,2024,,,2024,,,2024
+15801,LITTLE FALLS,77,DLC table (PTM report Att. C),3,1.0,3,984,987,high,2026,107,94.62,2026,1.048,58.0,2026
+15844,,,,,,,1465,1455,high,2026,,,2026,0.014,3.1,2026
+15845,,,,2,0.5,4,1607,1607,medium,2026,,,2026,1.356,213.5,2026
+15867,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,5,615,631,high,2026,213,182.63,2026,0.08,9.0,2026
+15874,SOUTHWEST,,DLC table (PTM report Att. C),2,0.6,5,1613,1612,high,2026,20,18.045,2026,1.963,154.3,2026
+15875,SOUTHWEST,,DLC table (PTM report Att. C),2,1.0,1,1630,1660,high,2025,48,43.515,2025,,,2025
+15943,VAN NESS,,DLC table (PTM report Att. C),3,0.5,8,1581,1596,high,2026,67,59.115,2026,1.619,155.3,2026
+15944,VAN NESS,,DLC table (PTM report Att. C),3,0.75,4,1184,1347,low (changed or reconfigured),2026,53,46.375,2026,1.403,118.5,2026
+15945,VAN NESS,129,DLC table (PTM report Att. C),3,1.0,4,1005,993,medium,2026,205,182.61,2026,0.653,53.1,2026
+15946,,,,3,1.0,2,335,334,low (changed or reconfigured),2025,,,2025,,,2026
+15947,VAN NESS,,DLC table (PTM report Att. C),3,1.0,3,66,62,medium,2026,1,1.105,2026,1.03,114.9,2026
+15949,VAN NESS,,DLC table (PTM report Att. C),,,,185,185,high,2026,22,19.745,2026,0.108,8.1,2026
+15950,VAN NESS,,DLC table (PTM report Att. C),,,,250,250,high,2024,24,21.47,2026,0.004,1.3,2026
+15951,BELTSVILLE,,DLC table (PTM report Att. C),,,,,,,,,,,,,
+15986,HARVARD13,,DLC table (PTM report Att. C),,,,,,,,35,30.4,2022,,,2020
+15991,CHAMPLAIN,,DLC table (PTM report Att. C),,,,1684,1684,low (changed or reconfigured),2024,3,2.55,2024,,,2024
+15992,OAK GROVE,25,DLC table (PTM report Att. C),5,0.6,5,918,918,medium,2024,,,2024,,,2024
+15995,,,,2,1.0,2,590,582,high,2026,,,2026,0.003,1.4,2026
+15996,GEORGETOWN,,DLC table (PTM report Att. C),2,1.0,1,1260,1260,high,2025,24,21.445,2026,0.003,0.2,2026
+15997,GEORGETOWN,,DLC table (PTM report Att. C),2,1.0,1,690,691,low (changed or reconfigured),2026,32,28.87,2026,0.029,6.4,2026
+15998,GEORGETOWN,12,via substation number in outage reports,,,,,,,,,,2022,,,2026
+16000,,,,6,1.0,7,944,983,high,2026,,,2026,1.903,128.2,2026
+16001,OAK GROVE,223,via substation number in outage reports,6,0.6,5,897,978,medium,2026,,,2026,0.699,134.1,2026
+16002,OAK GROVE,223,DLC table (PTM report Att. C),6,1.0,7,1339,1501,medium,2026,,,2026,0.109,27.9,2026
+16003,OAK GROVE,223,DLC table (PTM report Att. C),6,1.0,6,1925,1902,high,2026,,,2026,1.049,58.6,2026
+16013,,,,2,1.0,1,1727,1727,medium,2026,,,2026,0.11,60.1,2025
+16014,,,,2,0.5,4,,,,,,,2026,0.001,0.3,2026
+16018,,,,5,0.7,10,1625,1626,high,2026,,,2026,0.483,106.8,2026
+16076,,,,1,1.0,4,1083,1083,medium,2026,,,2026,0.204,68.4,2026
+16077,,,,,,,804,804,medium,2026,,,2026,0.009,2.3,2026
+16078,,,,1,1.0,3,2612,2612,medium,2026,,,2026,0.098,10.7,2026
+16079,OAK GROVE,,DLC table (PTM report Att. C),1,0.67,3,1672,1763,medium,2025,,,2026,0.005,1.0,2026
+16080,OAK GROVE,13,DLC table (PTM report Att. C),4,0.78,9,2131,2140,high,2026,,,2026,0.274,63.3,2026
+16082,,,,,,,,,,,,,2026,0.063,11.1,2026
+16084,,,,,,,905,905,medium,2025,,,2026,0.002,0.5,2026
+16085,,,,1,1.0,1,2793,2793,medium,2026,,,2026,0.014,3.9,2026
+16087,,,,1,1.0,4,1542,1595,high,2026,,,2026,0.048,7.8,2026
+16320,OAK GROVE,223,via substation number in outage reports,,,,,,,,,,2025,,,2025
+16321,OAK GROVE,223,via substation number in outage reports,,,,,,,,,,2025,,,2025
+16323,,,,,,,,,,,,,2022,,,2021
+16327,,,,,,,,,,,,,2026,0.001,0.1,2026
+16328,,,,,,,,,,,,,2022,,,2022
+16329,,,,,,,,,,,,,2023,,,2023
+16330,,,,,,,,,,,,,2022,,,2021
+16331,,,,,,,,,,,,,2026,0.002,0.0,2026
+16332,,,,,,,1485,1485,medium,2026,,,2026,0.003,1.4,2026
+16333,,,,6,1.0,2,,,,,,,2026,0.002,0.2,2025
+16340,,,,,,,,,,,,,2023,,,2023
+16342,,,,,,,5,5,medium,2025,,,2025,,,2025
+16380,,,,,,,,,,,,,2025,,,2026

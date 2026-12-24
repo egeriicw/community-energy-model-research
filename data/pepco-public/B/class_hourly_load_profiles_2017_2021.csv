@@ -1,0 +1,2497 @@
+rate_class,year,season,hour,measure,value,source_page,source_id
+Residential,2017,summer,1,max_kw_in_hour,434661,980,B12
+Residential,2017,summer,2,max_kw_in_hour,399656,980,B12
+Residential,2017,summer,3,max_kw_in_hour,375541,980,B12
+Residential,2017,summer,4,max_kw_in_hour,356871,980,B12
+Residential,2017,summer,5,max_kw_in_hour,341313,980,B12
+Residential,2017,summer,6,max_kw_in_hour,331201,980,B12
+Residential,2017,summer,7,max_kw_in_hour,337424,980,B12
+Residential,2017,summer,8,max_kw_in_hour,363095,980,B12
+Residential,2017,summer,9,max_kw_in_hour,377875,980,B12
+Residential,2017,summer,10,max_kw_in_hour,398878,980,B12
+Residential,2017,summer,11,max_kw_in_hour,430772,980,B12
+Residential,2017,summer,12,max_kw_in_hour,456442,980,B12
+Residential,2017,summer,13,max_kw_in_hour,478223,980,B12
+Residential,2017,summer,14,max_kw_in_hour,495337,980,B12
+Residential,2017,summer,15,max_kw_in_hour,471222,980,B12
+Residential,2017,summer,16,max_kw_in_hour,486002,980,B12
+Residential,2017,summer,17,max_kw_in_hour,490670,980,B12
+Residential,2017,summer,18,max_kw_in_hour,510895,980,B12
+Residential,2017,summer,19,max_kw_in_hour,523341,980,B12
+Residential,2017,summer,20,max_kw_in_hour,528009,980,B12
+Residential,2017,summer,21,max_kw_in_hour,526453,980,B12
+Residential,2017,summer,22,max_kw_in_hour,527231,980,B12
+Residential,2017,summer,23,max_kw_in_hour,508561,980,B12
+Residential,2017,summer,24,max_kw_in_hour,474334,980,B12
+Residential,2018,summer,1,max_kw_in_hour,442440,980,B12
+Residential,2018,summer,2,max_kw_in_hour,408991,980,B12
+Residential,2018,summer,3,max_kw_in_hour,385654,980,B12
+Residential,2018,summer,4,max_kw_in_hour,367762,980,B12
+Residential,2018,summer,5,max_kw_in_hour,352982,980,B12
+Residential,2018,summer,6,max_kw_in_hour,342869,980,B12
+Residential,2018,summer,7,max_kw_in_hour,350648,980,B12
+Residential,2018,summer,8,max_kw_in_hour,380208,980,B12
+Residential,2018,summer,9,max_kw_in_hour,394988,980,B12
+Residential,2018,summer,10,max_kw_in_hour,401989,980,B12
+Residential,2018,summer,11,max_kw_in_hour,433105,980,B12
+Residential,2018,summer,12,max_kw_in_hour,460332,980,B12
+Residential,2018,summer,13,max_kw_in_hour,480557,980,B12
+Residential,2018,summer,14,max_kw_in_hour,493003,980,B12
+Residential,2018,summer,15,max_kw_in_hour,501560,980,B12
+Residential,2018,summer,16,max_kw_in_hour,510117,980,B12
+Residential,2018,summer,17,max_kw_in_hour,515562,980,B12
+Residential,2018,summer,18,max_kw_in_hour,531120,980,B12
+Residential,2018,summer,19,max_kw_in_hour,552124,980,B12
+Residential,2018,summer,20,max_kw_in_hour,560680,980,B12
+Residential,2018,summer,21,max_kw_in_hour,555235,980,B12
+Residential,2018,summer,22,max_kw_in_hour,552124,980,B12
+Residential,2018,summer,23,max_kw_in_hour,527231,980,B12
+Residential,2018,summer,24,max_kw_in_hour,486780,980,B12
+Residential,2019,summer,1,max_kw_in_hour,449441,980,B12
+Residential,2019,summer,2,max_kw_in_hour,421437,980,B12
+Residential,2019,summer,3,max_kw_in_hour,395766,980,B12
+Residential,2019,summer,4,max_kw_in_hour,376319,980,B12
+Residential,2019,summer,5,max_kw_in_hour,360761,980,B12
+Residential,2019,summer,6,max_kw_in_hour,349870,980,B12
+Residential,2019,summer,7,max_kw_in_hour,346759,980,B12
+Residential,2019,summer,8,max_kw_in_hour,363095,980,B12
+Residential,2019,summer,9,max_kw_in_hour,398100,980,B12
+Residential,2019,summer,10,max_kw_in_hour,439329,980,B12
+Residential,2019,summer,11,max_kw_in_hour,475890,980,B12
+Residential,2019,summer,12,max_kw_in_hour,503894,980,B12
+Residential,2019,summer,13,max_kw_in_hour,528009,980,B12
+Residential,2019,summer,14,max_kw_in_hour,549012,980,B12
+Residential,2019,summer,15,max_kw_in_hour,566904,980,B12
+Residential,2019,summer,16,max_kw_in_hour,583239,980,B12
+Residential,2019,summer,17,max_kw_in_hour,595686,980,B12
+Residential,2019,summer,18,max_kw_in_hour,601909,980,B12
+Residential,2019,summer,19,max_kw_in_hour,609688,980,B12
+Residential,2019,summer,20,max_kw_in_hour,601909,980,B12
+Residential,2019,summer,21,max_kw_in_hour,553679,980,B12
+Residential,2019,summer,22,max_kw_in_hour,535788,980,B12
+Residential,2019,summer,23,max_kw_in_hour,505450,980,B12
+Residential,2019,summer,24,max_kw_in_hour,480557,980,B12
+Residential,2020,summer,1,max_kw_in_hour,454886,980,B12
+Residential,2020,summer,2,max_kw_in_hour,422993,980,B12
+Residential,2020,summer,3,max_kw_in_hour,398878,980,B12
+Residential,2020,summer,4,max_kw_in_hour,380986,980,B12
+Residential,2020,summer,5,max_kw_in_hour,367762,980,B12
+Residential,2020,summer,6,max_kw_in_hour,359983,980,B12
+Residential,2020,summer,7,max_kw_in_hour,355316,980,B12
+Residential,2020,summer,8,max_kw_in_hour,365428,980,B12
+Residential,2020,summer,9,max_kw_in_hour,390321,980,B12
+Residential,2020,summer,10,max_kw_in_hour,412880,980,B12
+Residential,2020,summer,11,max_kw_in_hour,440884,980,B12
+Residential,2020,summer,12,max_kw_in_hour,480557,980,B12
+Residential,2020,summer,13,max_kw_in_hour,507006,980,B12
+Residential,2020,summer,14,max_kw_in_hour,519452,980,B12
+Residential,2020,summer,15,max_kw_in_hour,539677,980,B12
+Residential,2020,summer,16,max_kw_in_hour,557569,980,B12
+Residential,2020,summer,17,max_kw_in_hour,573905,980,B12
+Residential,2020,summer,18,max_kw_in_hour,586351,980,B12
+Residential,2020,summer,19,max_kw_in_hour,596464,980,B12
+Residential,2020,summer,20,max_kw_in_hour,589463,980,B12
+Residential,2020,summer,21,max_kw_in_hour,575460,980,B12
+Residential,2020,summer,22,max_kw_in_hour,564570,980,B12
+Residential,2020,summer,23,max_kw_in_hour,534232,980,B12
+Residential,2020,summer,24,max_kw_in_hour,494559,980,B12
+Residential,2021,summer,1,max_kw_in_hour,424548,980,B12
+Residential,2021,summer,2,max_kw_in_hour,394988,980,B12
+Residential,2021,summer,3,max_kw_in_hour,371651,980,B12
+Residential,2021,summer,4,max_kw_in_hour,352982,980,B12
+Residential,2021,summer,5,max_kw_in_hour,336646,980,B12
+Residential,2021,summer,6,max_kw_in_hour,323422,980,B12
+Residential,2021,summer,7,max_kw_in_hour,316421,980,B12
+Residential,2021,summer,8,max_kw_in_hour,328867,980,B12
+Residential,2021,summer,9,max_kw_in_hour,348315,980,B12
+Residential,2021,summer,10,max_kw_in_hour,368540,980,B12
+Residential,2021,summer,11,max_kw_in_hour,390321,980,B12
+Residential,2021,summer,12,max_kw_in_hour,419881,980,B12
+Residential,2021,summer,13,max_kw_in_hour,447107,980,B12
+Residential,2021,summer,14,max_kw_in_hour,468889,980,B12
+Residential,2021,summer,15,max_kw_in_hour,483669,980,B12
+Residential,2021,summer,16,max_kw_in_hour,489892,980,B12
+Residential,2021,summer,17,max_kw_in_hour,513229,980,B12
+Residential,2021,summer,18,max_kw_in_hour,524119,980,B12
+Residential,2021,summer,19,max_kw_in_hour,545900,980,B12
+Residential,2021,summer,20,max_kw_in_hour,545900,980,B12
+Residential,2021,summer,21,max_kw_in_hour,517896,980,B12
+Residential,2021,summer,22,max_kw_in_hour,507783,980,B12
+Residential,2021,summer,23,max_kw_in_hour,486002,980,B12
+Residential,2021,summer,24,max_kw_in_hour,454109,980,B12
+Residential,2017,winter,1,max_kw_in_hour,387222,980,B12
+Residential,2017,winter,2,max_kw_in_hour,370556,980,B12
+Residential,2017,winter,3,max_kw_in_hour,363889,980,B12
+Residential,2017,winter,4,max_kw_in_hour,363889,980,B12
+Residential,2017,winter,5,max_kw_in_hour,366556,980,B12
+Residential,2017,winter,6,max_kw_in_hour,381222,980,B12
+Residential,2017,winter,7,max_kw_in_hour,414556,980,B12
+Residential,2017,winter,8,max_kw_in_hour,449222,980,B12
+Residential,2017,winter,9,max_kw_in_hour,427889,980,B12
+Residential,2017,winter,10,max_kw_in_hour,425222,980,B12
+Residential,2017,winter,11,max_kw_in_hour,430556,980,B12
+Residential,2017,winter,12,max_kw_in_hour,429889,980,B12
+Residential,2017,winter,13,max_kw_in_hour,425222,980,B12
+Residential,2017,winter,14,max_kw_in_hour,427889,980,B12
+Residential,2017,winter,15,max_kw_in_hour,440556,980,B12
+Residential,2017,winter,16,max_kw_in_hour,449222,980,B12
+Residential,2017,winter,17,max_kw_in_hour,463222,980,B12
+Residential,2017,winter,18,max_kw_in_hour,483889,980,B12
+Residential,2017,winter,19,max_kw_in_hour,501889,980,B12
+Residential,2017,winter,20,max_kw_in_hour,503889,980,B12
+Residential,2017,winter,21,max_kw_in_hour,501222,980,B12
+Residential,2017,winter,22,max_kw_in_hour,484556,980,B12
+Residential,2017,winter,23,max_kw_in_hour,451889,980,B12
+Residential,2017,winter,24,max_kw_in_hour,420556,980,B12
+Residential,2018,winter,1,max_kw_in_hour,478556,980,B12
+Residential,2018,winter,2,max_kw_in_hour,465222,980,B12
+Residential,2018,winter,3,max_kw_in_hour,456556,980,B12
+Residential,2018,winter,4,max_kw_in_hour,452556,980,B12
+Residential,2018,winter,5,max_kw_in_hour,453222,980,B12
+Residential,2018,winter,6,max_kw_in_hour,458556,980,B12
+Residential,2018,winter,7,max_kw_in_hour,481222,980,B12
+Residential,2018,winter,8,max_kw_in_hour,514556,980,B12
+Residential,2018,winter,9,max_kw_in_hour,502556,980,B12
+Residential,2018,winter,10,max_kw_in_hour,499222,980,B12
+Residential,2018,winter,11,max_kw_in_hour,499889,980,B12
+Residential,2018,winter,12,max_kw_in_hour,495889,980,B12
+Residential,2018,winter,13,max_kw_in_hour,489889,980,B12
+Residential,2018,winter,14,max_kw_in_hour,481222,980,B12
+Residential,2018,winter,15,max_kw_in_hour,475222,980,B12
+Residential,2018,winter,16,max_kw_in_hour,477889,980,B12
+Residential,2018,winter,17,max_kw_in_hour,499889,980,B12
+Residential,2018,winter,18,max_kw_in_hour,537222,980,B12
+Residential,2018,winter,19,max_kw_in_hour,551222,980,B12
+Residential,2018,winter,20,max_kw_in_hour,547222,980,B12
+Residential,2018,winter,21,max_kw_in_hour,543889,980,B12
+Residential,2018,winter,22,max_kw_in_hour,532556,980,B12
+Residential,2018,winter,23,max_kw_in_hour,513889,980,B12
+Residential,2018,winter,24,max_kw_in_hour,495889,980,B12
+Residential,2019,winter,1,max_kw_in_hour,444556,980,B12
+Residential,2019,winter,2,max_kw_in_hour,430556,980,B12
+Residential,2019,winter,3,max_kw_in_hour,425222,980,B12
+Residential,2019,winter,4,max_kw_in_hour,426556,980,B12
+Residential,2019,winter,5,max_kw_in_hour,433889,980,B12
+Residential,2019,winter,6,max_kw_in_hour,451889,980,B12
+Residential,2019,winter,7,max_kw_in_hour,489889,980,B12
+Residential,2019,winter,8,max_kw_in_hour,529222,980,B12
+Residential,2019,winter,9,max_kw_in_hour,501222,980,B12
+Residential,2019,winter,10,max_kw_in_hour,475222,980,B12
+Residential,2019,winter,11,max_kw_in_hour,475222,980,B12
+Residential,2019,winter,12,max_kw_in_hour,473222,980,B12
+Residential,2019,winter,13,max_kw_in_hour,466556,980,B12
+Residential,2019,winter,14,max_kw_in_hour,458556,980,B12
+Residential,2019,winter,15,max_kw_in_hour,449222,980,B12
+Residential,2019,winter,16,max_kw_in_hour,447889,980,B12
+Residential,2019,winter,17,max_kw_in_hour,465889,980,B12
+Residential,2019,winter,18,max_kw_in_hour,505889,980,B12
+Residential,2019,winter,19,max_kw_in_hour,530556,980,B12
+Residential,2019,winter,20,max_kw_in_hour,534556,980,B12
+Residential,2019,winter,21,max_kw_in_hour,539889,980,B12
+Residential,2019,winter,22,max_kw_in_hour,529222,980,B12
+Residential,2019,winter,23,max_kw_in_hour,503889,980,B12
+Residential,2019,winter,24,max_kw_in_hour,471222,980,B12
+Residential,2020,winter,1,max_kw_in_hour,318556,980,B12
+Residential,2020,winter,2,max_kw_in_hour,305222,980,B12
+Residential,2020,winter,3,max_kw_in_hour,297222,980,B12
+Residential,2020,winter,4,max_kw_in_hour,299222,980,B12
+Residential,2020,winter,5,max_kw_in_hour,307222,980,B12
+Residential,2020,winter,6,max_kw_in_hour,329222,980,B12
+Residential,2020,winter,7,max_kw_in_hour,370556,980,B12
+Residential,2020,winter,8,max_kw_in_hour,411222,980,B12
+Residential,2020,winter,9,max_kw_in_hour,384556,980,B12
+Residential,2020,winter,10,max_kw_in_hour,363222,980,B12
+Residential,2020,winter,11,max_kw_in_hour,363222,980,B12
+Residential,2020,winter,12,max_kw_in_hour,373222,980,B12
+Residential,2020,winter,13,max_kw_in_hour,387889,980,B12
+Residential,2020,winter,14,max_kw_in_hour,392556,980,B12
+Residential,2020,winter,15,max_kw_in_hour,395889,980,B12
+Residential,2020,winter,16,max_kw_in_hour,396556,980,B12
+Residential,2020,winter,17,max_kw_in_hour,403222,980,B12
+Residential,2020,winter,18,max_kw_in_hour,420556,980,B12
+Residential,2020,winter,19,max_kw_in_hour,427222,980,B12
+Residential,2020,winter,20,max_kw_in_hour,419889,980,B12
+Residential,2020,winter,21,max_kw_in_hour,414556,980,B12
+Residential,2020,winter,22,max_kw_in_hour,404556,980,B12
+Residential,2020,winter,23,max_kw_in_hour,377222,980,B12
+Residential,2020,winter,24,max_kw_in_hour,342556,980,B12
+Residential,2021,winter,1,max_kw_in_hour,353222,980,B12
+Residential,2021,winter,2,max_kw_in_hour,337222,980,B12
+Residential,2021,winter,3,max_kw_in_hour,327889,980,B12
+Residential,2021,winter,4,max_kw_in_hour,323222,980,B12
+Residential,2021,winter,5,max_kw_in_hour,328556,980,B12
+Residential,2021,winter,6,max_kw_in_hour,339889,980,B12
+Residential,2021,winter,7,max_kw_in_hour,359222,980,B12
+Residential,2021,winter,8,max_kw_in_hour,391222,980,B12
+Residential,2021,winter,9,max_kw_in_hour,406556,980,B12
+Residential,2021,winter,10,max_kw_in_hour,420556,980,B12
+Residential,2021,winter,11,max_kw_in_hour,423889,980,B12
+Residential,2021,winter,12,max_kw_in_hour,414556,980,B12
+Residential,2021,winter,13,max_kw_in_hour,416556,980,B12
+Residential,2021,winter,14,max_kw_in_hour,418556,980,B12
+Residential,2021,winter,15,max_kw_in_hour,415889,980,B12
+Residential,2021,winter,16,max_kw_in_hour,414556,980,B12
+Residential,2021,winter,17,max_kw_in_hour,423222,980,B12
+Residential,2021,winter,18,max_kw_in_hour,443222,980,B12
+Residential,2021,winter,19,max_kw_in_hour,455889,980,B12
+Residential,2021,winter,20,max_kw_in_hour,449222,980,B12
+Residential,2021,winter,21,max_kw_in_hour,443222,980,B12
+Residential,2021,winter,22,max_kw_in_hour,436556,980,B12
+Residential,2021,winter,23,max_kw_in_hour,411222,980,B12
+Residential,2021,winter,24,max_kw_in_hour,375889,980,B12
+Residential,2017,summer,1,season_kwh_in_hour,37827153,980,B12
+Residential,2017,summer,2,season_kwh_in_hour,33964322,980,B12
+Residential,2017,summer,3,season_kwh_in_hour,31433502,980,B12
+Residential,2017,summer,4,season_kwh_in_hour,29701888,980,B12
+Residential,2017,summer,5,season_kwh_in_hour,28636279,980,B12
+Residential,2017,summer,6,season_kwh_in_hour,28569679,980,B12
+Residential,2017,summer,7,season_kwh_in_hour,30367893,980,B12
+Residential,2017,summer,8,season_kwh_in_hour,33964322,980,B12
+Residential,2017,summer,9,season_kwh_in_hour,35296333,980,B12
+Residential,2017,summer,10,season_kwh_in_hour,35562735,980,B12
+Residential,2017,summer,11,season_kwh_in_hour,36894746,980,B12
+Residential,2017,summer,12,season_kwh_in_hour,38493158,980,B12
+Residential,2017,summer,13,season_kwh_in_hour,40091571,980,B12
+Residential,2017,summer,14,season_kwh_in_hour,41490183,980,B12
+Residential,2017,summer,15,season_kwh_in_hour,42755593,980,B12
+Residential,2017,summer,16,season_kwh_in_hour,44087603,980,B12
+Residential,2017,summer,17,season_kwh_in_hour,45885818,980,B12
+Residential,2017,summer,18,season_kwh_in_hour,47950434,980,B12
+Residential,2017,summer,19,season_kwh_in_hour,50148252,980,B12
+Residential,2017,summer,20,season_kwh_in_hour,51347062,980,B12
+Residential,2017,summer,21,season_kwh_in_hour,51480263,980,B12
+Residential,2017,summer,22,season_kwh_in_hour,50614456,980,B12
+Residential,2017,summer,23,season_kwh_in_hour,47550831,980,B12
+Residential,2017,summer,24,season_kwh_in_hour,42755593,980,B12
+Residential,2018,summer,1,season_kwh_in_hour,40091572,980,B12
+Residential,2018,summer,2,season_kwh_in_hour,36228741,980,B12
+Residential,2018,summer,3,season_kwh_in_hour,33631320,980,B12
+Residential,2018,summer,4,season_kwh_in_hour,31833106,980,B12
+Residential,2018,summer,5,season_kwh_in_hour,30767497,980,B12
+Residential,2018,summer,6,season_kwh_in_hour,30700897,980,B12
+Residential,2018,summer,7,season_kwh_in_hour,32499111,980,B12
+Residential,2018,summer,8,season_kwh_in_hour,36162141,980,B12
+Residential,2018,summer,9,season_kwh_in_hour,37427551,980,B12
+Residential,2018,summer,10,season_kwh_in_hour,37827154,980,B12
+Residential,2018,summer,11,season_kwh_in_hour,39092564,980,B12
+Residential,2018,summer,12,season_kwh_in_hour,40757577,980,B12
+Residential,2018,summer,13,season_kwh_in_hour,42422591,980,B12
+Residential,2018,summer,14,season_kwh_in_hour,43887803,980,B12
+Residential,2018,summer,15,season_kwh_in_hour,45286414,980,B12
+Residential,2018,summer,16,season_kwh_in_hour,46551824,980,B12
+Residential,2018,summer,17,season_kwh_in_hour,48350038,980,B12
+Residential,2018,summer,18,season_kwh_in_hour,50547856,980,B12
+Residential,2018,summer,19,season_kwh_in_hour,53012076,980,B12
+Residential,2018,summer,20,season_kwh_in_hour,54277486,980,B12
+Residential,2018,summer,21,season_kwh_in_hour,54210885,980,B12
+Residential,2018,summer,22,season_kwh_in_hour,53211877,980,B12
+Residential,2018,summer,23,season_kwh_in_hour,50015052,980,B12
+Residential,2018,summer,24,season_kwh_in_hour,45086612,980,B12
+Residential,2019,summer,1,season_kwh_in_hour,40291366,980,B12
+Residential,2019,summer,2,season_kwh_in_hour,36361934,980,B12
+Residential,2019,summer,3,season_kwh_in_hour,33697913,980,B12
+Residential,2019,summer,4,season_kwh_in_hour,31833098,980,B12
+Residential,2019,summer,5,season_kwh_in_hour,30700889,980,B12
+Residential,2019,summer,6,season_kwh_in_hour,30434487,980,B12
+Residential,2019,summer,7,season_kwh_in_hour,32099500,980,B12
+Residential,2019,summer,8,season_kwh_in_hour,35562728,980,B12
+Residential,2019,summer,9,season_kwh_in_hour,36894739,980,B12
+Residential,2019,summer,10,season_kwh_in_hour,37360942,980,B12
+Residential,2019,summer,11,season_kwh_in_hour,38759554,980,B12
+Residential,2019,summer,12,season_kwh_in_hour,40557768,980,B12
+Residential,2019,summer,13,season_kwh_in_hour,42489183,980,B12
+Residential,2019,summer,14,season_kwh_in_hour,44287398,980,B12
+Residential,2019,summer,15,season_kwh_in_hour,45952411,980,B12
+Residential,2019,summer,16,season_kwh_in_hour,47750626,980,B12
+Residential,2019,summer,17,season_kwh_in_hour,49815242,980,B12
+Residential,2019,summer,18,season_kwh_in_hour,51879859,980,B12
+Residential,2019,summer,19,season_kwh_in_hour,54077676,980,B12
+Residential,2019,summer,20,season_kwh_in_hour,55076684,980,B12
+Residential,2019,summer,21,season_kwh_in_hour,54743682,980,B12
+Residential,2019,summer,22,season_kwh_in_hour,53411671,980,B12
+Residential,2019,summer,23,season_kwh_in_hour,50148245,980,B12
+Residential,2019,summer,24,season_kwh_in_hour,45153205,980,B12
+Residential,2020,summer,1,season_kwh_in_hour,40224764,980,B12
+Residential,2020,summer,2,season_kwh_in_hour,36361933,980,B12
+Residential,2020,summer,3,season_kwh_in_hour,33631311,980,B12
+Residential,2020,summer,4,season_kwh_in_hour,31766496,980,B12
+Residential,2020,summer,5,season_kwh_in_hour,30501086,980,B12
+Residential,2020,summer,6,season_kwh_in_hour,29901681,980,B12
+Residential,2020,summer,7,season_kwh_in_hour,30301284,980,B12
+Residential,2020,summer,8,season_kwh_in_hour,32765504,980,B12
+Residential,2020,summer,9,season_kwh_in_hour,36295332,980,B12
+Residential,2020,summer,10,season_kwh_in_hour,38826152,980,B12
+Residential,2020,summer,11,season_kwh_in_hour,40890769,980,B12
+Residential,2020,summer,12,season_kwh_in_hour,43155187,980,B12
+Residential,2020,summer,13,season_kwh_in_hour,45752608,980,B12
+Residential,2020,summer,14,season_kwh_in_hour,47351021,980,B12
+Residential,2020,summer,15,season_kwh_in_hour,48749632,980,B12
+Residential,2020,summer,16,season_kwh_in_hour,50214844,980,B12
+Residential,2020,summer,17,season_kwh_in_hour,51879857,980,B12
+Residential,2020,summer,18,season_kwh_in_hour,53678072,980,B12
+Residential,2020,summer,19,season_kwh_in_hour,55343085,980,B12
+Residential,2020,summer,20,season_kwh_in_hour,55542887,980,B12
+Residential,2020,summer,21,season_kwh_in_hour,54210876,980,B12
+Residential,2020,summer,22,season_kwh_in_hour,52279460,980,B12
+Residential,2020,summer,23,season_kwh_in_hour,49149235,980,B12
+Residential,2020,summer,24,season_kwh_in_hour,44820200,980,B12
+Residential,2021,summer,1,season_kwh_in_hour,40624376,980,B12
+Residential,2021,summer,2,season_kwh_in_hour,36761545,980,B12
+Residential,2021,summer,3,season_kwh_in_hour,34030923,980,B12
+Residential,2021,summer,4,season_kwh_in_hour,32166108,980,B12
+Residential,2021,summer,5,season_kwh_in_hour,30900698,980,B12
+Residential,2021,summer,6,season_kwh_in_hour,30301293,980,B12
+Residential,2021,summer,7,season_kwh_in_hour,31033899,980,B12
+Residential,2021,summer,8,season_kwh_in_hour,33431518,980,B12
+Residential,2021,summer,9,season_kwh_in_hour,35429534,980,B12
+Residential,2021,summer,10,season_kwh_in_hour,37094548,980,B12
+Residential,2021,summer,11,season_kwh_in_hour,38493159,980,B12
+Residential,2021,summer,12,season_kwh_in_hour,40357974,980,B12
+Residential,2021,summer,13,season_kwh_in_hour,42622392,980,B12
+Residential,2021,summer,14,season_kwh_in_hour,44487207,980,B12
+Residential,2021,summer,15,season_kwh_in_hour,46218821,980,B12
+Residential,2021,summer,16,season_kwh_in_hour,48083636,980,B12
+Residential,2021,summer,17,season_kwh_in_hour,50348054,980,B12
+Residential,2021,summer,18,season_kwh_in_hour,52679073,980,B12
+Residential,2021,summer,19,season_kwh_in_hour,54477287,980,B12
+Residential,2021,summer,20,season_kwh_in_hour,54743689,980,B12
+Residential,2021,summer,21,season_kwh_in_hour,53744681,980,B12
+Residential,2021,summer,22,season_kwh_in_hour,52279470,980,B12
+Residential,2021,summer,23,season_kwh_in_hour,49415647,980,B12
+Residential,2021,summer,24,season_kwh_in_hour,45153212,980,B12
+Residential,2017,winter,1,season_kwh_in_hour,43736211,980,B12
+Residential,2017,winter,2,season_kwh_in_hour,40237838,980,B12
+Residential,2017,winter,3,season_kwh_in_hour,38061073,980,B12
+Residential,2017,winter,4,season_kwh_in_hour,37439140,980,B12
+Residential,2017,winter,5,season_kwh_in_hour,37594623,980,B12
+Residential,2017,winter,6,season_kwh_in_hour,39460422,980,B12
+Residential,2017,winter,7,season_kwh_in_hour,44202661,980,B12
+Residential,2017,winter,8,season_kwh_in_hour,50188766,980,B12
+Residential,2017,winter,9,season_kwh_in_hour,50266507,980,B12
+Residential,2017,winter,10,season_kwh_in_hour,47701034,980,B12
+Residential,2017,winter,11,season_kwh_in_hour,46301685,980,B12
+Residential,2017,winter,12,season_kwh_in_hour,45524268,980,B12
+Residential,2017,winter,13,season_kwh_in_hour,44902335,980,B12
+Residential,2017,winter,14,season_kwh_in_hour,44280402,980,B12
+Residential,2017,winter,15,season_kwh_in_hour,43969436,980,B12
+Residential,2017,winter,16,season_kwh_in_hour,44435886,980,B12
+Residential,2017,winter,17,season_kwh_in_hour,46768134,980,B12
+Residential,2017,winter,18,season_kwh_in_hour,51354890,980,B12
+Residential,2017,winter,19,season_kwh_in_hour,56174870,980,B12
+Residential,2017,winter,20,season_kwh_in_hour,59129052,980,B12
+Residential,2017,winter,21,season_kwh_in_hour,60139693,980,B12
+Residential,2017,winter,22,season_kwh_in_hour,58818085,980,B12
+Residential,2017,winter,23,season_kwh_in_hour,54931004,980,B12
+Residential,2017,winter,24,season_kwh_in_hour,49255866,980,B12
+Residential,2018,winter,1,season_kwh_in_hour,48322968,980,B12
+Residential,2018,winter,2,season_kwh_in_hour,44824595,980,B12
+Residential,2018,winter,3,season_kwh_in_hour,42725571,980,B12
+Residential,2018,winter,4,season_kwh_in_hour,42103638,980,B12
+Residential,2018,winter,5,season_kwh_in_hour,42414605,980,B12
+Residential,2018,winter,6,season_kwh_in_hour,44435887,980,B12
+Residential,2018,winter,7,season_kwh_in_hour,49333609,980,B12
+Residential,2018,winter,8,season_kwh_in_hour,55475197,980,B12
+Residential,2018,winter,9,season_kwh_in_hour,55319713,980,B12
+Residential,2018,winter,10,season_kwh_in_hour,52287790,980,B12
+Residential,2018,winter,11,season_kwh_in_hour,50577475,980,B12
+Residential,2018,winter,12,season_kwh_in_hour,49722317,980,B12
+Residential,2018,winter,13,season_kwh_in_hour,49100384,980,B12
+Residential,2018,winter,14,season_kwh_in_hour,48400709,980,B12
+Residential,2018,winter,15,season_kwh_in_hour,48089743,980,B12
+Residential,2018,winter,16,season_kwh_in_hour,48633934,980,B12
+Residential,2018,winter,17,season_kwh_in_hour,51354891,980,B12
+Residential,2018,winter,18,season_kwh_in_hour,56097130,980,B12
+Residential,2018,winter,19,season_kwh_in_hour,61072593,980,B12
+Residential,2018,winter,20,season_kwh_in_hour,63949033,980,B12
+Residential,2018,winter,21,season_kwh_in_hour,64804191,980,B12
+Residential,2018,winter,22,season_kwh_in_hour,63327100,980,B12
+Residential,2018,winter,23,season_kwh_in_hour,59284536,980,B12
+Residential,2018,winter,24,season_kwh_in_hour,53531656,980,B12
+Residential,2019,winter,1,season_kwh_in_hour,47623292,980,B12
+Residential,2019,winter,2,season_kwh_in_hour,44124919,980,B12
+Residential,2019,winter,3,season_kwh_in_hour,42103637,980,B12
+Residential,2019,winter,4,season_kwh_in_hour,41481704,980,B12
+Residential,2019,winter,5,season_kwh_in_hour,41792671,980,B12
+Residential,2019,winter,6,season_kwh_in_hour,43658469,980,B12
+Residential,2019,winter,7,season_kwh_in_hour,48478450,980,B12
+Residential,2019,winter,8,season_kwh_in_hour,54542296,980,B12
+Residential,2019,winter,9,season_kwh_in_hour,54309071,980,B12
+Residential,2019,winter,10,season_kwh_in_hour,51277148,980,B12
+Residential,2019,winter,11,season_kwh_in_hour,49566833,980,B12
+Residential,2019,winter,12,season_kwh_in_hour,48711675,980,B12
+Residential,2019,winter,13,season_kwh_in_hour,48012000,980,B12
+Residential,2019,winter,14,season_kwh_in_hour,47390067,980,B12
+Residential,2019,winter,15,season_kwh_in_hour,47234584,980,B12
+Residential,2019,winter,16,season_kwh_in_hour,47934259,980,B12
+Residential,2019,winter,17,season_kwh_in_hour,50577474,980,B12
+Residential,2019,winter,18,season_kwh_in_hour,55475196,980,B12
+Residential,2019,winter,19,season_kwh_in_hour,60450659,980,B12
+Residential,2019,winter,20,season_kwh_in_hour,63249358,980,B12
+Residential,2019,winter,21,season_kwh_in_hour,63949032,980,B12
+Residential,2019,winter,22,season_kwh_in_hour,62549683,980,B12
+Residential,2019,winter,23,season_kwh_in_hour,58584860,980,B12
+Residential,2019,winter,24,season_kwh_in_hour,52987464,980,B12
+Residential,2020,winter,1,season_kwh_in_hour,44047184,980,B12
+Residential,2020,winter,2,season_kwh_in_hour,40548812,980,B12
+Residential,2020,winter,3,season_kwh_in_hour,38372046,980,B12
+Residential,2020,winter,4,season_kwh_in_hour,37672372,980,B12
+Residential,2020,winter,5,season_kwh_in_hour,37750113,980,B12
+Residential,2020,winter,6,season_kwh_in_hour,39149462,980,B12
+Residential,2020,winter,7,season_kwh_in_hour,42570094,980,B12
+Residential,2020,winter,8,season_kwh_in_hour,47467816,980,B12
+Residential,2020,winter,9,season_kwh_in_hour,49800064,980,B12
+Residential,2020,winter,10,season_kwh_in_hour,49255873,980,B12
+Residential,2020,winter,11,season_kwh_in_hour,48478457,980,B12
+Residential,2020,winter,12,season_kwh_in_hour,48089749,980,B12
+Residential,2020,winter,13,season_kwh_in_hour,48245232,980,B12
+Residential,2020,winter,14,season_kwh_in_hour,47545557,980,B12
+Residential,2020,winter,15,season_kwh_in_hour,46923624,980,B12
+Residential,2020,winter,16,season_kwh_in_hour,47390074,980,B12
+Residential,2020,winter,17,season_kwh_in_hour,49800064,980,B12
+Residential,2020,winter,18,season_kwh_in_hour,54464561,980,B12
+Residential,2020,winter,19,season_kwh_in_hour,58895834,980,B12
+Residential,2020,winter,20,season_kwh_in_hour,60994858,980,B12
+Residential,2020,winter,21,season_kwh_in_hour,60606149,980,B12
+Residential,2020,winter,22,season_kwh_in_hour,58273901,980,B12
+Residential,2020,winter,23,season_kwh_in_hour,54231337,980,B12
+Residential,2020,winter,24,season_kwh_in_hour,48944906,980,B12
+Residential,2021,winter,1,season_kwh_in_hour,46534914,980,B12
+Residential,2021,winter,2,season_kwh_in_hour,43114283,980,B12
+Residential,2021,winter,3,season_kwh_in_hour,41170742,980,B12
+Residential,2021,winter,4,season_kwh_in_hour,40237843,980,B12
+Residential,2021,winter,5,season_kwh_in_hour,40315584,980,B12
+Residential,2021,winter,6,season_kwh_in_hour,41714933,980,B12
+Residential,2021,winter,7,season_kwh_in_hour,44824598,980,B12
+Residential,2021,winter,8,season_kwh_in_hour,49566837,980,B12
+Residential,2021,winter,9,season_kwh_in_hour,52365535,980,B12
+Residential,2021,winter,10,season_kwh_in_hour,52210052,980,B12
+Residential,2021,winter,11,season_kwh_in_hour,50888445,980,B12
+Residential,2021,winter,12,season_kwh_in_hour,50188770,980,B12
+Residential,2021,winter,13,season_kwh_in_hour,50111028,980,B12
+Residential,2021,winter,14,season_kwh_in_hour,49255870,980,B12
+Residential,2021,winter,15,season_kwh_in_hour,48944904,980,B12
+Residential,2021,winter,16,season_kwh_in_hour,49800062,980,B12
+Residential,2021,winter,17,season_kwh_in_hour,52443277,980,B12
+Residential,2021,winter,18,season_kwh_in_hour,57030032,980,B12
+Residential,2021,winter,19,season_kwh_in_hour,61305822,980,B12
+Residential,2021,winter,20,season_kwh_in_hour,62705171,980,B12
+Residential,2021,winter,21,season_kwh_in_hour,62083238,980,B12
+Residential,2021,winter,22,season_kwh_in_hour,60061956,980,B12
+Residential,2021,winter,23,season_kwh_in_hour,56330358,980,B12
+Residential,2021,winter,24,season_kwh_in_hour,51277153,980,B12
+GS LV,2017,summer,1,max_kw_in_hour,80421,981,B12
+GS LV,2017,summer,2,max_kw_in_hour,77310,981,B12
+GS LV,2017,summer,3,max_kw_in_hour,74977,981,B12
+GS LV,2017,summer,4,max_kw_in_hour,72800,981,B12
+GS LV,2017,summer,5,max_kw_in_hour,71555,981,B12
+GS LV,2017,summer,6,max_kw_in_hour,74666,981,B12
+GS LV,2017,summer,7,max_kw_in_hour,80110,981,B12
+GS LV,2017,summer,8,max_kw_in_hour,89130,981,B12
+GS LV,2017,summer,9,max_kw_in_hour,99084,981,B12
+GS LV,2017,summer,10,max_kw_in_hour,107483,981,B12
+GS LV,2017,summer,11,max_kw_in_hour,114171,981,B12
+GS LV,2017,summer,12,max_kw_in_hour,118370,981,B12
+GS LV,2017,summer,13,max_kw_in_hour,120237,981,B12
+GS LV,2017,summer,14,max_kw_in_hour,121636,981,B12
+GS LV,2017,summer,15,max_kw_in_hour,121481,981,B12
+GS LV,2017,summer,16,max_kw_in_hour,119770,981,B12
+GS LV,2017,summer,17,max_kw_in_hour,118370,981,B12
+GS LV,2017,summer,18,max_kw_in_hour,115882,981,B12
+GS LV,2017,summer,19,max_kw_in_hour,109660,981,B12
+GS LV,2017,summer,20,max_kw_in_hour,104683,981,B12
+GS LV,2017,summer,21,max_kw_in_hour,100795,981,B12
+GS LV,2017,summer,22,max_kw_in_hour,95974,981,B12
+GS LV,2017,summer,23,max_kw_in_hour,89752,981,B12
+GS LV,2017,summer,24,max_kw_in_hour,84153,981,B12
+GS LV,2018,summer,1,max_kw_in_hour,76688,981,B12
+GS LV,2018,summer,2,max_kw_in_hour,73888,981,B12
+GS LV,2018,summer,3,max_kw_in_hour,72177,981,B12
+GS LV,2018,summer,4,max_kw_in_hour,71244,981,B12
+GS LV,2018,summer,5,max_kw_in_hour,71555,981,B12
+GS LV,2018,summer,6,max_kw_in_hour,74199,981,B12
+GS LV,2018,summer,7,max_kw_in_hour,80421,981,B12
+GS LV,2018,summer,8,max_kw_in_hour,88664,981,B12
+GS LV,2018,summer,9,max_kw_in_hour,98618,981,B12
+GS LV,2018,summer,10,max_kw_in_hour,106705,981,B12
+GS LV,2018,summer,11,max_kw_in_hour,113082,981,B12
+GS LV,2018,summer,12,max_kw_in_hour,118059,981,B12
+GS LV,2018,summer,13,max_kw_in_hour,119770,981,B12
+GS LV,2018,summer,14,max_kw_in_hour,120392,981,B12
+GS LV,2018,summer,15,max_kw_in_hour,119459,981,B12
+GS LV,2018,summer,16,max_kw_in_hour,118215,981,B12
+GS LV,2018,summer,17,max_kw_in_hour,116970,981,B12
+GS LV,2018,summer,18,max_kw_in_hour,114793,981,B12
+GS LV,2018,summer,19,max_kw_in_hour,108727,981,B12
+GS LV,2018,summer,20,max_kw_in_hour,103750,981,B12
+GS LV,2018,summer,21,max_kw_in_hour,99084,981,B12
+GS LV,2018,summer,22,max_kw_in_hour,94107,981,B12
+GS LV,2018,summer,23,max_kw_in_hour,86486,981,B12
+GS LV,2018,summer,24,max_kw_in_hour,80265,981,B12
+GS LV,2019,summer,1,max_kw_in_hour,79798,981,B12
+GS LV,2019,summer,2,max_kw_in_hour,77154,981,B12
+GS LV,2019,summer,3,max_kw_in_hour,74666,981,B12
+GS LV,2019,summer,4,max_kw_in_hour,72644,981,B12
+GS LV,2019,summer,5,max_kw_in_hour,71400,981,B12
+GS LV,2019,summer,6,max_kw_in_hour,71711,981,B12
+GS LV,2019,summer,7,max_kw_in_hour,77310,981,B12
+GS LV,2019,summer,8,max_kw_in_hour,85087,981,B12
+GS LV,2019,summer,9,max_kw_in_hour,94729,981,B12
+GS LV,2019,summer,10,max_kw_in_hour,103439,981,B12
+GS LV,2019,summer,11,max_kw_in_hour,110594,981,B12
+GS LV,2019,summer,12,max_kw_in_hour,114793,981,B12
+GS LV,2019,summer,13,max_kw_in_hour,117126,981,B12
+GS LV,2019,summer,14,max_kw_in_hour,118215,981,B12
+GS LV,2019,summer,15,max_kw_in_hour,117593,981,B12
+GS LV,2019,summer,16,max_kw_in_hour,117593,981,B12
+GS LV,2019,summer,17,max_kw_in_hour,116504,981,B12
+GS LV,2019,summer,18,max_kw_in_hour,114171,981,B12
+GS LV,2019,summer,19,max_kw_in_hour,108727,981,B12
+GS LV,2019,summer,20,max_kw_in_hour,104372,981,B12
+GS LV,2019,summer,21,max_kw_in_hour,100329,981,B12
+GS LV,2019,summer,22,max_kw_in_hour,95352,981,B12
+GS LV,2019,summer,23,max_kw_in_hour,88975,981,B12
+GS LV,2019,summer,24,max_kw_in_hour,83687,981,B12
+GS LV,2020,summer,1,max_kw_in_hour,61757,981,B12
+GS LV,2020,summer,2,max_kw_in_hour,60513,981,B12
+GS LV,2020,summer,3,max_kw_in_hour,59890,981,B12
+GS LV,2020,summer,4,max_kw_in_hour,59890,981,B12
+GS LV,2020,summer,5,max_kw_in_hour,60513,981,B12
+GS LV,2020,summer,6,max_kw_in_hour,63001,981,B12
+GS LV,2020,summer,7,max_kw_in_hour,66112,981,B12
+GS LV,2020,summer,8,max_kw_in_hour,70778,981,B12
+GS LV,2020,summer,9,max_kw_in_hour,76221,981,B12
+GS LV,2020,summer,10,max_kw_in_hour,81509,981,B12
+GS LV,2020,summer,11,max_kw_in_hour,85864,981,B12
+GS LV,2020,summer,12,max_kw_in_hour,89130,981,B12
+GS LV,2020,summer,13,max_kw_in_hour,90997,981,B12
+GS LV,2020,summer,14,max_kw_in_hour,92863,981,B12
+GS LV,2020,summer,15,max_kw_in_hour,93641,981,B12
+GS LV,2020,summer,16,max_kw_in_hour,92863,981,B12
+GS LV,2020,summer,17,max_kw_in_hour,92241,981,B12
+GS LV,2020,summer,18,max_kw_in_hour,89441,981,B12
+GS LV,2020,summer,19,max_kw_in_hour,84153,981,B12
+GS LV,2020,summer,20,max_kw_in_hour,79332,981,B12
+GS LV,2020,summer,21,max_kw_in_hour,76688,981,B12
+GS LV,2020,summer,22,max_kw_in_hour,72644,981,B12
+GS LV,2020,summer,23,max_kw_in_hour,67667,981,B12
+GS LV,2020,summer,24,max_kw_in_hour,64090,981,B12
+GS LV,2021,summer,1,max_kw_in_hour,62379,981,B12
+GS LV,2021,summer,2,max_kw_in_hour,60513,981,B12
+GS LV,2021,summer,3,max_kw_in_hour,58802,981,B12
+GS LV,2021,summer,4,max_kw_in_hour,57869,981,B12
+GS LV,2021,summer,5,max_kw_in_hour,58180,981,B12
+GS LV,2021,summer,6,max_kw_in_hour,59735,981,B12
+GS LV,2021,summer,7,max_kw_in_hour,62846,981,B12
+GS LV,2021,summer,8,max_kw_in_hour,67978,981,B12
+GS LV,2021,summer,9,max_kw_in_hour,74355,981,B12
+GS LV,2021,summer,10,max_kw_in_hour,79798,981,B12
+GS LV,2021,summer,11,max_kw_in_hour,84153,981,B12
+GS LV,2021,summer,12,max_kw_in_hour,88042,981,B12
+GS LV,2021,summer,13,max_kw_in_hour,89908,981,B12
+GS LV,2021,summer,14,max_kw_in_hour,91619,981,B12
+GS LV,2021,summer,15,max_kw_in_hour,92863,981,B12
+GS LV,2021,summer,16,max_kw_in_hour,93019,981,B12
+GS LV,2021,summer,17,max_kw_in_hour,92863,981,B12
+GS LV,2021,summer,18,max_kw_in_hour,90064,981,B12
+GS LV,2021,summer,19,max_kw_in_hour,85398,981,B12
+GS LV,2021,summer,20,max_kw_in_hour,82443,981,B12
+GS LV,2021,summer,21,max_kw_in_hour,79798,981,B12
+GS LV,2021,summer,22,max_kw_in_hour,75288,981,B12
+GS LV,2021,summer,23,max_kw_in_hour,69689,981,B12
+GS LV,2021,summer,24,max_kw_in_hour,65490,981,B12
+GS LV,2017,winter,1,max_kw_in_hour,77200,981,B12
+GS LV,2017,winter,2,max_kw_in_hour,76800,981,B12
+GS LV,2017,winter,3,max_kw_in_hour,76267,981,B12
+GS LV,2017,winter,4,max_kw_in_hour,76933,981,B12
+GS LV,2017,winter,5,max_kw_in_hour,78667,981,B12
+GS LV,2017,winter,6,max_kw_in_hour,83333,981,B12
+GS LV,2017,winter,7,max_kw_in_hour,91333,981,B12
+GS LV,2017,winter,8,max_kw_in_hour,99333,981,B12
+GS LV,2017,winter,9,max_kw_in_hour,105200,981,B12
+GS LV,2017,winter,10,max_kw_in_hour,110000,981,B12
+GS LV,2017,winter,11,max_kw_in_hour,111867,981,B12
+GS LV,2017,winter,12,max_kw_in_hour,112133,981,B12
+GS LV,2017,winter,13,max_kw_in_hour,111600,981,B12
+GS LV,2017,winter,14,max_kw_in_hour,113200,981,B12
+GS LV,2017,winter,15,max_kw_in_hour,113600,981,B12
+GS LV,2017,winter,16,max_kw_in_hour,112933,981,B12
+GS LV,2017,winter,17,max_kw_in_hour,111733,981,B12
+GS LV,2017,winter,18,max_kw_in_hour,107200,981,B12
+GS LV,2017,winter,19,max_kw_in_hour,100933,981,B12
+GS LV,2017,winter,20,max_kw_in_hour,96933,981,B12
+GS LV,2017,winter,21,max_kw_in_hour,92667,981,B12
+GS LV,2017,winter,22,max_kw_in_hour,87200,981,B12
+GS LV,2017,winter,23,max_kw_in_hour,81600,981,B12
+GS LV,2017,winter,24,max_kw_in_hour,78800,981,B12
+GS LV,2018,winter,1,max_kw_in_hour,84267,981,B12
+GS LV,2018,winter,2,max_kw_in_hour,83333,981,B12
+GS LV,2018,winter,3,max_kw_in_hour,83200,981,B12
+GS LV,2018,winter,4,max_kw_in_hour,83200,981,B12
+GS LV,2018,winter,5,max_kw_in_hour,83333,981,B12
+GS LV,2018,winter,6,max_kw_in_hour,84933,981,B12
+GS LV,2018,winter,7,max_kw_in_hour,91333,981,B12
+GS LV,2018,winter,8,max_kw_in_hour,96667,981,B12
+GS LV,2018,winter,9,max_kw_in_hour,101467,981,B12
+GS LV,2018,winter,10,max_kw_in_hour,106533,981,B12
+GS LV,2018,winter,11,max_kw_in_hour,109067,981,B12
+GS LV,2018,winter,12,max_kw_in_hour,109867,981,B12
+GS LV,2018,winter,13,max_kw_in_hour,109600,981,B12
+GS LV,2018,winter,14,max_kw_in_hour,108400,981,B12
+GS LV,2018,winter,15,max_kw_in_hour,107067,981,B12
+GS LV,2018,winter,16,max_kw_in_hour,106000,981,B12
+GS LV,2018,winter,17,max_kw_in_hour,106533,981,B12
+GS LV,2018,winter,18,max_kw_in_hour,107867,981,B12
+GS LV,2018,winter,19,max_kw_in_hour,103867,981,B12
+GS LV,2018,winter,20,max_kw_in_hour,100667,981,B12
+GS LV,2018,winter,21,max_kw_in_hour,97200,981,B12
+GS LV,2018,winter,22,max_kw_in_hour,94000,981,B12
+GS LV,2018,winter,23,max_kw_in_hour,89867,981,B12
+GS LV,2018,winter,24,max_kw_in_hour,86667,981,B12
+GS LV,2019,winter,1,max_kw_in_hour,77600,981,B12
+GS LV,2019,winter,2,max_kw_in_hour,77333,981,B12
+GS LV,2019,winter,3,max_kw_in_hour,77200,981,B12
+GS LV,2019,winter,4,max_kw_in_hour,77600,981,B12
+GS LV,2019,winter,5,max_kw_in_hour,80000,981,B12
+GS LV,2019,winter,6,max_kw_in_hour,83733,981,B12
+GS LV,2019,winter,7,max_kw_in_hour,90133,981,B12
+GS LV,2019,winter,8,max_kw_in_hour,96533,981,B12
+GS LV,2019,winter,9,max_kw_in_hour,101467,981,B12
+GS LV,2019,winter,10,max_kw_in_hour,104667,981,B12
+GS LV,2019,winter,11,max_kw_in_hour,106800,981,B12
+GS LV,2019,winter,12,max_kw_in_hour,107733,981,B12
+GS LV,2019,winter,13,max_kw_in_hour,107333,981,B12
+GS LV,2019,winter,14,max_kw_in_hour,106000,981,B12
+GS LV,2019,winter,15,max_kw_in_hour,106133,981,B12
+GS LV,2019,winter,16,max_kw_in_hour,105867,981,B12
+GS LV,2019,winter,17,max_kw_in_hour,105333,981,B12
+GS LV,2019,winter,18,max_kw_in_hour,103600,981,B12
+GS LV,2019,winter,19,max_kw_in_hour,97733,981,B12
+GS LV,2019,winter,20,max_kw_in_hour,94533,981,B12
+GS LV,2019,winter,21,max_kw_in_hour,92000,981,B12
+GS LV,2019,winter,22,max_kw_in_hour,87600,981,B12
+GS LV,2019,winter,23,max_kw_in_hour,82533,981,B12
+GS LV,2019,winter,24,max_kw_in_hour,78667,981,B12
+GS LV,2020,winter,1,max_kw_in_hour,63600,981,B12
+GS LV,2020,winter,2,max_kw_in_hour,62933,981,B12
+GS LV,2020,winter,3,max_kw_in_hour,62667,981,B12
+GS LV,2020,winter,4,max_kw_in_hour,63867,981,B12
+GS LV,2020,winter,5,max_kw_in_hour,66267,981,B12
+GS LV,2020,winter,6,max_kw_in_hour,70800,981,B12
+GS LV,2020,winter,7,max_kw_in_hour,78000,981,B12
+GS LV,2020,winter,8,max_kw_in_hour,84000,981,B12
+GS LV,2020,winter,9,max_kw_in_hour,88400,981,B12
+GS LV,2020,winter,10,max_kw_in_hour,91733,981,B12
+GS LV,2020,winter,11,max_kw_in_hour,92933,981,B12
+GS LV,2020,winter,12,max_kw_in_hour,93067,981,B12
+GS LV,2020,winter,13,max_kw_in_hour,91333,981,B12
+GS LV,2020,winter,14,max_kw_in_hour,89467,981,B12
+GS LV,2020,winter,15,max_kw_in_hour,87333,981,B12
+GS LV,2020,winter,16,max_kw_in_hour,85600,981,B12
+GS LV,2020,winter,17,max_kw_in_hour,85467,981,B12
+GS LV,2020,winter,18,max_kw_in_hour,86000,981,B12
+GS LV,2020,winter,19,max_kw_in_hour,82400,981,B12
+GS LV,2020,winter,20,max_kw_in_hour,80400,981,B12
+GS LV,2020,winter,21,max_kw_in_hour,77067,981,B12
+GS LV,2020,winter,22,max_kw_in_hour,73067,981,B12
+GS LV,2020,winter,23,max_kw_in_hour,68533,981,B12
+GS LV,2020,winter,24,max_kw_in_hour,65200,981,B12
+GS LV,2021,winter,1,max_kw_in_hour,58533,981,B12
+GS LV,2021,winter,2,max_kw_in_hour,58267,981,B12
+GS LV,2021,winter,3,max_kw_in_hour,58133,981,B12
+GS LV,2021,winter,4,max_kw_in_hour,58267,981,B12
+GS LV,2021,winter,5,max_kw_in_hour,58667,981,B12
+GS LV,2021,winter,6,max_kw_in_hour,61067,981,B12
+GS LV,2021,winter,7,max_kw_in_hour,66267,981,B12
+GS LV,2021,winter,8,max_kw_in_hour,70800,981,B12
+GS LV,2021,winter,9,max_kw_in_hour,73867,981,B12
+GS LV,2021,winter,10,max_kw_in_hour,75200,981,B12
+GS LV,2021,winter,11,max_kw_in_hour,76933,981,B12
+GS LV,2021,winter,12,max_kw_in_hour,77733,981,B12
+GS LV,2021,winter,13,max_kw_in_hour,78000,981,B12
+GS LV,2021,winter,14,max_kw_in_hour,77467,981,B12
+GS LV,2021,winter,15,max_kw_in_hour,78000,981,B12
+GS LV,2021,winter,16,max_kw_in_hour,78133,981,B12
+GS LV,2021,winter,17,max_kw_in_hour,78267,981,B12
+GS LV,2021,winter,18,max_kw_in_hour,74533,981,B12
+GS LV,2021,winter,19,max_kw_in_hour,71600,981,B12
+GS LV,2021,winter,20,max_kw_in_hour,70000,981,B12
+GS LV,2021,winter,21,max_kw_in_hour,68800,981,B12
+GS LV,2021,winter,22,max_kw_in_hour,66533,981,B12
+GS LV,2021,winter,23,max_kw_in_hour,63067,981,B12
+GS LV,2021,winter,24,max_kw_in_hour,60133,981,B12
+GS LV,2017,summer,1,season_kwh_in_hour,9044481,981,B12
+GS LV,2017,summer,2,season_kwh_in_hour,8742296,981,B12
+GS LV,2017,summer,3,season_kwh_in_hour,8493438,981,B12
+GS LV,2017,summer,4,season_kwh_in_hour,8351234,981,B12
+GS LV,2017,summer,5,season_kwh_in_hour,8404560,981,B12
+GS LV,2017,summer,6,season_kwh_in_hour,8777847,981,B12
+GS LV,2017,summer,7,season_kwh_in_hour,9399992,981,B12
+GS LV,2017,summer,8,season_kwh_in_hour,10288771,981,B12
+GS LV,2017,summer,9,season_kwh_in_hour,11319754,981,B12
+GS LV,2017,summer,10,season_kwh_in_hour,12332961,981,B12
+GS LV,2017,summer,11,season_kwh_in_hour,13186188,981,B12
+GS LV,2017,summer,12,season_kwh_in_hour,13772782,981,B12
+GS LV,2017,summer,13,season_kwh_in_hour,14110518,981,B12
+GS LV,2017,summer,14,season_kwh_in_hour,14234947,981,B12
+GS LV,2017,summer,15,season_kwh_in_hour,14181620,981,B12
+GS LV,2017,summer,16,season_kwh_in_hour,14092742,981,B12
+GS LV,2017,summer,17,season_kwh_in_hour,13986089,981,B12
+GS LV,2017,summer,18,season_kwh_in_hour,13666129,981,B12
+GS LV,2017,summer,19,season_kwh_in_hour,12955106,981,B12
+GS LV,2017,summer,20,season_kwh_in_hour,12439614,981,B12
+GS LV,2017,summer,21,season_kwh_in_hour,11924123,981,B12
+GS LV,2017,summer,22,season_kwh_in_hour,11195325,981,B12
+GS LV,2017,summer,23,season_kwh_in_hour,10270995,981,B12
+GS LV,2017,summer,24,season_kwh_in_hour,9542197,981,B12
+GS LV,2018,summer,1,season_kwh_in_hour,9097805,981,B12
+GS LV,2018,summer,2,season_kwh_in_hour,8777845,981,B12
+GS LV,2018,summer,3,season_kwh_in_hour,8564538,981,B12
+GS LV,2018,summer,4,season_kwh_in_hour,8422334,981,B12
+GS LV,2018,summer,5,season_kwh_in_hour,8493436,981,B12
+GS LV,2018,summer,6,season_kwh_in_hour,8866723,981,B12
+GS LV,2018,summer,7,season_kwh_in_hour,9613297,981,B12
+GS LV,2018,summer,8,season_kwh_in_hour,10466524,981,B12
+GS LV,2018,summer,9,season_kwh_in_hour,11479732,981,B12
+GS LV,2018,summer,10,season_kwh_in_hour,12510715,981,B12
+GS LV,2018,summer,11,season_kwh_in_hour,13328391,981,B12
+GS LV,2018,summer,12,season_kwh_in_hour,13897209,981,B12
+GS LV,2018,summer,13,season_kwh_in_hour,14199394,981,B12
+GS LV,2018,summer,14,season_kwh_in_hour,14306047,981,B12
+GS LV,2018,summer,15,season_kwh_in_hour,14252720,981,B12
+GS LV,2018,summer,16,season_kwh_in_hour,14163843,981,B12
+GS LV,2018,summer,17,season_kwh_in_hour,14057189,981,B12
+GS LV,2018,summer,18,season_kwh_in_hour,13790556,981,B12
+GS LV,2018,summer,19,season_kwh_in_hour,13097308,981,B12
+GS LV,2018,summer,20,season_kwh_in_hour,12599592,981,B12
+GS LV,2018,summer,21,season_kwh_in_hour,12048550,981,B12
+GS LV,2018,summer,22,season_kwh_in_hour,11319751,981,B12
+GS LV,2018,summer,23,season_kwh_in_hour,10377646,981,B12
+GS LV,2018,summer,24,season_kwh_in_hour,9595521,981,B12
+GS LV,2019,summer,1,season_kwh_in_hour,8795621,981,B12
+GS LV,2019,summer,2,season_kwh_in_hour,8475660,981,B12
+GS LV,2019,summer,3,season_kwh_in_hour,8262353,981,B12
+GS LV,2019,summer,4,season_kwh_in_hour,8120149,981,B12
+GS LV,2019,summer,5,season_kwh_in_hour,8173476,981,B12
+GS LV,2019,summer,6,season_kwh_in_hour,8528987,981,B12
+GS LV,2019,summer,7,season_kwh_in_hour,9222234,981,B12
+GS LV,2019,summer,8,season_kwh_in_hour,10039910,981,B12
+GS LV,2019,summer,9,season_kwh_in_hour,11035342,981,B12
+GS LV,2019,summer,10,season_kwh_in_hour,12048550,981,B12
+GS LV,2019,summer,11,season_kwh_in_hour,12884001,981,B12
+GS LV,2019,summer,12,season_kwh_in_hour,13452820,981,B12
+GS LV,2019,summer,13,season_kwh_in_hour,13790555,981,B12
+GS LV,2019,summer,14,season_kwh_in_hour,13932760,981,B12
+GS LV,2019,summer,15,season_kwh_in_hour,13932760,981,B12
+GS LV,2019,summer,16,season_kwh_in_hour,13861658,981,B12
+GS LV,2019,summer,17,season_kwh_in_hour,13772780,981,B12
+GS LV,2019,summer,18,season_kwh_in_hour,13488371,981,B12
+GS LV,2019,summer,19,season_kwh_in_hour,12812899,981,B12
+GS LV,2019,summer,20,season_kwh_in_hour,12332959,981,B12
+GS LV,2019,summer,21,season_kwh_in_hour,11764141,981,B12
+GS LV,2019,summer,22,season_kwh_in_hour,11035342,981,B12
+GS LV,2019,summer,23,season_kwh_in_hour,10039910,981,B12
+GS LV,2019,summer,24,season_kwh_in_hour,9293336,981,B12
+GS LV,2020,summer,1,season_kwh_in_hour,7266924,981,B12
+GS LV,2020,summer,2,season_kwh_in_hour,7106944,981,B12
+GS LV,2020,summer,3,season_kwh_in_hour,7000290,981,B12
+GS LV,2020,summer,4,season_kwh_in_hour,6964739,981,B12
+GS LV,2020,summer,5,season_kwh_in_hour,7018066,981,B12
+GS LV,2020,summer,6,season_kwh_in_hour,7249148,981,B12
+GS LV,2020,summer,7,season_kwh_in_hour,7640211,981,B12
+GS LV,2020,summer,8,season_kwh_in_hour,8244580,981,B12
+GS LV,2020,summer,9,season_kwh_in_hour,8902276,981,B12
+GS LV,2020,summer,10,season_kwh_in_hour,9542197,981,B12
+GS LV,2020,summer,11,season_kwh_in_hour,10111015,981,B12
+GS LV,2020,summer,12,season_kwh_in_hour,10573180,981,B12
+GS LV,2020,summer,13,season_kwh_in_hour,10822038,981,B12
+GS LV,2020,summer,14,season_kwh_in_hour,10946467,981,B12
+GS LV,2020,summer,15,season_kwh_in_hour,10964242,981,B12
+GS LV,2020,summer,16,season_kwh_in_hour,10964242,981,B12
+GS LV,2020,summer,17,season_kwh_in_hour,10875364,981,B12
+GS LV,2020,summer,18,season_kwh_in_hour,10573180,981,B12
+GS LV,2020,summer,19,season_kwh_in_hour,10039913,981,B12
+GS LV,2020,summer,20,season_kwh_in_hour,9631074,981,B12
+GS LV,2020,summer,21,season_kwh_in_hour,9204461,981,B12
+GS LV,2020,summer,22,season_kwh_in_hour,8671194,981,B12
+GS LV,2020,summer,23,season_kwh_in_hour,8013498,981,B12
+GS LV,2020,summer,24,season_kwh_in_hour,7569108,981,B12
+GS LV,2021,summer,1,season_kwh_in_hour,7338024,981,B12
+GS LV,2021,summer,2,season_kwh_in_hour,7124718,981,B12
+GS LV,2021,summer,3,season_kwh_in_hour,6964737,981,B12
+GS LV,2021,summer,4,season_kwh_in_hour,6875860,981,B12
+GS LV,2021,summer,5,season_kwh_in_hour,6911411,981,B12
+GS LV,2021,summer,6,season_kwh_in_hour,7142493,981,B12
+GS LV,2021,summer,7,season_kwh_in_hour,7586882,981,B12
+GS LV,2021,summer,8,season_kwh_in_hour,8209027,981,B12
+GS LV,2021,summer,9,season_kwh_in_hour,8920050,981,B12
+GS LV,2021,summer,10,season_kwh_in_hour,9613297,981,B12
+GS LV,2021,summer,11,season_kwh_in_hour,10235442,981,B12
+GS LV,2021,summer,12,season_kwh_in_hour,10733158,981,B12
+GS LV,2021,summer,13,season_kwh_in_hour,10982016,981,B12
+GS LV,2021,summer,14,season_kwh_in_hour,11124221,981,B12
+GS LV,2021,summer,15,season_kwh_in_hour,11177547,981,B12
+GS LV,2021,summer,16,season_kwh_in_hour,11177547,981,B12
+GS LV,2021,summer,17,season_kwh_in_hour,11106445,981,B12
+GS LV,2021,summer,18,season_kwh_in_hour,10822036,981,B12
+GS LV,2021,summer,19,season_kwh_in_hour,10270993,981,B12
+GS LV,2021,summer,20,season_kwh_in_hour,9915482,981,B12
+GS LV,2021,summer,21,season_kwh_in_hour,9524419,981,B12
+GS LV,2021,summer,22,season_kwh_in_hour,8991152,981,B12
+GS LV,2021,summer,23,season_kwh_in_hour,8280130,981,B12
+GS LV,2021,summer,24,season_kwh_in_hour,7693536,981,B12
+GS LV,2017,winter,1,season_kwh_in_hour,11768019,981,B12
+GS LV,2017,winter,2,season_kwh_in_hour,11501555,981,B12
+GS LV,2017,winter,3,season_kwh_in_hour,11279501,981,B12
+GS LV,2017,winter,4,season_kwh_in_hour,11279501,981,B12
+GS LV,2017,winter,5,season_kwh_in_hour,11434938,981,B12
+GS LV,2017,winter,6,season_kwh_in_hour,12078894,981,B12
+GS LV,2017,winter,7,season_kwh_in_hour,13144752,981,B12
+GS LV,2017,winter,8,season_kwh_in_hour,14210609,981,B12
+GS LV,2017,winter,9,season_kwh_in_hour,15232056,981,B12
+GS LV,2017,winter,10,season_kwh_in_hour,16142476,981,B12
+GS LV,2017,winter,11,season_kwh_in_hour,16764226,981,B12
+GS LV,2017,winter,12,season_kwh_in_hour,17097307,981,B12
+GS LV,2017,winter,13,season_kwh_in_hour,17163923,981,B12
+GS LV,2017,winter,14,season_kwh_in_hour,17075101,981,B12
+GS LV,2017,winter,15,season_kwh_in_hour,16919664,981,B12
+GS LV,2017,winter,16,season_kwh_in_hour,16697610,981,B12
+GS LV,2017,winter,17,season_kwh_in_hour,16608789,981,B12
+GS LV,2017,winter,18,season_kwh_in_hour,16497762,981,B12
+GS LV,2017,winter,19,season_kwh_in_hour,15876012,981,B12
+GS LV,2017,winter,20,season_kwh_in_hour,15343083,981,B12
+GS LV,2017,winter,21,season_kwh_in_hour,14787949,981,B12
+GS LV,2017,winter,22,season_kwh_in_hour,14010761,981,B12
+GS LV,2017,winter,23,season_kwh_in_hour,13055930,981,B12
+GS LV,2017,winter,24,season_kwh_in_hour,12278742,981,B12
+GS LV,2018,winter,1,season_kwh_in_hour,11656990,981,B12
+GS LV,2018,winter,2,season_kwh_in_hour,11434936,981,B12
+GS LV,2018,winter,3,season_kwh_in_hour,11257293,981,B12
+GS LV,2018,winter,4,season_kwh_in_hour,11279498,981,B12
+GS LV,2018,winter,5,season_kwh_in_hour,11501552,981,B12
+GS LV,2018,winter,6,season_kwh_in_hour,12101097,981,B12
+GS LV,2018,winter,7,season_kwh_in_hour,13122544,981,B12
+GS LV,2018,winter,8,season_kwh_in_hour,14099580,981,B12
+GS LV,2018,winter,9,season_kwh_in_hour,15076616,981,B12
+GS LV,2018,winter,10,season_kwh_in_hour,15942625,981,B12
+GS LV,2018,winter,11,season_kwh_in_hour,16519965,981,B12
+GS LV,2018,winter,12,season_kwh_in_hour,16830840,981,B12
+GS LV,2018,winter,13,season_kwh_in_hour,16875251,981,B12
+GS LV,2018,winter,14,season_kwh_in_hour,16786429,981,B12
+GS LV,2018,winter,15,season_kwh_in_hour,16608786,981,B12
+GS LV,2018,winter,16,season_kwh_in_hour,16408938,981,B12
+GS LV,2018,winter,17,season_kwh_in_hour,16364527,981,B12
+GS LV,2018,winter,18,season_kwh_in_hour,16297911,981,B12
+GS LV,2018,winter,19,season_kwh_in_hour,15653955,981,B12
+GS LV,2018,winter,20,season_kwh_in_hour,15187643,981,B12
+GS LV,2018,winter,21,season_kwh_in_hour,14676919,981,B12
+GS LV,2018,winter,22,season_kwh_in_hour,13921937,981,B12
+GS LV,2018,winter,23,season_kwh_in_hour,12944901,981,B12
+GS LV,2018,winter,24,season_kwh_in_hour,12145508,981,B12
+GS LV,2019,winter,1,season_kwh_in_hour,11346116,981,B12
+GS LV,2019,winter,2,season_kwh_in_hour,11124062,981,B12
+GS LV,2019,winter,3,season_kwh_in_hour,10924214,981,B12
+GS LV,2019,winter,4,season_kwh_in_hour,10968625,981,B12
+GS LV,2019,winter,5,season_kwh_in_hour,11146268,981,B12
+GS LV,2019,winter,6,season_kwh_in_hour,11701402,981,B12
+GS LV,2019,winter,7,season_kwh_in_hour,12767259,981,B12
+GS LV,2019,winter,8,season_kwh_in_hour,13744295,981,B12
+GS LV,2019,winter,9,season_kwh_in_hour,14676921,981,B12
+GS LV,2019,winter,10,season_kwh_in_hour,15498519,981,B12
+GS LV,2019,winter,11,season_kwh_in_hour,16053653,981,B12
+GS LV,2019,winter,12,season_kwh_in_hour,16364529,981,B12
+GS LV,2019,winter,13,season_kwh_in_hour,16408939,981,B12
+GS LV,2019,winter,14,season_kwh_in_hour,16320118,981,B12
+GS LV,2019,winter,15,season_kwh_in_hour,16142475,981,B12
+GS LV,2019,winter,16,season_kwh_in_hour,15942627,981,B12
+GS LV,2019,winter,17,season_kwh_in_hour,15898216,981,B12
+GS LV,2019,winter,18,season_kwh_in_hour,15853805,981,B12
+GS LV,2019,winter,19,season_kwh_in_hour,15209850,981,B12
+GS LV,2019,winter,20,season_kwh_in_hour,14810153,981,B12
+GS LV,2019,winter,21,season_kwh_in_hour,14299430,981,B12
+GS LV,2019,winter,22,season_kwh_in_hour,13588858,981,B12
+GS LV,2019,winter,23,season_kwh_in_hour,12611822,981,B12
+GS LV,2019,winter,24,season_kwh_in_hour,11856839,981,B12
+GS LV,2020,winter,1,season_kwh_in_hour,9636302,981,B12
+GS LV,2020,winter,2,season_kwh_in_hour,9503069,981,B12
+GS LV,2020,winter,3,season_kwh_in_hour,9414248,981,B12
+GS LV,2020,winter,4,season_kwh_in_hour,9480864,981,B12
+GS LV,2020,winter,5,season_kwh_in_hour,9658507,981,B12
+GS LV,2020,winter,6,season_kwh_in_hour,10102614,981,B12
+GS LV,2020,winter,7,season_kwh_in_hour,10879802,981,B12
+GS LV,2020,winter,8,season_kwh_in_hour,11590374,981,B12
+GS LV,2020,winter,9,season_kwh_in_hour,12212124,981,B12
+GS LV,2020,winter,10,season_kwh_in_hour,12700642,981,B12
+GS LV,2020,winter,11,season_kwh_in_hour,13033723,981,B12
+GS LV,2020,winter,12,season_kwh_in_hour,13211365,981,B12
+GS LV,2020,winter,13,season_kwh_in_hour,13211365,981,B12
+GS LV,2020,winter,14,season_kwh_in_hour,13100339,981,B12
+GS LV,2020,winter,15,season_kwh_in_hour,12944901,981,B12
+GS LV,2020,winter,16,season_kwh_in_hour,12811669,981,B12
+GS LV,2020,winter,17,season_kwh_in_hour,12767258,981,B12
+GS LV,2020,winter,18,season_kwh_in_hour,12700642,981,B12
+GS LV,2020,winter,19,season_kwh_in_hour,12278740,981,B12
+GS LV,2020,winter,20,season_kwh_in_hour,11967865,981,B12
+GS LV,2020,winter,21,season_kwh_in_hour,11612579,981,B12
+GS LV,2020,winter,22,season_kwh_in_hour,11057445,981,B12
+GS LV,2020,winter,23,season_kwh_in_hour,10369079,981,B12
+GS LV,2020,winter,24,season_kwh_in_hour,9902766,981,B12
+GS LV,2021,winter,1,season_kwh_in_hour,9214403,981,B12
+GS LV,2021,winter,2,season_kwh_in_hour,9103376,981,B12
+GS LV,2021,winter,3,season_kwh_in_hour,9058965,981,B12
+GS LV,2021,winter,4,season_kwh_in_hour,9081171,981,B12
+GS LV,2021,winter,5,season_kwh_in_hour,9214403,981,B12
+GS LV,2021,winter,6,season_kwh_in_hour,9658510,981,B12
+GS LV,2021,winter,7,season_kwh_in_hour,10369082,981,B12
+GS LV,2021,winter,8,season_kwh_in_hour,11079653,981,B12
+GS LV,2021,winter,9,season_kwh_in_hour,11656993,981,B12
+GS LV,2021,winter,10,season_kwh_in_hour,12123306,981,B12
+GS LV,2021,winter,11,season_kwh_in_hour,12478591,981,B12
+GS LV,2021,winter,12,season_kwh_in_hour,12678440,981,B12
+GS LV,2021,winter,13,season_kwh_in_hour,12700645,981,B12
+GS LV,2021,winter,14,season_kwh_in_hour,12611824,981,B12
+GS LV,2021,winter,15,season_kwh_in_hour,12523002,981,B12
+GS LV,2021,winter,16,season_kwh_in_hour,12434181,981,B12
+GS LV,2021,winter,17,season_kwh_in_hour,12411975,981,B12
+GS LV,2021,winter,18,season_kwh_in_hour,12300949,981,B12
+GS LV,2021,winter,19,season_kwh_in_hour,11879047,981,B12
+GS LV,2021,winter,20,season_kwh_in_hour,11590377,981,B12
+GS LV,2021,winter,21,season_kwh_in_hour,11257296,981,B12
+GS LV,2021,winter,22,season_kwh_in_hour,10724368,981,B12
+GS LV,2021,winter,23,season_kwh_in_hour,9991591,981,B12
+GS LV,2021,winter,24,season_kwh_in_hour,9480867,981,B12
+MGT LV,2019,summer,1,max_kw_in_hour,367886,982,B12
+MGT LV,2019,summer,2,max_kw_in_hour,361665,982,B12
+MGT LV,2019,summer,3,max_kw_in_hour,356999,982,B12
+MGT LV,2019,summer,4,max_kw_in_hour,368664,982,B12
+MGT LV,2019,summer,5,max_kw_in_hour,387327,982,B12
+MGT LV,2019,summer,6,max_kw_in_hour,416101,982,B12
+MGT LV,2019,summer,7,max_kw_in_hour,457317,982,B12
+MGT LV,2019,summer,8,max_kw_in_hour,493089,982,B12
+MGT LV,2019,summer,9,max_kw_in_hour,526528,982,B12
+MGT LV,2019,summer,10,max_kw_in_hour,553746,982,B12
+MGT LV,2019,summer,11,max_kw_in_hour,570077,982,B12
+MGT LV,2019,summer,12,max_kw_in_hour,576298,982,B12
+MGT LV,2019,summer,13,max_kw_in_hour,576298,982,B12
+MGT LV,2019,summer,14,max_kw_in_hour,577853,982,B12
+MGT LV,2019,summer,15,max_kw_in_hour,573187,982,B12
+MGT LV,2019,summer,16,max_kw_in_hour,575520,982,B12
+MGT LV,2019,summer,17,max_kw_in_hour,570854,982,B12
+MGT LV,2019,summer,18,max_kw_in_hour,540526,982,B12
+MGT LV,2019,summer,19,max_kw_in_hour,500865,982,B12
+MGT LV,2019,summer,20,max_kw_in_hour,467426,982,B12
+MGT LV,2019,summer,21,max_kw_in_hour,433987,982,B12
+MGT LV,2019,summer,22,max_kw_in_hour,411435,982,B12
+MGT LV,2019,summer,23,max_kw_in_hour,386550,982,B12
+MGT LV,2019,summer,24,max_kw_in_hour,370219,982,B12
+MGT LV,2020,summer,1,max_kw_in_hour,321227,982,B12
+MGT LV,2020,summer,2,max_kw_in_hour,321227,982,B12
+MGT LV,2020,summer,3,max_kw_in_hour,323560,982,B12
+MGT LV,2020,summer,4,max_kw_in_hour,329781,982,B12
+MGT LV,2020,summer,5,max_kw_in_hour,343001,982,B12
+MGT LV,2020,summer,6,max_kw_in_hour,367886,982,B12
+MGT LV,2020,summer,7,max_kw_in_hour,402103,982,B12
+MGT LV,2020,summer,8,max_kw_in_hour,426988,982,B12
+MGT LV,2020,summer,9,max_kw_in_hour,445652,982,B12
+MGT LV,2020,summer,10,max_kw_in_hour,456539,982,B12
+MGT LV,2020,summer,11,max_kw_in_hour,461205,982,B12
+MGT LV,2020,summer,12,max_kw_in_hour,468981,982,B12
+MGT LV,2020,summer,13,max_kw_in_hour,477536,982,B12
+MGT LV,2020,summer,14,max_kw_in_hour,479869,982,B12
+MGT LV,2020,summer,15,max_kw_in_hour,483757,982,B12
+MGT LV,2020,summer,16,max_kw_in_hour,478313,982,B12
+MGT LV,2020,summer,17,max_kw_in_hour,468204,982,B12
+MGT LV,2020,summer,18,max_kw_in_hour,446429,982,B12
+MGT LV,2020,summer,19,max_kw_in_hour,407547,982,B12
+MGT LV,2020,summer,20,max_kw_in_hour,378773,982,B12
+MGT LV,2020,summer,21,max_kw_in_hour,354666,982,B12
+MGT LV,2020,summer,22,max_kw_in_hour,341446,982,B12
+MGT LV,2020,summer,23,max_kw_in_hour,331336,982,B12
+MGT LV,2020,summer,24,max_kw_in_hour,324337,982,B12
+MGT LV,2021,summer,1,max_kw_in_hour,330559,982,B12
+MGT LV,2021,summer,2,max_kw_in_hour,325893,982,B12
+MGT LV,2021,summer,3,max_kw_in_hour,324337,982,B12
+MGT LV,2021,summer,4,max_kw_in_hour,327448,982,B12
+MGT LV,2021,summer,5,max_kw_in_hour,337558,982,B12
+MGT LV,2021,summer,6,max_kw_in_hour,360110,982,B12
+MGT LV,2021,summer,7,max_kw_in_hour,402881,982,B12
+MGT LV,2021,summer,8,max_kw_in_hour,433209,982,B12
+MGT LV,2021,summer,9,max_kw_in_hour,452651,982,B12
+MGT LV,2021,summer,10,max_kw_in_hour,469759,982,B12
+MGT LV,2021,summer,11,max_kw_in_hour,482979,982,B12
+MGT LV,2021,summer,12,max_kw_in_hour,490756,982,B12
+MGT LV,2021,summer,13,max_kw_in_hour,496199,982,B12
+MGT LV,2021,summer,14,max_kw_in_hour,496977,982,B12
+MGT LV,2021,summer,15,max_kw_in_hour,493866,982,B12
+MGT LV,2021,summer,16,max_kw_in_hour,491533,982,B12
+MGT LV,2021,summer,17,max_kw_in_hour,487645,982,B12
+MGT LV,2021,summer,18,max_kw_in_hour,473647,982,B12
+MGT LV,2021,summer,19,max_kw_in_hour,433209,982,B12
+MGT LV,2021,summer,20,max_kw_in_hour,407547,982,B12
+MGT LV,2021,summer,21,max_kw_in_hour,384217,982,B12
+MGT LV,2021,summer,22,max_kw_in_hour,366331,982,B12
+MGT LV,2021,summer,23,max_kw_in_hour,350000,982,B12
+MGT LV,2021,summer,24,max_kw_in_hour,338335,982,B12
+MGT LV,2019,winter,1,max_kw_in_hour,368039,982,B12
+MGT LV,2019,winter,2,max_kw_in_hour,368705,982,B12
+MGT LV,2019,winter,3,max_kw_in_hour,370704,982,B12
+MGT LV,2019,winter,4,max_kw_in_hour,376700,982,B12
+MGT LV,2019,winter,5,max_kw_in_hour,393357,982,B12
+MGT LV,2019,winter,6,max_kw_in_hour,422007,982,B12
+MGT LV,2019,winter,7,max_kw_in_hour,461317,982,B12
+MGT LV,2019,winter,8,max_kw_in_hour,489966,982,B12
+MGT LV,2019,winter,9,max_kw_in_hour,502625,982,B12
+MGT LV,2019,winter,10,max_kw_in_hour,509954,982,B12
+MGT LV,2019,winter,11,max_kw_in_hour,513286,982,B12
+MGT LV,2019,winter,12,max_kw_in_hour,520615,982,B12
+MGT LV,2019,winter,13,max_kw_in_hour,525945,982,B12
+MGT LV,2019,winter,14,max_kw_in_hour,529276,982,B12
+MGT LV,2019,winter,15,max_kw_in_hour,531275,982,B12
+MGT LV,2019,winter,16,max_kw_in_hour,529942,982,B12
+MGT LV,2019,winter,17,max_kw_in_hour,523280,982,B12
+MGT LV,2019,winter,18,max_kw_in_hour,510621,982,B12
+MGT LV,2019,winter,19,max_kw_in_hour,459984,982,B12
+MGT LV,2019,winter,20,max_kw_in_hour,430668,982,B12
+MGT LV,2019,winter,21,max_kw_in_hour,413345,982,B12
+MGT LV,2019,winter,22,max_kw_in_hour,400020,982,B12
+MGT LV,2019,winter,23,max_kw_in_hour,386028,982,B12
+MGT LV,2019,winter,24,max_kw_in_hour,373369,982,B12
+MGT LV,2020,winter,1,max_kw_in_hour,307408,982,B12
+MGT LV,2020,winter,2,max_kw_in_hour,306076,982,B12
+MGT LV,2020,winter,3,max_kw_in_hour,308075,982,B12
+MGT LV,2020,winter,4,max_kw_in_hour,312072,982,B12
+MGT LV,2020,winter,5,max_kw_in_hour,326064,982,B12
+MGT LV,2020,winter,6,max_kw_in_hour,366706,982,B12
+MGT LV,2020,winter,7,max_kw_in_hour,425338,982,B12
+MGT LV,2020,winter,8,max_kw_in_hour,462649,982,B12
+MGT LV,2020,winter,9,max_kw_in_hour,477973,982,B12
+MGT LV,2020,winter,10,max_kw_in_hour,477973,982,B12
+MGT LV,2020,winter,11,max_kw_in_hour,471311,982,B12
+MGT LV,2020,winter,12,max_kw_in_hour,464648,982,B12
+MGT LV,2020,winter,13,max_kw_in_hour,459318,982,B12
+MGT LV,2020,winter,14,max_kw_in_hour,450656,982,B12
+MGT LV,2020,winter,15,max_kw_in_hour,441995,982,B12
+MGT LV,2020,winter,16,max_kw_in_hour,435998,982,B12
+MGT LV,2020,winter,17,max_kw_in_hour,433333,982,B12
+MGT LV,2020,winter,18,max_kw_in_hour,432667,982,B12
+MGT LV,2020,winter,19,max_kw_in_hour,399353,982,B12
+MGT LV,2020,winter,20,max_kw_in_hour,373369,982,B12
+MGT LV,2020,winter,21,max_kw_in_hour,347384,982,B12
+MGT LV,2020,winter,22,max_kw_in_hour,333393,982,B12
+MGT LV,2020,winter,23,max_kw_in_hour,318069,982,B12
+MGT LV,2020,winter,24,max_kw_in_hour,306742,982,B12
+MGT LV,2021,winter,1,max_kw_in_hour,296748,982,B12
+MGT LV,2021,winter,2,max_kw_in_hour,296082,982,B12
+MGT LV,2021,winter,3,max_kw_in_hour,297414,982,B12
+MGT LV,2021,winter,4,max_kw_in_hour,298747,982,B12
+MGT LV,2021,winter,5,max_kw_in_hour,303411,982,B12
+MGT LV,2021,winter,6,max_kw_in_hour,328063,982,B12
+MGT LV,2021,winter,7,max_kw_in_hour,374035,982,B12
+MGT LV,2021,winter,8,max_kw_in_hour,404017,982,B12
+MGT LV,2021,winter,9,max_kw_in_hour,410680,982,B12
+MGT LV,2021,winter,10,max_kw_in_hour,412679,982,B12
+MGT LV,2021,winter,11,max_kw_in_hour,412013,982,B12
+MGT LV,2021,winter,12,max_kw_in_hour,411346,982,B12
+MGT LV,2021,winter,13,max_kw_in_hour,411346,982,B12
+MGT LV,2021,winter,14,max_kw_in_hour,416677,982,B12
+MGT LV,2021,winter,15,max_kw_in_hour,416677,982,B12
+MGT LV,2021,winter,16,max_kw_in_hour,412013,982,B12
+MGT LV,2021,winter,17,max_kw_in_hour,410680,982,B12
+MGT LV,2021,winter,18,max_kw_in_hour,382697,982,B12
+MGT LV,2021,winter,19,max_kw_in_hour,345386,982,B12
+MGT LV,2021,winter,20,max_kw_in_hour,328729,982,B12
+MGT LV,2021,winter,21,max_kw_in_hour,316070,982,B12
+MGT LV,2021,winter,22,max_kw_in_hour,311406,982,B12
+MGT LV,2021,winter,23,max_kw_in_hour,306742,982,B12
+MGT LV,2021,winter,24,max_kw_in_hour,301412,982,B12
+MGT LV,2019,summer,1,season_kwh_in_hour,43533720,982,B12
+MGT LV,2019,summer,2,season_kwh_in_hour,42822697,982,B12
+MGT LV,2019,summer,3,season_kwh_in_hour,42556064,982,B12
+MGT LV,2019,summer,4,season_kwh_in_hour,42733819,982,B12
+MGT LV,2019,summer,5,season_kwh_in_hour,44244743,982,B12
+MGT LV,2019,summer,6,season_kwh_in_hour,47977612,982,B12
+MGT LV,2019,summer,7,season_kwh_in_hour,53754672,982,B12
+MGT LV,2019,summer,8,season_kwh_in_hour,58020809,982,B12
+MGT LV,2019,summer,9,season_kwh_in_hour,61575923,982,B12
+MGT LV,2019,summer,10,season_kwh_in_hour,64420014,982,B12
+MGT LV,2019,summer,11,season_kwh_in_hour,66108693,982,B12
+MGT LV,2019,summer,12,season_kwh_in_hour,67086349,982,B12
+MGT LV,2019,summer,13,season_kwh_in_hour,67619616,982,B12
+MGT LV,2019,summer,14,season_kwh_in_hour,67708494,982,B12
+MGT LV,2019,summer,15,season_kwh_in_hour,67708494,982,B12
+MGT LV,2019,summer,16,season_kwh_in_hour,67264105,982,B12
+MGT LV,2019,summer,17,season_kwh_in_hour,66553082,982,B12
+MGT LV,2019,summer,18,season_kwh_in_hour,64686647,982,B12
+MGT LV,2019,summer,19,season_kwh_in_hour,59531732,982,B12
+MGT LV,2019,summer,20,season_kwh_in_hour,55887741,982,B12
+MGT LV,2019,summer,21,season_kwh_in_hour,52332627,982,B12
+MGT LV,2019,summer,22,season_kwh_in_hour,49844047,982,B12
+MGT LV,2019,summer,23,season_kwh_in_hour,47177712,982,B12
+MGT LV,2019,summer,24,season_kwh_in_hour,44955766,982,B12
+MGT LV,2020,summer,1,season_kwh_in_hour,39800850,982,B12
+MGT LV,2020,summer,2,season_kwh_in_hour,39356461,982,B12
+MGT LV,2020,summer,3,season_kwh_in_hour,39267583,982,B12
+MGT LV,2020,summer,4,season_kwh_in_hour,39445339,982,B12
+MGT LV,2020,summer,5,season_kwh_in_hour,40245239,982,B12
+MGT LV,2020,summer,6,season_kwh_in_hour,42644941,982,B12
+MGT LV,2020,summer,7,season_kwh_in_hour,46733322,982,B12
+MGT LV,2020,summer,8,season_kwh_in_hour,50110680,982,B12
+MGT LV,2020,summer,9,season_kwh_in_hour,52599260,982,B12
+MGT LV,2020,summer,10,season_kwh_in_hour,54021305,982,B12
+MGT LV,2020,summer,11,season_kwh_in_hour,54998962,982,B12
+MGT LV,2020,summer,12,season_kwh_in_hour,55709984,982,B12
+MGT LV,2020,summer,13,season_kwh_in_hour,56243251,982,B12
+MGT LV,2020,summer,14,season_kwh_in_hour,56332129,982,B12
+MGT LV,2020,summer,15,season_kwh_in_hour,56243251,982,B12
+MGT LV,2020,summer,16,season_kwh_in_hour,56065496,982,B12
+MGT LV,2020,summer,17,season_kwh_in_hour,55354473,982,B12
+MGT LV,2020,summer,18,season_kwh_in_hour,53488038,982,B12
+MGT LV,2020,summer,19,season_kwh_in_hour,49488535,982,B12
+MGT LV,2020,summer,20,season_kwh_in_hour,46999955,982,B12
+MGT LV,2020,summer,21,season_kwh_in_hour,44689132,982,B12
+MGT LV,2020,summer,22,season_kwh_in_hour,43267086,982,B12
+MGT LV,2020,summer,23,season_kwh_in_hour,41667285,982,B12
+MGT LV,2020,summer,24,season_kwh_in_hour,40600751,982,B12
+MGT LV,2021,summer,1,season_kwh_in_hour,41400654,982,B12
+MGT LV,2021,summer,2,season_kwh_in_hour,40956265,982,B12
+MGT LV,2021,summer,3,season_kwh_in_hour,40689631,982,B12
+MGT LV,2021,summer,4,season_kwh_in_hour,40867387,982,B12
+MGT LV,2021,summer,5,season_kwh_in_hour,41845043,982,B12
+MGT LV,2021,summer,6,season_kwh_in_hour,44600256,982,B12
+MGT LV,2021,summer,7,season_kwh_in_hour,49221904,982,B12
+MGT LV,2021,summer,8,season_kwh_in_hour,52599263,982,B12
+MGT LV,2021,summer,9,season_kwh_in_hour,55087842,982,B12
+MGT LV,2021,summer,10,season_kwh_in_hour,56865399,982,B12
+MGT LV,2021,summer,11,season_kwh_in_hour,58020811,982,B12
+MGT LV,2021,summer,12,season_kwh_in_hour,58998467,982,B12
+MGT LV,2021,summer,13,season_kwh_in_hour,59442857,982,B12
+MGT LV,2021,summer,14,season_kwh_in_hour,59709490,982,B12
+MGT LV,2021,summer,15,season_kwh_in_hour,59798368,982,B12
+MGT LV,2021,summer,16,season_kwh_in_hour,59531734,982,B12
+MGT LV,2021,summer,17,season_kwh_in_hour,58998467,982,B12
+MGT LV,2021,summer,18,season_kwh_in_hour,57309788,982,B12
+MGT LV,2021,summer,19,season_kwh_in_hour,53043652,982,B12
+MGT LV,2021,summer,20,season_kwh_in_hour,50466194,982,B12
+MGT LV,2021,summer,21,season_kwh_in_hour,47888737,982,B12
+MGT LV,2021,summer,22,season_kwh_in_hour,46111180,982,B12
+MGT LV,2021,summer,23,season_kwh_in_hour,44155867,982,B12
+MGT LV,2021,summer,24,season_kwh_in_hour,42467188,982,B12
+MGT LV,2019,winter,1,season_kwh_in_hour,56193436,982,B12
+MGT LV,2019,winter,2,season_kwh_in_hour,55694696,982,B12
+MGT LV,2019,winter,3,season_kwh_in_hour,55395452,982,B12
+MGT LV,2019,winter,4,season_kwh_in_hour,56193436,982,B12
+MGT LV,2019,winter,5,season_kwh_in_hour,58088648,982,B12
+MGT LV,2019,winter,6,season_kwh_in_hour,63076046,982,B12
+MGT LV,2019,winter,7,season_kwh_in_hour,70656892,982,B12
+MGT LV,2019,winter,8,season_kwh_in_hour,76143030,982,B12
+MGT LV,2019,winter,9,season_kwh_in_hour,79334965,982,B12
+MGT LV,2019,winter,10,season_kwh_in_hour,80930932,982,B12
+MGT LV,2019,winter,11,season_kwh_in_hour,81230176,982,B12
+MGT LV,2019,winter,12,season_kwh_in_hour,81230176,982,B12
+MGT LV,2019,winter,13,season_kwh_in_hour,81030680,982,B12
+MGT LV,2019,winter,14,season_kwh_in_hour,80531940,982,B12
+MGT LV,2019,winter,15,season_kwh_in_hour,79933453,982,B12
+MGT LV,2019,winter,16,season_kwh_in_hour,79235217,982,B12
+MGT LV,2019,winter,17,season_kwh_in_hour,78437233,982,B12
+MGT LV,2019,winter,18,season_kwh_in_hour,77439753,982,B12
+MGT LV,2019,winter,19,season_kwh_in_hour,72651851,982,B12
+MGT LV,2019,winter,20,season_kwh_in_hour,68961176,982,B12
+MGT LV,2019,winter,21,season_kwh_in_hour,65370249,982,B12
+MGT LV,2019,winter,22,season_kwh_in_hour,62876550,982,B12
+MGT LV,2019,winter,23,season_kwh_in_hour,60083607,982,B12
+MGT LV,2019,winter,24,season_kwh_in_hour,57689656,982,B12
+MGT LV,2020,winter,1,season_kwh_in_hour,50906806,982,B12
+MGT LV,2020,winter,2,season_kwh_in_hour,50707310,982,B12
+MGT LV,2020,winter,3,season_kwh_in_hour,50408066,982,B12
+MGT LV,2020,winter,4,season_kwh_in_hour,51106302,982,B12
+MGT LV,2020,winter,5,season_kwh_in_hour,52502774,982,B12
+MGT LV,2020,winter,6,season_kwh_in_hour,55993953,982,B12
+MGT LV,2020,winter,7,season_kwh_in_hour,61978831,982,B12
+MGT LV,2020,winter,8,season_kwh_in_hour,66267993,982,B12
+MGT LV,2020,winter,9,season_kwh_in_hour,68462449,982,B12
+MGT LV,2020,winter,10,season_kwh_in_hour,69060937,982,B12
+MGT LV,2020,winter,11,season_kwh_in_hour,68761693,982,B12
+MGT LV,2020,winter,12,season_kwh_in_hour,68462449,982,B12
+MGT LV,2020,winter,13,season_kwh_in_hour,68163205,982,B12
+MGT LV,2020,winter,14,season_kwh_in_hour,67564717,982,B12
+MGT LV,2020,winter,15,season_kwh_in_hour,67065977,982,B12
+MGT LV,2020,winter,16,season_kwh_in_hour,66467489,982,B12
+MGT LV,2020,winter,17,season_kwh_in_hour,65968750,982,B12
+MGT LV,2020,winter,18,season_kwh_in_hour,64971270,982,B12
+MGT LV,2020,winter,19,season_kwh_in_hour,61480091,982,B12
+MGT LV,2020,winter,20,season_kwh_in_hour,58886644,982,B12
+MGT LV,2020,winter,21,season_kwh_in_hour,56492693,982,B12
+MGT LV,2020,winter,22,season_kwh_in_hour,54796977,982,B12
+MGT LV,2020,winter,23,season_kwh_in_hour,53001514,982,B12
+MGT LV,2020,winter,24,season_kwh_in_hour,51605042,982,B12
+MGT LV,2021,winter,1,season_kwh_in_hour,50906806,982,B12
+MGT LV,2021,winter,2,season_kwh_in_hour,50707310,982,B12
+MGT LV,2021,winter,3,season_kwh_in_hour,50807058,982,B12
+MGT LV,2021,winter,4,season_kwh_in_hour,51305798,982,B12
+MGT LV,2021,winter,5,season_kwh_in_hour,52502774,982,B12
+MGT LV,2021,winter,6,season_kwh_in_hour,55694709,982,B12
+MGT LV,2021,winter,7,season_kwh_in_hour,61879083,982,B12
+MGT LV,2021,winter,8,season_kwh_in_hour,66068497,982,B12
+MGT LV,2021,winter,9,season_kwh_in_hour,67963709,982,B12
+MGT LV,2021,winter,10,season_kwh_in_hour,68163205,982,B12
+MGT LV,2021,winter,11,season_kwh_in_hour,67863961,982,B12
+MGT LV,2021,winter,12,season_kwh_in_hour,67564717,982,B12
+MGT LV,2021,winter,13,season_kwh_in_hour,67265473,982,B12
+MGT LV,2021,winter,14,season_kwh_in_hour,66766733,982,B12
+MGT LV,2021,winter,15,season_kwh_in_hour,66467489,982,B12
+MGT LV,2021,winter,16,season_kwh_in_hour,66068497,982,B12
+MGT LV,2021,winter,17,season_kwh_in_hour,65769254,982,B12
+MGT LV,2021,winter,18,season_kwh_in_hour,64771774,982,B12
+MGT LV,2021,winter,19,season_kwh_in_hour,60881603,982,B12
+MGT LV,2021,winter,20,season_kwh_in_hour,58587400,982,B12
+MGT LV,2021,winter,21,season_kwh_in_hour,56293197,982,B12
+MGT LV,2021,winter,22,season_kwh_in_hour,54796977,982,B12
+MGT LV,2021,winter,23,season_kwh_in_hour,52901766,982,B12
+MGT LV,2021,winter,24,season_kwh_in_hour,51704790,982,B12
+GT LV,2019,summer,1,max_kw_in_hour,196807,983,B12
+GT LV,2019,summer,2,max_kw_in_hour,197696,983,B12
+GT LV,2019,summer,3,max_kw_in_hour,203472,983,B12
+GT LV,2019,summer,4,max_kw_in_hour,211915,983,B12
+GT LV,2019,summer,5,max_kw_in_hour,230577,983,B12
+GT LV,2019,summer,6,max_kw_in_hour,253682,983,B12
+GT LV,2019,summer,7,max_kw_in_hour,287451,983,B12
+GT LV,2019,summer,8,max_kw_in_hour,310557,983,B12
+GT LV,2019,summer,9,max_kw_in_hour,325664,983,B12
+GT LV,2019,summer,10,max_kw_in_hour,338994,983,B12
+GT LV,2019,summer,11,max_kw_in_hour,346548,983,B12
+GT LV,2019,summer,12,max_kw_in_hour,347436,983,B12
+GT LV,2019,summer,13,max_kw_in_hour,346548,983,B12
+GT LV,2019,summer,14,max_kw_in_hour,346103,983,B12
+GT LV,2019,summer,15,max_kw_in_hour,343437,983,B12
+GT LV,2019,summer,16,max_kw_in_hour,343437,983,B12
+GT LV,2019,summer,17,max_kw_in_hour,341216,983,B12
+GT LV,2019,summer,18,max_kw_in_hour,322554,983,B12
+GT LV,2019,summer,19,max_kw_in_hour,287451,983,B12
+GT LV,2019,summer,20,max_kw_in_hour,255015,983,B12
+GT LV,2019,summer,21,max_kw_in_hour,221690,983,B12
+GT LV,2019,summer,22,max_kw_in_hour,211915,983,B12
+GT LV,2019,summer,23,max_kw_in_hour,202139,983,B12
+GT LV,2019,summer,24,max_kw_in_hour,198140,983,B12
+GT LV,2020,summer,1,max_kw_in_hour,164815,983,B12
+GT LV,2020,summer,2,max_kw_in_hour,165260,983,B12
+GT LV,2020,summer,3,max_kw_in_hour,167926,983,B12
+GT LV,2020,summer,4,max_kw_in_hour,176368,983,B12
+GT LV,2020,summer,5,max_kw_in_hour,192808,983,B12
+GT LV,2020,summer,6,max_kw_in_hour,217691,983,B12
+GT LV,2020,summer,7,max_kw_in_hour,249683,983,B12
+GT LV,2020,summer,8,max_kw_in_hour,268345,983,B12
+GT LV,2020,summer,9,max_kw_in_hour,276787,983,B12
+GT LV,2020,summer,10,max_kw_in_hour,278565,983,B12
+GT LV,2020,summer,11,max_kw_in_hour,279453,983,B12
+GT LV,2020,summer,12,max_kw_in_hour,281675,983,B12
+GT LV,2020,summer,13,max_kw_in_hour,283008,983,B12
+GT LV,2020,summer,14,max_kw_in_hour,283452,983,B12
+GT LV,2020,summer,15,max_kw_in_hour,282119,983,B12
+GT LV,2020,summer,16,max_kw_in_hour,278120,983,B12
+GT LV,2020,summer,17,max_kw_in_hour,272788,983,B12
+GT LV,2020,summer,18,max_kw_in_hour,259458,983,B12
+GT LV,2020,summer,19,max_kw_in_hour,224356,983,B12
+GT LV,2020,summer,20,max_kw_in_hour,197252,983,B12
+GT LV,2020,summer,21,max_kw_in_hour,173258,983,B12
+GT LV,2020,summer,22,max_kw_in_hour,168370,983,B12
+GT LV,2020,summer,23,max_kw_in_hour,166593,983,B12
+GT LV,2020,summer,24,max_kw_in_hour,164371,983,B12
+GT LV,2021,summer,1,max_kw_in_hour,167926,983,B12
+GT LV,2021,summer,2,max_kw_in_hour,167037,983,B12
+GT LV,2021,summer,3,max_kw_in_hour,167481,983,B12
+GT LV,2021,summer,4,max_kw_in_hour,170147,983,B12
+GT LV,2021,summer,5,max_kw_in_hour,182144,983,B12
+GT LV,2021,summer,6,max_kw_in_hour,210137,983,B12
+GT LV,2021,summer,7,max_kw_in_hour,248794,983,B12
+GT LV,2021,summer,8,max_kw_in_hour,273233,983,B12
+GT LV,2021,summer,9,max_kw_in_hour,281675,983,B12
+GT LV,2021,summer,10,max_kw_in_hour,287451,983,B12
+GT LV,2021,summer,11,max_kw_in_hour,290117,983,B12
+GT LV,2021,summer,12,max_kw_in_hour,291895,983,B12
+GT LV,2021,summer,13,max_kw_in_hour,294116,983,B12
+GT LV,2021,summer,14,max_kw_in_hour,294116,983,B12
+GT LV,2021,summer,15,max_kw_in_hour,291895,983,B12
+GT LV,2021,summer,16,max_kw_in_hour,289229,983,B12
+GT LV,2021,summer,17,max_kw_in_hour,285674,983,B12
+GT LV,2021,summer,18,max_kw_in_hour,275454,983,B12
+GT LV,2021,summer,19,max_kw_in_hour,243018,983,B12
+GT LV,2021,summer,20,max_kw_in_hour,218580,983,B12
+GT LV,2021,summer,21,max_kw_in_hour,190587,983,B12
+GT LV,2021,summer,22,max_kw_in_hour,182144,983,B12
+GT LV,2021,summer,23,max_kw_in_hour,175924,983,B12
+GT LV,2021,summer,24,max_kw_in_hour,171036,983,B12
+GT LV,2019,winter,1,max_kw_in_hour,241963,983,B12
+GT LV,2019,winter,2,max_kw_in_hour,242407,983,B12
+GT LV,2019,winter,3,max_kw_in_hour,245517,983,B12
+GT LV,2019,winter,4,max_kw_in_hour,251291,983,B12
+GT LV,2019,winter,5,max_kw_in_hour,265951,983,B12
+GT LV,2019,winter,6,max_kw_in_hour,286829,983,B12
+GT LV,2019,winter,7,max_kw_in_hour,321035,983,B12
+GT LV,2019,winter,8,max_kw_in_hour,344134,983,B12
+GT LV,2019,winter,9,max_kw_in_hour,349021,983,B12
+GT LV,2019,winter,10,max_kw_in_hour,344134,983,B12
+GT LV,2019,winter,11,max_kw_in_hour,338359,983,B12
+GT LV,2019,winter,12,max_kw_in_hour,334361,983,B12
+GT LV,2019,winter,13,max_kw_in_hour,331696,983,B12
+GT LV,2019,winter,14,max_kw_in_hour,329475,983,B12
+GT LV,2019,winter,15,max_kw_in_hour,328142,983,B12
+GT LV,2019,winter,16,max_kw_in_hour,325477,983,B12
+GT LV,2019,winter,17,max_kw_in_hour,322367,983,B12
+GT LV,2019,winter,18,max_kw_in_hour,316592,983,B12
+GT LV,2019,winter,19,max_kw_in_hour,298379,983,B12
+GT LV,2019,winter,20,max_kw_in_hour,278833,983,B12
+GT LV,2019,winter,21,max_kw_in_hour,259287,983,B12
+GT LV,2019,winter,22,max_kw_in_hour,253513,983,B12
+GT LV,2019,winter,23,max_kw_in_hour,247293,983,B12
+GT LV,2019,winter,24,max_kw_in_hour,241518,983,B12
+GT LV,2020,winter,1,max_kw_in_hour,171775,983,B12
+GT LV,2020,winter,2,max_kw_in_hour,171775,983,B12
+GT LV,2020,winter,3,max_kw_in_hour,173552,983,B12
+GT LV,2020,winter,4,max_kw_in_hour,179771,983,B12
+GT LV,2020,winter,5,max_kw_in_hour,193098,983,B12
+GT LV,2020,winter,6,max_kw_in_hour,226859,983,B12
+GT LV,2020,winter,7,max_kw_in_hour,281943,983,B12
+GT LV,2020,winter,8,max_kw_in_hour,318814,983,B12
+GT LV,2020,winter,9,max_kw_in_hour,326365,983,B12
+GT LV,2020,winter,10,max_kw_in_hour,322367,983,B12
+GT LV,2020,winter,11,max_kw_in_hour,313927,983,B12
+GT LV,2020,winter,12,max_kw_in_hour,309041,983,B12
+GT LV,2020,winter,13,max_kw_in_hour,306819,983,B12
+GT LV,2020,winter,14,max_kw_in_hour,301933,983,B12
+GT LV,2020,winter,15,max_kw_in_hour,295270,983,B12
+GT LV,2020,winter,16,max_kw_in_hour,290827,983,B12
+GT LV,2020,winter,17,max_kw_in_hour,289051,983,B12
+GT LV,2020,winter,18,max_kw_in_hour,285941,983,B12
+GT LV,2020,winter,19,max_kw_in_hour,256622,983,B12
+GT LV,2020,winter,20,max_kw_in_hour,227748,983,B12
+GT LV,2020,winter,21,max_kw_in_hour,192210,983,B12
+GT LV,2020,winter,22,max_kw_in_hour,186435,983,B12
+GT LV,2020,winter,23,max_kw_in_hour,179771,983,B12
+GT LV,2020,winter,24,max_kw_in_hour,174885,983,B12
+GT LV,2021,winter,1,max_kw_in_hour,166000,983,B12
+GT LV,2021,winter,2,max_kw_in_hour,166445,983,B12
+GT LV,2021,winter,3,max_kw_in_hour,166445,983,B12
+GT LV,2021,winter,4,max_kw_in_hour,168221,983,B12
+GT LV,2021,winter,5,max_kw_in_hour,181992,983,B12
+GT LV,2021,winter,6,max_kw_in_hour,205536,983,B12
+GT LV,2021,winter,7,max_kw_in_hour,248182,983,B12
+GT LV,2021,winter,8,max_kw_in_hour,280166,983,B12
+GT LV,2021,winter,9,max_kw_in_hour,286385,983,B12
+GT LV,2021,winter,10,max_kw_in_hour,284164,983,B12
+GT LV,2021,winter,11,max_kw_in_hour,280166,983,B12
+GT LV,2021,winter,12,max_kw_in_hour,276612,983,B12
+GT LV,2021,winter,13,max_kw_in_hour,273058,983,B12
+GT LV,2021,winter,14,max_kw_in_hour,269505,983,B12
+GT LV,2021,winter,15,max_kw_in_hour,265507,983,B12
+GT LV,2021,winter,16,max_kw_in_hour,262397,983,B12
+GT LV,2021,winter,17,max_kw_in_hour,259287,983,B12
+GT LV,2021,winter,18,max_kw_in_hour,250403,983,B12
+GT LV,2021,winter,19,max_kw_in_hour,221528,983,B12
+GT LV,2021,winter,20,max_kw_in_hour,198873,983,B12
+GT LV,2021,winter,21,max_kw_in_hour,177550,983,B12
+GT LV,2021,winter,22,max_kw_in_hour,170887,983,B12
+GT LV,2021,winter,23,max_kw_in_hour,168221,983,B12
+GT LV,2021,winter,24,max_kw_in_hour,168221,983,B12
+GT LV,2019,summer,1,season_kwh_in_hour,23224562,983,B12
+GT LV,2019,summer,2,season_kwh_in_hour,22924744,983,B12
+GT LV,2019,summer,3,season_kwh_in_hour,22874774,983,B12
+GT LV,2019,summer,4,season_kwh_in_hour,23124622,983,B12
+GT LV,2019,summer,5,season_kwh_in_hour,24673682,983,B12
+GT LV,2019,summer,6,season_kwh_in_hour,27821771,983,B12
+GT LV,2019,summer,7,season_kwh_in_hour,33118556,983,B12
+GT LV,2019,summer,8,season_kwh_in_hour,36416554,983,B12
+GT LV,2019,summer,9,season_kwh_in_hour,38415340,983,B12
+GT LV,2019,summer,10,season_kwh_in_hour,39964400,983,B12
+GT LV,2019,summer,11,season_kwh_in_hour,40614006,983,B12
+GT LV,2019,summer,12,season_kwh_in_hour,40913824,983,B12
+GT LV,2019,summer,13,season_kwh_in_hour,41113702,983,B12
+GT LV,2019,summer,14,season_kwh_in_hour,40913824,983,B12
+GT LV,2019,summer,15,season_kwh_in_hour,40813884,983,B12
+GT LV,2019,summer,16,season_kwh_in_hour,40414127,983,B12
+GT LV,2019,summer,17,season_kwh_in_hour,39764521,983,B12
+GT LV,2019,summer,18,season_kwh_in_hour,38415340,983,B12
+GT LV,2019,summer,19,season_kwh_in_hour,34367797,983,B12
+GT LV,2019,summer,20,season_kwh_in_hour,30769981,983,B12
+GT LV,2019,summer,21,season_kwh_in_hour,27172165,983,B12
+GT LV,2019,summer,22,season_kwh_in_hour,25972893,983,B12
+GT LV,2019,summer,23,season_kwh_in_hour,24923530,983,B12
+GT LV,2019,summer,24,season_kwh_in_hour,23974107,983,B12
+GT LV,2020,summer,1,season_kwh_in_hour,20426263,983,B12
+GT LV,2020,summer,2,season_kwh_in_hour,20276354,983,B12
+GT LV,2020,summer,3,season_kwh_in_hour,20226384,983,B12
+GT LV,2020,summer,4,season_kwh_in_hour,20476233,983,B12
+GT LV,2020,summer,5,season_kwh_in_hour,21425656,983,B12
+GT LV,2020,summer,6,season_kwh_in_hour,23674291,983,B12
+GT LV,2020,summer,7,season_kwh_in_hour,27621895,983,B12
+GT LV,2020,summer,8,season_kwh_in_hour,30570105,983,B12
+GT LV,2020,summer,9,season_kwh_in_hour,31919286,983,B12
+GT LV,2020,summer,10,season_kwh_in_hour,32468953,983,B12
+GT LV,2020,summer,11,season_kwh_in_hour,32768771,983,B12
+GT LV,2020,summer,12,season_kwh_in_hour,32868710,983,B12
+GT LV,2020,summer,13,season_kwh_in_hour,32968649,983,B12
+GT LV,2020,summer,14,season_kwh_in_hour,32818740,983,B12
+GT LV,2020,summer,15,season_kwh_in_hour,32668831,983,B12
+GT LV,2020,summer,16,season_kwh_in_hour,32319044,983,B12
+GT LV,2020,summer,17,season_kwh_in_hour,31719408,983,B12
+GT LV,2020,summer,18,season_kwh_in_hour,30570105,983,B12
+GT LV,2020,summer,19,season_kwh_in_hour,27122198,983,B12
+GT LV,2020,summer,20,season_kwh_in_hour,24623715,983,B12
+GT LV,2020,summer,21,season_kwh_in_hour,22475019,983,B12
+GT LV,2020,summer,22,season_kwh_in_hour,21825414,983,B12
+GT LV,2020,summer,23,season_kwh_in_hour,21225778,983,B12
+GT LV,2020,summer,24,season_kwh_in_hour,20726081,983,B12
+GT LV,2021,summer,1,season_kwh_in_hour,21425651,983,B12
+GT LV,2021,summer,2,season_kwh_in_hour,21225772,983,B12
+GT LV,2021,summer,3,season_kwh_in_hour,21125833,983,B12
+GT LV,2021,summer,4,season_kwh_in_hour,21375681,983,B12
+GT LV,2021,summer,5,season_kwh_in_hour,22375074,983,B12
+GT LV,2021,summer,6,season_kwh_in_hour,24823588,983,B12
+GT LV,2021,summer,7,season_kwh_in_hour,29170949,983,B12
+GT LV,2021,summer,8,season_kwh_in_hour,32269068,983,B12
+GT LV,2021,summer,9,season_kwh_in_hour,33568280,983,B12
+GT LV,2021,summer,10,season_kwh_in_hour,34417764,983,B12
+GT LV,2021,summer,11,season_kwh_in_hour,34817521,983,B12
+GT LV,2021,summer,12,season_kwh_in_hour,35017400,983,B12
+GT LV,2021,summer,13,season_kwh_in_hour,35167309,983,B12
+GT LV,2021,summer,14,season_kwh_in_hour,35017400,983,B12
+GT LV,2021,summer,15,season_kwh_in_hour,34867491,983,B12
+GT LV,2021,summer,16,season_kwh_in_hour,34567673,983,B12
+GT LV,2021,summer,17,season_kwh_in_hour,34018007,983,B12
+GT LV,2021,summer,18,season_kwh_in_hour,32868704,983,B12
+GT LV,2021,summer,19,season_kwh_in_hour,29170949,983,B12
+GT LV,2021,summer,20,season_kwh_in_hour,26572526,983,B12
+GT LV,2021,summer,21,season_kwh_in_hour,23974104,983,B12
+GT LV,2021,summer,22,season_kwh_in_hour,23074650,983,B12
+GT LV,2021,summer,23,season_kwh_in_hour,22425044,983,B12
+GT LV,2021,summer,24,season_kwh_in_hour,21775438,983,B12
+GT LV,2019,winter,1,season_kwh_in_hour,31877778,983,B12
+GT LV,2019,winter,2,season_kwh_in_hour,31611762,983,B12
+GT LV,2019,winter,3,season_kwh_in_hour,31478754,983,B12
+GT LV,2019,winter,4,season_kwh_in_hour,32077290,983,B12
+GT LV,2019,winter,5,season_kwh_in_hour,33739891,983,B12
+GT LV,2019,winter,6,season_kwh_in_hour,37929646,983,B12
+GT LV,2019,winter,7,season_kwh_in_hour,45511105,983,B12
+GT LV,2019,winter,8,season_kwh_in_hour,50631916,983,B12
+GT LV,2019,winter,9,season_kwh_in_hour,52560533,983,B12
+GT LV,2019,winter,10,season_kwh_in_hour,53292078,983,B12
+GT LV,2019,winter,11,season_kwh_in_hour,53026061,983,B12
+GT LV,2019,winter,12,season_kwh_in_hour,52760045,983,B12
+GT LV,2019,winter,13,season_kwh_in_hour,52627037,983,B12
+GT LV,2019,winter,14,season_kwh_in_hour,52161509,983,B12
+GT LV,2019,winter,15,season_kwh_in_hour,51762485,983,B12
+GT LV,2019,winter,16,season_kwh_in_hour,51163948,983,B12
+GT LV,2019,winter,17,season_kwh_in_hour,50432404,983,B12
+GT LV,2019,winter,18,season_kwh_in_hour,49434844,983,B12
+GT LV,2019,winter,19,season_kwh_in_hour,44846065,983,B12
+GT LV,2019,winter,20,season_kwh_in_hour,40656311,983,B12
+GT LV,2019,winter,21,season_kwh_in_hour,36267045,983,B12
+GT LV,2019,winter,22,season_kwh_in_hour,34936964,983,B12
+GT LV,2019,winter,23,season_kwh_in_hour,33673387,983,B12
+GT LV,2019,winter,24,season_kwh_in_hour,32609323,983,B12
+GT LV,2020,winter,1,season_kwh_in_hour,27954039,983,B12
+GT LV,2020,winter,2,season_kwh_in_hour,27754527,983,B12
+GT LV,2020,winter,3,season_kwh_in_hour,27621519,983,B12
+GT LV,2020,winter,4,season_kwh_in_hour,28087047,983,B12
+GT LV,2020,winter,5,season_kwh_in_hour,29350624,983,B12
+GT LV,2020,winter,6,season_kwh_in_hour,32343305,983,B12
+GT LV,2020,winter,7,season_kwh_in_hour,38262164,983,B12
+GT LV,2020,winter,8,season_kwh_in_hour,42385415,983,B12
+GT LV,2020,winter,9,season_kwh_in_hour,43981511,983,B12
+GT LV,2020,winter,10,season_kwh_in_hour,44181024,983,B12
+GT LV,2020,winter,11,season_kwh_in_hour,43715495,983,B12
+GT LV,2020,winter,12,season_kwh_in_hour,43249967,983,B12
+GT LV,2020,winter,13,season_kwh_in_hour,42983951,983,B12
+GT LV,2020,winter,14,season_kwh_in_hour,42451919,983,B12
+GT LV,2020,winter,15,season_kwh_in_hour,42052894,983,B12
+GT LV,2020,winter,16,season_kwh_in_hour,41587366,983,B12
+GT LV,2020,winter,17,season_kwh_in_hour,40922326,983,B12
+GT LV,2020,winter,18,season_kwh_in_hour,39924765,983,B12
+GT LV,2020,winter,19,season_kwh_in_hour,36333547,983,B12
+GT LV,2020,winter,20,season_kwh_in_hour,33407370,983,B12
+GT LV,2020,winter,21,season_kwh_in_hour,30547696,983,B12
+GT LV,2020,winter,22,season_kwh_in_hour,29683144,983,B12
+GT LV,2020,winter,23,season_kwh_in_hour,29018104,983,B12
+GT LV,2020,winter,24,season_kwh_in_hour,28353063,983,B12
+GT LV,2021,winter,1,season_kwh_in_hour,28020545,983,B12
+GT LV,2021,winter,2,season_kwh_in_hour,27954041,983,B12
+GT LV,2021,winter,3,season_kwh_in_hour,28020545,983,B12
+GT LV,2021,winter,4,season_kwh_in_hour,28353065,983,B12
+GT LV,2021,winter,5,season_kwh_in_hour,29683146,983,B12
+GT LV,2021,winter,6,season_kwh_in_hour,32675827,983,B12
+GT LV,2021,winter,7,season_kwh_in_hour,38461678,983,B12
+GT LV,2021,winter,8,season_kwh_in_hour,42917449,983,B12
+GT LV,2021,winter,9,season_kwh_in_hour,43981513,983,B12
+GT LV,2021,winter,10,season_kwh_in_hour,43848505,983,B12
+GT LV,2021,winter,11,season_kwh_in_hour,43316473,983,B12
+GT LV,2021,winter,12,season_kwh_in_hour,42917449,983,B12
+GT LV,2021,winter,13,season_kwh_in_hour,42584928,983,B12
+GT LV,2021,winter,14,season_kwh_in_hour,42119400,983,B12
+GT LV,2021,winter,15,season_kwh_in_hour,41786880,983,B12
+GT LV,2021,winter,16,season_kwh_in_hour,41387856,983,B12
+GT LV,2021,winter,17,season_kwh_in_hour,40789319,983,B12
+GT LV,2021,winter,18,season_kwh_in_hour,39791759,983,B12
+GT LV,2021,winter,19,season_kwh_in_hour,35934525,983,B12
+GT LV,2021,winter,20,season_kwh_in_hour,33274363,983,B12
+GT LV,2021,winter,21,season_kwh_in_hour,30481194,983,B12
+GT LV,2021,winter,22,season_kwh_in_hour,29550138,983,B12
+GT LV,2021,winter,23,season_kwh_in_hour,28818593,983,B12
+GT LV,2021,winter,24,season_kwh_in_hour,28286561,983,B12
+GS 3A,2017,summer,1,max_kw_in_hour,202,984,B12
+GS 3A,2017,summer,2,max_kw_in_hour,201,984,B12
+GS 3A,2017,summer,3,max_kw_in_hour,201,984,B12
+GS 3A,2017,summer,4,max_kw_in_hour,194,984,B12
+GS 3A,2017,summer,5,max_kw_in_hour,196,984,B12
+GS 3A,2017,summer,6,max_kw_in_hour,204,984,B12
+GS 3A,2017,summer,7,max_kw_in_hour,212,984,B12
+GS 3A,2017,summer,8,max_kw_in_hour,213,984,B12
+GS 3A,2017,summer,9,max_kw_in_hour,219,984,B12
+GS 3A,2017,summer,10,max_kw_in_hour,243,984,B12
+GS 3A,2017,summer,11,max_kw_in_hour,259,984,B12
+GS 3A,2017,summer,12,max_kw_in_hour,275,984,B12
+GS 3A,2017,summer,13,max_kw_in_hour,278,984,B12
+GS 3A,2017,summer,14,max_kw_in_hour,293,984,B12
+GS 3A,2017,summer,15,max_kw_in_hour,297,984,B12
+GS 3A,2017,summer,16,max_kw_in_hour,285,984,B12
+GS 3A,2017,summer,17,max_kw_in_hour,285,984,B12
+GS 3A,2017,summer,18,max_kw_in_hour,281,984,B12
+GS 3A,2017,summer,19,max_kw_in_hour,276,984,B12
+GS 3A,2017,summer,20,max_kw_in_hour,252,984,B12
+GS 3A,2017,summer,21,max_kw_in_hour,254,984,B12
+GS 3A,2017,summer,22,max_kw_in_hour,262,984,B12
+GS 3A,2017,summer,23,max_kw_in_hour,227,984,B12
+GS 3A,2017,summer,24,max_kw_in_hour,205,984,B12
+GS 3A,2018,summer,1,max_kw_in_hour,172,984,B12
+GS 3A,2018,summer,2,max_kw_in_hour,166,984,B12
+GS 3A,2018,summer,3,max_kw_in_hour,165,984,B12
+GS 3A,2018,summer,4,max_kw_in_hour,164,984,B12
+GS 3A,2018,summer,5,max_kw_in_hour,163,984,B12
+GS 3A,2018,summer,6,max_kw_in_hour,164,984,B12
+GS 3A,2018,summer,7,max_kw_in_hour,166,984,B12
+GS 3A,2018,summer,8,max_kw_in_hour,181,984,B12
+GS 3A,2018,summer,9,max_kw_in_hour,187,984,B12
+GS 3A,2018,summer,10,max_kw_in_hour,200,984,B12
+GS 3A,2018,summer,11,max_kw_in_hour,206,984,B12
+GS 3A,2018,summer,12,max_kw_in_hour,207,984,B12
+GS 3A,2018,summer,13,max_kw_in_hour,207,984,B12
+GS 3A,2018,summer,14,max_kw_in_hour,209,984,B12
+GS 3A,2018,summer,15,max_kw_in_hour,207,984,B12
+GS 3A,2018,summer,16,max_kw_in_hour,209,984,B12
+GS 3A,2018,summer,17,max_kw_in_hour,217,984,B12
+GS 3A,2018,summer,18,max_kw_in_hour,211,984,B12
+GS 3A,2018,summer,19,max_kw_in_hour,217,984,B12
+GS 3A,2018,summer,20,max_kw_in_hour,199,984,B12
+GS 3A,2018,summer,21,max_kw_in_hour,206,984,B12
+GS 3A,2018,summer,22,max_kw_in_hour,200,984,B12
+GS 3A,2018,summer,23,max_kw_in_hour,177,984,B12
+GS 3A,2018,summer,24,max_kw_in_hour,170,984,B12
+GS 3A,2019,summer,1,max_kw_in_hour,186,984,B12
+GS 3A,2019,summer,2,max_kw_in_hour,185,984,B12
+GS 3A,2019,summer,3,max_kw_in_hour,179,984,B12
+GS 3A,2019,summer,4,max_kw_in_hour,179,984,B12
+GS 3A,2019,summer,5,max_kw_in_hour,176,984,B12
+GS 3A,2019,summer,6,max_kw_in_hour,174,984,B12
+GS 3A,2019,summer,7,max_kw_in_hour,170,984,B12
+GS 3A,2019,summer,8,max_kw_in_hour,181,984,B12
+GS 3A,2019,summer,9,max_kw_in_hour,191,984,B12
+GS 3A,2019,summer,10,max_kw_in_hour,201,984,B12
+GS 3A,2019,summer,11,max_kw_in_hour,222,984,B12
+GS 3A,2019,summer,12,max_kw_in_hour,212,984,B12
+GS 3A,2019,summer,13,max_kw_in_hour,213,984,B12
+GS 3A,2019,summer,14,max_kw_in_hour,222,984,B12
+GS 3A,2019,summer,15,max_kw_in_hour,222,984,B12
+GS 3A,2019,summer,16,max_kw_in_hour,227,984,B12
+GS 3A,2019,summer,17,max_kw_in_hour,228,984,B12
+GS 3A,2019,summer,18,max_kw_in_hour,227,984,B12
+GS 3A,2019,summer,19,max_kw_in_hour,228,984,B12
+GS 3A,2019,summer,20,max_kw_in_hour,221,984,B12
+GS 3A,2019,summer,21,max_kw_in_hour,219,984,B12
+GS 3A,2019,summer,22,max_kw_in_hour,218,984,B12
+GS 3A,2019,summer,23,max_kw_in_hour,198,984,B12
+GS 3A,2019,summer,24,max_kw_in_hour,192,984,B12
+GS 3A,2020,summer,1,max_kw_in_hour,192,984,B12
+GS 3A,2020,summer,2,max_kw_in_hour,186,984,B12
+GS 3A,2020,summer,3,max_kw_in_hour,187,984,B12
+GS 3A,2020,summer,4,max_kw_in_hour,184,984,B12
+GS 3A,2020,summer,5,max_kw_in_hour,181,984,B12
+GS 3A,2020,summer,6,max_kw_in_hour,177,984,B12
+GS 3A,2020,summer,7,max_kw_in_hour,185,984,B12
+GS 3A,2020,summer,8,max_kw_in_hour,187,984,B12
+GS 3A,2020,summer,9,max_kw_in_hour,198,984,B12
+GS 3A,2020,summer,10,max_kw_in_hour,212,984,B12
+GS 3A,2020,summer,11,max_kw_in_hour,226,984,B12
+GS 3A,2020,summer,12,max_kw_in_hour,234,984,B12
+GS 3A,2020,summer,13,max_kw_in_hour,243,984,B12
+GS 3A,2020,summer,14,max_kw_in_hour,249,984,B12
+GS 3A,2020,summer,15,max_kw_in_hour,251,984,B12
+GS 3A,2020,summer,16,max_kw_in_hour,254,984,B12
+GS 3A,2020,summer,17,max_kw_in_hour,254,984,B12
+GS 3A,2020,summer,18,max_kw_in_hour,254,984,B12
+GS 3A,2020,summer,19,max_kw_in_hour,248,984,B12
+GS 3A,2020,summer,20,max_kw_in_hour,235,984,B12
+GS 3A,2020,summer,21,max_kw_in_hour,234,984,B12
+GS 3A,2020,summer,22,max_kw_in_hour,234,984,B12
+GS 3A,2020,summer,23,max_kw_in_hour,206,984,B12
+GS 3A,2020,summer,24,max_kw_in_hour,198,984,B12
+GS 3A,2021,summer,1,max_kw_in_hour,191,984,B12
+GS 3A,2021,summer,2,max_kw_in_hour,184,984,B12
+GS 3A,2021,summer,3,max_kw_in_hour,188,984,B12
+GS 3A,2021,summer,4,max_kw_in_hour,184,984,B12
+GS 3A,2021,summer,5,max_kw_in_hour,184,984,B12
+GS 3A,2021,summer,6,max_kw_in_hour,178,984,B12
+GS 3A,2021,summer,7,max_kw_in_hour,177,984,B12
+GS 3A,2021,summer,8,max_kw_in_hour,178,984,B12
+GS 3A,2021,summer,9,max_kw_in_hour,183,984,B12
+GS 3A,2021,summer,10,max_kw_in_hour,196,984,B12
+GS 3A,2021,summer,11,max_kw_in_hour,206,984,B12
+GS 3A,2021,summer,12,max_kw_in_hour,209,984,B12
+GS 3A,2021,summer,13,max_kw_in_hour,224,984,B12
+GS 3A,2021,summer,14,max_kw_in_hour,229,984,B12
+GS 3A,2021,summer,15,max_kw_in_hour,229,984,B12
+GS 3A,2021,summer,16,max_kw_in_hour,226,984,B12
+GS 3A,2021,summer,17,max_kw_in_hour,226,984,B12
+GS 3A,2021,summer,18,max_kw_in_hour,224,984,B12
+GS 3A,2021,summer,19,max_kw_in_hour,223,984,B12
+GS 3A,2021,summer,20,max_kw_in_hour,217,984,B12
+GS 3A,2021,summer,21,max_kw_in_hour,218,984,B12
+GS 3A,2021,summer,22,max_kw_in_hour,211,984,B12
+GS 3A,2021,summer,23,max_kw_in_hour,201,984,B12
+GS 3A,2021,summer,24,max_kw_in_hour,194,984,B12
+GS 3A,2017,winter,1,max_kw_in_hour,262,984,B12
+GS 3A,2017,winter,2,max_kw_in_hour,258,984,B12
+GS 3A,2017,winter,3,max_kw_in_hour,257,984,B12
+GS 3A,2017,winter,4,max_kw_in_hour,253,984,B12
+GS 3A,2017,winter,5,max_kw_in_hour,250,984,B12
+GS 3A,2017,winter,6,max_kw_in_hour,256,984,B12
+GS 3A,2017,winter,7,max_kw_in_hour,264,984,B12
+GS 3A,2017,winter,8,max_kw_in_hour,273,984,B12
+GS 3A,2017,winter,9,max_kw_in_hour,274,984,B12
+GS 3A,2017,winter,10,max_kw_in_hour,290,984,B12
+GS 3A,2017,winter,11,max_kw_in_hour,298,984,B12
+GS 3A,2017,winter,12,max_kw_in_hour,307,984,B12
+GS 3A,2017,winter,13,max_kw_in_hour,310,984,B12
+GS 3A,2017,winter,14,max_kw_in_hour,308,984,B12
+GS 3A,2017,winter,15,max_kw_in_hour,310,984,B12
+GS 3A,2017,winter,16,max_kw_in_hour,312,984,B12
+GS 3A,2017,winter,17,max_kw_in_hour,317,984,B12
+GS 3A,2017,winter,18,max_kw_in_hour,323,984,B12
+GS 3A,2017,winter,19,max_kw_in_hour,316,984,B12
+GS 3A,2017,winter,20,max_kw_in_hour,302,984,B12
+GS 3A,2017,winter,21,max_kw_in_hour,306,984,B12
+GS 3A,2017,winter,22,max_kw_in_hour,307,984,B12
+GS 3A,2017,winter,23,max_kw_in_hour,269,984,B12
+GS 3A,2017,winter,24,max_kw_in_hour,266,984,B12
+GS 3A,2018,winter,1,max_kw_in_hour,182,984,B12
+GS 3A,2018,winter,2,max_kw_in_hour,183,984,B12
+GS 3A,2018,winter,3,max_kw_in_hour,181,984,B12
+GS 3A,2018,winter,4,max_kw_in_hour,178,984,B12
+GS 3A,2018,winter,5,max_kw_in_hour,181,984,B12
+GS 3A,2018,winter,6,max_kw_in_hour,178,984,B12
+GS 3A,2018,winter,7,max_kw_in_hour,179,984,B12
+GS 3A,2018,winter,8,max_kw_in_hour,184,984,B12
+GS 3A,2018,winter,9,max_kw_in_hour,174,984,B12
+GS 3A,2018,winter,10,max_kw_in_hour,189,984,B12
+GS 3A,2018,winter,11,max_kw_in_hour,191,984,B12
+GS 3A,2018,winter,12,max_kw_in_hour,203,984,B12
+GS 3A,2018,winter,13,max_kw_in_hour,212,984,B12
+GS 3A,2018,winter,14,max_kw_in_hour,211,984,B12
+GS 3A,2018,winter,15,max_kw_in_hour,217,984,B12
+GS 3A,2018,winter,16,max_kw_in_hour,212,984,B12
+GS 3A,2018,winter,17,max_kw_in_hour,208,984,B12
+GS 3A,2018,winter,18,max_kw_in_hour,205,984,B12
+GS 3A,2018,winter,19,max_kw_in_hour,206,984,B12
+GS 3A,2018,winter,20,max_kw_in_hour,197,984,B12
+GS 3A,2018,winter,21,max_kw_in_hour,197,984,B12
+GS 3A,2018,winter,22,max_kw_in_hour,191,984,B12
+GS 3A,2018,winter,23,max_kw_in_hour,178,984,B12
+GS 3A,2018,winter,24,max_kw_in_hour,180,984,B12
+GS 3A,2019,winter,1,max_kw_in_hour,154,984,B12
+GS 3A,2019,winter,2,max_kw_in_hour,144,984,B12
+GS 3A,2019,winter,3,max_kw_in_hour,145,984,B12
+GS 3A,2019,winter,4,max_kw_in_hour,143,984,B12
+GS 3A,2019,winter,5,max_kw_in_hour,144,984,B12
+GS 3A,2019,winter,6,max_kw_in_hour,144,984,B12
+GS 3A,2019,winter,7,max_kw_in_hour,163,984,B12
+GS 3A,2019,winter,8,max_kw_in_hour,182,984,B12
+GS 3A,2019,winter,9,max_kw_in_hour,178,984,B12
+GS 3A,2019,winter,10,max_kw_in_hour,180,984,B12
+GS 3A,2019,winter,11,max_kw_in_hour,182,984,B12
+GS 3A,2019,winter,12,max_kw_in_hour,183,984,B12
+GS 3A,2019,winter,13,max_kw_in_hour,180,984,B12
+GS 3A,2019,winter,14,max_kw_in_hour,180,984,B12
+GS 3A,2019,winter,15,max_kw_in_hour,179,984,B12
+GS 3A,2019,winter,16,max_kw_in_hour,186,984,B12
+GS 3A,2019,winter,17,max_kw_in_hour,181,984,B12
+GS 3A,2019,winter,18,max_kw_in_hour,179,984,B12
+GS 3A,2019,winter,19,max_kw_in_hour,182,984,B12
+GS 3A,2019,winter,20,max_kw_in_hour,175,984,B12
+GS 3A,2019,winter,21,max_kw_in_hour,175,984,B12
+GS 3A,2019,winter,22,max_kw_in_hour,166,984,B12
+GS 3A,2019,winter,23,max_kw_in_hour,155,984,B12
+GS 3A,2019,winter,24,max_kw_in_hour,158,984,B12
+GS 3A,2020,winter,1,max_kw_in_hour,147,984,B12
+GS 3A,2020,winter,2,max_kw_in_hour,143,984,B12
+GS 3A,2020,winter,3,max_kw_in_hour,141,984,B12
+GS 3A,2020,winter,4,max_kw_in_hour,141,984,B12
+GS 3A,2020,winter,5,max_kw_in_hour,141,984,B12
+GS 3A,2020,winter,6,max_kw_in_hour,141,984,B12
+GS 3A,2020,winter,7,max_kw_in_hour,150,984,B12
+GS 3A,2020,winter,8,max_kw_in_hour,166,984,B12
+GS 3A,2020,winter,9,max_kw_in_hour,162,984,B12
+GS 3A,2020,winter,10,max_kw_in_hour,164,984,B12
+GS 3A,2020,winter,11,max_kw_in_hour,166,984,B12
+GS 3A,2020,winter,12,max_kw_in_hour,166,984,B12
+GS 3A,2020,winter,13,max_kw_in_hour,175,984,B12
+GS 3A,2020,winter,14,max_kw_in_hour,179,984,B12
+GS 3A,2020,winter,15,max_kw_in_hour,182,984,B12
+GS 3A,2020,winter,16,max_kw_in_hour,179,984,B12
+GS 3A,2020,winter,17,max_kw_in_hour,174,984,B12
+GS 3A,2020,winter,18,max_kw_in_hour,177,984,B12
+GS 3A,2020,winter,19,max_kw_in_hour,175,984,B12
+GS 3A,2020,winter,20,max_kw_in_hour,176,984,B12
+GS 3A,2020,winter,21,max_kw_in_hour,173,984,B12
+GS 3A,2020,winter,22,max_kw_in_hour,167,984,B12
+GS 3A,2020,winter,23,max_kw_in_hour,151,984,B12
+GS 3A,2020,winter,24,max_kw_in_hour,146,984,B12
+GS 3A,2021,winter,1,max_kw_in_hour,156,984,B12
+GS 3A,2021,winter,2,max_kw_in_hour,156,984,B12
+GS 3A,2021,winter,3,max_kw_in_hour,154,984,B12
+GS 3A,2021,winter,4,max_kw_in_hour,156,984,B12
+GS 3A,2021,winter,5,max_kw_in_hour,156,984,B12
+GS 3A,2021,winter,6,max_kw_in_hour,162,984,B12
+GS 3A,2021,winter,7,max_kw_in_hour,164,984,B12
+GS 3A,2021,winter,8,max_kw_in_hour,173,984,B12
+GS 3A,2021,winter,9,max_kw_in_hour,172,984,B12
+GS 3A,2021,winter,10,max_kw_in_hour,172,984,B12
+GS 3A,2021,winter,11,max_kw_in_hour,178,984,B12
+GS 3A,2021,winter,12,max_kw_in_hour,180,984,B12
+GS 3A,2021,winter,13,max_kw_in_hour,188,984,B12
+GS 3A,2021,winter,14,max_kw_in_hour,193,984,B12
+GS 3A,2021,winter,15,max_kw_in_hour,193,984,B12
+GS 3A,2021,winter,16,max_kw_in_hour,198,984,B12
+GS 3A,2021,winter,17,max_kw_in_hour,203,984,B12
+GS 3A,2021,winter,18,max_kw_in_hour,194,984,B12
+GS 3A,2021,winter,19,max_kw_in_hour,186,984,B12
+GS 3A,2021,winter,20,max_kw_in_hour,172,984,B12
+GS 3A,2021,winter,21,max_kw_in_hour,173,984,B12
+GS 3A,2021,winter,22,max_kw_in_hour,174,984,B12
+GS 3A,2021,winter,23,max_kw_in_hour,164,984,B12
+GS 3A,2021,winter,24,max_kw_in_hour,162,984,B12
+GS 3A,2017,summer,1,season_kwh_in_hour,22165,984,B12
+GS 3A,2017,summer,2,season_kwh_in_hour,21931,984,B12
+GS 3A,2017,summer,3,season_kwh_in_hour,21815,984,B12
+GS 3A,2017,summer,4,season_kwh_in_hour,21698,984,B12
+GS 3A,2017,summer,5,season_kwh_in_hour,21737,984,B12
+GS 3A,2017,summer,6,season_kwh_in_hour,22592,984,B12
+GS 3A,2017,summer,7,season_kwh_in_hour,24109,984,B12
+GS 3A,2017,summer,8,season_kwh_in_hour,25703,984,B12
+GS 3A,2017,summer,9,season_kwh_in_hour,26325,984,B12
+GS 3A,2017,summer,10,season_kwh_in_hour,28969,984,B12
+GS 3A,2017,summer,11,season_kwh_in_hour,30213,984,B12
+GS 3A,2017,summer,12,season_kwh_in_hour,30990,984,B12
+GS 3A,2017,summer,13,season_kwh_in_hour,31613,984,B12
+GS 3A,2017,summer,14,season_kwh_in_hour,32157,984,B12
+GS 3A,2017,summer,15,season_kwh_in_hour,32118,984,B12
+GS 3A,2017,summer,16,season_kwh_in_hour,31885,984,B12
+GS 3A,2017,summer,17,season_kwh_in_hour,31613,984,B12
+GS 3A,2017,summer,18,season_kwh_in_hour,31302,984,B12
+GS 3A,2017,summer,19,season_kwh_in_hour,30252,984,B12
+GS 3A,2017,summer,20,season_kwh_in_hour,29163,984,B12
+GS 3A,2017,summer,21,season_kwh_in_hour,28347,984,B12
+GS 3A,2017,summer,22,season_kwh_in_hour,27491,984,B12
+GS 3A,2017,summer,23,season_kwh_in_hour,23603,984,B12
+GS 3A,2017,summer,24,season_kwh_in_hour,22359,984,B12
+GS 3A,2018,summer,1,season_kwh_in_hour,18899,984,B12
+GS 3A,2018,summer,2,season_kwh_in_hour,18704,984,B12
+GS 3A,2018,summer,3,season_kwh_in_hour,18549,984,B12
+GS 3A,2018,summer,4,season_kwh_in_hour,18432,984,B12
+GS 3A,2018,summer,5,season_kwh_in_hour,18471,984,B12
+GS 3A,2018,summer,6,season_kwh_in_hour,19132,984,B12
+GS 3A,2018,summer,7,season_kwh_in_hour,20260,984,B12
+GS 3A,2018,summer,8,season_kwh_in_hour,21931,984,B12
+GS 3A,2018,summer,9,season_kwh_in_hour,22903,984,B12
+GS 3A,2018,summer,10,season_kwh_in_hour,23798,984,B12
+GS 3A,2018,summer,11,season_kwh_in_hour,24575,984,B12
+GS 3A,2018,summer,12,season_kwh_in_hour,25120,984,B12
+GS 3A,2018,summer,13,season_kwh_in_hour,25392,984,B12
+GS 3A,2018,summer,14,season_kwh_in_hour,25547,984,B12
+GS 3A,2018,summer,15,season_kwh_in_hour,25586,984,B12
+GS 3A,2018,summer,16,season_kwh_in_hour,25547,984,B12
+GS 3A,2018,summer,17,season_kwh_in_hour,25508,984,B12
+GS 3A,2018,summer,18,season_kwh_in_hour,25197,984,B12
+GS 3A,2018,summer,19,season_kwh_in_hour,24536,984,B12
+GS 3A,2018,summer,20,season_kwh_in_hour,23798,984,B12
+GS 3A,2018,summer,21,season_kwh_in_hour,22903,984,B12
+GS 3A,2018,summer,22,season_kwh_in_hour,22281,984,B12
+GS 3A,2018,summer,23,season_kwh_in_hour,19949,984,B12
+GS 3A,2018,summer,24,season_kwh_in_hour,19327,984,B12
+GS 3A,2019,summer,1,season_kwh_in_hour,21309,984,B12
+GS 3A,2019,summer,2,season_kwh_in_hour,20843,984,B12
+GS 3A,2019,summer,3,season_kwh_in_hour,20532,984,B12
+GS 3A,2019,summer,4,season_kwh_in_hour,20260,984,B12
+GS 3A,2019,summer,5,season_kwh_in_hour,20026,984,B12
+GS 3A,2019,summer,6,season_kwh_in_hour,20299,984,B12
+GS 3A,2019,summer,7,season_kwh_in_hour,20726,984,B12
+GS 3A,2019,summer,8,season_kwh_in_hour,22320,984,B12
+GS 3A,2019,summer,9,season_kwh_in_hour,23292,984,B12
+GS 3A,2019,summer,10,season_kwh_in_hour,24187,984,B12
+GS 3A,2019,summer,11,season_kwh_in_hour,25003,984,B12
+GS 3A,2019,summer,12,season_kwh_in_hour,25547,984,B12
+GS 3A,2019,summer,13,season_kwh_in_hour,26014,984,B12
+GS 3A,2019,summer,14,season_kwh_in_hour,26325,984,B12
+GS 3A,2019,summer,15,season_kwh_in_hour,26675,984,B12
+GS 3A,2019,summer,16,season_kwh_in_hour,26830,984,B12
+GS 3A,2019,summer,17,season_kwh_in_hour,26869,984,B12
+GS 3A,2019,summer,18,season_kwh_in_hour,26675,984,B12
+GS 3A,2019,summer,19,season_kwh_in_hour,26286,984,B12
+GS 3A,2019,summer,20,season_kwh_in_hour,25586,984,B12
+GS 3A,2019,summer,21,season_kwh_in_hour,24847,984,B12
+GS 3A,2019,summer,22,season_kwh_in_hour,24459,984,B12
+GS 3A,2019,summer,23,season_kwh_in_hour,22281,984,B12
+GS 3A,2019,summer,24,season_kwh_in_hour,21659,984,B12
+GS 3A,2020,summer,1,season_kwh_in_hour,21698,984,B12
+GS 3A,2020,summer,2,season_kwh_in_hour,21348,984,B12
+GS 3A,2020,summer,3,season_kwh_in_hour,21154,984,B12
+GS 3A,2020,summer,4,season_kwh_in_hour,20959,984,B12
+GS 3A,2020,summer,5,season_kwh_in_hour,20765,984,B12
+GS 3A,2020,summer,6,season_kwh_in_hour,21037,984,B12
+GS 3A,2020,summer,7,season_kwh_in_hour,21271,984,B12
+GS 3A,2020,summer,8,season_kwh_in_hour,22126,984,B12
+GS 3A,2020,summer,9,season_kwh_in_hour,23253,984,B12
+GS 3A,2020,summer,10,season_kwh_in_hour,24614,984,B12
+GS 3A,2020,summer,11,season_kwh_in_hour,25936,984,B12
+GS 3A,2020,summer,12,season_kwh_in_hour,26675,984,B12
+GS 3A,2020,summer,13,season_kwh_in_hour,27414,984,B12
+GS 3A,2020,summer,14,season_kwh_in_hour,27880,984,B12
+GS 3A,2020,summer,15,season_kwh_in_hour,28347,984,B12
+GS 3A,2020,summer,16,season_kwh_in_hour,28541,984,B12
+GS 3A,2020,summer,17,season_kwh_in_hour,28502,984,B12
+GS 3A,2020,summer,18,season_kwh_in_hour,27880,984,B12
+GS 3A,2020,summer,19,season_kwh_in_hour,27258,984,B12
+GS 3A,2020,summer,20,season_kwh_in_hour,26519,984,B12
+GS 3A,2020,summer,21,season_kwh_in_hour,26014,984,B12
+GS 3A,2020,summer,22,season_kwh_in_hour,25236,984,B12
+GS 3A,2020,summer,23,season_kwh_in_hour,23098,984,B12
+GS 3A,2020,summer,24,season_kwh_in_hour,22126,984,B12
+GS 3A,2021,summer,1,season_kwh_in_hour,20959,984,B12
+GS 3A,2021,summer,2,season_kwh_in_hour,20726,984,B12
+GS 3A,2021,summer,3,season_kwh_in_hour,20376,984,B12
+GS 3A,2021,summer,4,season_kwh_in_hour,20221,984,B12
+GS 3A,2021,summer,5,season_kwh_in_hour,19949,984,B12
+GS 3A,2021,summer,6,season_kwh_in_hour,20182,984,B12
+GS 3A,2021,summer,7,season_kwh_in_hour,20726,984,B12
+GS 3A,2021,summer,8,season_kwh_in_hour,21232,984,B12
+GS 3A,2021,summer,9,season_kwh_in_hour,21854,984,B12
+GS 3A,2021,summer,10,season_kwh_in_hour,23487,984,B12
+GS 3A,2021,summer,11,season_kwh_in_hour,24536,984,B12
+GS 3A,2021,summer,12,season_kwh_in_hour,25236,984,B12
+GS 3A,2021,summer,13,season_kwh_in_hour,25858,984,B12
+GS 3A,2021,summer,14,season_kwh_in_hour,26325,984,B12
+GS 3A,2021,summer,15,season_kwh_in_hour,26597,984,B12
+GS 3A,2021,summer,16,season_kwh_in_hour,26869,984,B12
+GS 3A,2021,summer,17,season_kwh_in_hour,26986,984,B12
+GS 3A,2021,summer,18,season_kwh_in_hour,26636,984,B12
+GS 3A,2021,summer,19,season_kwh_in_hour,25858,984,B12
+GS 3A,2021,summer,20,season_kwh_in_hour,25236,984,B12
+GS 3A,2021,summer,21,season_kwh_in_hour,24964,984,B12
+GS 3A,2021,summer,22,season_kwh_in_hour,24498,984,B12
+GS 3A,2021,summer,23,season_kwh_in_hour,22437,984,B12
+GS 3A,2021,summer,24,season_kwh_in_hour,21348,984,B12
+GS 3A,2017,winter,1,season_kwh_in_hour,32486,984,B12
+GS 3A,2017,winter,2,season_kwh_in_hour,32236,984,B12
+GS 3A,2017,winter,3,season_kwh_in_hour,31837,984,B12
+GS 3A,2017,winter,4,season_kwh_in_hour,31787,984,B12
+GS 3A,2017,winter,5,season_kwh_in_hour,31738,984,B12
+GS 3A,2017,winter,6,season_kwh_in_hour,32087,984,B12
+GS 3A,2017,winter,7,season_kwh_in_hour,32735,984,B12
+GS 3A,2017,winter,8,season_kwh_in_hour,34231,984,B12
+GS 3A,2017,winter,9,season_kwh_in_hour,35179,984,B12
+GS 3A,2017,winter,10,season_kwh_in_hour,37772,984,B12
+GS 3A,2017,winter,11,season_kwh_in_hour,38919,984,B12
+GS 3A,2017,winter,12,season_kwh_in_hour,39667,984,B12
+GS 3A,2017,winter,13,season_kwh_in_hour,40017,984,B12
+GS 3A,2017,winter,14,season_kwh_in_hour,40216,984,B12
+GS 3A,2017,winter,15,season_kwh_in_hour,40166,984,B12
+GS 3A,2017,winter,16,season_kwh_in_hour,40066,984,B12
+GS 3A,2017,winter,17,season_kwh_in_hour,39917,984,B12
+GS 3A,2017,winter,18,season_kwh_in_hour,39817,984,B12
+GS 3A,2017,winter,19,season_kwh_in_hour,39368,984,B12
+GS 3A,2017,winter,20,season_kwh_in_hour,38820,984,B12
+GS 3A,2017,winter,21,season_kwh_in_hour,38820,984,B12
+GS 3A,2017,winter,22,season_kwh_in_hour,37872,984,B12
+GS 3A,2017,winter,23,season_kwh_in_hour,33982,984,B12
+GS 3A,2017,winter,24,season_kwh_in_hour,32835,984,B12
+GS 3A,2018,winter,1,season_kwh_in_hour,24207,984,B12
+GS 3A,2018,winter,2,season_kwh_in_hour,24057,984,B12
+GS 3A,2018,winter,3,season_kwh_in_hour,23857,984,B12
+GS 3A,2018,winter,4,season_kwh_in_hour,23857,984,B12
+GS 3A,2018,winter,5,season_kwh_in_hour,24007,984,B12
+GS 3A,2018,winter,6,season_kwh_in_hour,24256,984,B12
+GS 3A,2018,winter,7,season_kwh_in_hour,24905,984,B12
+GS 3A,2018,winter,8,season_kwh_in_hour,27498,984,B12
+GS 3A,2018,winter,9,season_kwh_in_hour,27598,984,B12
+GS 3A,2018,winter,10,season_kwh_in_hour,30142,984,B12
+GS 3A,2018,winter,11,season_kwh_in_hour,30391,984,B12
+GS 3A,2018,winter,12,season_kwh_in_hour,30840,984,B12
+GS 3A,2018,winter,13,season_kwh_in_hour,31039,984,B12
+GS 3A,2018,winter,14,season_kwh_in_hour,31688,984,B12
+GS 3A,2018,winter,15,season_kwh_in_hour,31638,984,B12
+GS 3A,2018,winter,16,season_kwh_in_hour,31289,984,B12
+GS 3A,2018,winter,17,season_kwh_in_hour,31039,984,B12
+GS 3A,2018,winter,18,season_kwh_in_hour,31039,984,B12
+GS 3A,2018,winter,19,season_kwh_in_hour,30790,984,B12
+GS 3A,2018,winter,20,season_kwh_in_hour,30341,984,B12
+GS 3A,2018,winter,21,season_kwh_in_hour,29992,984,B12
+GS 3A,2018,winter,22,season_kwh_in_hour,28945,984,B12
+GS 3A,2018,winter,23,season_kwh_in_hour,25653,984,B12
+GS 3A,2018,winter,24,season_kwh_in_hour,24655,984,B12
+GS 3A,2019,winter,1,season_kwh_in_hour,25304,984,B12
+GS 3A,2019,winter,2,season_kwh_in_hour,24955,984,B12
+GS 3A,2019,winter,3,season_kwh_in_hour,24655,984,B12
+GS 3A,2019,winter,4,season_kwh_in_hour,24655,984,B12
+GS 3A,2019,winter,5,season_kwh_in_hour,24456,984,B12
+GS 3A,2019,winter,6,season_kwh_in_hour,24406,984,B12
+GS 3A,2019,winter,7,season_kwh_in_hour,24655,984,B12
+GS 3A,2019,winter,8,season_kwh_in_hour,26950,984,B12
+GS 3A,2019,winter,9,season_kwh_in_hour,26900,984,B12
+GS 3A,2019,winter,10,season_kwh_in_hour,27398,984,B12
+GS 3A,2019,winter,11,season_kwh_in_hour,27947,984,B12
+GS 3A,2019,winter,12,season_kwh_in_hour,28296,984,B12
+GS 3A,2019,winter,13,season_kwh_in_hour,28546,984,B12
+GS 3A,2019,winter,14,season_kwh_in_hour,28496,984,B12
+GS 3A,2019,winter,15,season_kwh_in_hour,28645,984,B12
+GS 3A,2019,winter,16,season_kwh_in_hour,28645,984,B12
+GS 3A,2019,winter,17,season_kwh_in_hour,28645,984,B12
+GS 3A,2019,winter,18,season_kwh_in_hour,28695,984,B12
+GS 3A,2019,winter,19,season_kwh_in_hour,28645,984,B12
+GS 3A,2019,winter,20,season_kwh_in_hour,28396,984,B12
+GS 3A,2019,winter,21,season_kwh_in_hour,27997,984,B12
+GS 3A,2019,winter,22,season_kwh_in_hour,27648,984,B12
+GS 3A,2019,winter,23,season_kwh_in_hour,25753,984,B12
+GS 3A,2019,winter,24,season_kwh_in_hour,25703,984,B12
+GS 3A,2020,winter,1,season_kwh_in_hour,25204,984,B12
+GS 3A,2020,winter,2,season_kwh_in_hour,24955,984,B12
+GS 3A,2020,winter,3,season_kwh_in_hour,24705,984,B12
+GS 3A,2020,winter,4,season_kwh_in_hour,24655,984,B12
+GS 3A,2020,winter,5,season_kwh_in_hour,24506,984,B12
+GS 3A,2020,winter,6,season_kwh_in_hour,24406,984,B12
+GS 3A,2020,winter,7,season_kwh_in_hour,24855,984,B12
+GS 3A,2020,winter,8,season_kwh_in_hour,27249,984,B12
+GS 3A,2020,winter,9,season_kwh_in_hour,27349,984,B12
+GS 3A,2020,winter,10,season_kwh_in_hour,27997,984,B12
+GS 3A,2020,winter,11,season_kwh_in_hour,28845,984,B12
+GS 3A,2020,winter,12,season_kwh_in_hour,29194,984,B12
+GS 3A,2020,winter,13,season_kwh_in_hour,29244,984,B12
+GS 3A,2020,winter,14,season_kwh_in_hour,29294,984,B12
+GS 3A,2020,winter,15,season_kwh_in_hour,29393,984,B12
+GS 3A,2020,winter,16,season_kwh_in_hour,29393,984,B12
+GS 3A,2020,winter,17,season_kwh_in_hour,29294,984,B12
+GS 3A,2020,winter,18,season_kwh_in_hour,29244,984,B12
+GS 3A,2020,winter,19,season_kwh_in_hour,28895,984,B12
+GS 3A,2020,winter,20,season_kwh_in_hour,28446,984,B12
+GS 3A,2020,winter,21,season_kwh_in_hour,28047,984,B12
+GS 3A,2020,winter,22,season_kwh_in_hour,27648,984,B12
+GS 3A,2020,winter,23,season_kwh_in_hour,26002,984,B12
+GS 3A,2020,winter,24,season_kwh_in_hour,25703,984,B12
+GS 3A,2021,winter,1,season_kwh_in_hour,25054,984,B12
+GS 3A,2021,winter,2,season_kwh_in_hour,24955,984,B12
+GS 3A,2021,winter,3,season_kwh_in_hour,24855,984,B12
+GS 3A,2021,winter,4,season_kwh_in_hour,24755,984,B12
+GS 3A,2021,winter,5,season_kwh_in_hour,24655,984,B12
+GS 3A,2021,winter,6,season_kwh_in_hour,24606,984,B12
+GS 3A,2021,winter,7,season_kwh_in_hour,25054,984,B12
+GS 3A,2021,winter,8,season_kwh_in_hour,27199,984,B12
+GS 3A,2021,winter,9,season_kwh_in_hour,28047,984,B12
+GS 3A,2021,winter,10,season_kwh_in_hour,28546,984,B12
+GS 3A,2021,winter,11,season_kwh_in_hour,29144,984,B12
+GS 3A,2021,winter,12,season_kwh_in_hour,29244,984,B12
+GS 3A,2021,winter,13,season_kwh_in_hour,29244,984,B12
+GS 3A,2021,winter,14,season_kwh_in_hour,29094,984,B12
+GS 3A,2021,winter,15,season_kwh_in_hour,29094,984,B12
+GS 3A,2021,winter,16,season_kwh_in_hour,29094,984,B12
+GS 3A,2021,winter,17,season_kwh_in_hour,29194,984,B12
+GS 3A,2021,winter,18,season_kwh_in_hour,28845,984,B12
+GS 3A,2021,winter,19,season_kwh_in_hour,28695,984,B12
+GS 3A,2021,winter,20,season_kwh_in_hour,28246,984,B12
+GS 3A,2021,winter,21,season_kwh_in_hour,28196,984,B12
+GS 3A,2021,winter,22,season_kwh_in_hour,27349,984,B12
+GS 3A,2021,winter,23,season_kwh_in_hour,26002,984,B12
+GS 3A,2021,winter,24,season_kwh_in_hour,25154,984,B12
+GT 3A,2017,summer,1,max_kw_in_hour,324939,985,B12
+GT 3A,2017,summer,2,max_kw_in_hour,321606,985,B12
+GT 3A,2017,summer,3,max_kw_in_hour,319940,985,B12
+GT 3A,2017,summer,4,max_kw_in_hour,320496,985,B12
+GT 3A,2017,summer,5,max_kw_in_hour,331048,985,B12
+GT 3A,2017,summer,6,max_kw_in_hour,347156,985,B12
+GT 3A,2017,summer,7,max_kw_in_hour,364929,985,B12
+GT 3A,2017,summer,8,max_kw_in_hour,382702,985,B12
+GT 3A,2017,summer,9,max_kw_in_hour,401031,985,B12
+GT 3A,2017,summer,10,max_kw_in_hour,416027,985,B12
+GT 3A,2017,summer,11,max_kw_in_hour,423803,985,B12
+GT 3A,2017,summer,12,max_kw_in_hour,426580,985,B12
+GT 3A,2017,summer,13,max_kw_in_hour,428246,985,B12
+GT 3A,2017,summer,14,max_kw_in_hour,428246,985,B12
+GT 3A,2017,summer,15,max_kw_in_hour,422692,985,B12
+GT 3A,2017,summer,16,max_kw_in_hour,418249,985,B12
+GT 3A,2017,summer,17,max_kw_in_hour,411584,985,B12
+GT 3A,2017,summer,18,max_kw_in_hour,396032,985,B12
+GT 3A,2017,summer,19,max_kw_in_hour,373260,985,B12
+GT 3A,2017,summer,20,max_kw_in_hour,354931,985,B12
+GT 3A,2017,summer,21,max_kw_in_hour,346600,985,B12
+GT 3A,2017,summer,22,max_kw_in_hour,338824,985,B12
+GT 3A,2017,summer,23,max_kw_in_hour,334381,985,B12
+GT 3A,2017,summer,24,max_kw_in_hour,332715,985,B12
+GT 3A,2018,summer,1,max_kw_in_hour,323273,985,B12
+GT 3A,2018,summer,2,max_kw_in_hour,322717,985,B12
+GT 3A,2018,summer,3,max_kw_in_hour,322717,985,B12
+GT 3A,2018,summer,4,max_kw_in_hour,326605,985,B12
+GT 3A,2018,summer,5,max_kw_in_hour,332715,985,B12
+GT 3A,2018,summer,6,max_kw_in_hour,346600,985,B12
+GT 3A,2018,summer,7,max_kw_in_hour,367150,985,B12
+GT 3A,2018,summer,8,max_kw_in_hour,386035,985,B12
+GT 3A,2018,summer,9,max_kw_in_hour,404363,985,B12
+GT 3A,2018,summer,10,max_kw_in_hour,418249,985,B12
+GT 3A,2018,summer,11,max_kw_in_hour,428802,985,B12
+GT 3A,2018,summer,12,max_kw_in_hour,431579,985,B12
+GT 3A,2018,summer,13,max_kw_in_hour,433800,985,B12
+GT 3A,2018,summer,14,max_kw_in_hour,432134,985,B12
+GT 3A,2018,summer,15,max_kw_in_hour,427691,985,B12
+GT 3A,2018,summer,16,max_kw_in_hour,424358,985,B12
+GT 3A,2018,summer,17,max_kw_in_hour,417138,985,B12
+GT 3A,2018,summer,18,max_kw_in_hour,400475,985,B12
+GT 3A,2018,summer,19,max_kw_in_hour,378259,985,B12
+GT 3A,2018,summer,20,max_kw_in_hour,360485,985,B12
+GT 3A,2018,summer,21,max_kw_in_hour,347156,985,B12
+GT 3A,2018,summer,22,max_kw_in_hour,340491,985,B12
+GT 3A,2018,summer,23,max_kw_in_hour,331604,985,B12
+GT 3A,2018,summer,24,max_kw_in_hour,327161,985,B12
+GT 3A,2019,summer,1,max_kw_in_hour,309387,985,B12
+GT 3A,2019,summer,2,max_kw_in_hour,309387,985,B12
+GT 3A,2019,summer,3,max_kw_in_hour,308832,985,B12
+GT 3A,2019,summer,4,max_kw_in_hour,312164,985,B12
+GT 3A,2019,summer,5,max_kw_in_hour,321606,985,B12
+GT 3A,2019,summer,6,max_kw_in_hour,334936,985,B12
+GT 3A,2019,summer,7,max_kw_in_hour,350488,985,B12
+GT 3A,2019,summer,8,max_kw_in_hour,367150,985,B12
+GT 3A,2019,summer,9,max_kw_in_hour,388812,985,B12
+GT 3A,2019,summer,10,max_kw_in_hour,407140,985,B12
+GT 3A,2019,summer,11,max_kw_in_hour,417138,985,B12
+GT 3A,2019,summer,12,max_kw_in_hour,416027,985,B12
+GT 3A,2019,summer,13,max_kw_in_hour,416027,985,B12
+GT 3A,2019,summer,14,max_kw_in_hour,416027,985,B12
+GT 3A,2019,summer,15,max_kw_in_hour,408807,985,B12
+GT 3A,2019,summer,16,max_kw_in_hour,407140,985,B12
+GT 3A,2019,summer,17,max_kw_in_hour,402142,985,B12
+GT 3A,2019,summer,18,max_kw_in_hour,380480,985,B12
+GT 3A,2019,summer,19,max_kw_in_hour,359375,985,B12
+GT 3A,2019,summer,20,max_kw_in_hour,346045,985,B12
+GT 3A,2019,summer,21,max_kw_in_hour,337158,985,B12
+GT 3A,2019,summer,22,max_kw_in_hour,328827,985,B12
+GT 3A,2019,summer,23,max_kw_in_hour,319940,985,B12
+GT 3A,2019,summer,24,max_kw_in_hour,314386,985,B12
+GT 3A,2020,summer,1,max_kw_in_hour,289948,985,B12
+GT 3A,2020,summer,2,max_kw_in_hour,291614,985,B12
+GT 3A,2020,summer,3,max_kw_in_hour,289392,985,B12
+GT 3A,2020,summer,4,max_kw_in_hour,293280,985,B12
+GT 3A,2020,summer,5,max_kw_in_hour,298279,985,B12
+GT 3A,2020,summer,6,max_kw_in_hour,306055,985,B12
+GT 3A,2020,summer,7,max_kw_in_hour,314386,985,B12
+GT 3A,2020,summer,8,max_kw_in_hour,322717,985,B12
+GT 3A,2020,summer,9,max_kw_in_hour,331049,985,B12
+GT 3A,2020,summer,10,max_kw_in_hour,339935,985,B12
+GT 3A,2020,summer,11,max_kw_in_hour,344378,985,B12
+GT 3A,2020,summer,12,max_kw_in_hour,350488,985,B12
+GT 3A,2020,summer,13,max_kw_in_hour,353265,985,B12
+GT 3A,2020,summer,14,max_kw_in_hour,350488,985,B12
+GT 3A,2020,summer,15,max_kw_in_hour,350488,985,B12
+GT 3A,2020,summer,16,max_kw_in_hour,352154,985,B12
+GT 3A,2020,summer,17,max_kw_in_hour,344934,985,B12
+GT 3A,2020,summer,18,max_kw_in_hour,337158,985,B12
+GT 3A,2020,summer,19,max_kw_in_hour,326050,985,B12
+GT 3A,2020,summer,20,max_kw_in_hour,311054,985,B12
+GT 3A,2020,summer,21,max_kw_in_hour,302167,985,B12
+GT 3A,2020,summer,22,max_kw_in_hour,297168,985,B12
+GT 3A,2020,summer,23,max_kw_in_hour,292169,985,B12
+GT 3A,2020,summer,24,max_kw_in_hour,289392,985,B12
+GT 3A,2021,summer,1,max_kw_in_hour,290503,985,B12
+GT 3A,2021,summer,2,max_kw_in_hour,288837,985,B12
+GT 3A,2021,summer,3,max_kw_in_hour,286615,985,B12
+GT 3A,2021,summer,4,max_kw_in_hour,286615,985,B12
+GT 3A,2021,summer,5,max_kw_in_hour,295502,985,B12
+GT 3A,2021,summer,6,max_kw_in_hour,303833,985,B12
+GT 3A,2021,summer,7,max_kw_in_hour,313831,985,B12
+GT 3A,2021,summer,8,max_kw_in_hour,324939,985,B12
+GT 3A,2021,summer,9,max_kw_in_hour,334381,985,B12
+GT 3A,2021,summer,10,max_kw_in_hour,342712,985,B12
+GT 3A,2021,summer,11,max_kw_in_hour,349377,985,B12
+GT 3A,2021,summer,12,max_kw_in_hour,355487,985,B12
+GT 3A,2021,summer,13,max_kw_in_hour,357153,985,B12
+GT 3A,2021,summer,14,max_kw_in_hour,357153,985,B12
+GT 3A,2021,summer,15,max_kw_in_hour,354376,985,B12
+GT 3A,2021,summer,16,max_kw_in_hour,358264,985,B12
+GT 3A,2021,summer,17,max_kw_in_hour,354376,985,B12
+GT 3A,2021,summer,18,max_kw_in_hour,349377,985,B12
+GT 3A,2021,summer,19,max_kw_in_hour,332715,985,B12
+GT 3A,2021,summer,20,max_kw_in_hour,318829,985,B12
+GT 3A,2021,summer,21,max_kw_in_hour,306055,985,B12
+GT 3A,2021,summer,22,max_kw_in_hour,299390,985,B12
+GT 3A,2021,summer,23,max_kw_in_hour,293836,985,B12
+GT 3A,2021,summer,24,max_kw_in_hour,291614,985,B12
+GT 3A,2017,winter,1,max_kw_in_hour,264084,985,B12
+GT 3A,2017,winter,2,max_kw_in_hour,262086,985,B12
+GT 3A,2017,winter,3,max_kw_in_hour,261087,985,B12
+GT 3A,2017,winter,4,max_kw_in_hour,263085,985,B12
+GT 3A,2017,winter,5,max_kw_in_hour,276071,985,B12
+GT 3A,2017,winter,6,max_kw_in_hour,291554,985,B12
+GT 3A,2017,winter,7,max_kw_in_hour,313032,985,B12
+GT 3A,2017,winter,8,max_kw_in_hour,330014,985,B12
+GT 3A,2017,winter,9,max_kw_in_hour,347495,985,B12
+GT 3A,2017,winter,10,max_kw_in_hour,361480,985,B12
+GT 3A,2017,winter,11,max_kw_in_hour,368972,985,B12
+GT 3A,2017,winter,12,max_kw_in_hour,372968,985,B12
+GT 3A,2017,winter,13,max_kw_in_hour,373967,985,B12
+GT 3A,2017,winter,14,max_kw_in_hour,375465,985,B12
+GT 3A,2017,winter,15,max_kw_in_hour,376464,985,B12
+GT 3A,2017,winter,16,max_kw_in_hour,371470,985,B12
+GT 3A,2017,winter,17,max_kw_in_hour,363478,985,B12
+GT 3A,2017,winter,18,max_kw_in_hour,345997,985,B12
+GT 3A,2017,winter,19,max_kw_in_hour,321523,985,B12
+GT 3A,2017,winter,20,max_kw_in_hour,302043,985,B12
+GT 3A,2017,winter,21,max_kw_in_hour,291554,985,B12
+GT 3A,2017,winter,22,max_kw_in_hour,281065,985,B12
+GT 3A,2017,winter,23,max_kw_in_hour,271076,985,B12
+GT 3A,2017,winter,24,max_kw_in_hour,267080,985,B12
+GT 3A,2018,winter,1,max_kw_in_hour,271076,985,B12
+GT 3A,2018,winter,2,max_kw_in_hour,270077,985,B12
+GT 3A,2018,winter,3,max_kw_in_hour,269078,985,B12
+GT 3A,2018,winter,4,max_kw_in_hour,269078,985,B12
+GT 3A,2018,winter,5,max_kw_in_hour,279567,985,B12
+GT 3A,2018,winter,6,max_kw_in_hour,302543,985,B12
+GT 3A,2018,winter,7,max_kw_in_hour,324519,985,B12
+GT 3A,2018,winter,8,max_kw_in_hour,335508,985,B12
+GT 3A,2018,winter,9,max_kw_in_hour,350991,985,B12
+GT 3A,2018,winter,10,max_kw_in_hour,364477,985,B12
+GT 3A,2018,winter,11,max_kw_in_hour,371470,985,B12
+GT 3A,2018,winter,12,max_kw_in_hour,373967,985,B12
+GT 3A,2018,winter,13,max_kw_in_hour,382458,985,B12
+GT 3A,2018,winter,14,max_kw_in_hour,387952,985,B12
+GT 3A,2018,winter,15,max_kw_in_hour,387453,985,B12
+GT 3A,2018,winter,16,max_kw_in_hour,383956,985,B12
+GT 3A,2018,winter,17,max_kw_in_hour,380959,985,B12
+GT 3A,2018,winter,18,max_kw_in_hour,362979,985,B12
+GT 3A,2018,winter,19,max_kw_in_hour,338505,985,B12
+GT 3A,2018,winter,20,max_kw_in_hour,317027,985,B12
+GT 3A,2018,winter,21,max_kw_in_hour,303042,985,B12
+GT 3A,2018,winter,22,max_kw_in_hour,287059,985,B12
+GT 3A,2018,winter,23,max_kw_in_hour,279068,985,B12
+GT 3A,2018,winter,24,max_kw_in_hour,276570,985,B12
+GT 3A,2019,winter,1,max_kw_in_hour,268579,985,B12
+GT 3A,2019,winter,2,max_kw_in_hour,264084,985,B12
+GT 3A,2019,winter,3,max_kw_in_hour,260587,985,B12
+GT 3A,2019,winter,4,max_kw_in_hour,262086,985,B12
+GT 3A,2019,winter,5,max_kw_in_hour,271076,985,B12
+GT 3A,2019,winter,6,max_kw_in_hour,291055,985,B12
+GT 3A,2019,winter,7,max_kw_in_hour,313531,985,B12
+GT 3A,2019,winter,8,max_kw_in_hour,325518,985,B12
+GT 3A,2019,winter,9,max_kw_in_hour,340502,985,B12
+GT 3A,2019,winter,10,max_kw_in_hour,356485,985,B12
+GT 3A,2019,winter,11,max_kw_in_hour,365975,985,B12
+GT 3A,2019,winter,12,max_kw_in_hour,370471,985,B12
+GT 3A,2019,winter,13,max_kw_in_hour,371969,985,B12
+GT 3A,2019,winter,14,max_kw_in_hour,372468,985,B12
+GT 3A,2019,winter,15,max_kw_in_hour,373467,985,B12
+GT 3A,2019,winter,16,max_kw_in_hour,370471,985,B12
+GT 3A,2019,winter,17,max_kw_in_hour,362979,985,B12
+GT 3A,2019,winter,18,max_kw_in_hour,347994,985,B12
+GT 3A,2019,winter,19,max_kw_in_hour,328515,985,B12
+GT 3A,2019,winter,20,max_kw_in_hour,306039,985,B12
+GT 3A,2019,winter,21,max_kw_in_hour,290555,985,B12
+GT 3A,2019,winter,22,max_kw_in_hour,280067,985,B12
+GT 3A,2019,winter,23,max_kw_in_hour,271576,985,B12
+GT 3A,2019,winter,24,max_kw_in_hour,269078,985,B12
+GT 3A,2020,winter,1,max_kw_in_hour,250098,985,B12
+GT 3A,2020,winter,2,max_kw_in_hour,248600,985,B12
+GT 3A,2020,winter,3,max_kw_in_hour,247601,985,B12
+GT 3A,2020,winter,4,max_kw_in_hour,248600,985,B12
+GT 3A,2020,winter,5,max_kw_in_hour,255093,985,B12
+GT 3A,2020,winter,6,max_kw_in_hour,260587,985,B12
+GT 3A,2020,winter,7,max_kw_in_hour,267080,985,B12
+GT 3A,2020,winter,8,max_kw_in_hour,275072,985,B12
+GT 3A,2020,winter,9,max_kw_in_hour,281565,985,B12
+GT 3A,2020,winter,10,max_kw_in_hour,285561,985,B12
+GT 3A,2020,winter,11,max_kw_in_hour,288558,985,B12
+GT 3A,2020,winter,12,max_kw_in_hour,291055,985,B12
+GT 3A,2020,winter,13,max_kw_in_hour,292054,985,B12
+GT 3A,2020,winter,14,max_kw_in_hour,294551,985,B12
+GT 3A,2020,winter,15,max_kw_in_hour,293552,985,B12
+GT 3A,2020,winter,16,max_kw_in_hour,292054,985,B12
+GT 3A,2020,winter,17,max_kw_in_hour,292054,985,B12
+GT 3A,2020,winter,18,max_kw_in_hour,284562,985,B12
+GT 3A,2020,winter,19,max_kw_in_hour,274073,985,B12
+GT 3A,2020,winter,20,max_kw_in_hour,265582,985,B12
+GT 3A,2020,winter,21,max_kw_in_hour,258589,985,B12
+GT 3A,2020,winter,22,max_kw_in_hour,254094,985,B12
+GT 3A,2020,winter,23,max_kw_in_hour,251097,985,B12
+GT 3A,2020,winter,24,max_kw_in_hour,249599,985,B12
+GT 3A,2021,winter,1,max_kw_in_hour,244105,985,B12
+GT 3A,2021,winter,2,max_kw_in_hour,241108,985,B12
+GT 3A,2021,winter,3,max_kw_in_hour,240109,985,B12
+GT 3A,2021,winter,4,max_kw_in_hour,240608,985,B12
+GT 3A,2021,winter,5,max_kw_in_hour,245603,985,B12
+GT 3A,2021,winter,6,max_kw_in_hour,254594,985,B12
+GT 3A,2021,winter,7,max_kw_in_hour,268079,985,B12
+GT 3A,2021,winter,8,max_kw_in_hour,281066,985,B12
+GT 3A,2021,winter,9,max_kw_in_hour,288558,985,B12
+GT 3A,2021,winter,10,max_kw_in_hour,297049,985,B12
+GT 3A,2021,winter,11,max_kw_in_hour,304541,985,B12
+GT 3A,2021,winter,12,max_kw_in_hour,306538,985,B12
+GT 3A,2021,winter,13,max_kw_in_hour,312532,985,B12
+GT 3A,2021,winter,14,max_kw_in_hour,314031,985,B12
+GT 3A,2021,winter,15,max_kw_in_hour,315029,985,B12
+GT 3A,2021,winter,16,max_kw_in_hour,309535,985,B12
+GT 3A,2021,winter,17,max_kw_in_hour,310534,985,B12
+GT 3A,2021,winter,18,max_kw_in_hour,301044,985,B12
+GT 3A,2021,winter,19,max_kw_in_hour,287059,985,B12
+GT 3A,2021,winter,20,max_kw_in_hour,279068,985,B12
+GT 3A,2021,winter,21,max_kw_in_hour,265082,985,B12
+GT 3A,2021,winter,22,max_kw_in_hour,256591,985,B12
+GT 3A,2021,winter,23,max_kw_in_hour,250598,985,B12
+GT 3A,2021,winter,24,max_kw_in_hour,247601,985,B12
+GT 3A,2017,summer,1,season_kwh_in_hour,40044451,985,B12
+GT 3A,2017,summer,2,season_kwh_in_hour,39911117,985,B12
+GT 3A,2017,summer,3,season_kwh_in_hour,39644451,985,B12
+GT 3A,2017,summer,4,season_kwh_in_hour,39844451,985,B12
+GT 3A,2017,summer,5,season_kwh_in_hour,41044451,985,B12
+GT 3A,2017,summer,6,season_kwh_in_hour,42844451,985,B12
+GT 3A,2017,summer,7,season_kwh_in_hour,45177784,985,B12
+GT 3A,2017,summer,8,season_kwh_in_hour,46977784,985,B12
+GT 3A,2017,summer,9,season_kwh_in_hour,48844451,985,B12
+GT 3A,2017,summer,10,season_kwh_in_hour,50511117,985,B12
+GT 3A,2017,summer,11,season_kwh_in_hour,51577784,985,B12
+GT 3A,2017,summer,12,season_kwh_in_hour,52111117,985,B12
+GT 3A,2017,summer,13,season_kwh_in_hour,52444451,985,B12
+GT 3A,2017,summer,14,season_kwh_in_hour,52511117,985,B12
+GT 3A,2017,summer,15,season_kwh_in_hour,52311117,985,B12
+GT 3A,2017,summer,16,season_kwh_in_hour,51777784,985,B12
+GT 3A,2017,summer,17,season_kwh_in_hour,50977784,985,B12
+GT 3A,2017,summer,18,season_kwh_in_hour,49044451,985,B12
+GT 3A,2017,summer,19,season_kwh_in_hour,46511117,985,B12
+GT 3A,2017,summer,20,season_kwh_in_hour,44444451,985,B12
+GT 3A,2017,summer,21,season_kwh_in_hour,43044451,985,B12
+GT 3A,2017,summer,22,season_kwh_in_hour,41977784,985,B12
+GT 3A,2017,summer,23,season_kwh_in_hour,41044451,985,B12
+GT 3A,2017,summer,24,season_kwh_in_hour,40377784,985,B12
+GT 3A,2018,summer,1,season_kwh_in_hour,39577773,985,B12
+GT 3A,2018,summer,2,season_kwh_in_hour,39377773,985,B12
+GT 3A,2018,summer,3,season_kwh_in_hour,39177773,985,B12
+GT 3A,2018,summer,4,season_kwh_in_hour,39311107,985,B12
+GT 3A,2018,summer,5,season_kwh_in_hour,40577773,985,B12
+GT 3A,2018,summer,6,season_kwh_in_hour,42311107,985,B12
+GT 3A,2018,summer,7,season_kwh_in_hour,44644440,985,B12
+GT 3A,2018,summer,8,season_kwh_in_hour,46444440,985,B12
+GT 3A,2018,summer,9,season_kwh_in_hour,48244440,985,B12
+GT 3A,2018,summer,10,season_kwh_in_hour,49911107,985,B12
+GT 3A,2018,summer,11,season_kwh_in_hour,50977773,985,B12
+GT 3A,2018,summer,12,season_kwh_in_hour,51577773,985,B12
+GT 3A,2018,summer,13,season_kwh_in_hour,51911107,985,B12
+GT 3A,2018,summer,14,season_kwh_in_hour,51977773,985,B12
+GT 3A,2018,summer,15,season_kwh_in_hour,51777773,985,B12
+GT 3A,2018,summer,16,season_kwh_in_hour,51377773,985,B12
+GT 3A,2018,summer,17,season_kwh_in_hour,50644440,985,B12
+GT 3A,2018,summer,18,season_kwh_in_hour,48844440,985,B12
+GT 3A,2018,summer,19,season_kwh_in_hour,46311107,985,B12
+GT 3A,2018,summer,20,season_kwh_in_hour,44311107,985,B12
+GT 3A,2018,summer,21,season_kwh_in_hour,42844440,985,B12
+GT 3A,2018,summer,22,season_kwh_in_hour,41777773,985,B12
+GT 3A,2018,summer,23,season_kwh_in_hour,40577773,985,B12
+GT 3A,2018,summer,24,season_kwh_in_hour,39977773,985,B12
+GT 3A,2019,summer,1,season_kwh_in_hour,38511107,985,B12
+GT 3A,2019,summer,2,season_kwh_in_hour,38244441,985,B12
+GT 3A,2019,summer,3,season_kwh_in_hour,37977774,985,B12
+GT 3A,2019,summer,4,season_kwh_in_hour,38111107,985,B12
+GT 3A,2019,summer,5,season_kwh_in_hour,39244441,985,B12
+GT 3A,2019,summer,6,season_kwh_in_hour,40844441,985,B12
+GT 3A,2019,summer,7,season_kwh_in_hour,42844441,985,B12
+GT 3A,2019,summer,8,season_kwh_in_hour,44511107,985,B12
+GT 3A,2019,summer,9,season_kwh_in_hour,46244441,985,B12
+GT 3A,2019,summer,10,season_kwh_in_hour,47844441,985,B12
+GT 3A,2019,summer,11,season_kwh_in_hour,48844441,985,B12
+GT 3A,2019,summer,12,season_kwh_in_hour,49377774,985,B12
+GT 3A,2019,summer,13,season_kwh_in_hour,49644441,985,B12
+GT 3A,2019,summer,14,season_kwh_in_hour,49777774,985,B12
+GT 3A,2019,summer,15,season_kwh_in_hour,49644441,985,B12
+GT 3A,2019,summer,16,season_kwh_in_hour,49377774,985,B12
+GT 3A,2019,summer,17,season_kwh_in_hour,48844441,985,B12
+GT 3A,2019,summer,18,season_kwh_in_hour,47244441,985,B12
+GT 3A,2019,summer,19,season_kwh_in_hour,44977774,985,B12
+GT 3A,2019,summer,20,season_kwh_in_hour,43244441,985,B12
+GT 3A,2019,summer,21,season_kwh_in_hour,41711107,985,B12
+GT 3A,2019,summer,22,season_kwh_in_hour,40577774,985,B12
+GT 3A,2019,summer,23,season_kwh_in_hour,39511107,985,B12
+GT 3A,2019,summer,24,season_kwh_in_hour,38844441,985,B12
+GT 3A,2020,summer,1,season_kwh_in_hour,36244440,985,B12
+GT 3A,2020,summer,2,season_kwh_in_hour,36044440,985,B12
+GT 3A,2020,summer,3,season_kwh_in_hour,35844440,985,B12
+GT 3A,2020,summer,4,season_kwh_in_hour,35911107,985,B12
+GT 3A,2020,summer,5,season_kwh_in_hour,36577773,985,B12
+GT 3A,2020,summer,6,season_kwh_in_hour,37644440,985,B12
+GT 3A,2020,summer,7,season_kwh_in_hour,38777773,985,B12
+GT 3A,2020,summer,8,season_kwh_in_hour,39644440,985,B12
+GT 3A,2020,summer,9,season_kwh_in_hour,40444440,985,B12
+GT 3A,2020,summer,10,season_kwh_in_hour,41111107,985,B12
+GT 3A,2020,summer,11,season_kwh_in_hour,41711107,985,B12
+GT 3A,2020,summer,12,season_kwh_in_hour,41977773,985,B12
+GT 3A,2020,summer,13,season_kwh_in_hour,42177773,985,B12
+GT 3A,2020,summer,14,season_kwh_in_hour,42311107,985,B12
+GT 3A,2020,summer,15,season_kwh_in_hour,42311107,985,B12
+GT 3A,2020,summer,16,season_kwh_in_hour,42311107,985,B12
+GT 3A,2020,summer,17,season_kwh_in_hour,42177773,985,B12
+GT 3A,2020,summer,18,season_kwh_in_hour,41377773,985,B12
+GT 3A,2020,summer,19,season_kwh_in_hour,40111107,985,B12
+GT 3A,2020,summer,20,season_kwh_in_hour,38977773,985,B12
+GT 3A,2020,summer,21,season_kwh_in_hour,37977773,985,B12
+GT 3A,2020,summer,22,season_kwh_in_hour,37377773,985,B12
+GT 3A,2020,summer,23,season_kwh_in_hour,36844440,985,B12
+GT 3A,2020,summer,24,season_kwh_in_hour,36511107,985,B12
+GT 3A,2021,summer,1,season_kwh_in_hour,37911107,985,B12
+GT 3A,2021,summer,2,season_kwh_in_hour,37577773,985,B12
+GT 3A,2021,summer,3,season_kwh_in_hour,37377773,985,B12
+GT 3A,2021,summer,4,season_kwh_in_hour,37377773,985,B12
+GT 3A,2021,summer,5,season_kwh_in_hour,38044440,985,B12
+GT 3A,2021,summer,6,season_kwh_in_hour,39177773,985,B12
+GT 3A,2021,summer,7,season_kwh_in_hour,40511107,985,B12
+GT 3A,2021,summer,8,season_kwh_in_hour,41577773,985,B12
+GT 3A,2021,summer,9,season_kwh_in_hour,42511107,985,B12
+GT 3A,2021,summer,10,season_kwh_in_hour,43377773,985,B12
+GT 3A,2021,summer,11,season_kwh_in_hour,44044440,985,B12
+GT 3A,2021,summer,12,season_kwh_in_hour,44511107,985,B12
+GT 3A,2021,summer,13,season_kwh_in_hour,44844440,985,B12
+GT 3A,2021,summer,14,season_kwh_in_hour,44977773,985,B12
+GT 3A,2021,summer,15,season_kwh_in_hour,44977773,985,B12
+GT 3A,2021,summer,16,season_kwh_in_hour,44911107,985,B12
+GT 3A,2021,summer,17,season_kwh_in_hour,44644440,985,B12
+GT 3A,2021,summer,18,season_kwh_in_hour,43844440,985,B12
+GT 3A,2021,summer,19,season_kwh_in_hour,42444440,985,B12
+GT 3A,2021,summer,20,season_kwh_in_hour,41177773,985,B12
+GT 3A,2021,summer,21,season_kwh_in_hour,40044440,985,B12
+GT 3A,2021,summer,22,season_kwh_in_hour,39244440,985,B12
+GT 3A,2021,summer,23,season_kwh_in_hour,38644440,985,B12
+GT 3A,2021,summer,24,season_kwh_in_hour,38177773,985,B12
+GT 3A,2017,winter,1,season_kwh_in_hour,46919031,985,B12
+GT 3A,2017,winter,2,season_kwh_in_hour,46686118,985,B12
+GT 3A,2017,winter,3,season_kwh_in_hour,46220291,985,B12
+GT 3A,2017,winter,4,season_kwh_in_hour,46530842,985,B12
+GT 3A,2017,winter,5,season_kwh_in_hour,47617772,985,B12
+GT 3A,2017,winter,6,season_kwh_in_hour,49558718,985,B12
+GT 3A,2017,winter,7,season_kwh_in_hour,52508956,985,B12
+GT 3A,2017,winter,8,season_kwh_in_hour,54915729,985,B12
+GT 3A,2017,winter,9,season_kwh_in_hour,57011951,985,B12
+GT 3A,2017,winter,10,season_kwh_in_hour,58719983,985,B12
+GT 3A,2017,winter,11,season_kwh_in_hour,59729275,985,B12
+GT 3A,2017,winter,12,season_kwh_in_hour,60195102,985,B12
+GT 3A,2017,winter,13,season_kwh_in_hour,60350378,985,B12
+GT 3A,2017,winter,14,season_kwh_in_hour,60350378,985,B12
+GT 3A,2017,winter,15,season_kwh_in_hour,59962189,985,B12
+GT 3A,2017,winter,16,season_kwh_in_hour,59341086,985,B12
+GT 3A,2017,winter,17,season_kwh_in_hour,58331794,985,B12
+GT 3A,2017,winter,18,season_kwh_in_hour,56468486,985,B12
+GT 3A,2017,winter,19,season_kwh_in_hour,53828799,985,B12
+GT 3A,2017,winter,20,season_kwh_in_hour,51654940,985,B12
+GT 3A,2017,winter,21,season_kwh_in_hour,50257459,985,B12
+GT 3A,2017,winter,22,season_kwh_in_hour,49092891,985,B12
+GT 3A,2017,winter,23,season_kwh_in_hour,48005961,985,B12
+GT 3A,2017,winter,24,season_kwh_in_hour,47229583,985,B12
+GT 3A,2018,winter,1,season_kwh_in_hour,46142650,985,B12
+GT 3A,2018,winter,2,season_kwh_in_hour,45987374,985,B12
+GT 3A,2018,winter,3,season_kwh_in_hour,45599185,985,B12
+GT 3A,2018,winter,4,season_kwh_in_hour,45909737,985,B12
+GT 3A,2018,winter,5,season_kwh_in_hour,46919029,985,B12
+GT 3A,2018,winter,6,season_kwh_in_hour,48859975,985,B12
+GT 3A,2018,winter,7,season_kwh_in_hour,51654937,985,B12
+GT 3A,2018,winter,8,season_kwh_in_hour,53984072,985,B12
+GT 3A,2018,winter,9,season_kwh_in_hour,56002656,985,B12
+GT 3A,2018,winter,10,season_kwh_in_hour,57633051,985,B12
+GT 3A,2018,winter,11,season_kwh_in_hour,58487067,985,B12
+GT 3A,2018,winter,12,season_kwh_in_hour,58875256,985,B12
+GT 3A,2018,winter,13,season_kwh_in_hour,59030532,985,B12
+GT 3A,2018,winter,14,season_kwh_in_hour,59030532,985,B12
+GT 3A,2018,winter,15,season_kwh_in_hour,58642343,985,B12
+GT 3A,2018,winter,16,season_kwh_in_hour,58098878,985,B12
+GT 3A,2018,winter,17,season_kwh_in_hour,57167224,985,B12
+GT 3A,2018,winter,18,season_kwh_in_hour,55303915,985,B12
+GT 3A,2018,winter,19,season_kwh_in_hour,52819504,985,B12
+GT 3A,2018,winter,20,season_kwh_in_hour,50800921,985,B12
+GT 3A,2018,winter,21,season_kwh_in_hour,49403439,985,B12
+GT 3A,2018,winter,22,season_kwh_in_hour,48238872,985,B12
+GT 3A,2018,winter,23,season_kwh_in_hour,47229580,985,B12
+GT 3A,2018,winter,24,season_kwh_in_hour,46608477,985,B12
+GT 3A,2019,winter,1,season_kwh_in_hour,44745167,985,B12
+GT 3A,2019,winter,2,season_kwh_in_hour,44434615,985,B12
+GT 3A,2019,winter,3,season_kwh_in_hour,44124064,985,B12
+GT 3A,2019,winter,4,season_kwh_in_hour,44434615,985,B12
+GT 3A,2019,winter,5,season_kwh_in_hour,45443907,985,B12
+GT 3A,2019,winter,6,season_kwh_in_hour,47229577,985,B12
+GT 3A,2019,winter,7,season_kwh_in_hour,50024540,985,B12
+GT 3A,2019,winter,8,season_kwh_in_hour,52198399,985,B12
+GT 3A,2019,winter,9,season_kwh_in_hour,53906432,985,B12
+GT 3A,2019,winter,10,season_kwh_in_hour,55303913,985,B12
+GT 3A,2019,winter,11,season_kwh_in_hour,56002654,985,B12
+GT 3A,2019,winter,12,season_kwh_in_hour,56390843,985,B12
+GT 3A,2019,winter,13,season_kwh_in_hour,56546118,985,B12
+GT 3A,2019,winter,14,season_kwh_in_hour,56546118,985,B12
+GT 3A,2019,winter,15,season_kwh_in_hour,56313205,985,B12
+GT 3A,2019,winter,16,season_kwh_in_hour,55847378,985,B12
+GT 3A,2019,winter,17,season_kwh_in_hour,55070999,985,B12
+GT 3A,2019,winter,18,season_kwh_in_hour,53440605,985,B12
+GT 3A,2019,winter,19,season_kwh_in_hour,51189107,985,B12
+GT 3A,2019,winter,20,season_kwh_in_hour,49092886,985,B12
+GT 3A,2019,winter,21,season_kwh_in_hour,47695405,985,B12
+GT 3A,2019,winter,22,season_kwh_in_hour,46608475,985,B12
+GT 3A,2019,winter,23,season_kwh_in_hour,45676821,985,B12
+GT 3A,2019,winter,24,season_kwh_in_hour,45055718,985,B12
+GT 3A,2020,winter,1,season_kwh_in_hour,41950214,985,B12
+GT 3A,2020,winter,2,season_kwh_in_hour,41717301,985,B12
+GT 3A,2020,winter,3,season_kwh_in_hour,41406750,985,B12
+GT 3A,2020,winter,4,season_kwh_in_hour,41639663,985,B12
+GT 3A,2020,winter,5,season_kwh_in_hour,42571317,985,B12
+GT 3A,2020,winter,6,season_kwh_in_hour,43813523,985,B12
+GT 3A,2020,winter,7,season_kwh_in_hour,45754469,985,B12
+GT 3A,2020,winter,8,season_kwh_in_hour,47229588,985,B12
+GT 3A,2020,winter,9,season_kwh_in_hour,48161242,985,B12
+GT 3A,2020,winter,10,season_kwh_in_hour,48859982,985,B12
+GT 3A,2020,winter,11,season_kwh_in_hour,49248172,985,B12
+GT 3A,2020,winter,12,season_kwh_in_hour,49325809,985,B12
+GT 3A,2020,winter,13,season_kwh_in_hour,49403447,985,B12
+GT 3A,2020,winter,14,season_kwh_in_hour,49403447,985,B12
+GT 3A,2020,winter,15,season_kwh_in_hour,49248172,985,B12
+GT 3A,2020,winter,16,season_kwh_in_hour,49092896,985,B12
+GT 3A,2020,winter,17,season_kwh_in_hour,48782345,985,B12
+GT 3A,2020,winter,18,season_kwh_in_hour,47850690,985,B12
+GT 3A,2020,winter,19,season_kwh_in_hour,46297934,985,B12
+GT 3A,2020,winter,20,season_kwh_in_hour,45055728,985,B12
+GT 3A,2020,winter,21,season_kwh_in_hour,43968798,985,B12
+GT 3A,2020,winter,22,season_kwh_in_hour,43192420,985,B12
+GT 3A,2020,winter,23,season_kwh_in_hour,42571317,985,B12
+GT 3A,2020,winter,24,season_kwh_in_hour,42183128,985,B12
+GT 3A,2021,winter,1,season_kwh_in_hour,42260758,985,B12
+GT 3A,2021,winter,2,season_kwh_in_hour,41950207,985,B12
+GT 3A,2021,winter,3,season_kwh_in_hour,41872569,985,B12
+GT 3A,2021,winter,4,season_kwh_in_hour,41950207,985,B12
+GT 3A,2021,winter,5,season_kwh_in_hour,42571309,985,B12
+GT 3A,2021,winter,6,season_kwh_in_hour,43735877,985,B12
+GT 3A,2021,winter,7,season_kwh_in_hour,45366272,985,B12
+GT 3A,2021,winter,8,season_kwh_in_hour,46530839,985,B12
+GT 3A,2021,winter,9,season_kwh_in_hour,47229580,985,B12
+GT 3A,2021,winter,10,season_kwh_in_hour,47773045,985,B12
+GT 3A,2021,winter,11,season_kwh_in_hour,48161234,985,B12
+GT 3A,2021,winter,12,season_kwh_in_hour,48316510,985,B12
+GT 3A,2021,winter,13,season_kwh_in_hour,48394148,985,B12
+GT 3A,2021,winter,14,season_kwh_in_hour,48394148,985,B12
+GT 3A,2021,winter,15,season_kwh_in_hour,48394148,985,B12
+GT 3A,2021,winter,16,season_kwh_in_hour,48238872,985,B12
+GT 3A,2021,winter,17,season_kwh_in_hour,48005958,985,B12
+GT 3A,2021,winter,18,season_kwh_in_hour,47229580,985,B12
+GT 3A,2021,winter,19,season_kwh_in_hour,46065012,985,B12
+GT 3A,2021,winter,20,season_kwh_in_hour,45055720,985,B12
+GT 3A,2021,winter,21,season_kwh_in_hour,44046428,985,B12
+GT 3A,2021,winter,22,season_kwh_in_hour,43425326,985,B12
+GT 3A,2021,winter,23,season_kwh_in_hour,42804223,985,B12
+GT 3A,2021,winter,24,season_kwh_in_hour,42493672,985,B12

@@ -1,0 +1,1524 @@
+year,month,rate_schedule,metric,value,source_page,source_id
+2017,1,R,kwh_per_customer,625,238,B10
+2017,1,GS ND,kwh_per_customer,1200,238,B10
+2017,1,GS LV,kwh_per_customer,10765,238,B10
+2017,1,GS 3A,kwh_per_customer,18554,238,B10
+2017,1,GT LV,kwh_per_customer,118736,238,B10
+2017,1,GT 3A,kwh_per_customer,1186630,238,B10
+2017,1,GS LV,billed_kw_per_customer,30,238,B10
+2017,1,GS 3A,billed_kw_per_customer,41,238,B10
+2017,1,GT LV,billed_kw_per_customer,286,238,B10
+2017,1,GT 3A,billed_kw_per_customer,2419,238,B10
+2017,1,GT 3B,billed_kw_per_customer,26935,238,B10
+2017,2,R,kwh_per_customer,555,238,B10
+2017,2,GS ND,kwh_per_customer,1413,238,B10
+2017,2,GS LV,kwh_per_customer,9801,238,B10
+2017,2,GS 3A,kwh_per_customer,17582,238,B10
+2017,2,GT LV,kwh_per_customer,114705,238,B10
+2017,2,GT 3A,kwh_per_customer,1101234,238,B10
+2017,2,GS LV,billed_kw_per_customer,29,238,B10
+2017,2,GS 3A,billed_kw_per_customer,41,238,B10
+2017,2,GT LV,billed_kw_per_customer,286,238,B10
+2017,2,GT 3A,billed_kw_per_customer,2255,238,B10
+2017,2,GT 3B,billed_kw_per_customer,29844,238,B10
+2017,3,R,kwh_per_customer,480,238,B10
+2017,3,GS ND,kwh_per_customer,1042,238,B10
+2017,3,GS LV,kwh_per_customer,9327,238,B10
+2017,3,GS 3A,kwh_per_customer,15511,238,B10
+2017,3,GT LV,kwh_per_customer,109603,238,B10
+2017,3,GT 3A,kwh_per_customer,1062166,238,B10
+2017,3,GS LV,billed_kw_per_customer,30,238,B10
+2017,3,GS 3A,billed_kw_per_customer,36,238,B10
+2017,3,GT LV,billed_kw_per_customer,288,238,B10
+2017,3,GT 3A,billed_kw_per_customer,2350,238,B10
+2017,3,GT 3B,billed_kw_per_customer,28332,238,B10
+2017,4,R,kwh_per_customer,457,238,B10
+2017,4,GS ND,kwh_per_customer,1125,238,B10
+2017,4,GS LV,kwh_per_customer,10033,238,B10
+2017,4,GS 3A,kwh_per_customer,20900,238,B10
+2017,4,GT LV,kwh_per_customer,105193,238,B10
+2017,4,GT 3A,kwh_per_customer,1164271,238,B10
+2017,4,GS LV,billed_kw_per_customer,31,238,B10
+2017,4,GS 3A,billed_kw_per_customer,49,238,B10
+2017,4,GT LV,billed_kw_per_customer,267,238,B10
+2017,4,GT 3A,billed_kw_per_customer,2444,238,B10
+2017,4,GT 3B,billed_kw_per_customer,27187,238,B10
+2017,5,R,kwh_per_customer,410,238,B10
+2017,5,GS ND,kwh_per_customer,954,238,B10
+2017,5,GS LV,kwh_per_customer,9201,238,B10
+2017,5,GS 3A,kwh_per_customer,19564,238,B10
+2017,5,GT LV,kwh_per_customer,108766,238,B10
+2017,5,GT 3A,kwh_per_customer,1264716,238,B10
+2017,5,GS LV,billed_kw_per_customer,30,238,B10
+2017,5,GS 3A,billed_kw_per_customer,46,238,B10
+2017,5,GT LV,billed_kw_per_customer,281,238,B10
+2017,5,GT 3A,billed_kw_per_customer,2738,238,B10
+2017,5,GT 3B,billed_kw_per_customer,28181,238,B10
+2017,6,R,kwh_per_customer,535,238,B10
+2017,6,GS ND,kwh_per_customer,1085,238,B10
+2017,6,GS LV,kwh_per_customer,10705,238,B10
+2017,6,GS 3A,kwh_per_customer,22539,238,B10
+2017,6,GT LV,kwh_per_customer,118694,238,B10
+2017,6,GT 3A,kwh_per_customer,1351007,238,B10
+2017,6,GS LV,billed_kw_per_customer,31,238,B10
+2017,6,GS 3A,billed_kw_per_customer,41,238,B10
+2017,6,GT LV,billed_kw_per_customer,279,238,B10
+2017,6,GT 3A,billed_kw_per_customer,2788,238,B10
+2017,6,GT 3B,billed_kw_per_customer,30398,238,B10
+2017,7,R,kwh_per_customer,739,238,B10
+2017,7,GS ND,kwh_per_customer,1271,238,B10
+2017,7,GS LV,kwh_per_customer,12268,238,B10
+2017,7,GS 3A,kwh_per_customer,23147,238,B10
+2017,7,GT LV,kwh_per_customer,127332,238,B10
+2017,7,GT 3A,kwh_per_customer,1369414,238,B10
+2017,7,GS LV,billed_kw_per_customer,32,238,B10
+2017,7,GS 3A,billed_kw_per_customer,42,238,B10
+2017,7,GT LV,billed_kw_per_customer,289,238,B10
+2017,7,GT 3A,billed_kw_per_customer,2773,238,B10
+2017,7,GT 3B,billed_kw_per_customer,28339,238,B10
+2017,8,R,kwh_per_customer,855,238,B10
+2017,8,MMA,kwh_per_customer,653,238,B10
+2017,8,GS ND,kwh_per_customer,1211,238,B10
+2017,8,GS LV,kwh_per_customer,11876,238,B10
+2017,8,GS 3A,kwh_per_customer,21831,238,B10
+2017,8,GT LV,kwh_per_customer,139086,238,B10
+2017,8,GT 3A,kwh_per_customer,1651497,238,B10
+2017,8,GS LV,billed_kw_per_customer,33,238,B10
+2017,8,GS 3A,billed_kw_per_customer,40,238,B10
+2017,8,GT LV,billed_kw_per_customer,327,238,B10
+2017,8,GT 3A,billed_kw_per_customer,3432,238,B10
+2017,8,GT 3B,billed_kw_per_customer,27101,238,B10
+2017,9,R,kwh_per_customer,729,238,B10
+2017,9,MMA,kwh_per_customer,261,238,B10
+2017,9,GS ND,kwh_per_customer,1061,238,B10
+2017,9,GS LV,kwh_per_customer,11020,238,B10
+2017,9,GS 3A,kwh_per_customer,23082,238,B10
+2017,9,GT LV,kwh_per_customer,118681,238,B10
+2017,9,GT 3A,kwh_per_customer,1338404,238,B10
+2017,9,GS LV,billed_kw_per_customer,29,238,B10
+2017,9,GS 3A,billed_kw_per_customer,41,238,B10
+2017,9,GT LV,billed_kw_per_customer,271,238,B10
+2017,9,GT 3A,billed_kw_per_customer,2699,238,B10
+2017,9,GT 3B,billed_kw_per_customer,28368,238,B10
+2017,10,R,kwh_per_customer,601,238,B10
+2017,10,MMA,kwh_per_customer,510,238,B10
+2017,10,GS ND,kwh_per_customer,997,238,B10
+2017,10,GS LV,kwh_per_customer,9827,238,B10
+2017,10,GS 3A,kwh_per_customer,18050,238,B10
+2017,10,GT LV,kwh_per_customer,124622,238,B10
+2017,10,GT 3A,kwh_per_customer,1538482,238,B10
+2017,10,GS LV,billed_kw_per_customer,30,238,B10
+2017,10,GS 3A,billed_kw_per_customer,43,238,B10
+2017,10,GT LV,billed_kw_per_customer,312,238,B10
+2017,10,GT 3A,billed_kw_per_customer,3219,238,B10
+2017,10,GT 3B,billed_kw_per_customer,26928,238,B10
+2017,11,R,kwh_per_customer,502,238,B10
+2017,11,MMA,kwh_per_customer,375,238,B10
+2017,11,GS ND,kwh_per_customer,899,238,B10
+2017,11,GS LV,kwh_per_customer,8597,238,B10
+2017,11,GS 3A,kwh_per_customer,16746,238,B10
+2017,11,GT LV,kwh_per_customer,91594,238,B10
+2017,11,GT 3A,kwh_per_customer,1035082,238,B10
+2017,11,GS LV,billed_kw_per_customer,29,238,B10
+2017,11,GS 3A,billed_kw_per_customer,39,238,B10
+2017,11,GT LV,billed_kw_per_customer,231,238,B10
+2017,11,GT 3A,billed_kw_per_customer,2255,238,B10
+2017,11,GT 3B,billed_kw_per_customer,26784,238,B10
+2017,12,R,kwh_per_customer,599,238,B10
+2017,12,MMA,kwh_per_customer,360,238,B10
+2017,12,GS ND,kwh_per_customer,1025,238,B10
+2017,12,GS LV,kwh_per_customer,8981,238,B10
+2017,12,GS 3A,kwh_per_customer,15373,238,B10
+2017,12,GT LV,kwh_per_customer,111306,238,B10
+2017,12,GT 3A,kwh_per_customer,1216603,238,B10
+2017,12,GS LV,billed_kw_per_customer,30,238,B10
+2017,12,GS 3A,billed_kw_per_customer,37,238,B10
+2017,12,GT LV,billed_kw_per_customer,285,238,B10
+2017,12,GT 3A,billed_kw_per_customer,2429,238,B10
+2017,12,GT 3B,billed_kw_per_customer,27986,238,B10
+2018,1,R,kwh_per_customer,909,238,B10
+2018,1,MMA,kwh_per_customer,404,238,B10
+2018,1,GS ND,kwh_per_customer,1378,238,B10
+2018,1,GS LV,kwh_per_customer,11549,238,B10
+2018,1,GS 3A,kwh_per_customer,18505,238,B10
+2018,1,GT LV,kwh_per_customer,131755,238,B10
+2018,1,GT 3A,kwh_per_customer,1121465,238,B10
+2018,1,GS LV,billed_kw_per_customer,30,238,B10
+2018,1,GS 3A,billed_kw_per_customer,40,238,B10
+2018,1,GT LV,billed_kw_per_customer,302,238,B10
+2018,1,GT 3A,billed_kw_per_customer,2284,238,B10
+2018,1,GT 3B,billed_kw_per_customer,28368,238,B10
+2018,2,R,kwh_per_customer,737,238,B10
+2018,2,MMA,kwh_per_customer,370,238,B10
+2018,2,GS ND,kwh_per_customer,1177,238,B10
+2018,2,GS LV,kwh_per_customer,10162,238,B10
+2018,2,GS 3A,kwh_per_customer,15042,238,B10
+2018,2,GT LV,kwh_per_customer,116441,238,B10
+2018,2,GT 3A,kwh_per_customer,1090749,238,B10
+2018,2,GS LV,billed_kw_per_customer,32,238,B10
+2018,2,GS 3A,billed_kw_per_customer,36,238,B10
+2018,2,GT LV,billed_kw_per_customer,289,238,B10
+2018,2,GT 3A,billed_kw_per_customer,2178,238,B10
+2018,2,GT 3B,billed_kw_per_customer,29282,238,B10
+2018,3,R,kwh_per_customer,642,238,B10
+2018,3,MMA,kwh_per_customer,367,238,B10
+2018,3,GS ND,kwh_per_customer,1125,238,B10
+2018,3,GS LV,kwh_per_customer,9460,238,B10
+2018,3,GS 3A,kwh_per_customer,14699,238,B10
+2018,3,GT LV,kwh_per_customer,110278,238,B10
+2018,3,GT 3A,kwh_per_customer,1345206,238,B10
+2018,3,GS LV,billed_kw_per_customer,30,238,B10
+2018,3,GS 3A,billed_kw_per_customer,36,238,B10
+2018,3,GT LV,billed_kw_per_customer,282,238,B10
+2018,3,GT 3A,billed_kw_per_customer,2934,238,B10
+2018,3,GT 3B,billed_kw_per_customer,26561,238,B10
+2018,4,R,kwh_per_customer,571,238,B10
+2018,4,MMA,kwh_per_customer,356,238,B10
+2018,4,GS ND,kwh_per_customer,1028,238,B10
+2018,4,GS LV,kwh_per_customer,9174,238,B10
+2018,4,GS 3A,kwh_per_customer,14717,238,B10
+2018,4,GT LV,kwh_per_customer,110086,238,B10
+2018,4,GT 3A,kwh_per_customer,975082,238,B10
+2018,4,GS LV,billed_kw_per_customer,28,238,B10
+2018,4,GS 3A,billed_kw_per_customer,32,238,B10
+2018,4,GT LV,billed_kw_per_customer,275,238,B10
+2018,4,GT 3A,billed_kw_per_customer,2079,238,B10
+2018,4,GT 3B,billed_kw_per_customer,28894,238,B10
+2018,5,R,kwh_per_customer,540,238,B10
+2018,5,MMA,kwh_per_customer,383,238,B10
+2018,5,GS ND,kwh_per_customer,985,238,B10
+2018,5,GS LV,kwh_per_customer,9297,238,B10
+2018,5,GS 3A,kwh_per_customer,18525,238,B10
+2018,5,GT LV,kwh_per_customer,108877,238,B10
+2018,5,GT 3A,kwh_per_customer,1439723,238,B10
+2018,5,GS LV,billed_kw_per_customer,31,238,B10
+2018,5,GS 3A,billed_kw_per_customer,43,238,B10
+2018,5,GT LV,billed_kw_per_customer,279,238,B10
+2018,5,GT 3A,billed_kw_per_customer,3186,238,B10
+2018,5,GT 3B,billed_kw_per_customer,32652,238,B10
+2018,6,R,kwh_per_customer,647,238,B10
+2018,6,MMA,kwh_per_customer,534,238,B10
+2018,6,GS ND,kwh_per_customer,1018,238,B10
+2018,6,GS LV,kwh_per_customer,10724,238,B10
+2018,6,GS 3A,kwh_per_customer,23624,238,B10
+2018,6,GT LV,kwh_per_customer,113624,238,B10
+2018,6,GT 3A,kwh_per_customer,1076471,238,B10
+2018,6,GS LV,billed_kw_per_customer,30,238,B10
+2018,6,GS 3A,billed_kw_per_customer,49,238,B10
+2018,6,GT LV,billed_kw_per_customer,267,238,B10
+2018,6,GT 3A,billed_kw_per_customer,2280,238,B10
+2018,6,GT 3B,billed_kw_per_customer,35446,238,B10
+2018,7,R,kwh_per_customer,837,238,B10
+2018,7,MMA,kwh_per_customer,623,238,B10
+2018,7,GS ND,kwh_per_customer,1159,238,B10
+2018,7,GS LV,kwh_per_customer,11955,238,B10
+2018,7,GS 3A,kwh_per_customer,22676,238,B10
+2018,7,GT LV,kwh_per_customer,129419,238,B10
+2018,7,GT 3A,kwh_per_customer,1631503,238,B10
+2018,7,GS LV,billed_kw_per_customer,33,238,B10
+2018,7,GS 3A,billed_kw_per_customer,41,238,B10
+2018,7,GT LV,billed_kw_per_customer,299,238,B10
+2018,7,GT 3A,billed_kw_per_customer,3346,238,B10
+2018,7,GT 3B,billed_kw_per_customer,32933,238,B10
+2018,8,R,kwh_per_customer,856,238,B10
+2018,8,MMA,kwh_per_customer,656,238,B10
+2018,8,GS ND,kwh_per_customer,1195,238,B10
+2018,8,GS LV,kwh_per_customer,11659,238,B10
+2018,8,GS 3A,kwh_per_customer,22283,238,B10
+2018,8,MGT LV,kwh_per_customer,60,238,B10
+2018,8,GT LV,kwh_per_customer,1797220,238,B10
+2018,8,GT 3A,kwh_per_customer,1587630,238,B10
+2018,8,GS LV,billed_kw_per_customer,32,238,B10
+2018,8,GS 3A,billed_kw_per_customer,38,238,B10
+2018,8,MGT LV,billed_kw_per_customer,0,238,B10
+2018,8,GT LV,billed_kw_per_customer,4189,238,B10
+2018,8,GT 3A,billed_kw_per_customer,3336,238,B10
+2018,8,GT 3B,billed_kw_per_customer,37015,238,B10
+2018,9,R,kwh_per_customer,804,238,B10
+2018,9,MMA,kwh_per_customer,616,238,B10
+2018,9,GS ND,kwh_per_customer,1167,238,B10
+2018,9,GS LV,kwh_per_customer,11629,238,B10
+2018,9,GS 3A,kwh_per_customer,22525,238,B10
+2018,9,MGT LV,kwh_per_customer,68424,238,B10
+2018,9,GT LV,kwh_per_customer,812112,238,B10
+2018,9,GT 3A,kwh_per_customer,1469765,238,B10
+2018,9,GS LV,billed_kw_per_customer,31,238,B10
+2018,9,GS 3A,billed_kw_per_customer,37,238,B10
+2018,9,MGT LV,billed_kw_per_customer,155,238,B10
+2018,9,GT LV,billed_kw_per_customer,1821,238,B10
+2018,9,GT 3A,billed_kw_per_customer,2981,238,B10
+2018,9,GT 3B,billed_kw_per_customer,31846,238,B10
+2018,10,R,kwh_per_customer,606,238,B10
+2018,10,MMA,kwh_per_customer,502,238,B10
+2018,10,GS ND,kwh_per_customer,1011,238,B10
+2018,10,GS LV,kwh_per_customer,9597,238,B10
+2018,10,GS 3A,kwh_per_customer,19105,238,B10
+2018,10,MGT LV,kwh_per_customer,75257,238,B10
+2018,10,GT LV,kwh_per_customer,629967,238,B10
+2018,10,GT 3A,kwh_per_customer,1301501,238,B10
+2018,10,GS LV,billed_kw_per_customer,30,238,B10
+2018,10,GS 3A,billed_kw_per_customer,45,238,B10
+2018,10,MGT LV,billed_kw_per_customer,194,238,B10
+2018,10,GT LV,billed_kw_per_customer,1576,238,B10
+2018,10,GT 3A,billed_kw_per_customer,3002,238,B10
+2018,10,GT 3B,billed_kw_per_customer,37123,238,B10
+2018,11,R,kwh_per_customer,531,238,B10
+2018,11,MMA,kwh_per_customer,393,238,B10
+2018,11,GS ND,kwh_per_customer,942,238,B10
+2018,11,GS LV,kwh_per_customer,8721,238,B10
+2018,11,GS 3A,kwh_per_customer,16773,238,B10
+2018,11,MGT LV,kwh_per_customer,66428,238,B10
+2018,11,GT LV,kwh_per_customer,533388,238,B10
+2018,11,GT 3A,kwh_per_customer,1110461,238,B10
+2018,11,GS LV,billed_kw_per_customer,28,238,B10
+2018,11,GS 3A,billed_kw_per_customer,33,238,B10
+2018,11,MGT LV,billed_kw_per_customer,167,238,B10
+2018,11,GT LV,billed_kw_per_customer,1327,238,B10
+2018,11,GT 3A,billed_kw_per_customer,2374,238,B10
+2018,11,GT 3B,billed_kw_per_customer,33199,238,B10
+2018,12,R,kwh_per_customer,664,238,B10
+2018,12,MMA,kwh_per_customer,357,238,B10
+2018,12,GS ND,kwh_per_customer,1090,238,B10
+2018,12,GS LV,kwh_per_customer,9625,238,B10
+2018,12,GS 3A,kwh_per_customer,7283,238,B10
+2018,12,MGT LV,kwh_per_customer,71011,238,B10
+2018,12,GT LV,kwh_per_customer,579938,238,B10
+2018,12,GT 3A,kwh_per_customer,931430,238,B10
+2018,12,GS LV,billed_kw_per_customer,30,238,B10
+2018,12,GS 3A,billed_kw_per_customer,17,238,B10
+2018,12,MGT LV,billed_kw_per_customer,178,238,B10
+2018,12,GT LV,billed_kw_per_customer,1455,238,B10
+2018,12,GT 3A,billed_kw_per_customer,1994,238,B10
+2018,12,GT 3B,billed_kw_per_customer,33242,238,B10
+2019,1,R,kwh_per_customer,734,238,B10
+2019,1,MMA,kwh_per_customer,397,238,B10
+2019,1,GS ND,kwh_per_customer,1230,238,B10
+2019,1,GS LV,kwh_per_customer,10425,238,B10
+2019,1,GS 3A,kwh_per_customer,32036,238,B10
+2019,1,MGT LV,kwh_per_customer,75831,238,B10
+2019,1,GT LV,kwh_per_customer,606681,238,B10
+2019,1,GT 3A,kwh_per_customer,1167443,238,B10
+2019,1,GS LV,billed_kw_per_customer,29,238,B10
+2019,1,GS 3A,billed_kw_per_customer,49,238,B10
+2019,1,MGT LV,billed_kw_per_customer,178,238,B10
+2019,1,GT LV,billed_kw_per_customer,1426,238,B10
+2019,1,GT 3A,billed_kw_per_customer,2301,238,B10
+2019,1,GT 3B,billed_kw_per_customer,28188,238,B10
+2019,2,R,kwh_per_customer,768,238,B10
+2019,2,MMA,kwh_per_customer,367,238,B10
+2019,2,GS ND,kwh_per_customer,1244,238,B10
+2019,2,GS LV,kwh_per_customer,10395,238,B10
+2019,2,GS 3A,kwh_per_customer,16338,238,B10
+2019,2,MGT LV,kwh_per_customer,74113,238,B10
+2019,2,GT LV,kwh_per_customer,571426,238,B10
+2019,2,GT 3A,kwh_per_customer,888979,238,B10
+2019,2,GS LV,billed_kw_per_customer,31,238,B10
+2019,2,GS 3A,billed_kw_per_customer,43,238,B10
+2019,2,MGT LV,billed_kw_per_customer,188,238,B10
+2019,2,GT LV,billed_kw_per_customer,1464,238,B10
+2019,2,GT 3A,billed_kw_per_customer,1787,238,B10
+2019,2,GT 3B,billed_kw_per_customer,30514,238,B10
+2019,3,R,kwh_per_customer,651,238,B10
+2019,3,MMA,kwh_per_customer,345,238,B10
+2019,3,GS ND,kwh_per_customer,1109,238,B10
+2019,3,GS LV,kwh_per_customer,9517,238,B10
+2019,3,GS 3A,kwh_per_customer,16460,238,B10
+2019,3,MGT LV,kwh_per_customer,71392,238,B10
+2019,3,GT LV,kwh_per_customer,451579,238,B10
+2019,3,GT 3A,kwh_per_customer,1002174,238,B10
+2019,3,GS LV,billed_kw_per_customer,30,238,B10
+2019,3,GS 3A,billed_kw_per_customer,36,238,B10
+2019,3,MGT LV,billed_kw_per_customer,186,238,B10
+2019,3,GT LV,billed_kw_per_customer,1200,238,B10
+2019,3,GT 3A,billed_kw_per_customer,2154,238,B10
+2019,3,GT 3B,billed_kw_per_customer,28570,238,B10
+2019,4,R,kwh_per_customer,530,238,B10
+2019,4,MMA,kwh_per_customer,332,238,B10
+2019,4,GS ND,kwh_per_customer,1016,238,B10
+2019,4,GS LV,kwh_per_customer,8811,238,B10
+2019,4,GS 3A,kwh_per_customer,18981,238,B10
+2019,4,MGT LV,kwh_per_customer,69550,238,B10
+2019,4,GT LV,kwh_per_customer,477714,238,B10
+2019,4,GT 3A,kwh_per_customer,1254822,238,B10
+2019,4,GS LV,billed_kw_per_customer,29,238,B10
+2019,4,GS 3A,billed_kw_per_customer,44,238,B10
+2019,4,MGT LV,billed_kw_per_customer,183,238,B10
+2019,4,GT LV,billed_kw_per_customer,1205,238,B10
+2019,4,GT 3A,billed_kw_per_customer,2821,238,B10
+2019,4,GT 3B,billed_kw_per_customer,33163,238,B10
+2019,5,R,kwh_per_customer,487,238,B10
+2019,5,MMA,kwh_per_customer,372,238,B10
+2019,5,GS ND,kwh_per_customer,955,238,B10
+2019,5,GS LV,kwh_per_customer,9444,238,B10
+2019,5,GS 3A,kwh_per_customer,20060,238,B10
+2019,5,MGT LV,kwh_per_customer,68441,238,B10
+2019,5,GT LV,kwh_per_customer,492421,238,B10
+2019,5,GT 3A,kwh_per_customer,1121130,238,B10
+2019,5,GS LV,billed_kw_per_customer,29,238,B10
+2019,5,GS 3A,billed_kw_per_customer,45,238,B10
+2019,5,MGT LV,billed_kw_per_customer,168,238,B10
+2019,5,GT LV,billed_kw_per_customer,1164,238,B10
+2019,5,GT 3A,billed_kw_per_customer,2349,238,B10
+2019,5,GT 3B,billed_kw_per_customer,33754,238,B10
+2019,6,R,kwh_per_customer,629,238,B10
+2019,6,MMA,kwh_per_customer,505,238,B10
+2019,6,GS ND,kwh_per_customer,1045,238,B10
+2019,6,GS LV,kwh_per_customer,9906,238,B10
+2019,6,GS 3A,kwh_per_customer,20415,238,B10
+2019,6,MGT LV,kwh_per_customer,75862,238,B10
+2019,6,GT LV,kwh_per_customer,472258,238,B10
+2019,6,GT 3A,kwh_per_customer,1251932,238,B10
+2019,6,GS LV,billed_kw_per_customer,29,238,B10
+2019,6,GS 3A,billed_kw_per_customer,43,238,B10
+2019,6,MGT LV,billed_kw_per_customer,184,238,B10
+2019,6,GT LV,billed_kw_per_customer,1093,238,B10
+2019,6,GT 3A,billed_kw_per_customer,2623,238,B10
+2019,6,GT 3B,billed_kw_per_customer,31140,238,B10
+2019,7,R,kwh_per_customer,844,238,B10
+2019,7,MMA,kwh_per_customer,592,238,B10
+2019,7,GS ND,kwh_per_customer,1191,238,B10
+2019,7,GS LV,kwh_per_customer,11438,238,B10
+2019,7,GS 3A,kwh_per_customer,24309,238,B10
+2019,7,MGT LV,kwh_per_customer,81263,238,B10
+2019,7,GT LV,kwh_per_customer,541281,238,B10
+2019,7,GT 3A,kwh_per_customer,1284434,238,B10
+2019,7,GS LV,billed_kw_per_customer,32,238,B10
+2019,7,GS 3A,billed_kw_per_customer,63,238,B10
+2019,7,MGT LV,billed_kw_per_customer,193,238,B10
+2019,7,GT LV,billed_kw_per_customer,1269,238,B10
+2019,7,GT 3A,billed_kw_per_customer,2789,238,B10
+2019,7,GT 3B,billed_kw_per_customer,34344,238,B10
+2019,8,R,kwh_per_customer,901,238,B10
+2019,8,MMA,kwh_per_customer,680,238,B10
+2019,8,GS ND,kwh_per_customer,1250,238,B10
+2019,8,GS LV,kwh_per_customer,12021,238,B10
+2019,8,GS 3A,kwh_per_customer,21738,238,B10
+2019,8,MGT LV,kwh_per_customer,89865,238,B10
+2019,8,GT LV,kwh_per_customer,620322,238,B10
+2019,8,GT 3A,kwh_per_customer,1670298,238,B10
+2019,8,GS LV,billed_kw_per_customer,31,238,B10
+2019,8,GS 3A,billed_kw_per_customer,46,238,B10
+2019,8,MGT LV,billed_kw_per_customer,200,238,B10
+2019,8,GT LV,billed_kw_per_customer,1373,238,B10
+2019,8,GT 3A,billed_kw_per_customer,3342,238,B10
+2019,8,GT 3B,billed_kw_per_customer,31730,238,B10
+2019,9,R,kwh_per_customer,727,238,B10
+2019,9,MMA,kwh_per_customer,613,238,B10
+2019,9,GS ND,kwh_per_customer,1083,238,B10
+2019,9,GS LV,kwh_per_customer,10900,238,B10
+2019,9,GS 3A,kwh_per_customer,19429,238,B10
+2019,9,MGT LV,kwh_per_customer,82309,238,B10
+2019,9,GT LV,kwh_per_customer,509142,238,B10
+2019,9,GT 3A,kwh_per_customer,1196738,238,B10
+2019,9,GS LV,billed_kw_per_customer,30,238,B10
+2019,9,GS 3A,billed_kw_per_customer,45,238,B10
+2019,9,MGT LV,billed_kw_per_customer,194,238,B10
+2019,9,GT LV,billed_kw_per_customer,1164,238,B10
+2019,9,GT 3A,billed_kw_per_customer,2537,238,B10
+2019,9,GT 3B,billed_kw_per_customer,28454,238,B10
+2019,10,R,kwh_per_customer,603,238,B10
+2019,10,MMA,kwh_per_customer,478,238,B10
+2019,10,GS ND,kwh_per_customer,994,238,B10
+2019,10,GS LV,kwh_per_customer,9394,238,B10
+2019,10,GS 3A,kwh_per_customer,15895,238,B10
+2019,10,MGT LV,kwh_per_customer,75951,238,B10
+2019,10,GT LV,kwh_per_customer,502490,238,B10
+2019,10,GT 3A,kwh_per_customer,1476896,238,B10
+2019,10,GS LV,billed_kw_per_customer,30,238,B10
+2019,10,GS 3A,billed_kw_per_customer,37,238,B10
+2019,10,MGT LV,billed_kw_per_customer,196,238,B10
+2019,10,GT LV,billed_kw_per_customer,1229,238,B10
+2019,10,GT 3A,billed_kw_per_customer,3272,238,B10
+2019,10,GT 3B,billed_kw_per_customer,24674,238,B10
+2019,11,R,kwh_per_customer,463,238,B10
+2019,11,MMA,kwh_per_customer,337,238,B10
+2019,11,GS ND,kwh_per_customer,812,238,B10
+2019,11,GS LV,kwh_per_customer,8185,238,B10
+2019,11,GS 3A,kwh_per_customer,12475,238,B10
+2019,11,MGT LV,kwh_per_customer,61184,238,B10
+2019,11,GT LV,kwh_per_customer,404317,238,B10
+2019,11,GT 3A,kwh_per_customer,898150,238,B10
+2019,11,GS LV,billed_kw_per_customer,28,238,B10
+2019,11,GS 3A,billed_kw_per_customer,30,238,B10
+2019,11,MGT LV,billed_kw_per_customer,167,238,B10
+2019,11,GT LV,billed_kw_per_customer,1066,238,B10
+2019,11,GT 3A,billed_kw_per_customer,2086,238,B10
+2019,11,GT 3B,billed_kw_per_customer,29750,238,B10
+2019,12,R,kwh_per_customer,632,238,B10
+2019,12,MMA,kwh_per_customer,357,238,B10
+2019,12,GS ND,kwh_per_customer,1044,238,B10
+2019,12,GS LV,kwh_per_customer,9256,238,B10
+2019,12,GS 3A,kwh_per_customer,21355,238,B10
+2019,12,MGT LV,kwh_per_customer,70665,238,B10
+2019,12,GT LV,kwh_per_customer,521424,238,B10
+2019,12,GT 3A,kwh_per_customer,1140303,238,B10
+2019,12,GS LV,billed_kw_per_customer,30,238,B10
+2019,12,GS 3A,billed_kw_per_customer,43,238,B10
+2019,12,MGT LV,billed_kw_per_customer,174,238,B10
+2019,12,GT LV,billed_kw_per_customer,1289,238,B10
+2019,12,GT 3A,billed_kw_per_customer,2435,238,B10
+2019,12,GT 3B,billed_kw_per_customer,29750,238,B10
+2020,1,R,kwh_per_customer,704,239,B10
+2020,1,MMA,kwh_per_customer,373,239,B10
+2020,1,GS ND,kwh_per_customer,1216,239,B10
+2020,1,GS LV,kwh_per_customer,10424,239,B10
+2020,1,GS 3A,kwh_per_customer,15970,239,B10
+2020,1,MGT LV,kwh_per_customer,75499,239,B10
+2020,1,GT LV,kwh_per_customer,496061,239,B10
+2020,1,GT 3A,kwh_per_customer,852980,239,B10
+2020,1,GS LV,billed_kw_per_customer,29,239,B10
+2020,1,GS 3A,billed_kw_per_customer,38,239,B10
+2020,1,MGT LV,billed_kw_per_customer,172,239,B10
+2020,1,GT LV,billed_kw_per_customer,1126,239,B10
+2020,1,GT 3A,billed_kw_per_customer,1640,239,B10
+2020,1,GT 3B,billed_kw_per_customer,29362,239,B10
+2020,2,R,kwh_per_customer,631,239,B10
+2020,2,MMA,kwh_per_customer,351,239,B10
+2020,2,GS ND,kwh_per_customer,1056,239,B10
+2020,2,GS LV,kwh_per_customer,9193,239,B10
+2020,2,GS 3A,kwh_per_customer,14334,239,B10
+2020,2,MGT LV,kwh_per_customer,70235,239,B10
+2020,2,GT LV,kwh_per_customer,528315,239,B10
+2020,2,GT 3A,kwh_per_customer,1222481,239,B10
+2020,2,GS LV,billed_kw_per_customer,29,239,B10
+2020,2,GS 3A,billed_kw_per_customer,33,239,B10
+2020,2,MGT LV,billed_kw_per_customer,179,239,B10
+2020,2,GT LV,billed_kw_per_customer,1350,239,B10
+2020,2,GT 3A,billed_kw_per_customer,2392,239,B10
+2020,2,GT 3B,billed_kw_per_customer,28973,239,B10
+2020,3,R,kwh_per_customer,583,239,B10
+2020,3,MMA,kwh_per_customer,336,239,B10
+2020,3,GS ND,kwh_per_customer,1004,239,B10
+2020,3,GS LV,kwh_per_customer,8795,239,B10
+2020,3,GS 3A,kwh_per_customer,14472,239,B10
+2020,3,MGT LV,kwh_per_customer,67686,239,B10
+2020,3,GT LV,kwh_per_customer,424643,239,B10
+2020,3,GT 3A,kwh_per_customer,1086528,239,B10
+2020,3,GS LV,billed_kw_per_customer,31,239,B10
+2020,3,GS 3A,billed_kw_per_customer,36,239,B10
+2020,3,MGT LV,billed_kw_per_customer,180,239,B10
+2020,3,GT LV,billed_kw_per_customer,1125,239,B10
+2020,3,GT 3A,billed_kw_per_customer,2301,239,B10
+2020,3,GT 3B,billed_kw_per_customer,30370,239,B10
+2020,4,R,kwh_per_customer,519,239,B10
+2020,4,MMA,kwh_per_customer,337,239,B10
+2020,4,GS ND,kwh_per_customer,790,239,B10
+2020,4,GS LV,kwh_per_customer,7073,239,B10
+2020,4,GS 3A,kwh_per_customer,15914,239,B10
+2020,4,MGT LV,kwh_per_customer,56600,239,B10
+2020,4,GT LV,kwh_per_customer,408100,239,B10
+2020,4,GT 3A,kwh_per_customer,992291,239,B10
+2020,4,GS LV,billed_kw_per_customer,22,239,B10
+2020,4,GS 3A,billed_kw_per_customer,33,239,B10
+2020,4,MGT LV,billed_kw_per_customer,146,239,B10
+2020,4,GT LV,billed_kw_per_customer,1025,239,B10
+2020,4,GT 3A,billed_kw_per_customer,2130,239,B10
+2020,4,GT 3B,billed_kw_per_customer,29333,239,B10
+2020,5,R,kwh_per_customer,464,239,B10
+2020,5,MMA,kwh_per_customer,321,239,B10
+2020,5,GS ND,kwh_per_customer,659,239,B10
+2020,5,GS LV,kwh_per_customer,6440,239,B10
+2020,5,GS 3A,kwh_per_customer,15203,239,B10
+2020,5,MGT LV,kwh_per_customer,49900,239,B10
+2020,5,GT LV,kwh_per_customer,299416,239,B10
+2020,5,GT 3A,kwh_per_customer,938493,239,B10
+2020,5,GS LV,billed_kw_per_customer,21,239,B10
+2020,5,GS 3A,billed_kw_per_customer,32,239,B10
+2020,5,MGT LV,billed_kw_per_customer,129,239,B10
+2020,5,GT LV,billed_kw_per_customer,769,239,B10
+2020,5,GT 3A,billed_kw_per_customer,1845,239,B10
+2020,5,GT 3B,billed_kw_per_customer,31615,239,B10
+2020,6,R,kwh_per_customer,619,239,B10
+2020,6,MMA,kwh_per_customer,474,239,B10
+2020,6,GS ND,kwh_per_customer,799,239,B10
+2020,6,GS LV,kwh_per_customer,7638,239,B10
+2020,6,GS 3A,kwh_per_customer,16656,239,B10
+2020,6,MGT LV,kwh_per_customer,58498,239,B10
+2020,6,GT LV,kwh_per_customer,388002,239,B10
+2020,6,GT 3A,kwh_per_customer,998247,239,B10
+2020,6,GS LV,billed_kw_per_customer,25,239,B10
+2020,6,GS 3A,billed_kw_per_customer,40,239,B10
+2020,6,MGT LV,billed_kw_per_customer,157,239,B10
+2020,6,GT LV,billed_kw_per_customer,1018,239,B10
+2020,6,GT 3A,billed_kw_per_customer,2249,239,B10
+2020,6,GT 3B,billed_kw_per_customer,29966,239,B10
+2020,7,R,kwh_per_customer,883,239,B10
+2020,7,MMA,kwh_per_customer,641,239,B10
+2020,7,GS ND,kwh_per_customer,1034,239,B10
+2020,7,GS LV,kwh_per_customer,9953,239,B10
+2020,7,GS 3A,kwh_per_customer,24647,239,B10
+2020,7,MGT LV,kwh_per_customer,74381,239,B10
+2020,7,GT LV,kwh_per_customer,446742,239,B10
+2020,7,GT 3A,kwh_per_customer,1176176,239,B10
+2020,7,GS LV,billed_kw_per_customer,27,239,B10
+2020,7,GS 3A,billed_kw_per_customer,52,239,B10
+2020,7,MGT LV,billed_kw_per_customer,169,239,B10
+2020,7,GT LV,billed_kw_per_customer,1018,239,B10
+2020,7,GT 3A,billed_kw_per_customer,2287,239,B10
+2020,7,GT 3B,billed_kw_per_customer,30960,239,B10
+2020,8,R,kwh_per_customer,873,239,B10
+2020,8,MMA,kwh_per_customer,665,239,B10
+2020,8,GS ND,kwh_per_customer,1024,239,B10
+2020,8,GS LV,kwh_per_customer,10013,239,B10
+2020,8,GS 3A,kwh_per_customer,19704,239,B10
+2020,8,MGT LV,kwh_per_customer,73484,239,B10
+2020,8,GT LV,kwh_per_customer,420135,239,B10
+2020,8,GT 3A,kwh_per_customer,1372705,239,B10
+2020,8,GS LV,billed_kw_per_customer,26,239,B10
+2020,8,GS 3A,billed_kw_per_customer,41,239,B10
+2020,8,MGT LV,billed_kw_per_customer,164,239,B10
+2020,8,GT LV,billed_kw_per_customer,961,239,B10
+2020,8,GT 3A,billed_kw_per_customer,2608,239,B10
+2020,8,GT 3B,billed_kw_per_customer,36533,239,B10
+2020,9,R,kwh_per_customer,742,239,B10
+2020,9,MMA,kwh_per_customer,563,239,B10
+2020,9,GS ND,kwh_per_customer,953,239,B10
+2020,9,GS LV,kwh_per_customer,9238,239,B10
+2020,9,GS 3A,kwh_per_customer,20464,239,B10
+2020,9,MGT LV,kwh_per_customer,70708,239,B10
+2020,9,GT LV,kwh_per_customer,452715,239,B10
+2020,9,GT 3A,kwh_per_customer,1271676,239,B10
+2020,9,GS LV,billed_kw_per_customer,26,239,B10
+2020,9,GS 3A,billed_kw_per_customer,49,239,B10
+2020,9,MGT LV,billed_kw_per_customer,163,239,B10
+2020,9,GT LV,billed_kw_per_customer,1027,239,B10
+2020,9,GT 3A,billed_kw_per_customer,2605,239,B10
+2020,9,GT 3B,billed_kw_per_customer,35712,239,B10
+2020,10,R,kwh_per_customer,513,239,B10
+2020,10,MMA,kwh_per_customer,448,239,B10
+2020,10,GS ND,kwh_per_customer,809,239,B10
+2020,10,GS LV,kwh_per_customer,7731,239,B10
+2020,10,GS 3A,kwh_per_customer,15566,239,B10
+2020,10,MGT LV,kwh_per_customer,58144,239,B10
+2020,10,GT LV,kwh_per_customer,397561,239,B10
+2020,10,GT 3A,kwh_per_customer,1157036,239,B10
+2020,10,GS LV,billed_kw_per_customer,26,239,B10
+2020,10,GS 3A,billed_kw_per_customer,36,239,B10
+2020,10,MGT LV,billed_kw_per_customer,150,239,B10
+2020,10,GT LV,billed_kw_per_customer,969,239,B10
+2020,10,GT 3A,billed_kw_per_customer,2444,239,B10
+2020,10,GT 3B,billed_kw_per_customer,33473,239,B10
+2020,11,R,kwh_per_customer,465,239,B10
+2020,11,MMA,kwh_per_customer,312,239,B10
+2020,11,GS ND,kwh_per_customer,726,239,B10
+2020,11,GS LV,kwh_per_customer,6962,239,B10
+2020,11,GS 3A,kwh_per_customer,14728,239,B10
+2020,11,MGT LV,kwh_per_customer,54817,239,B10
+2020,11,GT LV,kwh_per_customer,314581,239,B10
+2020,11,GT 3A,kwh_per_customer,1011882,239,B10
+2020,11,GS LV,billed_kw_per_customer,23,239,B10
+2020,11,GS 3A,billed_kw_per_customer,36,239,B10
+2020,11,MGT LV,billed_kw_per_customer,148,239,B10
+2020,11,GT LV,billed_kw_per_customer,858,239,B10
+2020,11,GT 3A,billed_kw_per_customer,2148,239,B10
+2020,11,GT 3B,billed_kw_per_customer,26942,239,B10
+2020,12,R,kwh_per_customer,577,239,B10
+2020,12,MMA,kwh_per_customer,356,239,B10
+2020,12,GS ND,kwh_per_customer,888,239,B10
+2020,12,GS LV,kwh_per_customer,7781,239,B10
+2020,12,GS 3A,kwh_per_customer,15643,239,B10
+2020,12,MGT LV,kwh_per_customer,58277,239,B10
+2020,12,GT LV,kwh_per_customer,386752,239,B10
+2020,12,GT 3A,kwh_per_customer,896953,239,B10
+2020,12,GS LV,billed_kw_per_customer,25,239,B10
+2020,12,GS 3A,billed_kw_per_customer,35,239,B10
+2020,12,MGT LV,billed_kw_per_customer,151,239,B10
+2020,12,GT LV,billed_kw_per_customer,984,239,B10
+2020,12,GT 3A,billed_kw_per_customer,1838,239,B10
+2020,12,GT 3B,billed_kw_per_customer,34250,239,B10
+2021,1,R,kwh_per_customer,750,239,B10
+2021,1,MMA,kwh_per_customer,364,239,B10
+2021,1,GS ND,kwh_per_customer,1083,239,B10
+2021,1,GS LV,kwh_per_customer,8611,239,B10
+2021,1,GS 3A,kwh_per_customer,11154,239,B10
+2021,1,MGT LV,kwh_per_customer,64715,239,B10
+2021,1,GT LV,kwh_per_customer,436200,239,B10
+2021,1,GT 3A,kwh_per_customer,1013439,239,B10
+2021,1,GS LV,billed_kw_per_customer,24,239,B10
+2021,1,GS 3A,billed_kw_per_customer,26,239,B10
+2021,1,MGT LV,billed_kw_per_customer,144,239,B10
+2021,1,GT LV,billed_kw_per_customer,1015,239,B10
+2021,1,GT 3A,billed_kw_per_customer,1900,239,B10
+2021,1,GT 3B,billed_kw_per_customer,34265,239,B10
+2021,2,R,kwh_per_customer,715,239,B10
+2021,2,MMA,kwh_per_customer,357,239,B10
+2021,2,GS ND,kwh_per_customer,1051,239,B10
+2021,2,GS LV,kwh_per_customer,8618,239,B10
+2021,2,GS 3A,kwh_per_customer,20160,239,B10
+2021,2,MGT LV,kwh_per_customer,65020,239,B10
+2021,2,GT LV,kwh_per_customer,397817,239,B10
+2021,2,GT 3A,kwh_per_customer,978581,239,B10
+2021,2,GS LV,billed_kw_per_customer,27,239,B10
+2021,2,GS 3A,billed_kw_per_customer,48,239,B10
+2021,2,MGT LV,billed_kw_per_customer,170,239,B10
+2021,2,GT LV,billed_kw_per_customer,1053,239,B10
+2021,2,GT 3A,billed_kw_per_customer,1874,239,B10
+2021,2,GT 3B,billed_kw_per_customer,30096,239,B10
+2021,3,R,kwh_per_customer,688,239,B10
+2021,3,MMA,kwh_per_customer,345,239,B10
+2021,3,GS ND,kwh_per_customer,1051,239,B10
+2021,3,GS LV,kwh_per_customer,8477,239,B10
+2021,3,GS 3A,kwh_per_customer,12908,239,B10
+2021,3,MGT LV,kwh_per_customer,63793,239,B10
+2021,3,GT LV,kwh_per_customer,434509,239,B10
+2021,3,GT 3A,kwh_per_customer,1084006,239,B10
+2021,3,GS LV,billed_kw_per_customer,27,239,B10
+2021,3,GS 3A,billed_kw_per_customer,34,239,B10
+2021,3,MGT LV,billed_kw_per_customer,164,239,B10
+2021,3,GT LV,billed_kw_per_customer,1132,239,B10
+2021,3,GT 3A,billed_kw_per_customer,2085,239,B10
+2021,3,GT 3B,billed_kw_per_customer,31039,239,B10
+2021,4,R,kwh_per_customer,522,239,B10
+2021,4,MMA,kwh_per_customer,345,239,B10
+2021,4,GS ND,kwh_per_customer,893,239,B10
+2021,4,GS LV,kwh_per_customer,7784,239,B10
+2021,4,GS 3A,kwh_per_customer,15360,239,B10
+2021,4,MGT LV,kwh_per_customer,58689,239,B10
+2021,4,GT LV,kwh_per_customer,385219,239,B10
+2021,4,GT 3A,kwh_per_customer,1092385,239,B10
+2021,4,GS LV,billed_kw_per_customer,25,239,B10
+2021,4,GS 3A,billed_kw_per_customer,36,239,B10
+2021,4,MGT LV,billed_kw_per_customer,145,239,B10
+2021,4,GT LV,billed_kw_per_customer,926,239,B10
+2021,4,GT 3A,billed_kw_per_customer,2124,239,B10
+2021,4,GT 3B,billed_kw_per_customer,40594,239,B10
+2021,5,R,kwh_per_customer,453,239,B10
+2021,5,MMA,kwh_per_customer,338,239,B10
+2021,5,GS ND,kwh_per_customer,760,239,B10
+2021,5,GS LV,kwh_per_customer,7288,239,B10
+2021,5,GS 3A,kwh_per_customer,15241,239,B10
+2021,5,MGT LV,kwh_per_customer,53059,239,B10
+2021,5,GT LV,kwh_per_customer,309876,239,B10
+2021,5,GT 3A,kwh_per_customer,978227,239,B10
+2021,5,GS LV,billed_kw_per_customer,25,239,B10
+2021,5,GS 3A,billed_kw_per_customer,38,239,B10
+2021,5,MGT LV,billed_kw_per_customer,144,239,B10
+2021,5,GT LV,billed_kw_per_customer,792,239,B10
+2021,5,GT 3A,billed_kw_per_customer,2001,239,B10
+2021,5,GT 3B,billed_kw_per_customer,29002,239,B10
+2021,6,R,kwh_per_customer,610,239,B10
+2021,6,MMA,kwh_per_customer,459,239,B10
+2021,6,GS ND,kwh_per_customer,961,239,B10
+2021,6,GS LV,kwh_per_customer,8738,239,B10
+2021,6,GS 3A,kwh_per_customer,17663,239,B10
+2021,6,MGT LV,kwh_per_customer,63509,239,B10
+2021,6,GT LV,kwh_per_customer,399112,239,B10
+2021,6,GT 3A,kwh_per_customer,1148420,239,B10
+2021,6,GS LV,billed_kw_per_customer,28,239,B10
+2021,6,GS 3A,billed_kw_per_customer,42,239,B10
+2021,6,MGT LV,billed_kw_per_customer,165,239,B10
+2021,6,GT LV,billed_kw_per_customer,1004,239,B10
+2021,6,GT 3A,billed_kw_per_customer,2532,239,B10
+2021,6,GT 3B,billed_kw_per_customer,25214,239,B10
+2021,7,R,kwh_per_customer,789,239,B10
+2021,7,MMA,kwh_per_customer,443,239,B10
+2021,7,GS ND,kwh_per_customer,1143,239,B10
+2021,7,GS LV,kwh_per_customer,10514,239,B10
+2021,7,GS 3A,kwh_per_customer,21782,239,B10
+2021,7,MGT LV,kwh_per_customer,76143,239,B10
+2021,7,GT LV,kwh_per_customer,448285,239,B10
+2021,7,GT 3A,kwh_per_customer,1171058,239,B10
+2021,7,GS LV,billed_kw_per_customer,28,239,B10
+2021,7,GS 3A,billed_kw_per_customer,45,239,B10
+2021,7,MGT LV,billed_kw_per_customer,176,239,B10
+2021,7,GT LV,billed_kw_per_customer,1024,239,B10
+2021,7,GT 3A,billed_kw_per_customer,2274,239,B10
+2021,7,GT 3B,billed_kw_per_customer,34142,239,B10
+2021,8,R,kwh_per_customer,819,239,B10
+2021,8,MMA,kwh_per_customer,671,239,B10
+2021,8,GS ND,kwh_per_customer,1178,239,B10
+2021,8,GS LV,kwh_per_customer,11009,239,B10
+2021,8,GS 3A,kwh_per_customer,19069,239,B10
+2021,8,MGT LV,kwh_per_customer,74957,239,B10
+2021,8,GT LV,kwh_per_customer,454729,239,B10
+2021,8,GT 3A,kwh_per_customer,1428289,239,B10
+2021,8,GS LV,billed_kw_per_customer,30,239,B10
+2021,8,GS 3A,billed_kw_per_customer,43,239,B10
+2021,8,MGT LV,billed_kw_per_customer,179,239,B10
+2021,8,GT LV,billed_kw_per_customer,1080,239,B10
+2021,8,GT 3A,billed_kw_per_customer,2770,239,B10
+2021,8,GT 3B,billed_kw_per_customer,32875,239,B10
+2021,9,R,kwh_per_customer,751,239,B10
+2021,9,MMA,kwh_per_customer,532,239,B10
+2021,9,GS ND,kwh_per_customer,1151,239,B10
+2021,9,GS LV,kwh_per_customer,10479,239,B10
+2021,9,GS 3A,kwh_per_customer,20418,239,B10
+2021,9,MGT LV,kwh_per_customer,76733,239,B10
+2021,9,GT LV,kwh_per_customer,424370,239,B10
+2021,9,GT 3A,kwh_per_customer,1395008,239,B10
+2021,9,GS LV,billed_kw_per_customer,26,239,B10
+2021,9,GS 3A,billed_kw_per_customer,44,239,B10
+2021,9,MGT LV,billed_kw_per_customer,171,239,B10
+2021,9,GT LV,billed_kw_per_customer,931,239,B10
+2021,9,GT 3A,billed_kw_per_customer,2749,239,B10
+2021,9,GT 3B,billed_kw_per_customer,35302,239,B10
+2021,10,R,kwh_per_customer,542,239,B10
+2021,10,MMA,kwh_per_customer,534,239,B10
+2021,10,GS ND,kwh_per_customer,884,239,B10
+2021,10,GS LV,kwh_per_customer,8139,239,B10
+2021,10,GS 3A,kwh_per_customer,16817,239,B10
+2021,10,MGT LV,kwh_per_customer,64845,239,B10
+2021,10,GT LV,kwh_per_customer,410248,239,B10
+2021,10,GT 3A,kwh_per_customer,1425312,239,B10
+2021,10,GS LV,billed_kw_per_customer,26,239,B10
+2021,10,GS 3A,billed_kw_per_customer,41,239,B10
+2021,10,MGT LV,billed_kw_per_customer,161,239,B10
+2021,10,GT LV,billed_kw_per_customer,1000,239,B10
+2021,10,GT 3A,billed_kw_per_customer,2868,239,B10
+2021,10,GT 3B,billed_kw_per_customer,32501,239,B10
+2021,11,R,kwh_per_customer,465,239,B10
+2021,11,MMA,kwh_per_customer,288,239,B10
+2021,11,GS ND,kwh_per_customer,847,239,B10
+2021,11,GS LV,kwh_per_customer,7435,239,B10
+2021,11,GS 3A,kwh_per_customer,14028,239,B10
+2021,11,MGT LV,kwh_per_customer,56976,239,B10
+2021,11,GT LV,kwh_per_customer,359540,239,B10
+2021,11,GT 3A,kwh_per_customer,1083293,239,B10
+2021,11,GS LV,billed_kw_per_customer,26,239,B10
+2021,11,GS 3A,billed_kw_per_customer,37,239,B10
+2021,11,MGT LV,billed_kw_per_customer,155,239,B10
+2021,11,GT LV,billed_kw_per_customer,950,239,B10
+2021,11,GT 3A,billed_kw_per_customer,2361,239,B10
+2021,11,GT 3B,billed_kw_per_customer,33754,239,B10
+2021,12,R,kwh_per_customer,588,239,B10
+2021,12,MMA,kwh_per_customer,360,239,B10
+2021,12,GS ND,kwh_per_customer,1003,239,B10
+2021,12,GS LV,kwh_per_customer,8102,239,B10
+2021,12,GS 3A,kwh_per_customer,15218,239,B10
+2021,12,MGT LV,kwh_per_customer,62000,239,B10
+2021,12,GT LV,kwh_per_customer,394370,239,B10
+2021,12,GT 3A,kwh_per_customer,1018067,239,B10
+2021,12,GS LV,billed_kw_per_customer,26,239,B10
+2021,12,GS 3A,billed_kw_per_customer,34,239,B10
+2021,12,MGT LV,billed_kw_per_customer,152,239,B10
+2021,12,GT LV,billed_kw_per_customer,1000,239,B10
+2021,12,GT 3A,billed_kw_per_customer,1971,239,B10
+2021,12,GT 3B,billed_kw_per_customer,31658,239,B10
+2022,1,R,kwh_per_customer,740,239,B10
+2022,1,MMA,kwh_per_customer,370,239,B10
+2022,1,GS ND,kwh_per_customer,1232,239,B10
+2022,1,GS LV,kwh_per_customer,9719,239,B10
+2022,1,GS 3A,kwh_per_customer,17234,239,B10
+2022,1,MGT LV,kwh_per_customer,69881,239,B10
+2022,1,GT LV,kwh_per_customer,444729,239,B10
+2022,1,GT 3A,kwh_per_customer,949792,239,B10
+2022,1,GS LV,billed_kw_per_customer,26,239,B10
+2022,1,GS 3A,billed_kw_per_customer,34,239,B10
+2022,1,MGT LV,billed_kw_per_customer,157,239,B10
+2022,1,GT LV,billed_kw_per_customer,1023,239,B10
+2022,1,GT 3A,billed_kw_per_customer,1706,239,B10
+2022,1,GT 3B,billed_kw_per_customer,29822,239,B10
+2022,2,R,kwh_per_customer,696,239,B10
+2022,2,MMA,kwh_per_customer,329,239,B10
+2022,2,GS ND,kwh_per_customer,1162,239,B10
+2022,2,GS LV,kwh_per_customer,8673,239,B10
+2022,2,GS 3A,kwh_per_customer,11750,239,B10
+2022,2,MGT LV,kwh_per_customer,66893,239,B10
+2022,2,GT LV,kwh_per_customer,373015,239,B10
+2022,2,GT 3A,kwh_per_customer,1111516,239,B10
+2022,2,GS LV,billed_kw_per_customer,28,239,B10
+2022,2,GS 3A,billed_kw_per_customer,30,239,B10
+2022,2,MGT LV,billed_kw_per_customer,180,239,B10
+2022,2,GT LV,billed_kw_per_customer,1047,239,B10
+2022,2,GT 3A,billed_kw_per_customer,2118,239,B10
+2022,2,GT 3B,billed_kw_per_customer,30182,239,B10
+2022,3,R,kwh_per_customer,607,239,B10
+2022,3,MMA,kwh_per_customer,343,239,B10
+2022,3,GS ND,kwh_per_customer,1057,239,B10
+2022,3,GS LV,kwh_per_customer,8494,239,B10
+2022,3,GS 3A,kwh_per_customer,11495,239,B10
+2022,3,MGT LV,kwh_per_customer,63648,239,B10
+2022,3,GT LV,kwh_per_customer,421005,239,B10
+2022,3,GT 3A,kwh_per_customer,1025045,239,B10
+2022,3,GS LV,billed_kw_per_customer,27,239,B10
+2022,3,GS 3A,billed_kw_per_customer,27,239,B10
+2022,3,MGT LV,billed_kw_per_customer,167,239,B10
+2022,3,GT LV,billed_kw_per_customer,1118,239,B10
+2022,3,GT 3A,billed_kw_per_customer,2135,239,B10
+2022,3,GT 3B,billed_kw_per_customer,30377,239,B10
+2022,4,R,kwh_per_customer,502,239,B10
+2022,4,MMA,kwh_per_customer,316,239,B10
+2022,4,GS ND,kwh_per_customer,946,239,B10
+2022,4,GS LV,kwh_per_customer,7933,239,B10
+2022,4,GS 3A,kwh_per_customer,13266,239,B10
+2022,4,MGT LV,kwh_per_customer,60232,239,B10
+2022,4,GT LV,kwh_per_customer,366711,239,B10
+2022,4,GT 3A,kwh_per_customer,992869,239,B10
+2022,4,GS LV,billed_kw_per_customer,25,239,B10
+2022,4,GS 3A,billed_kw_per_customer,28,239,B10
+2022,4,MGT LV,billed_kw_per_customer,156,239,B10
+2022,4,GT LV,billed_kw_per_customer,968,239,B10
+2022,4,GT 3A,billed_kw_per_customer,2031,239,B10
+2022,4,GT 3B,billed_kw_per_customer,29621,239,B10
+2022,5,R,kwh_per_customer,456,239,B10
+2022,5,MMA,kwh_per_customer,320,239,B10
+2022,5,GS ND,kwh_per_customer,888,239,B10
+2022,5,GS LV,kwh_per_customer,7967,239,B10
+2022,5,GS 3A,kwh_per_customer,10875,239,B10
+2022,5,MGT LV,kwh_per_customer,57994,239,B10
+2022,5,GT LV,kwh_per_customer,350167,239,B10
+2022,5,GT 3A,kwh_per_customer,1122514,239,B10
+2022,5,GS LV,billed_kw_per_customer,27,239,B10
+2022,5,GS 3A,billed_kw_per_customer,26,239,B10
+2022,5,MGT LV,billed_kw_per_customer,157,239,B10
+2022,5,GT LV,billed_kw_per_customer,898,239,B10
+2022,5,GT 3A,billed_kw_per_customer,2275,239,B10
+2022,5,GT 3B,billed_kw_per_customer,31658,239,B10
+2022,6,R,kwh_per_customer,641,239,B10
+2022,6,MMA,kwh_per_customer,488,239,B10
+2022,6,GS ND,kwh_per_customer,1018,239,B10
+2022,6,GS LV,kwh_per_customer,9515,239,B10
+2022,6,GS 3A,kwh_per_customer,14659,239,B10
+2022,6,MGT LV,kwh_per_customer,70787,239,B10
+2022,6,GT LV,kwh_per_customer,390711,239,B10
+2022,6,GT 3A,kwh_per_customer,1369463,239,B10
+2022,6,GS LV,billed_kw_per_customer,29,239,B10
+2022,6,GS 3A,billed_kw_per_customer,33,239,B10
+2022,6,MGT LV,billed_kw_per_customer,175,239,B10
+2022,6,GT LV,billed_kw_per_customer,952,239,B10
+2022,6,GT 3A,billed_kw_per_customer,2877,239,B10
+2022,6,GT 3B,billed_kw_per_customer,29707,239,B10
+2022,7,R,kwh_per_customer,703,239,B10
+2022,7,MMA,kwh_per_customer,543,239,B10
+2022,7,GS ND,kwh_per_customer,1058,239,B10
+2022,7,GS LV,kwh_per_customer,10632,239,B10
+2022,7,GS 3A,kwh_per_customer,16162,239,B10
+2022,7,MGT LV,kwh_per_customer,73089,239,B10
+2022,7,GT LV,kwh_per_customer,427878,239,B10
+2022,7,GT 3A,kwh_per_customer,1259251,239,B10
+2022,7,GS LV,billed_kw_per_customer,29,239,B10
+2022,7,GS 3A,billed_kw_per_customer,35,239,B10
+2022,7,MGT LV,billed_kw_per_customer,171,239,B10
+2022,7,GT LV,billed_kw_per_customer,1006,239,B10
+2022,7,GT 3A,billed_kw_per_customer,2408,239,B10
+2022,7,GT 3B,billed_kw_per_customer,26921,239,B10
+2022,8,R,kwh_per_customer,801,239,B10
+2022,8,MMA,kwh_per_customer,574,239,B10
+2022,8,GS ND,kwh_per_customer,1147,239,B10
+2022,8,GS LV,kwh_per_customer,10916,239,B10
+2022,8,GS 3A,kwh_per_customer,15959,239,B10
+2022,8,MGT LV,kwh_per_customer,76085,239,B10
+2022,8,GT LV,kwh_per_customer,430341,239,B10
+2022,8,GT 3A,kwh_per_customer,1460400,239,B10
+2022,8,GS LV,billed_kw_per_customer,31,239,B10
+2022,8,GS 3A,billed_kw_per_customer,36,239,B10
+2022,8,MGT LV,billed_kw_per_customer,190,239,B10
+2022,8,GT LV,billed_kw_per_customer,1036,239,B10
+2022,8,GT 3A,billed_kw_per_customer,3083,239,B10
+2022,8,GT 3B,billed_kw_per_customer,32580,239,B10
+2022,9,R,kwh_per_customer,719,239,B10
+2022,9,MMA,kwh_per_customer,606,239,B10
+2022,9,GS ND,kwh_per_customer,1112,239,B10
+2022,9,GS LV,kwh_per_customer,11149,239,B10
+2022,9,GS 3A,kwh_per_customer,17055,239,B10
+2022,9,MGT LV,kwh_per_customer,77418,239,B10
+2022,9,GT LV,kwh_per_customer,455748,239,B10
+2022,9,GT 3A,kwh_per_customer,1411504,239,B10
+2022,9,GS LV,billed_kw_per_customer,28,239,B10
+2022,9,GS 3A,billed_kw_per_customer,34,239,B10
+2022,9,MGT LV,billed_kw_per_customer,158,239,B10
+2022,9,GT LV,billed_kw_per_customer,1007,239,B10
+2022,9,GT 3A,billed_kw_per_customer,2608,239,B10
+2022,9,GT 3B,billed_kw_per_customer,32774,239,B10
+2022,10,R,kwh_per_customer,476,239,B10
+2022,10,MMA,kwh_per_customer,369,239,B10
+2022,10,GS ND,kwh_per_customer,884,239,B10
+2022,10,GS LV,kwh_per_customer,8157,239,B10
+2022,10,GS 3A,kwh_per_customer,11729,239,B10
+2022,10,MGT LV,kwh_per_customer,62426,239,B10
+2022,10,GT LV,kwh_per_customer,360996,239,B10
+2022,10,GT 3A,kwh_per_customer,1106820,239,B10
+2022,10,GS LV,billed_kw_per_customer,27,239,B10
+2022,10,GS 3A,billed_kw_per_customer,26,239,B10
+2022,10,MGT LV,billed_kw_per_customer,164,239,B10
+2022,10,GT LV,billed_kw_per_customer,915,239,B10
+2022,10,GT 3A,billed_kw_per_customer,2277,239,B10
+2022,10,GT 3B,billed_kw_per_customer,28642,239,B10
+2022,11,R,kwh_per_customer,442,239,B10
+2022,11,MMA,kwh_per_customer,291,239,B10
+2022,11,GS ND,kwh_per_customer,814,239,B10
+2022,11,GS LV,kwh_per_customer,7353,239,B10
+2022,11,GS 3A,kwh_per_customer,11306,239,B10
+2022,11,MGT LV,kwh_per_customer,55441,239,B10
+2022,11,GT LV,kwh_per_customer,316264,239,B10
+2022,11,GT 3A,kwh_per_customer,1040716,239,B10
+2022,11,GS LV,billed_kw_per_customer,25,239,B10
+2022,11,GS 3A,billed_kw_per_customer,27,239,B10
+2022,11,MGT LV,billed_kw_per_customer,149,239,B10
+2022,11,GT LV,billed_kw_per_customer,784,239,B10
+2022,11,GT 3A,billed_kw_per_customer,-1088,239,B10
+2022,11,GT 3B,billed_kw_per_customer,27799,239,B10
+2022,12,R,kwh_per_customer,584,239,B10
+2022,12,MMA,kwh_per_customer,324,239,B10
+2022,12,GS ND,kwh_per_customer,1014,239,B10
+2022,12,GS LV,kwh_per_customer,9727,239,B10
+2022,12,GS 3A,kwh_per_customer,12619,239,B10
+2022,12,MGT LV,kwh_per_customer,61537,239,B10
+2022,12,GT LV,kwh_per_customer,397930,239,B10
+2022,12,GT 3A,kwh_per_customer,1090206,239,B10
+2022,12,GS LV,billed_kw_per_customer,28,239,B10
+2022,12,GS 3A,billed_kw_per_customer,29,239,B10
+2022,12,MGT LV,billed_kw_per_customer,156,239,B10
+2022,12,GT LV,billed_kw_per_customer,1060,239,B10
+2022,12,GT 3A,billed_kw_per_customer,3798,239,B10
+2022,12,GT 3B,billed_kw_per_customer,27216,239,B10
+2023,1,R,kwh_per_customer,684,240,B10
+2023,1,MMA,kwh_per_customer,357,240,B10
+2023,1,GS ND,kwh_per_customer,1207,240,B10
+2023,1,GS LV,kwh_per_customer,9770,240,B10
+2023,1,GS 3A,kwh_per_customer,13703,240,B10
+2023,1,MGT LV,kwh_per_customer,71905,240,B10
+2023,1,GT LV,kwh_per_customer,428505,240,B10
+2023,1,GT 3A,kwh_per_customer,993108,240,B10
+2023,1,GS LV,billed_kw_per_customer,29,240,B10
+2023,1,GS 3A,billed_kw_per_customer,29,240,B10
+2023,1,MGT LV,billed_kw_per_customer,168,240,B10
+2023,1,GT LV,billed_kw_per_customer,1032,240,B10
+2023,1,GT 3A,billed_kw_per_customer,1832,240,B10
+2023,1,GT 3B,billed_kw_per_customer,32292,240,B10
+2023,2,R,kwh_per_customer,594,240,B10
+2023,2,MMA,kwh_per_customer,307,240,B10
+2023,2,GS ND,kwh_per_customer,1029,240,B10
+2023,2,GS LV,kwh_per_customer,8591,240,B10
+2023,2,GS 3A,kwh_per_customer,11102,240,B10
+2023,2,MGT LV,kwh_per_customer,61011,240,B10
+2023,2,GT LV,kwh_per_customer,373555,240,B10
+2023,2,GT 3A,kwh_per_customer,991134,240,B10
+2023,2,GS LV,billed_kw_per_customer,27,240,B10
+2023,2,GS 3A,billed_kw_per_customer,28,240,B10
+2023,2,MGT LV,billed_kw_per_customer,162,240,B10
+2023,2,GT LV,billed_kw_per_customer,998,240,B10
+2023,2,GT 3A,billed_kw_per_customer,2027,240,B10
+2023,2,GT 3B,billed_kw_per_customer,27922,240,B10
+2023,3,R,kwh_per_customer,547,240,B10
+2023,3,MMA,kwh_per_customer,304,240,B10
+2023,3,GS ND,kwh_per_customer,998,240,B10
+2023,3,GS LV,kwh_per_customer,8222,240,B10
+2023,3,GS 3A,kwh_per_customer,12475,240,B10
+2023,3,MGT LV,kwh_per_customer,60369,240,B10
+2023,3,GT LV,kwh_per_customer,369195,240,B10
+2023,3,GT 3A,kwh_per_customer,1089813,240,B10
+2023,3,GS LV,billed_kw_per_customer,27,240,B10
+2023,3,GS 3A,billed_kw_per_customer,29,240,B10
+2023,3,MGT LV,billed_kw_per_customer,159,240,B10
+2023,3,GT LV,billed_kw_per_customer,1001,240,B10
+2023,3,GT 3A,billed_kw_per_customer,2274,240,B10
+2023,3,GT 3B,billed_kw_per_customer,28174,240,B10
+2023,4,R,kwh_per_customer,483,240,B10
+2023,4,MMA,kwh_per_customer,281,240,B10
+2023,4,GS ND,kwh_per_customer,910,240,B10
+2023,4,GS LV,kwh_per_customer,7946,240,B10
+2023,4,GS 3A,kwh_per_customer,13077,240,B10
+2023,4,MGT LV,kwh_per_customer,58398,240,B10
+2023,4,GT LV,kwh_per_customer,341780,240,B10
+2023,4,GT 3A,kwh_per_customer,956622,240,B10
+2023,4,GS LV,billed_kw_per_customer,26,240,B10
+2023,4,GS 3A,billed_kw_per_customer,35,240,B10
+2023,4,MGT LV,billed_kw_per_customer,152,240,B10
+2023,4,GT LV,billed_kw_per_customer,895,240,B10
+2023,4,GT 3A,billed_kw_per_customer,2031,240,B10
+2023,4,GT 3B,billed_kw_per_customer,25380,240,B10
+2023,5,R,kwh_per_customer,440,240,B10
+2023,5,MMA,kwh_per_customer,320,240,B10
+2023,5,GS ND,kwh_per_customer,890,240,B10
+2023,5,GS LV,kwh_per_customer,8014,240,B10
+2023,5,GS 3A,kwh_per_customer,12103,240,B10
+2023,5,MGT LV,kwh_per_customer,55680,240,B10
+2023,5,GT LV,kwh_per_customer,343362,240,B10
+2023,5,GT 3A,kwh_per_customer,1014314,240,B10
+2023,5,GS LV,billed_kw_per_customer,28,240,B10
+2023,5,GS 3A,billed_kw_per_customer,29,240,B10
+2023,5,MGT LV,billed_kw_per_customer,151,240,B10
+2023,5,GT LV,billed_kw_per_customer,876,240,B10
+2023,5,GT 3A,billed_kw_per_customer,2168,240,B10
+2023,5,GT 3B,billed_kw_per_customer,24502,240,B10
+2023,6,R,kwh_per_customer,512,240,B10
+2023,6,MMA,kwh_per_customer,400,240,B10
+2023,6,GS ND,kwh_per_customer,1065,240,B10
+2023,6,GS LV,kwh_per_customer,9359,240,B10
+2023,6,GS 3A,kwh_per_customer,13930,240,B10
+2023,6,MGT LV,kwh_per_customer,65660,240,B10
+2023,6,GT LV,kwh_per_customer,363057,240,B10
+2023,6,GT 3A,kwh_per_customer,1104057,240,B10
+2023,6,GS LV,billed_kw_per_customer,27,240,B10
+2023,6,GS 3A,billed_kw_per_customer,30,240,B10
+2023,6,MGT LV,billed_kw_per_customer,154,240,B10
+2023,6,GT LV,billed_kw_per_customer,836,240,B10
+2023,6,GT 3A,billed_kw_per_customer,2203,240,B10
+2023,6,GT 3B,billed_kw_per_customer,29023,240,B10
+2023,7,R,kwh_per_customer,663,240,B10
+2023,7,MMA,kwh_per_customer,510,240,B10
+2023,7,GS ND,kwh_per_customer,1127,240,B10
+2023,7,GS LV,kwh_per_customer,10626,240,B10
+2023,7,GS 3A,kwh_per_customer,16702,240,B10
+2023,7,MGT LV,kwh_per_customer,71008,240,B10
+2023,7,GT LV,kwh_per_customer,378549,240,B10
+2023,7,GT 3A,kwh_per_customer,1258761,240,B10
+2023,7,GS LV,billed_kw_per_customer,29,240,B10
+2023,7,GS 3A,billed_kw_per_customer,33,240,B10
+2023,7,MGT LV,billed_kw_per_customer,166,240,B10
+2023,7,GT LV,billed_kw_per_customer,905,240,B10
+2023,7,GT 3A,billed_kw_per_customer,2501,240,B10
+2023,7,GT 3B,billed_kw_per_customer,26590,240,B10
+2023,8,R,kwh_per_customer,739,240,B10
+2023,8,MMA,kwh_per_customer,588,240,B10
+2023,8,GS ND,kwh_per_customer,1313,240,B10
+2023,8,GS LV,kwh_per_customer,10697,240,B10
+2023,8,GS 3A,kwh_per_customer,15521,240,B10
+2023,8,MGT LV,kwh_per_customer,75533,240,B10
+2023,8,GT LV,kwh_per_customer,463721,240,B10
+2023,8,GT 3A,kwh_per_customer,1572144,240,B10
+2023,8,GS LV,billed_kw_per_customer,31,240,B10
+2023,8,GS 3A,billed_kw_per_customer,32,240,B10
+2023,8,MGT LV,billed_kw_per_customer,187,240,B10
+2023,8,GT LV,billed_kw_per_customer,1113,240,B10
+2023,8,GT 3A,billed_kw_per_customer,3245,240,B10
+2023,8,GT 3B,billed_kw_per_customer,29621,240,B10
+2023,9,R,kwh_per_customer,695,240,B10
+2023,9,MMA,kwh_per_customer,533,240,B10
+2023,9,GS ND,kwh_per_customer,1136,240,B10
+2023,9,GS LV,kwh_per_customer,10723,240,B10
+2023,9,GS 3A,kwh_per_customer,16219,240,B10
+2023,9,MGT LV,kwh_per_customer,73839,240,B10
+2023,9,GT LV,kwh_per_customer,378601,240,B10
+2023,9,GT 3A,kwh_per_customer,1207586,240,B10
+2023,9,GS LV,billed_kw_per_customer,28,240,B10
+2023,9,GS 3A,billed_kw_per_customer,29,240,B10
+2023,9,MGT LV,billed_kw_per_customer,169,240,B10
+2023,9,GT LV,billed_kw_per_customer,880,240,B10
+2023,9,GT 3A,billed_kw_per_customer,2311,240,B10
+2023,9,GT 3B,billed_kw_per_customer,28843,240,B10
+2023,10,R,kwh_per_customer,473,240,B10
+2023,10,MMA,kwh_per_customer,400,240,B10
+2023,10,GS ND,kwh_per_customer,870,240,B10
+2023,10,GS LV,kwh_per_customer,8256,240,B10
+2023,10,GS 3A,kwh_per_customer,12200,240,B10
+2023,10,MGT LV,kwh_per_customer,60588,240,B10
+2023,10,GT LV,kwh_per_customer,368046,240,B10
+2023,10,GT 3A,kwh_per_customer,1217892,240,B10
+2023,10,GS LV,billed_kw_per_customer,27,240,B10
+2023,10,GS 3A,billed_kw_per_customer,24,240,B10
+2023,10,MGT LV,billed_kw_per_customer,160,240,B10
+2023,10,GT LV,billed_kw_per_customer,927,240,B10
+2023,10,GT 3A,billed_kw_per_customer,2665,240,B10
+2023,10,GT 3B,billed_kw_per_customer,31378,240,B10
+2023,11,R,kwh_per_customer,444,240,B10
+2023,11,MMA,kwh_per_customer,273,240,B10
+2023,11,GS ND,kwh_per_customer,862,240,B10
+2023,11,GS LV,kwh_per_customer,7772,240,B10
+2023,11,GS 3A,kwh_per_customer,12790,240,B10
+2023,11,MGT LV,kwh_per_customer,55793,240,B10
+2023,11,GT LV,kwh_per_customer,333565,240,B10
+2023,11,GT 3A,kwh_per_customer,1033530,240,B10
+2023,11,GS LV,billed_kw_per_customer,26,240,B10
+2023,11,GS 3A,billed_kw_per_customer,27,240,B10
+2023,11,MGT LV,billed_kw_per_customer,149,240,B10
+2023,11,GT LV,billed_kw_per_customer,840,240,B10
+2023,11,GT 3A,billed_kw_per_customer,2120,240,B10
+2023,11,GT 3B,billed_kw_per_customer,27475,240,B10
+2023,12,R,kwh_per_customer,540,240,B10
+2023,12,MMA,kwh_per_customer,296,240,B10
+2023,12,GS ND,kwh_per_customer,992,240,B10
+2023,12,GS LV,kwh_per_customer,8128,240,B10
+2023,12,GS 3A,kwh_per_customer,10985,240,B10
+2023,12,MGT LV,kwh_per_customer,58713,240,B10
+2023,12,GT LV,kwh_per_customer,360019,240,B10
+2023,12,GT 3A,kwh_per_customer,946188,240,B10
+2023,12,GS LV,billed_kw_per_customer,27,240,B10
+2023,12,GS 3A,billed_kw_per_customer,27,240,B10
+2023,12,MGT LV,billed_kw_per_customer,158,240,B10
+2023,12,GT LV,billed_kw_per_customer,968,240,B10
+2023,12,GT 3A,billed_kw_per_customer,1897,240,B10
+2023,12,GT 3B,billed_kw_per_customer,28786,240,B10
+2024,1,R,kwh_per_customer,669,240,B10
+2024,1,MMA,kwh_per_customer,328,240,B10
+2024,1,GS ND,kwh_per_customer,1280,240,B10
+2024,1,GS LV,kwh_per_customer,9661,240,B10
+2024,1,GS 3A,kwh_per_customer,11500,240,B10
+2024,1,MGT LV,kwh_per_customer,68707,240,B10
+2024,1,GT LV,kwh_per_customer,410097,240,B10
+2024,1,GT 3A,kwh_per_customer,1096022,240,B10
+2024,1,GS LV,billed_kw_per_customer,28,240,B10
+2024,1,GS 3A,billed_kw_per_customer,20,240,B10
+2024,1,MGT LV,billed_kw_per_customer,162,240,B10
+2024,1,GT LV,billed_kw_per_customer,989,240,B10
+2024,1,GT 3A,billed_kw_per_customer,2150,240,B10
+2024,1,GT 3B,billed_kw_per_customer,31716,240,B10
+2024,2,R,kwh_per_customer,649,240,B10
+2024,2,MMA,kwh_per_customer,331,240,B10
+2024,2,GS ND,kwh_per_customer,1180,240,B10
+2024,2,GS LV,kwh_per_customer,9146,240,B10
+2024,2,GS 3A,kwh_per_customer,10100,240,B10
+2024,2,MGT LV,kwh_per_customer,64231,240,B10
+2024,2,GT LV,kwh_per_customer,382623,240,B10
+2024,2,GT 3A,kwh_per_customer,1074088,240,B10
+2024,2,GS LV,billed_kw_per_customer,29,240,B10
+2024,2,GS 3A,billed_kw_per_customer,21,240,B10
+2024,2,MGT LV,billed_kw_per_customer,166,240,B10
+2024,2,GT LV,billed_kw_per_customer,1022,240,B10
+2024,2,GT 3A,billed_kw_per_customer,2110,240,B10
+2024,2,GT 3B,billed_kw_per_customer,30924,240,B10
+2024,3,R,kwh_per_customer,517,240,B10
+2024,3,MMA,kwh_per_customer,265,240,B10
+2024,3,GS ND,kwh_per_customer,1023,240,B10
+2024,3,GS LV,kwh_per_customer,8189,240,B10
+2024,3,GS 3A,kwh_per_customer,10749,240,B10
+2024,3,MGT LV,kwh_per_customer,59291,240,B10
+2024,3,GT LV,kwh_per_customer,345810,240,B10
+2024,3,GT 3A,kwh_per_customer,1069706,240,B10
+2024,3,GS LV,billed_kw_per_customer,27,240,B10
+2024,3,GS 3A,billed_kw_per_customer,21,240,B10
+2024,3,MGT LV,billed_kw_per_customer,153,240,B10
+2024,3,GT LV,billed_kw_per_customer,938,240,B10
+2024,3,GT 3A,billed_kw_per_customer,2174,240,B10
+2024,3,GT 3B,billed_kw_per_customer,28318,240,B10
+2024,4,R,kwh_per_customer,475,240,B10
+2024,4,MMA,kwh_per_customer,281,240,B10
+2024,4,GS ND,kwh_per_customer,971,240,B10
+2024,4,GS LV,kwh_per_customer,7860,240,B10
+2024,4,GS 3A,kwh_per_customer,10678,240,B10
+2024,4,MGT LV,kwh_per_customer,57677,240,B10
+2024,4,GT LV,kwh_per_customer,353925,240,B10
+2024,4,GT 3A,kwh_per_customer,1013064,240,B10
+2024,4,GS LV,billed_kw_per_customer,27,240,B10
+2024,4,GS 3A,billed_kw_per_customer,23,240,B10
+2024,4,MGT LV,billed_kw_per_customer,155,240,B10
+2024,4,GT LV,billed_kw_per_customer,931,240,B10
+2024,4,GT 3A,billed_kw_per_customer,2165,240,B10
+2024,4,GT 3B,billed_kw_per_customer,31363,240,B10
+2024,5,R,kwh_per_customer,471,240,B10
+2024,5,MMA,kwh_per_customer,341,240,B10
+2024,5,GS ND,kwh_per_customer,939,240,B10
+2024,5,GS LV,kwh_per_customer,8212,240,B10
+2024,5,GS 3A,kwh_per_customer,7005,240,B10
+2024,5,MGT LV,kwh_per_customer,58378,240,B10
+2024,5,GT LV,kwh_per_customer,348407,240,B10
+2024,5,GT 3A,kwh_per_customer,1037783,240,B10
+2024,5,GS LV,billed_kw_per_customer,27,240,B10
+2024,5,GS 3A,billed_kw_per_customer,21,240,B10
+2024,5,MGT LV,billed_kw_per_customer,152,240,B10
+2024,5,GT LV,billed_kw_per_customer,850,240,B10
+2024,5,GT 3A,billed_kw_per_customer,2096,240,B10
+2024,5,GT 3B,billed_kw_per_customer,31010,240,B10
+2024,6,R,kwh_per_customer,551,240,B10
+2024,6,MMA,kwh_per_customer,453,240,B10
+2024,6,GS ND,kwh_per_customer,1018,240,B10
+2024,6,GS LV,kwh_per_customer,9507,240,B10
+2024,6,GS 3A,kwh_per_customer,13832,240,B10
+2024,6,MGT LV,kwh_per_customer,66003,240,B10
+2024,6,GT LV,kwh_per_customer,354874,240,B10
+2024,6,GT 3A,kwh_per_customer,1148815,240,B10
+2024,6,GS LV,billed_kw_per_customer,28,240,B10
+2024,6,GS 3A,billed_kw_per_customer,28,240,B10
+2024,6,MGT LV,billed_kw_per_customer,160,240,B10
+2024,6,GT LV,billed_kw_per_customer,860,240,B10
+2024,6,GT 3A,billed_kw_per_customer,2432,240,B10
+2024,6,GT 3B,billed_kw_per_customer,29318,240,B10
+2024,7,R,kwh_per_customer,822,240,B10
+2024,7,MMA,kwh_per_customer,513,240,B10
+2024,7,GS ND,kwh_per_customer,1293,240,B10
+2024,7,GS LV,kwh_per_customer,11591,240,B10
+2024,7,GS 3A,kwh_per_customer,12395,240,B10
+2024,7,MGT LV,kwh_per_customer,75769,240,B10
+2024,7,GT LV,kwh_per_customer,418593,240,B10
+2024,7,GT 3A,kwh_per_customer,1260545,240,B10
+2024,7,GS LV,billed_kw_per_customer,31,240,B10
+2024,7,GS 3A,billed_kw_per_customer,24,240,B10
+2024,7,MGT LV,billed_kw_per_customer,179,240,B10
+2024,7,GT LV,billed_kw_per_customer,1001,240,B10
+2024,7,GT 3A,billed_kw_per_customer,2616,240,B10
+2024,7,GT 3B,billed_kw_per_customer,27878,240,B10
+2024,8,R,kwh_per_customer,776,240,B10
+2024,8,MMA,kwh_per_customer,634,240,B10
+2024,8,GS ND,kwh_per_customer,1246,240,B10
+2024,8,GS LV,kwh_per_customer,11380,240,B10
+2024,8,GS 3A,kwh_per_customer,12552,240,B10
+2024,8,MGT LV,kwh_per_customer,76986,240,B10
+2024,8,GT LV,kwh_per_customer,443592,240,B10
+2024,8,GT 3A,kwh_per_customer,1554242,240,B10
+2024,8,GS LV,billed_kw_per_customer,30,240,B10
+2024,8,GS 3A,billed_kw_per_customer,25,240,B10
+2024,8,MGT LV,billed_kw_per_customer,177,240,B10
+2024,8,GT LV,billed_kw_per_customer,1021,240,B10
+2024,8,GT 3A,billed_kw_per_customer,3025,240,B10
+2024,8,GT 3B,billed_kw_per_customer,28728,240,B10
+2024,9,R,kwh_per_customer,580,240,B10
+2024,9,MMA,kwh_per_customer,465,240,B10
+2024,9,GS ND,kwh_per_customer,1071,240,B10
+2024,9,GS LV,kwh_per_customer,9826,240,B10
+2024,9,GS 3A,kwh_per_customer,11261,240,B10
+2024,9,MGT LV,kwh_per_customer,68086,240,B10
+2024,9,GT LV,kwh_per_customer,354127,240,B10
+2024,9,GT 3A,kwh_per_customer,1258132,240,B10
+2024,9,GS LV,billed_kw_per_customer,28,240,B10
+2024,9,GS 3A,billed_kw_per_customer,24,240,B10
+2024,9,MGT LV,billed_kw_per_customer,166,240,B10
+2024,9,GT LV,billed_kw_per_customer,858,240,B10
+2024,9,GT 3A,billed_kw_per_customer,2509,240,B10
+2024,9,GT 3B,billed_kw_per_customer,28562,240,B10
+2024,10,R,kwh_per_customer,475,240,B10
+2024,10,MMA,kwh_per_customer,434,240,B10
+2024,10,GS ND,kwh_per_customer,963,240,B10
+2024,10,GS LV,kwh_per_customer,8594,240,B10
+2024,10,GS 3A,kwh_per_customer,9206,240,B10
+2024,10,MGT LV,kwh_per_customer,63573,240,B10
+2024,10,GT LV,kwh_per_customer,383513,240,B10
+2024,10,GT 3A,kwh_per_customer,1276754,240,B10
+2024,10,GS LV,billed_kw_per_customer,28,240,B10
+2024,10,GS 3A,billed_kw_per_customer,19,240,B10
+2024,10,MGT LV,billed_kw_per_customer,162,240,B10
+2024,10,GT LV,billed_kw_per_customer,935,240,B10
+2024,10,GT 3A,billed_kw_per_customer,2866,240,B10
+2024,10,GT 3B,billed_kw_per_customer,29419,240,B10
+2024,11,R,kwh_per_customer,415,240,B10
+2024,11,MMA,kwh_per_customer,334,240,B10
+2024,11,GS ND,kwh_per_customer,871,240,B10
+2024,11,GS LV,kwh_per_customer,7901,240,B10
+2024,11,GS 3A,kwh_per_customer,9504,240,B10
+2024,11,MGT LV,kwh_per_customer,56115,240,B10
+2024,11,GT LV,kwh_per_customer,311723,240,B10
+2024,11,GT 3A,kwh_per_customer,977394,240,B10
+2024,11,GS LV,billed_kw_per_customer,25,240,B10
+2024,11,GS 3A,billed_kw_per_customer,20,240,B10
+2024,11,MGT LV,billed_kw_per_customer,141,240,B10
+2024,11,GT LV,billed_kw_per_customer,766,240,B10
+2024,11,GT 3A,billed_kw_per_customer,2094,240,B10
+2024,11,GT 3B,billed_kw_per_customer,27936,240,B10
+2024,12,R,kwh_per_customer,549,240,B10
+2024,12,MMA,kwh_per_customer,283,240,B10
+2024,12,GS ND,kwh_per_customer,1071,240,B10
+2024,12,GS LV,kwh_per_customer,8367,240,B10
+2024,12,GS 3A,kwh_per_customer,9744,240,B10
+2024,12,MGT LV,kwh_per_customer,59142,240,B10
+2024,12,GT LV,kwh_per_customer,347918,240,B10
+2024,12,GT 3A,kwh_per_customer,925500,240,B10
+2024,12,GS LV,billed_kw_per_customer,28,240,B10
+2024,12,GS 3A,billed_kw_per_customer,18,240,B10
+2024,12,MGT LV,billed_kw_per_customer,159,240,B10
+2024,12,GT LV,billed_kw_per_customer,962,240,B10
+2024,12,GT 3A,billed_kw_per_customer,1871,240,B10
+2024,12,GT 3B,billed_kw_per_customer,27410,240,B10
+2025,1,R,kwh_per_customer,778,240,B10
+2025,1,MMA,kwh_per_customer,370,240,B10
+2025,1,GS ND,kwh_per_customer,1367,240,B10
+2025,1,GS LV,kwh_per_customer,10825,240,B10
+2025,1,GS 3A,kwh_per_customer,10365,240,B10
+2025,1,MGT LV,kwh_per_customer,73096,240,B10
+2025,1,GT LV,kwh_per_customer,422016,240,B10
+2025,1,GT 3A,kwh_per_customer,956453,240,B10
+2025,1,GS LV,billed_kw_per_customer,29,240,B10
+2025,1,GS 3A,billed_kw_per_customer,19,240,B10
+2025,1,MGT LV,billed_kw_per_customer,163,240,B10
+2025,1,GT LV,billed_kw_per_customer,1000,240,B10
+2025,1,GT 3A,billed_kw_per_customer,1885,240,B10
+2025,1,GT 3B,billed_kw_per_customer,29023,240,B10
+2025,2,R,kwh_per_customer,741,240,B10
+2025,2,MMA,kwh_per_customer,351,240,B10
+2025,2,GS ND,kwh_per_customer,1423,240,B10
+2025,2,GS LV,kwh_per_customer,10314,240,B10
+2025,2,GS 3A,kwh_per_customer,9895,240,B10
+2025,2,MGT LV,kwh_per_customer,69312,240,B10
+2025,2,GT LV,kwh_per_customer,392599,240,B10
+2025,2,GT 3A,kwh_per_customer,996820,240,B10
+2025,2,GS LV,billed_kw_per_customer,30,240,B10
+2025,2,GS 3A,billed_kw_per_customer,24,240,B10
+2025,2,MGT LV,billed_kw_per_customer,173,240,B10
+2025,2,GT LV,billed_kw_per_customer,990,240,B10
+2025,2,GT 3A,billed_kw_per_customer,1883,240,B10
+2025,2,GT 3B,billed_kw_per_customer,30161,240,B10
+2025,3,R,kwh_per_customer,550,240,B10
+2025,3,MMA,kwh_per_customer,321,240,B10
+2025,3,GS ND,kwh_per_customer,1115,240,B10
+2025,3,GS LV,kwh_per_customer,8533,240,B10
+2025,3,GS 3A,kwh_per_customer,8958,240,B10
+2025,3,MGT LV,kwh_per_customer,61567,240,B10
+2025,3,GT LV,kwh_per_customer,367151,240,B10
+2025,3,GT 3A,kwh_per_customer,981432,240,B10
+2025,3,GS LV,billed_kw_per_customer,29,240,B10
+2025,3,GS 3A,billed_kw_per_customer,22,240,B10
+2025,3,MGT LV,billed_kw_per_customer,167,240,B10
+2025,3,GT LV,billed_kw_per_customer,1045,240,B10
+2025,3,GT 3A,billed_kw_per_customer,2102,240,B10
+2025,3,GT 3B,billed_kw_per_customer,30017,240,B10
+2025,4,R,kwh_per_customer,450,240,B10
+2025,4,MMA,kwh_per_customer,291,240,B10
+2025,4,GS ND,kwh_per_customer,995,240,B10
+2025,4,GS LV,kwh_per_customer,8251,240,B10
+2025,4,GS 3A,kwh_per_customer,9734,240,B10
+2025,4,MGT LV,kwh_per_customer,57145,240,B10
+2025,4,GT LV,kwh_per_customer,337194,240,B10
+2025,4,GT 3A,kwh_per_customer,1088398,240,B10
+2025,4,GS LV,billed_kw_per_customer,28,240,B10
+2025,4,GS 3A,billed_kw_per_customer,26,240,B10
+2025,4,MGT LV,billed_kw_per_customer,152,240,B10
+2025,4,GT LV,billed_kw_per_customer,880,240,B10
+2025,4,GT 3A,billed_kw_per_customer,2334,240,B10
+2025,4,GT 3B,billed_kw_per_customer,28634,240,B10
+2025,5,R,kwh_per_customer,443,240,B10
+2025,5,MMA,kwh_per_customer,318,240,B10
+2025,5,GS ND,kwh_per_customer,985,240,B10
+2025,5,GS LV,kwh_per_customer,8219,240,B10
+2025,5,GS 3A,kwh_per_customer,10647,240,B10
+2025,5,MGT LV,kwh_per_customer,58662,240,B10
+2025,5,GT LV,kwh_per_customer,330444,240,B10
+2025,5,GT 3A,kwh_per_customer,1052145,240,B10
+2025,5,GS LV,billed_kw_per_customer,26,240,B10
+2025,5,GS 3A,billed_kw_per_customer,21,240,B10
+2025,5,MGT LV,billed_kw_per_customer,146,240,B10
+2025,5,GT LV,billed_kw_per_customer,827,240,B10
+2025,5,GT 3A,billed_kw_per_customer,2229,240,B10
+2025,5,GT 3B,billed_kw_per_customer,31594,240,B10
+2025,6,R,kwh_per_customer,497,240,B10
+2025,6,MMA,kwh_per_customer,408,240,B10
+2025,6,GS ND,kwh_per_customer,990,240,B10
+2025,6,GS LV,kwh_per_customer,8806,240,B10
+2025,6,GS 3A,kwh_per_customer,11751,240,B10
+2025,6,MGT LV,kwh_per_customer,63632,240,B10
+2025,6,GT LV,kwh_per_customer,339526,240,B10
+2025,6,GT 3A,kwh_per_customer,1060507,240,B10
+2025,6,GS LV,billed_kw_per_customer,28,240,B10
+2025,6,GS 3A,billed_kw_per_customer,29,240,B10
+2025,6,MGT LV,billed_kw_per_customer,161,240,B10
+2025,6,GT LV,billed_kw_per_customer,849,240,B10
+2025,6,GT 3A,billed_kw_per_customer,2288,240,B10
+2025,6,GT 3B,billed_kw_per_customer,30758,240,B10
+2025,7,R,kwh_per_customer,786,240,B10
+2025,7,MMA,kwh_per_customer,579,240,B10
+2025,7,GS ND,kwh_per_customer,1332,240,B10
+2025,7,GS LV,kwh_per_customer,11308,240,B10
+2025,7,GS 3A,kwh_per_customer,15209,240,B10
+2025,7,MGT LV,kwh_per_customer,77562,240,B10
+2025,7,GT LV,kwh_per_customer,453780,240,B10
+2025,7,GT 3A,kwh_per_customer,1455357,240,B10
+2025,7,GS LV,billed_kw_per_customer,31,240,B10
+2025,7,GS 3A,billed_kw_per_customer,32,240,B10
+2025,7,MGT LV,billed_kw_per_customer,179,240,B10
+2025,7,GT LV,billed_kw_per_customer,1060,240,B10
+2025,7,GT 3A,billed_kw_per_customer,2984,240,B10
+2025,7,GT 3B,billed_kw_per_customer,30946,240,B10
+2025,8,R,kwh_per_customer,687,240,B10
+2025,8,MMA,kwh_per_customer,567,240,B10
+2025,8,GS ND,kwh_per_customer,1177,240,B10
+2025,8,GS LV,kwh_per_customer,10598,240,B10
+2025,8,GS 3A,kwh_per_customer,14830,240,B10
+2025,8,MGT LV,kwh_per_customer,74142,240,B10
+2025,8,GT LV,kwh_per_customer,388274,240,B10
+2025,8,GT 3A,kwh_per_customer,1207436,240,B10
+2025,8,GS LV,billed_kw_per_customer,29,240,B10
+2025,8,GS 3A,billed_kw_per_customer,33,240,B10
+2025,8,MGT LV,billed_kw_per_customer,171,240,B10
+2025,8,GT LV,billed_kw_per_customer,903,240,B10
+2025,8,GT 3A,billed_kw_per_customer,2458,240,B10
+2025,8,GT 3B,billed_kw_per_customer,30470,240,B10
+2025,9,R,kwh_per_customer,543,240,B10
+2025,9,MMA,kwh_per_customer,473,240,B10
+2025,9,GS ND,kwh_per_customer,1061,240,B10
+2025,9,GS LV,kwh_per_customer,9325,240,B10
+2025,9,GS 3A,kwh_per_customer,11711,240,B10
+2025,9,MGT LV,kwh_per_customer,66866,240,B10
+2025,9,GT LV,kwh_per_customer,377116,240,B10
+2025,9,GT 3A,kwh_per_customer,1465211,240,B10
+2025,9,GS LV,billed_kw_per_customer,27,240,B10
+2025,9,GS 3A,billed_kw_per_customer,27,240,B10
+2025,9,MGT LV,billed_kw_per_customer,159,240,B10
+2025,9,GT LV,billed_kw_per_customer,874,240,B10
+2025,9,GT 3A,billed_kw_per_customer,3061,240,B10
+2025,9,GT 3B,billed_kw_per_customer,26294,240,B10
+2025,10,R,kwh_per_customer,478,240,B10
+2025,10,MMA,kwh_per_customer,408,240,B10
+2025,10,GS ND,kwh_per_customer,983,240,B10
+2025,10,GS LV,kwh_per_customer,8456,240,B10
+2025,10,GS 3A,kwh_per_customer,11160,240,B10
+2025,10,MGT LV,kwh_per_customer,63109,240,B10
+2025,10,GT LV,kwh_per_customer,370618,240,B10
+2025,10,GT 3A,kwh_per_customer,1027766,240,B10
+2025,10,GS LV,billed_kw_per_customer,27,240,B10
+2025,10,GS 3A,billed_kw_per_customer,27,240,B10
+2025,10,MGT LV,billed_kw_per_customer,160,240,B10
+2025,10,GT LV,billed_kw_per_customer,917,240,B10
+2025,10,GT 3A,billed_kw_per_customer,2243,240,B10
+2025,10,GT 3B,billed_kw_per_customer,28130,240,B10
+2025,11,R,kwh_per_customer,400,240,B10
+2025,11,MMA,kwh_per_customer,280,240,B10
+2025,11,GS ND,kwh_per_customer,927,240,B10
+2025,11,GS LV,kwh_per_customer,7398,240,B10
+2025,11,GS 3A,kwh_per_customer,8903,240,B10
+2025,11,MGT LV,kwh_per_customer,53164,240,B10
+2025,11,GT LV,kwh_per_customer,284557,240,B10
+2025,11,GT 3A,kwh_per_customer,998380,240,B10
+2025,11,GS LV,billed_kw_per_customer,24,240,B10
+2025,11,GS 3A,billed_kw_per_customer,19,240,B10
+2025,11,MGT LV,billed_kw_per_customer,137,240,B10
+2025,11,GT LV,billed_kw_per_customer,736,240,B10
+2025,11,GT 3A,billed_kw_per_customer,2046,240,B10
+2025,11,GT 3B,billed_kw_per_customer,28238,240,B10
+2025,12,R,kwh_per_customer,575,240,B10
+2025,12,MMA,kwh_per_customer,301,240,B10
+2025,12,GS ND,kwh_per_customer,1084,240,B10
+2025,12,GS LV,kwh_per_customer,8627,240,B10
+2025,12,GS 3A,kwh_per_customer,9610,240,B10
+2025,12,MGT LV,kwh_per_customer,60427,240,B10
+2025,12,GT LV,kwh_per_customer,373268,240,B10
+2025,12,GT 3A,kwh_per_customer,951251,240,B10
+2025,12,GS LV,billed_kw_per_customer,28,240,B10
+2025,12,GS 3A,billed_kw_per_customer,24,240,B10
+2025,12,MGT LV,billed_kw_per_customer,159,240,B10
+2025,12,GT LV,billed_kw_per_customer,1026,240,B10
+2025,12,GT 3A,billed_kw_per_customer,2052,240,B10
+2025,12,GT 3B,billed_kw_per_customer,25776,240,B10
+2026,1,R,kwh_per_customer,725,240,B10
+2026,1,MMA,kwh_per_customer,363,240,B10
+2026,1,GS ND,kwh_per_customer,1340,240,B10
+2026,1,GS LV,kwh_per_customer,10309,240,B10
+2026,1,GS 3A,kwh_per_customer,8999,240,B10
+2026,1,MGT LV,kwh_per_customer,71028,240,B10
+2026,1,GT LV,kwh_per_customer,425505,240,B10
+2026,1,GT 3A,kwh_per_customer,944427,240,B10
+2026,1,GS LV,billed_kw_per_customer,28,240,B10
+2026,1,GS 3A,billed_kw_per_customer,20,240,B10
+2026,1,MGT LV,billed_kw_per_customer,163,240,B10
+2026,1,GT LV,billed_kw_per_customer,1031,240,B10
+2026,1,GT 3A,billed_kw_per_customer,1782,240,B10
+2026,1,GT 3B,billed_kw_per_customer,28512,240,B10
+2026,2,R,kwh_per_customer,796,240,B10
+2026,2,MMA,kwh_per_customer,345,240,B10
+2026,2,GS ND,kwh_per_customer,1322,240,B10
+2026,2,GS LV,kwh_per_customer,10575,240,B10
+2026,2,GS 3A,kwh_per_customer,9094,240,B10
+2026,2,MGT LV,kwh_per_customer,71811,240,B10
+2026,2,GT LV,kwh_per_customer,410854,240,B10
+2026,2,GT 3A,kwh_per_customer,1053525,240,B10
+2026,2,GS LV,billed_kw_per_customer,30,240,B10
+2026,2,GS 3A,billed_kw_per_customer,17,240,B10
+2026,2,MGT LV,billed_kw_per_customer,170,240,B10
+2026,2,GT LV,billed_kw_per_customer,997,240,B10
+2026,2,GT 3A,billed_kw_per_customer,2082,240,B10
+2026,2,GT 3B,billed_kw_per_customer,27677,240,B10
+2026,3,R,kwh_per_customer,573,240,B10
+2026,3,MMA,kwh_per_customer,299,240,B10
+2026,3,GS ND,kwh_per_customer,1208,240,B10
+2026,3,GS LV,kwh_per_customer,8800,240,B10
+2026,3,GS 3A,kwh_per_customer,9929,240,B10
+2026,3,MGT LV,kwh_per_customer,61313,240,B10
+2026,3,GT LV,kwh_per_customer,348233,240,B10
+2026,3,GT 3A,kwh_per_customer,1004314,240,B10
+2026,3,GS LV,billed_kw_per_customer,29,240,B10
+2026,3,GS 3A,billed_kw_per_customer,22,240,B10
+2026,3,MGT LV,billed_kw_per_customer,165,240,B10
+2026,3,GT LV,billed_kw_per_customer,934,240,B10
+2026,3,GT 3A,billed_kw_per_customer,2128,240,B10
+2026,3,GT 3B,billed_kw_per_customer,28973,240,B10
+2026,4,R,kwh_per_customer,449,240,B10
+2026,4,MMA,kwh_per_customer,281,240,B10
+2026,4,GS ND,kwh_per_customer,981,240,B10
+2026,4,GS LV,kwh_per_customer,8087,240,B10
+2026,4,GS 3A,kwh_per_customer,18858,240,B10
+2026,4,MGT LV,kwh_per_customer,58160,240,B10
+2026,4,GT LV,kwh_per_customer,388138,240,B10
+2026,4,GT 3A,kwh_per_customer,1140913,240,B10
+2026,4,GS LV,billed_kw_per_customer,27,240,B10
+2026,4,GS 3A,billed_kw_per_customer,147,240,B10
+2026,4,MGT LV,billed_kw_per_customer,152,240,B10
+2026,4,GT LV,billed_kw_per_customer,997,240,B10
+2026,4,GT 3A,billed_kw_per_customer,2411,240,B10
+2026,4,GT 3B,billed_kw_per_customer,30262,240,B10

@@ -1,0 +1,2195 @@
+quarter,resource,area_type,area,mw_added_in_quarter,number_added_in_quarter,number_added_year_to_date,source_id
+2023Q4,NEM solar,district,District,7.18077,698.0,2426.0,D-199364
+2023Q4,NEM solar,ward,Ward 1,0.28724,44.0,157.0,D-199364
+2023Q4,NEM solar,ward,Ward 2,0.54664,23.0,78.0,D-199364
+2023Q4,NEM solar,ward,Ward 3,0.6588,52.0,192.0,D-199364
+2023Q4,NEM solar,ward,Ward 4,1.58461,141.0,505.0,D-199364
+2023Q4,NEM solar,ward,Ward 5,1.46238,128.0,412.0,D-199364
+2023Q4,NEM solar,ward,Ward 6,0.33258,47.0,212.0,D-199364
+2023Q4,NEM solar,ward,Ward 7,1.40837,166.0,559.0,D-199364
+2023Q4,NEM solar,ward,Ward 8,0.90015,97.0,311.0,D-199364
+2023Q4,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,"""G"" Street, SE",0.05618,9.0,43.0,D-199364
+2023Q4,NEM solar,substation,"""I"" Street",0.0999,1.0,2.0,D-199364
+2023Q4,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,"""O"" Street",0.01344,1.0,11.0,D-199364
+2023Q4,NEM solar,substation,12th & Irving,0.64,77.0,231.0,D-199364
+2023Q4,NEM solar,substation,"53rd Street, SE",0.2679,43.0,133.0,D-199364
+2023Q4,NEM solar,substation,Alabama Avenue,0.239,43.0,161.0,D-199364
+2023Q4,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Anacostia 13KV,0.02322,3.0,14.0,D-199364
+2023Q4,NEM solar,substation,Benning,0.91147,104.0,334.0,D-199364
+2023Q4,NEM solar,substation,Buzzard Point,0.0,0.0,1.0,D-199364
+2023Q4,NEM solar,substation,Champlain,0.0662,6.0,34.0,D-199364
+2023Q4,NEM solar,substation,Chesapeake Street,0.06524,11.0,28.0,D-199364
+2023Q4,NEM solar,substation,Florida Ave.,0.31099,26.0,95.0,D-199364
+2023Q4,NEM solar,substation,Fort Chaplin,0.13683,5.0,8.0,D-199364
+2023Q4,NEM solar,substation,Fort Davis,0.01412,2.0,12.0,D-199364
+2023Q4,NEM solar,substation,Fort Dupont,0.03333,5.0,28.0,D-199364
+2023Q4,NEM solar,substation,Fort Slocum,1.43225,135.0,469.0,D-199364
+2023Q4,NEM solar,substation,Fulton Street,0.0,0.0,1.0,D-199364
+2023Q4,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Georgetown 13KV,0.16454,5.0,14.0,D-199364
+2023Q4,NEM solar,substation,Harrison,0.05478,8.0,23.0,D-199364
+2023Q4,NEM solar,substation,Harvard,0.01441,3.0,6.0,D-199364
+2023Q4,NEM solar,substation,Little Falls,0.02861,5.0,19.0,D-199364
+2023Q4,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Mt. Vernon,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,N.R.L.,0.08973,12.0,51.0,D-199364
+2023Q4,NEM solar,substation,Nebraska,0.03568,5.0,11.0,D-199364
+2023Q4,NEM solar,substation,New Jersey Ave.,0.035,6.0,37.0,D-199364
+2023Q4,NEM solar,substation,Ninth Street,0.0,0.0,1.0,D-199364
+2023Q4,NEM solar,substation,Northeast,0.04174,4.0,19.0,D-199364
+2023Q4,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Palisades,0.0,0.0,4.0,D-199364
+2023Q4,NEM solar,substation,Quesada,0.01627,3.0,17.0,D-199364
+2023Q4,NEM solar,substation,Randle Highlands,0.01161,3.0,8.0,D-199364
+2023Q4,NEM solar,substation,Seat Pleasant,0.07855,14.0,50.0,D-199364
+2023Q4,NEM solar,substation,Southwest,0.01324,2.0,11.0,D-199364
+2023Q4,NEM solar,substation,Takoma,0.19622,25.0,111.0,D-199364
+2023Q4,NEM solar,substation,Tenth Street,0.05231,8.0,36.0,D-199364
+2023Q4,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Twenty‐Second St.,0.00384,1.0,5.0,D-199364
+2023Q4,NEM solar,substation,Twining City,0.12333,23.0,56.0,D-199364
+2023Q4,NEM solar,substation,Van Ness,0.50083,29.0,100.0,D-199364
+2023Q4,NEM solar,substation,Veazey East,0.03689,5.0,25.0,D-199364
+2023Q4,NEM solar,substation,Veazey West,0.04105,5.0,16.0,D-199364
+2023Q4,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-199364
+2023Q4,NEM solar,substation,Waterfront,0.09748,8.0,25.0,D-199364
+2023Q4,NEM solar,substation,Wesley,0.00994,2.0,9.0,D-199364
+2023Q4,NEM solar,substation,Westmoreland,0.0087,2.0,9.0,D-199364
+2023Q4,NEM solar,substation,Substations in MD,1.21595,49.0,158.0,D-199364
+2023Q4,CREF solar,district,District,1.37541,17.0,74.0,D-199364
+2023Q4,CREF solar,ward,Ward 1,0.1638,2.0,3.0,D-199364
+2023Q4,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,ward,Ward 3,0.0,0.0,1.0,D-199364
+2023Q4,CREF solar,ward,Ward 4,0.4375,1.0,5.0,D-199364
+2023Q4,CREF solar,ward,Ward 5,0.0673,1.0,11.0,D-199364
+2023Q4,CREF solar,ward,Ward 6,0.0,0.0,2.0,D-199364
+2023Q4,CREF solar,ward,Ward 7,0.47678,8.0,25.0,D-199364
+2023Q4,CREF solar,ward,Ward 8,0.23003,5.0,27.0,D-199364
+2023Q4,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,12th & Irving,0.0,0.0,9.0,D-199364
+2023Q4,CREF solar,substation,"53rd Street, SE",0.015,1.0,1.0,D-199364
+2023Q4,CREF solar,substation,Alabama Avenue,0.0,0.0,10.0,D-199364
+2023Q4,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Benning,0.2364,3.0,15.0,D-199364
+2023Q4,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Champlain,0.0,0.0,1.0,D-199364
+2023Q4,CREF solar,substation,Chesapeake Street,0.018,1.0,2.0,D-199364
+2023Q4,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Fort Slocum,0.4717,2.0,6.0,D-199364
+2023Q4,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Harrison,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Harvard,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Little Falls,0.0,0.0,1.0,D-199364
+2023Q4,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,N.R.L.,0.17603,3.0,10.0,D-199364
+2023Q4,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,New Jersey Ave.,0.0673,1.0,1.0,D-199364
+2023Q4,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Northeast,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Palisades,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Quesada,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Randle Highlands,0.0,0.0,2.0,D-199364
+2023Q4,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Southwest,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Takoma,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Tenth Street,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Twenty‐Second St.,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Twining City,0.22538,4.0,12.0,D-199364
+2023Q4,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Wesley,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-199364
+2023Q4,CREF solar,substation,Substations in MD,0.1656,2.0,4.0,D-199364
+2023Q4,Storage,district,District,0.02152,5.0,22.0,D-199364
+2023Q4,Storage,ward,Ward 1,0.0,0.0,1.0,D-199364
+2023Q4,Storage,ward,Ward 2,0.0,0.0,2.0,D-199364
+2023Q4,Storage,ward,Ward 3,0.00768,2.0,6.0,D-199364
+2023Q4,Storage,ward,Ward 4,0.0,0.0,4.0,D-199364
+2023Q4,Storage,ward,Ward 5,0.0,0.0,4.0,D-199364
+2023Q4,Storage,ward,Ward 6,0.0,0.0,1.0,D-199364
+2023Q4,Storage,ward,Ward 7,0.01,2.0,3.0,D-199364
+2023Q4,Storage,ward,Ward 8,0.00384,1.0,1.0,D-199364
+2023Q4,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,12th & Irving,0.0,0.0,3.0,D-199364
+2023Q4,Storage,substation,"53rd Street, SE",0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Benning,0.0,1.0,2.0,D-199364
+2023Q4,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Champlain,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Chesapeake Street,0.00384,1.0,1.0,D-199364
+2023Q4,Storage,substation,Florida Ave.,0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Fort Davis,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Fort Slocum,0.0,0.0,3.0,D-199364
+2023Q4,Storage,substation,Fulton Street,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Georgetown 13KV,0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,Harrison,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Harvard,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Little Falls,0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,N.R.L.,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Nebraska,0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Ninth Street,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Northeast,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Oliver Street,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Palisades,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Quesada,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Southwest,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Takoma,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Tenth Street,0.0,0.0,1.0,D-199364
+2023Q4,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Twenty‐Second St.,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Twining City,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Van Ness,0.00384,2.0,5.0,D-199364
+2023Q4,Storage,substation,Veazey East,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Veazey West,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Waterfront,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Wesley,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Westmoreland,0.0,0.0,0.0,D-199364
+2023Q4,Storage,substation,Substations in MD,0.01384,1.0,2.0,D-199364
+2024Q1,NEM solar,district,District,5.06,637.0,637.0,D-203731
+2024Q1,NEM solar,ward,Ward 1,0.24,40.0,40.0,D-203731
+2024Q1,NEM solar,ward,Ward 2,0.28,17.0,17.0,D-203731
+2024Q1,NEM solar,ward,Ward 3,0.82,41.0,41.0,D-203731
+2024Q1,NEM solar,ward,Ward 4,0.9,120.0,120.0,D-203731
+2024Q1,NEM solar,ward,Ward 5,0.75,114.0,114.0,D-203731
+2024Q1,NEM solar,ward,Ward 6,0.52,68.0,68.0,D-203731
+2024Q1,NEM solar,ward,Ward 7,1.02,161.0,161.0,D-203731
+2024Q1,NEM solar,ward,Ward 8,0.52,76.0,76.0,D-203731
+2024Q1,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,"""G"" Street, SE",0.08,14.0,14.0,D-203731
+2024Q1,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,"""O"" Street",0.02,2.0,2.0,D-203731
+2024Q1,NEM solar,substation,12th & Irving,0.42,64.0,64.0,D-203731
+2024Q1,NEM solar,substation,"53rd Street, SE",0.2,33.0,33.0,D-203731
+2024Q1,NEM solar,substation,Alabama Avenue,0.24,35.0,35.0,D-203731
+2024Q1,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Anacostia 13KV,0.02,3.0,3.0,D-203731
+2024Q1,NEM solar,substation,Benning,0.69,123.0,123.0,D-203731
+2024Q1,NEM solar,substation,Buzzard Point,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Champlain,0.05,8.0,8.0,D-203731
+2024Q1,NEM solar,substation,Chesapeake Street,0.03,5.0,5.0,D-203731
+2024Q1,NEM solar,substation,Florida Ave.,0.11,18.0,18.0,D-203731
+2024Q1,NEM solar,substation,Fort Chaplin,0.06,7.0,7.0,D-203731
+2024Q1,NEM solar,substation,Fort Davis,0.02,3.0,3.0,D-203731
+2024Q1,NEM solar,substation,Fort Dupont,0.06,6.0,6.0,D-203731
+2024Q1,NEM solar,substation,Fort Slocum,0.75,109.0,109.0,D-203731
+2024Q1,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Harrison,0.21,9.0,9.0,D-203731
+2024Q1,NEM solar,substation,Harvard,0.05,9.0,9.0,D-203731
+2024Q1,NEM solar,substation,Little Falls,0.09,8.0,8.0,D-203731
+2024Q1,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Mt. Vernon,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,N.R.L.,0.08,9.0,9.0,D-203731
+2024Q1,NEM solar,substation,Nebraska,0.01,1.0,1.0,D-203731
+2024Q1,NEM solar,substation,New Jersey Ave.,0.04,7.0,7.0,D-203731
+2024Q1,NEM solar,substation,Ninth Street,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Northeast,0.13,4.0,4.0,D-203731
+2024Q1,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Palisades,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Quesada,0.01,1.0,1.0,D-203731
+2024Q1,NEM solar,substation,Randle Highlands,0.0,1.0,1.0,D-203731
+2024Q1,NEM solar,substation,Seat Pleasant,0.09,14.0,14.0,D-203731
+2024Q1,NEM solar,substation,Southwest,0.02,3.0,3.0,D-203731
+2024Q1,NEM solar,substation,Takoma,0.14,21.0,21.0,D-203731
+2024Q1,NEM solar,substation,Tenth Street,0.14,5.0,5.0,D-203731
+2024Q1,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Twenty‐Second St.,0.09,2.0,2.0,D-203731
+2024Q1,NEM solar,substation,Twining City,0.12,21.0,21.0,D-203731
+2024Q1,NEM solar,substation,Van Ness,0.52,23.0,23.0,D-203731
+2024Q1,NEM solar,substation,Veazey East,0.02,3.0,3.0,D-203731
+2024Q1,NEM solar,substation,Veazey West,0.02,4.0,4.0,D-203731
+2024Q1,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-203731
+2024Q1,NEM solar,substation,Waterfront,0.08,10.0,10.0,D-203731
+2024Q1,NEM solar,substation,Wesley,0.01,1.0,1.0,D-203731
+2024Q1,NEM solar,substation,Westmoreland,0.02,3.0,3.0,D-203731
+2024Q1,NEM solar,substation,Substations in MD,0.42,48.0,48.0,D-203731
+2024Q1,CREF solar,district,District,0.58,8.0,8.0,D-203731
+2024Q1,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,ward,Ward 2,0.25,3.0,3.0,D-203731
+2024Q1,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,ward,Ward 5,0.13,1.0,1.0,D-203731
+2024Q1,CREF solar,ward,Ward 7,0.2,4.0,4.0,D-203731
+2024Q1,CREF solar,ward,Ward 8,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     ""F"" Street",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     ""G"" Street, SE",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     ""I"" Street",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     ""L"" Street",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     ""O"" Street",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     12th & Irving,0.13,1.0,1.0,D-203731
+2024Q1,CREF solar,substation,"s     53rd Street, SE",0.14,3.0,3.0,D-203731
+2024Q1,CREF solar,substation,s     Alabama Avenue,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Anacostia 4KV,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Anacostia 13KV,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Benning,0.06,1.0,1.0,D-203731
+2024Q1,CREF solar,substation,s     Buzzard Point,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Champlain,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Chesapeake Street,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Florida Ave.,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Fort Chaplin,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Fort Davis,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Fort Dupont,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Fort Slocum,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Fulton Street,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Georgetown 4KV,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Georgetown 13KV,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Harrison,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Harvard,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Little Falls,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     MacArthur Blvd.,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Mt. Vernon,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     N.R.L.,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Nebraska,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     New Jersey Ave.,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Ninth Street,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Northeast,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Oliver Street,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Palisades,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Quesada,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Randle Highlands,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Seat Pleasant,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Southwest,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Takoma,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Tenth Street,0.25,3.0,3.0,D-203731
+2024Q1,CREF solar,substation,s     Texas Avenue,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,"s     Twelfth St., SW",0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Twenty‐Second St.,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Twining City,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Van Ness,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Veazey East,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Veazey West,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Ward 8 Area Sub,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Waterfront,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Wesley,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,s     Westmoreland,0.0,0.0,0.0,D-203731
+2024Q1,CREF solar,substation,Substation in MD,0.0,0.0,0.0,D-203731
+2024Q1,Storage,district,District,0.012,2.0,2.0,D-203731
+2024Q1,Storage,ward,Ward 1,0.0,0.0,0.0,D-203731
+2024Q1,Storage,ward,Ward 2,0.0,0.0,0.0,D-203731
+2024Q1,Storage,ward,Ward 3,0.0,0.0,0.0,D-203731
+2024Q1,Storage,ward,Ward 4,0.012,2.0,2.0,D-203731
+2024Q1,Storage,ward,Ward 5,0.0,0.0,0.0,D-203731
+2024Q1,Storage,ward,Ward 7,0.0,0.0,0.0,D-203731
+2024Q1,Storage,ward,Ward 8,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,12th & Irving,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Benning,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Champlain,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Fort Davis,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Fort Slocum,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Fulton Street,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Harrison,0.008,1.0,1.0,D-203731
+2024Q1,Storage,substation,Harvard,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Little Falls,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,N.R.L.,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Nebraska,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Ninth Street,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Northeast,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Oliver Street,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Palisades,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Quesada,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Southwest,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Takoma,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Tenth Street,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Twenty‐Second St.,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Twining City,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Van Ness,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Veazey East,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Veazey West,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Waterfront,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Wesley,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Westmoreland,0.0,0.0,0.0,D-203731
+2024Q1,Storage,substation,Substation in MD,0.004,1.0,1.0,D-203731
+2024Q2,NEM solar,district,District,4.92,612.0,1249.0,D-207916
+2024Q2,NEM solar,ward,Ward 1,0.28,40.0,80.0,D-207916
+2024Q2,NEM solar,ward,Ward 2,0.26,21.0,38.0,D-207916
+2024Q2,NEM solar,ward,Ward 3,0.42,47.0,88.0,D-207916
+2024Q2,NEM solar,ward,Ward 4,0.79,107.0,227.0,D-207916
+2024Q2,NEM solar,ward,Ward 5,1.24,124.0,238.0,D-207916
+2024Q2,NEM solar,ward,Ward 6,0.36,50.0,118.0,D-207916
+2024Q2,NEM solar,ward,Ward 7,1.06,146.0,307.0,D-207916
+2024Q2,NEM solar,ward,Ward 8,0.51,77.0,153.0,D-207916
+2024Q2,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,"""G"" Street, SE",0.12,18.0,32.0,D-207916
+2024Q2,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,"""O"" Street",0.03,3.0,5.0,D-207916
+2024Q2,NEM solar,substation,12th & Irving,1.0,88.0,152.0,D-207916
+2024Q2,NEM solar,substation,"53rd Street, SE",0.09,15.0,48.0,D-207916
+2024Q2,NEM solar,substation,Alabama Avenue,0.31,47.0,82.0,D-207916
+2024Q2,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Anacostia 13KV,0.0,0.0,3.0,D-207916
+2024Q2,NEM solar,substation,Benning,0.68,95.0,218.0,D-207916
+2024Q2,NEM solar,substation,Buzzard Point,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Champlain,0.06,12.0,20.0,D-207916
+2024Q2,NEM solar,substation,Chesapeake Street,0.02,4.0,9.0,D-207916
+2024Q2,NEM solar,substation,Florida Ave.,0.15,19.0,37.0,D-207916
+2024Q2,NEM solar,substation,Fort Chaplin,0.02,3.0,10.0,D-207916
+2024Q2,NEM solar,substation,Fort Davis,0.03,4.0,7.0,D-207916
+2024Q2,NEM solar,substation,Fort Dupont,0.04,6.0,12.0,D-207916
+2024Q2,NEM solar,substation,Fort Slocum,0.72,105.0,214.0,D-207916
+2024Q2,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Georgetown 13KV,0.0,1.0,1.0,D-207916
+2024Q2,NEM solar,substation,Harrison,0.06,6.0,15.0,D-207916
+2024Q2,NEM solar,substation,Harvard,0.05,5.0,14.0,D-207916
+2024Q2,NEM solar,substation,Little Falls,0.04,5.0,13.0,D-207916
+2024Q2,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Mt. Vernon,0.01,2.0,2.0,D-207916
+2024Q2,NEM solar,substation,N.R.L.,0.09,15.0,24.0,D-207916
+2024Q2,NEM solar,substation,Nebraska,0.0,0.0,1.0,D-207916
+2024Q2,NEM solar,substation,New Jersey Ave.,0.03,5.0,12.0,D-207916
+2024Q2,NEM solar,substation,Ninth Street,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Northeast,0.05,4.0,8.0,D-207916
+2024Q2,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Palisades,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Quesada,0.01,1.0,2.0,D-207916
+2024Q2,NEM solar,substation,Randle Highlands,0.01,1.0,2.0,D-207916
+2024Q2,NEM solar,substation,Seat Pleasant,0.08,11.0,25.0,D-207916
+2024Q2,NEM solar,substation,Southwest,0.06,9.0,12.0,D-207916
+2024Q2,NEM solar,substation,Takoma,0.11,15.0,36.0,D-207916
+2024Q2,NEM solar,substation,Tenth Street,0.03,3.0,8.0,D-207916
+2024Q2,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Twenty-Second St.,0.16,3.0,5.0,D-207916
+2024Q2,NEM solar,substation,Twining City,0.07,11.0,32.0,D-207916
+2024Q2,NEM solar,substation,Van Ness,0.28,30.0,53.0,D-207916
+2024Q2,NEM solar,substation,Veazey East,0.04,5.0,8.0,D-207916
+2024Q2,NEM solar,substation,Veazey West,0.02,4.0,8.0,D-207916
+2024Q2,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-207916
+2024Q2,NEM solar,substation,Waterfront,0.05,2.0,12.0,D-207916
+2024Q2,NEM solar,substation,Wesley,0.0,0.0,1.0,D-207916
+2024Q2,NEM solar,substation,Westmoreland,0.02,4.0,7.0,D-207916
+2024Q2,NEM solar,substation,Substation in MD,0.37,51.0,99.0,D-207916
+2024Q2,CREF solar,district,District,5.91,5.0,13.0,D-207916
+2024Q2,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,ward,Ward 2,0.0,0.0,3.0,D-207916
+2024Q2,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,ward,Ward 4,0.05,1.0,1.0,D-207916
+2024Q2,CREF solar,ward,Ward 5,5.74,2.0,3.0,D-207916
+2024Q2,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,ward,Ward 7,0.12,2.0,6.0,D-207916
+2024Q2,CREF solar,ward,Ward 8,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,12th & Irving,5.74,2.0,3.0,D-207916
+2024Q2,CREF solar,substation,"53rd Street, SE",0.0,0.0,3.0,D-207916
+2024Q2,CREF solar,substation,Alabama Avenue,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Benning,0.0,0.0,1.0,D-207916
+2024Q2,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Champlain,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Chesapeake Stre,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Fort Chaplin,0.05,1.0,1.0,D-207916
+2024Q2,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Fort Slocum,0.05,1.0,1.0,D-207916
+2024Q2,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Georgetown 13K,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Harrison,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Harvard,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Northeast,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Palisades,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Quesada,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Randle Highland,0.07,1.0,1.0,D-207916
+2024Q2,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Southwest,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Takoma,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Tenth Street,0.0,0.0,3.0,D-207916
+2024Q2,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Twenty-Second S,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Twining City,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Wesley,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-207916
+2024Q2,CREF solar,substation,Substations in MD,0.0,0.0,0.0,D-207916
+2024Q2,Storage,district,District,0.01,3.0,5.0,D-207916
+2024Q2,Storage,ward,Ward 1,0.0,0.0,0.0,D-207916
+2024Q2,Storage,ward,Ward 2,0.0,0.0,0.0,D-207916
+2024Q2,Storage,ward,Ward 3,0.01,2.0,2.0,D-207916
+2024Q2,Storage,ward,Ward 4,0.01,1.0,3.0,D-207916
+2024Q2,Storage,ward,Ward 5,0.0,0.0,0.0,D-207916
+2024Q2,Storage,ward,Ward 6,0.0,0.0,0.0,D-207916
+2024Q2,Storage,ward,Ward 7,0.0,0.0,0.0,D-207916
+2024Q2,Storage,ward,Ward 8,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,12th & Irving,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Benning,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Champlain,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Fort Davis,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Fort Slocum,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Fulton Street,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Harrison,0.0,0.0,1.0,D-207916
+2024Q2,Storage,substation,Harvard,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Little Falls,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,N.R.L.,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Nebraska,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Ninth Street,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Northeast,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Oliver Street,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Palisades,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Quesada,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Southwest,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Takoma,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Tenth Street,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Twining City,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Van Ness,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Veazey East,0.0,1.0,1.0,D-207916
+2024Q2,Storage,substation,Veazey West,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Waterfront,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Wesley,0.0,1.0,1.0,D-207916
+2024Q2,Storage,substation,Westmoreland,0.0,0.0,0.0,D-207916
+2024Q2,Storage,substation,Substations in MD,0.01,1.0,2.0,D-207916
+2024Q3,NEM solar,district,District,5.43,561.0,1810.0,D-212390
+2024Q3,NEM solar,ward,Ward 1,0.18,29.0,109.0,D-212390
+2024Q3,NEM solar,ward,Ward 2,0.56,16.0,54.0,D-212390
+2024Q3,NEM solar,ward,Ward 3,0.23,30.0,118.0,D-212390
+2024Q3,NEM solar,ward,Ward 4,0.86,114.0,341.0,D-212390
+2024Q3,NEM solar,ward,Ward 5,1.71,118.0,356.0,D-212390
+2024Q3,NEM solar,ward,Ward 6,0.29,39.0,157.0,D-212390
+2024Q3,NEM solar,ward,Ward 7,1.09,155.0,462.0,D-212390
+2024Q3,NEM solar,ward,Ward 8,0.49,60.0,213.0,D-212390
+2024Q3,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,"""G"" Street, SE",0.07,8.0,40.0,D-212390
+2024Q3,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,"""O"" Street",0.0,1.0,6.0,D-212390
+2024Q3,NEM solar,substation,12th & Irving,0.52,69.0,221.0,D-212390
+2024Q3,NEM solar,substation,"53rd Street, SE",0.18,27.0,75.0,D-212390
+2024Q3,NEM solar,substation,Alabama Avenue,0.31,41.0,123.0,D-212390
+2024Q3,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Anacostia 13KV,0.0,0.0,3.0,D-212390
+2024Q3,NEM solar,substation,Benning,0.72,96.0,314.0,D-212390
+2024Q3,NEM solar,substation,Buzzard Point,0.01,2.0,2.0,D-212390
+2024Q3,NEM solar,substation,Champlain,0.03,5.0,25.0,D-212390
+2024Q3,NEM solar,substation,Chesapeake Street,0.03,5.0,14.0,D-212390
+2024Q3,NEM solar,substation,Florida Ave.,0.14,21.0,58.0,D-212390
+2024Q3,NEM solar,substation,Fort Chaplin,0.02,3.0,13.0,D-212390
+2024Q3,NEM solar,substation,Fort Davis,0.05,4.0,11.0,D-212390
+2024Q3,NEM solar,substation,Fort Dupont,0.05,7.0,19.0,D-212390
+2024Q3,NEM solar,substation,Fort Slocum,0.67,103.0,317.0,D-212390
+2024Q3,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Georgetown 13KV,0.2,4.0,5.0,D-212390
+2024Q3,NEM solar,substation,Harrison,0.12,10.0,25.0,D-212390
+2024Q3,NEM solar,substation,Harvard,0.01,2.0,16.0,D-212390
+2024Q3,NEM solar,substation,Little Falls,0.03,4.0,17.0,D-212390
+2024Q3,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Mt. Vernon,0.0,0.0,2.0,D-212390
+2024Q3,NEM solar,substation,N.R.L.,0.09,7.0,31.0,D-212390
+2024Q3,NEM solar,substation,Nebraska,0.0,1.0,2.0,D-212390
+2024Q3,NEM solar,substation,New Jersey Ave.,0.05,7.0,19.0,D-212390
+2024Q3,NEM solar,substation,Ninth Street,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Northeast,1.05,7.0,15.0,D-212390
+2024Q3,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Palisades,0.0,1.0,1.0,D-212390
+2024Q3,NEM solar,substation,Quesada,0.0,1.0,3.0,D-212390
+2024Q3,NEM solar,substation,Randle Highlands,0.01,1.0,3.0,D-212390
+2024Q3,NEM solar,substation,Seat Pleasant,0.05,8.0,33.0,D-212390
+2024Q3,NEM solar,substation,Southwest,0.01,3.0,15.0,D-212390
+2024Q3,NEM solar,substation,Takoma,0.22,24.0,60.0,D-212390
+2024Q3,NEM solar,substation,Tenth Street,0.04,5.0,13.0,D-212390
+2024Q3,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Twenty-Second St.,0.2,1.0,6.0,D-212390
+2024Q3,NEM solar,substation,Twining City,0.11,24.0,56.0,D-212390
+2024Q3,NEM solar,substation,Van Ness,0.09,15.0,68.0,D-212390
+2024Q3,NEM solar,substation,Veazey East,0.03,4.0,12.0,D-212390
+2024Q3,NEM solar,substation,Veazey West,0.01,2.0,10.0,D-212390
+2024Q3,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-212390
+2024Q3,NEM solar,substation,Waterfront,0.06,5.0,17.0,D-212390
+2024Q3,NEM solar,substation,Wesley,0.0,0.0,1.0,D-212390
+2024Q3,NEM solar,substation,Westmoreland,0.01,2.0,9.0,D-212390
+2024Q3,NEM solar,substation,Substation in MD,0.2,31.0,130.0,D-212390
+2024Q3,CREF solar,district,District,2.78,16.0,29.0,D-212390
+2024Q3,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,ward,Ward 2,0.46,1.0,4.0,D-212390
+2024Q3,CREF solar,ward,Ward 3,0.07,1.0,1.0,D-212390
+2024Q3,CREF solar,ward,Ward 4,0.0,0.0,1.0,D-212390
+2024Q3,CREF solar,ward,Ward 5,2.16,12.0,15.0,D-212390
+2024Q3,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,ward,Ward 7,0.05,1.0,7.0,D-212390
+2024Q3,CREF solar,ward,Ward 8,0.05,1.0,1.0,D-212390
+2024Q3,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,12th & Irving,0.85,5.0,8.0,D-212390
+2024Q3,CREF solar,substation,"53rd Street, SE",0.0,0.0,3.0,D-212390
+2024Q3,CREF solar,substation,Alabama Avenue,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Benning,0.0,0.0,1.0,D-212390
+2024Q3,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Champlain,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Chesapeake Street,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Fort Chaplin,0.0,0.0,1.0,D-212390
+2024Q3,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Fort Slocum,0.0,0.0,1.0,D-212390
+2024Q3,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Harrison,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Harvard,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Northeast,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Palisades,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Quesada,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Randle Highlands,0.0,0.0,1.0,D-212390
+2024Q3,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Southwest,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Takoma,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Tenth Street,0.46,1.0,4.0,D-212390
+2024Q3,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Twining City,0.05,1.0,1.0,D-212390
+2024Q3,CREF solar,substation,Van Ness,0.07,1.0,1.0,D-212390
+2024Q3,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Wesley,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-212390
+2024Q3,CREF solar,substation,Substations in MD,1.36,8.0,8.0,D-212390
+2024Q3,Storage,district,District,0.004,1.0,6.0,D-212390
+2024Q3,Storage,ward,Ward 1,0.0,0.0,0.0,D-212390
+2024Q3,Storage,ward,Ward 2,0.0,0.0,0.0,D-212390
+2024Q3,Storage,ward,Ward 3,0.0,0.0,2.0,D-212390
+2024Q3,Storage,ward,Ward 4,0.004,1.0,4.0,D-212390
+2024Q3,Storage,ward,Ward 5,0.0,0.0,0.0,D-212390
+2024Q3,Storage,ward,Ward 6,0.0,0.0,0.0,D-212390
+2024Q3,Storage,ward,Ward 7,0.0,0.0,0.0,D-212390
+2024Q3,Storage,ward,Ward 8,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,12th & Irving,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Benning,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Champlain,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Fort Davis,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Fort Slocum,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Fulton Street,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Harrison,0.0,0.0,1.0,D-212390
+2024Q3,Storage,substation,Harvard,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Little Falls,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,N.R.L.,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Nebraska,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Ninth Street,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Northeast,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Oliver Street,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Palisades,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Quesada,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Southwest,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Takoma,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Tenth Street,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Twining City,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Van Ness,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Veazey East,0.004,1.0,2.0,D-212390
+2024Q3,Storage,substation,Veazey West,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Waterfront,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Wesley,0.0,0.0,1.0,D-212390
+2024Q3,Storage,substation,Westmoreland,0.0,0.0,0.0,D-212390
+2024Q3,Storage,substation,Substations in MD,0.0,0.0,2.0,D-212390
+2024Q4,NEM solar,district,District,8.3,820.0,2886.0,D-217238
+2024Q4,NEM solar,ward,Ward 1,0.38,32.0,141.0,D-217238
+2024Q4,NEM solar,ward,Ward 2,0.22,18.0,86.0,D-217238
+2024Q4,NEM solar,ward,Ward 3,0.61,43.0,150.0,D-217238
+2024Q4,NEM solar,ward,Ward 4,3.13,186.0,373.0,D-217238
+2024Q4,NEM solar,ward,Ward 5,1.24,157.0,388.0,D-217238
+2024Q4,NEM solar,ward,Ward 6,0.67,87.0,189.0,D-217238
+2024Q4,NEM solar,ward,Ward 7,1.37,205.0,494.0,D-217238
+2024Q4,NEM solar,ward,Ward 8,0.67,92.0,245.0,D-217238
+2024Q4,NEM solar,substation,"""F"" Street",0.2,1.0,1.0,D-217238
+2024Q4,NEM solar,substation,"""G"" Street, SE",0.1,22.0,62.0,D-217238
+2024Q4,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,"""O"" Street",0.2,5.0,11.0,D-217238
+2024Q4,NEM solar,substation,12th & Irving,0.9,95.0,316.0,D-217238
+2024Q4,NEM solar,substation,"53rd Street, SE",0.2,34.0,109.0,D-217238
+2024Q4,NEM solar,substation,Alabama Avenue,0.4,51.0,174.0,D-217238
+2024Q4,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Anacostia 13KV,0.0,1.0,4.0,D-217238
+2024Q4,NEM solar,substation,Benning,0.9,136.0,450.0,D-217238
+2024Q4,NEM solar,substation,Buzzard Point,0.0,1.0,3.0,D-217238
+2024Q4,NEM solar,substation,Champlain,0.2,2.0,27.0,D-217238
+2024Q4,NEM solar,substation,Chesapeake Street,0.0,8.0,22.0,D-217238
+2024Q4,NEM solar,substation,Florida Ave.,1.4,16.0,74.0,D-217238
+2024Q4,NEM solar,substation,Fort Chaplin,0.0,2.0,15.0,D-217238
+2024Q4,NEM solar,substation,Fort Davis,0.1,9.0,20.0,D-217238
+2024Q4,NEM solar,substation,Fort Dupont,0.0,7.0,26.0,D-217238
+2024Q4,NEM solar,substation,Fort Slocum,1.2,153.0,470.0,D-217238
+2024Q4,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Georgetown 13KV,0.0,2.0,7.0,D-217238
+2024Q4,NEM solar,substation,Harrison,0.0,6.0,31.0,D-217238
+2024Q4,NEM solar,substation,Harvard,0.5,18.0,34.0,D-217238
+2024Q4,NEM solar,substation,Little Falls,0.0,6.0,23.0,D-217238
+2024Q4,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Mt. Vernon,0.0,3.0,5.0,D-217238
+2024Q4,NEM solar,substation,N.R.L.,0.2,19.0,50.0,D-217238
+2024Q4,NEM solar,substation,Nebraska,0.0,3.0,5.0,D-217238
+2024Q4,NEM solar,substation,New Jersey Ave.,0.1,15.0,34.0,D-217238
+2024Q4,NEM solar,substation,Ninth Street,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Northeast,0.1,9.0,24.0,D-217238
+2024Q4,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Palisades,0.0,0.0,1.0,D-217238
+2024Q4,NEM solar,substation,Quesada,0.0,1.0,4.0,D-217238
+2024Q4,NEM solar,substation,Randle Highlands,0.0,7.0,10.0,D-217238
+2024Q4,NEM solar,substation,Seat Pleasant,0.1,14.0,47.0,D-217238
+2024Q4,NEM solar,substation,Southwest,0.0,6.0,21.0,D-217238
+2024Q4,NEM solar,substation,Takoma,0.3,40.0,100.0,D-217238
+2024Q4,NEM solar,substation,Tenth Street,0.0,4.0,17.0,D-217238
+2024Q4,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Twenty-Second St.,0.0,1.0,7.0,D-217238
+2024Q4,NEM solar,substation,Twining City,0.1,27.0,83.0,D-217238
+2024Q4,NEM solar,substation,Van Ness,0.4,25.0,93.0,D-217238
+2024Q4,NEM solar,substation,Veazey East,0.0,5.0,17.0,D-217238
+2024Q4,NEM solar,substation,Veazey West,0.0,3.0,13.0,D-217238
+2024Q4,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-217238
+2024Q4,NEM solar,substation,Waterfront,0.1,10.0,27.0,D-217238
+2024Q4,NEM solar,substation,Wesley,0.0,1.0,2.0,D-217238
+2024Q4,NEM solar,substation,Westmoreland,0.0,2.0,11.0,D-217238
+2024Q4,NEM solar,substation,Substation in MD,0.42,50.0,436.0,D-217238
+2024Q4,CREF solar,district,District,0.55,6.0,29.0,D-217238
+2024Q4,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,ward,Ward 2,0.0,0.0,4.0,D-217238
+2024Q4,CREF solar,ward,Ward 3,0.24,1.0,2.0,D-217238
+2024Q4,CREF solar,ward,Ward 4,0.0,0.0,1.0,D-217238
+2024Q4,CREF solar,ward,Ward 5,0.0,0.0,15.0,D-217238
+2024Q4,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,ward,Ward 7,0.03,1.0,8.0,D-217238
+2024Q4,CREF solar,ward,Ward 8,0.28,4.0,5.0,D-217238
+2024Q4,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,12th & Irving,0.0,0.0,8.0,D-217238
+2024Q4,CREF solar,substation,"53rd Street, SE",0.0,0.0,3.0,D-217238
+2024Q4,CREF solar,substation,Alabama Avenue,0.22,3.0,3.0,D-217238
+2024Q4,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Benning,0.03,1.0,2.0,D-217238
+2024Q4,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Champlain,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Chesapeake Street,0.06,1.0,1.0,D-217238
+2024Q4,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Fort Chaplin,0.0,0.0,1.0,D-217238
+2024Q4,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Fort Slocum,0.0,0.0,1.0,D-217238
+2024Q4,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Harrison,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Harvard,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Northeast,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Palisades,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Quesada,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Randle Highlands,0.0,0.0,1.0,D-217238
+2024Q4,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Southwest,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Takoma,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Tenth Street,0.0,0.0,4.0,D-217238
+2024Q4,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Twining City,0.0,0.0,1.0,D-217238
+2024Q4,CREF solar,substation,Van Ness,0.24,1.0,2.0,D-217238
+2024Q4,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Wesley,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-217238
+2024Q4,CREF solar,substation,Substations in MD,0.0,0.0,2.0,D-217238
+2024Q4,Storage,district,District,0.008,1.0,7.0,D-217238
+2024Q4,Storage,ward,Ward 1,0.0,0.0,0.0,D-217238
+2024Q4,Storage,ward,Ward 2,0.0,0.0,0.0,D-217238
+2024Q4,Storage,ward,Ward 3,0.0,0.0,2.0,D-217238
+2024Q4,Storage,ward,Ward 4,0.008,1.0,5.0,D-217238
+2024Q4,Storage,ward,Ward 5,0.0,0.0,0.0,D-217238
+2024Q4,Storage,ward,Ward 6,0.0,0.0,0.0,D-217238
+2024Q4,Storage,ward,Ward 7,0.0,0.0,0.0,D-217238
+2024Q4,Storage,ward,Ward 8,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,12th & Irving,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Benning,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Champlain,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Fort Davis,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Fort Slocum,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Fulton Street,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Harrison,0.0,0.0,1.0,D-217238
+2024Q4,Storage,substation,Harvard,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Little Falls,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,N.R.L.,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Nebraska,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Ninth Street,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Northeast,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Oliver Street,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Palisades,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Quesada,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Southwest,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Takoma,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Tenth Street,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Twining City,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Van Ness,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Veazey East,0.0,0.0,2.0,D-217238
+2024Q4,Storage,substation,Veazey West,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Waterfront,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Wesley,0.0,0.0,1.0,D-217238
+2024Q4,Storage,substation,Westmoreland,0.0,0.0,0.0,D-217238
+2024Q4,Storage,substation,Substations in MD,0.01,1.0,3.0,D-217238
+2025Q1,NEM solar,district,District,8.87,916.0,916.0,D-221798
+2025Q1,NEM solar,ward,Ward 1,0.61,72.0,72.0,D-221798
+2025Q1,NEM solar,ward,Ward 2,0.56,24.0,24.0,D-221798
+2025Q1,NEM solar,ward,Ward 3,0.65,66.0,66.0,D-221798
+2025Q1,NEM solar,ward,Ward 4,1.99,213.0,213.0,D-221798
+2025Q1,NEM solar,ward,Ward 5,1.34,171.0,171.0,D-221798
+2025Q1,NEM solar,ward,Ward 6,0.71,84.0,84.0,D-221798
+2025Q1,NEM solar,ward,Ward 7,1.59,189.0,189.0,D-221798
+2025Q1,NEM solar,ward,Ward 8,1.42,97.0,97.0,D-221798
+2025Q1,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,"""G"" Street, SE",0.26,18.0,18.0,D-221798
+2025Q1,NEM solar,substation,"""I"" Street",0.12,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,"""O"" Street",0.01,2.0,2.0,D-221798
+2025Q1,NEM solar,substation,12th & Irving,0.81,98.0,98.0,D-221798
+2025Q1,NEM solar,substation,"53rd Street, SE",0.25,46.0,46.0,D-221798
+2025Q1,NEM solar,substation,Alabama Avenue,1.18,72.0,72.0,D-221798
+2025Q1,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Benning,1.24,136.0,136.0,D-221798
+2025Q1,NEM solar,substation,Buzzard Point,0.01,2.0,2.0,D-221798
+2025Q1,NEM solar,substation,Champlain,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Chesapeake Street,0.05,7.0,7.0,D-221798
+2025Q1,NEM solar,substation,Florida Ave.,0.32,33.0,33.0,D-221798
+2025Q1,NEM solar,substation,Fort Chaplin,0.02,2.0,2.0,D-221798
+2025Q1,NEM solar,substation,Fort Davis,0.0,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,Fort Dupont,0.03,4.0,4.0,D-221798
+2025Q1,NEM solar,substation,Fort Slocum,1.67,199.0,199.0,D-221798
+2025Q1,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Georgetown 13KV,0.11,6.0,6.0,D-221798
+2025Q1,NEM solar,substation,Harrison,0.08,7.0,7.0,D-221798
+2025Q1,NEM solar,substation,Harvard,0.19,26.0,26.0,D-221798
+2025Q1,NEM solar,substation,Little Falls,0.09,12.0,12.0,D-221798
+2025Q1,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Mt. Vernon,0.03,4.0,4.0,D-221798
+2025Q1,NEM solar,substation,N.R.L.,0.13,13.0,13.0,D-221798
+2025Q1,NEM solar,substation,Nebraska,0.02,3.0,3.0,D-221798
+2025Q1,NEM solar,substation,New Jersey Ave.,0.11,15.0,15.0,D-221798
+2025Q1,NEM solar,substation,Ninth Street,0.12,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,Northeast,0.03,5.0,5.0,D-221798
+2025Q1,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Palisades,0.01,2.0,2.0,D-221798
+2025Q1,NEM solar,substation,Quesada,0.05,6.0,6.0,D-221798
+2025Q1,NEM solar,substation,Randle Highlands,0.02,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,Seat Pleasant,0.12,21.0,21.0,D-221798
+2025Q1,NEM solar,substation,Southwest,0.04,7.0,7.0,D-221798
+2025Q1,NEM solar,substation,Takoma,0.4,41.0,41.0,D-221798
+2025Q1,NEM solar,substation,Tenth Street,0.13,5.0,5.0,D-221798
+2025Q1,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Twenty-Second St.,0.12,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,Twining City,0.08,11.0,11.0,D-221798
+2025Q1,NEM solar,substation,Van Ness,0.45,37.0,37.0,D-221798
+2025Q1,NEM solar,substation,Veazey East,0.04,8.0,8.0,D-221798
+2025Q1,NEM solar,substation,Veazey West,0.03,6.0,6.0,D-221798
+2025Q1,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-221798
+2025Q1,NEM solar,substation,Waterfront,0.07,6.0,6.0,D-221798
+2025Q1,NEM solar,substation,Wesley,0.0,1.0,1.0,D-221798
+2025Q1,NEM solar,substation,Westmoreland,0.03,4.0,4.0,D-221798
+2025Q1,NEM solar,substation,Substation in MD,0.38,46.0,46.0,D-221798
+2025Q1,CREF solar,district,District,2.66,14.0,14.0,D-221798
+2025Q1,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,ward,Ward 5,0.46,2.0,2.0,D-221798
+2025Q1,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,ward,Ward 7,0.06,1.0,1.0,D-221798
+2025Q1,CREF solar,ward,Ward 8,2.14,11.0,11.0,D-221798
+2025Q1,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,12th & Irving,0.22,1.0,1.0,D-221798
+2025Q1,CREF solar,substation,"53rd Street, SE",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Alabama Avenue,1.18,7.0,7.0,D-221798
+2025Q1,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Benning,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Champlain,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Chesapeake Street,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Fort Slocum,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Harrison,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Harvard,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,N.R.L.,0.96,4.0,4.0,D-221798
+2025Q1,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Northeast,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Palisades,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Quesada,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Southwest,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Takoma,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Tenth Street,0.24,1.0,1.0,D-221798
+2025Q1,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Twining City,0.06,1.0,1.0,D-221798
+2025Q1,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Wesley,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-221798
+2025Q1,CREF solar,substation,Substations in MD,0.0,0.0,0.0,D-221798
+2025Q1,Storage,district,District,0.023,3.0,3.0,D-221798
+2025Q1,Storage,ward,Ward 1,0.0,0.0,0.0,D-221798
+2025Q1,Storage,ward,Ward 2,0.0,0.0,0.0,D-221798
+2025Q1,Storage,ward,Ward 3,0.0,0.0,0.0,D-221798
+2025Q1,Storage,ward,Ward 4,0.015,2.0,2.0,D-221798
+2025Q1,Storage,ward,Ward 5,0.008,1.0,1.0,D-221798
+2025Q1,Storage,ward,Ward 6,0.0,0.0,0.0,D-221798
+2025Q1,Storage,ward,Ward 7,0.0,0.0,0.0,D-221798
+2025Q1,Storage,ward,Ward 8,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,12th & Irving,0.008,1.0,1.0,D-221798
+2025Q1,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Benning,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Champlain,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Fort Davis,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Fort Slocum,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Fulton Street,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Harrison,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Harvard,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Little Falls,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,N.R.L.,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Nebraska,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Ninth Street,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Northeast,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Oliver Street,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Palisades,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Quesada,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Southwest,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Takoma,0.015,2.0,2.0,D-221798
+2025Q1,Storage,substation,Tenth Street,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Twining City,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Van Ness,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Veazey East,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Veazey West,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Waterfront,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Wesley,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Westmoreland,0.0,0.0,0.0,D-221798
+2025Q1,Storage,substation,Substations in MD,0.0,0.0,0.0,D-221798
+2025Q2,NEM solar,district,District,5.82,674.0,1590.0,D-226133
+2025Q2,NEM solar,ward,Ward 1,0.24,38.0,110.0,D-226133
+2025Q2,NEM solar,ward,Ward 2,0.18,29.0,53.0,D-226133
+2025Q2,NEM solar,ward,Ward 3,0.63,54.0,120.0,D-226133
+2025Q2,NEM solar,ward,Ward 4,1.64,149.0,362.0,D-226133
+2025Q2,NEM solar,ward,Ward 5,0.93,127.0,298.0,D-226133
+2025Q2,NEM solar,ward,Ward 6,0.51,76.0,160.0,D-226133
+2025Q2,NEM solar,ward,Ward 7,1.09,128.0,317.0,D-226133
+2025Q2,NEM solar,ward,Ward 8,0.6,73.0,170.0,D-226133
+2025Q2,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,"""G"" Street, SE",0.08,12.0,30.0,D-226133
+2025Q2,NEM solar,substation,"""I"" Street",0.0,0.0,1.0,D-226133
+2025Q2,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,"""O"" Street",0.04,5.0,7.0,D-226133
+2025Q2,NEM solar,substation,12th & Irving,0.53,68.0,166.0,D-226133
+2025Q2,NEM solar,substation,"53rd Street, SE",0.24,27.0,73.0,D-226133
+2025Q2,NEM solar,substation,Alabama Avenue,0.37,47.0,119.0,D-226133
+2025Q2,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Benning,0.74,105.0,241.0,D-226133
+2025Q2,NEM solar,substation,Buzzard Point,0.0,0.0,2.0,D-226133
+2025Q2,NEM solar,substation,Champlain,0.01,1.0,1.0,D-226133
+2025Q2,NEM solar,substation,Chesapeake Street,0.1,7.0,14.0,D-226133
+2025Q2,NEM solar,substation,Florida Ave.,0.12,17.0,50.0,D-226133
+2025Q2,NEM solar,substation,Fort Chaplin,0.01,1.0,3.0,D-226133
+2025Q2,NEM solar,substation,Fort Davis,0.01,1.0,2.0,D-226133
+2025Q2,NEM solar,substation,Fort Dupont,0.03,5.0,9.0,D-226133
+2025Q2,NEM solar,substation,Fort Slocum,1.48,142.0,341.0,D-226133
+2025Q2,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Georgetown 13KV,0.04,9.0,15.0,D-226133
+2025Q2,NEM solar,substation,Harrison,0.13,6.0,13.0,D-226133
+2025Q2,NEM solar,substation,Harvard,0.09,16.0,42.0,D-226133
+2025Q2,NEM solar,substation,Little Falls,0.08,8.0,20.0,D-226133
+2025Q2,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Mt. Vernon,0.02,2.0,6.0,D-226133
+2025Q2,NEM solar,substation,N.R.L.,0.11,13.0,26.0,D-226133
+2025Q2,NEM solar,substation,Nebraska,0.0,1.0,4.0,D-226133
+2025Q2,NEM solar,substation,New Jersey Ave.,0.05,8.0,23.0,D-226133
+2025Q2,NEM solar,substation,Ninth Street,0.0,0.0,1.0,D-226133
+2025Q2,NEM solar,substation,Northeast,0.04,6.0,11.0,D-226133
+2025Q2,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Palisades,0.06,1.0,3.0,D-226133
+2025Q2,NEM solar,substation,Quesada,0.02,3.0,9.0,D-226133
+2025Q2,NEM solar,substation,Randle Highlands,0.07,9.0,10.0,D-226133
+2025Q2,NEM solar,substation,Seat Pleasant,0.12,6.0,27.0,D-226133
+2025Q2,NEM solar,substation,Southwest,0.05,8.0,15.0,D-226133
+2025Q2,NEM solar,substation,Takoma,0.15,19.0,60.0,D-226133
+2025Q2,NEM solar,substation,Tenth Street,0.03,5.0,10.0,D-226133
+2025Q2,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Twenty-Second St.,0.0,0.0,1.0,D-226133
+2025Q2,NEM solar,substation,Twining City,0.11,16.0,27.0,D-226133
+2025Q2,NEM solar,substation,Van Ness,0.28,30.0,67.0,D-226133
+2025Q2,NEM solar,substation,Veazey East,0.07,8.0,16.0,D-226133
+2025Q2,NEM solar,substation,Veazey West,0.02,3.0,9.0,D-226133
+2025Q2,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-226133
+2025Q2,NEM solar,substation,Waterfront,0.07,12.0,18.0,D-226133
+2025Q2,NEM solar,substation,Wesley,0.03,3.0,4.0,D-226133
+2025Q2,NEM solar,substation,Westmoreland,0.04,4.0,8.0,D-226133
+2025Q2,NEM solar,substation,Substation in MD,0.39,40.0,86.0,D-226133
+2025Q2,CREF solar,district,District,0.14,2.0,16.0,D-226133
+2025Q2,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,ward,Ward 5,0.08,1.0,3.0,D-226133
+2025Q2,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,ward,Ward 7,0.06,1.0,2.0,D-226133
+2025Q2,CREF solar,ward,Ward 8,0.0,0.0,11.0,D-226133
+2025Q2,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,12th & Irving,0.08,1.0,2.0,D-226133
+2025Q2,CREF solar,substation,"53rd Street, SE",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Alabama Avenue,0.0,0.0,7.0,D-226133
+2025Q2,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Benning,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Champlain,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Chesapeake Street,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Fort Slocum,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Harrison,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Harvard,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,N.R.L.,0.0,0.0,4.0,D-226133
+2025Q2,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Northeast,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Palisades,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Quesada,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Southwest,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Takoma,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Tenth Street,0.0,0.0,1.0,D-226133
+2025Q2,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Twining City,0.06,1.0,2.0,D-226133
+2025Q2,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Wesley,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-226133
+2025Q2,CREF solar,substation,Substations in MD,0.0,0.0,0.0,D-226133
+2025Q2,Storage,district,District,0.11,8.0,11.0,D-226133
+2025Q2,Storage,ward,Ward 1,0.0,0.0,0.0,D-226133
+2025Q2,Storage,ward,Ward 2,0.0,0.0,0.0,D-226133
+2025Q2,Storage,ward,Ward 3,0.06,4.0,4.0,D-226133
+2025Q2,Storage,ward,Ward 4,0.05,4.0,6.0,D-226133
+2025Q2,Storage,ward,Ward 5,0.0,0.0,1.0,D-226133
+2025Q2,Storage,ward,Ward 6,0.0,0.0,0.0,D-226133
+2025Q2,Storage,ward,Ward 7,0.0,0.0,0.0,D-226133
+2025Q2,Storage,ward,Ward 8,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,12th & Irving,0.0,0.0,1.0,D-226133
+2025Q2,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Benning,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Champlain,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Fort Davis,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Fort Slocum,0.02,2.0,2.0,D-226133
+2025Q2,Storage,substation,Fulton Street,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Harrison,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Harvard,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Little Falls,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,N.R.L.,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Nebraska,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Ninth Street,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Northeast,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Oliver Street,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Palisades,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Quesada,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Southwest,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Takoma,0.0,1.0,3.0,D-226133
+2025Q2,Storage,substation,Tenth Street,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Twining City,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Van Ness,0.04,2.0,2.0,D-226133
+2025Q2,Storage,substation,Veazey East,0.01,1.0,1.0,D-226133
+2025Q2,Storage,substation,Veazey West,0.0,1.0,1.0,D-226133
+2025Q2,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Waterfront,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Wesley,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Westmoreland,0.0,0.0,0.0,D-226133
+2025Q2,Storage,substation,Substations in MD,0.05,1.0,1.0,D-226133
+2025Q3,NEM solar,district,District,7.97,871.0,2461.0,D-231456
+2025Q3,NEM solar,ward,Ward 1,0.48,60.0,170.0,D-231456
+2025Q3,NEM solar,ward,Ward 2,0.51,24.0,77.0,D-231456
+2025Q3,NEM solar,ward,Ward 3,0.74,48.0,168.0,D-231456
+2025Q3,NEM solar,ward,Ward 4,1.78,203.0,565.0,D-231456
+2025Q3,NEM solar,ward,Ward 5,1.4,189.0,487.0,D-231456
+2025Q3,NEM solar,ward,Ward 6,0.68,81.0,241.0,D-231456
+2025Q3,NEM solar,ward,Ward 7,1.27,157.0,474.0,D-231456
+2025Q3,NEM solar,ward,Ward 8,1.11,109.0,279.0,D-231456
+2025Q3,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,"""G"" Street, SE",0.08,11.0,41.0,D-231456
+2025Q3,NEM solar,substation,"""I"" Street",0.0,0.0,1.0,D-231456
+2025Q3,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,"""O"" Street",0.08,4.0,11.0,D-231456
+2025Q3,NEM solar,substation,12th & Irving,0.82,105.0,271.0,D-231456
+2025Q3,NEM solar,substation,"53rd Street, SE",0.14,21.0,94.0,D-231456
+2025Q3,NEM solar,substation,Alabama Avenue,0.74,68.0,187.0,D-231456
+2025Q3,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Benning,1.2,136.0,377.0,D-231456
+2025Q3,NEM solar,substation,Buzzard Point,0.0,1.0,3.0,D-231456
+2025Q3,NEM solar,substation,Champlain,0.01,2.0,3.0,D-231456
+2025Q3,NEM solar,substation,Chesapeake Street,0.07,8.0,22.0,D-231456
+2025Q3,NEM solar,substation,Florida Ave.,0.27,27.0,77.0,D-231456
+2025Q3,NEM solar,substation,Fort Chaplin,0.01,2.0,5.0,D-231456
+2025Q3,NEM solar,substation,Fort Davis,0.03,3.0,5.0,D-231456
+2025Q3,NEM solar,substation,Fort Dupont,0.05,8.0,17.0,D-231456
+2025Q3,NEM solar,substation,Fort Slocum,1.38,185.0,526.0,D-231456
+2025Q3,NEM solar,substation,Fulton Street,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Georgetown 13KV,0.28,11.0,26.0,D-231456
+2025Q3,NEM solar,substation,Harrison,0.02,2.0,15.0,D-231456
+2025Q3,NEM solar,substation,Harvard,0.26,35.0,77.0,D-231456
+2025Q3,NEM solar,substation,Little Falls,0.02,3.0,23.0,D-231456
+2025Q3,NEM solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Mt. Vernon,0.04,6.0,12.0,D-231456
+2025Q3,NEM solar,substation,N.R.L.,0.14,19.0,45.0,D-231456
+2025Q3,NEM solar,substation,Nebraska,0.02,3.0,7.0,D-231456
+2025Q3,NEM solar,substation,New Jersey Ave.,0.09,10.0,33.0,D-231456
+2025Q3,NEM solar,substation,Ninth Street,0.0,0.0,1.0,D-231456
+2025Q3,NEM solar,substation,Northeast,0.04,5.0,16.0,D-231456
+2025Q3,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Palisades,0.03,2.0,5.0,D-231456
+2025Q3,NEM solar,substation,Quesada,0.04,4.0,13.0,D-231456
+2025Q3,NEM solar,substation,Randle Highlands,0.01,2.0,12.0,D-231456
+2025Q3,NEM solar,substation,Seat Pleasant,0.12,17.0,44.0,D-231456
+2025Q3,NEM solar,substation,Southwest,0.05,7.0,22.0,D-231456
+2025Q3,NEM solar,substation,Takoma,0.29,37.0,97.0,D-231456
+2025Q3,NEM solar,substation,Tenth Street,0.01,1.0,11.0,D-231456
+2025Q3,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Twenty-Second St.,0.01,2.0,3.0,D-231456
+2025Q3,NEM solar,substation,Twining City,0.1,14.0,41.0,D-231456
+2025Q3,NEM solar,substation,Van Ness,0.47,24.0,91.0,D-231456
+2025Q3,NEM solar,substation,Veazey East,0.02,2.0,18.0,D-231456
+2025Q3,NEM solar,substation,Veazey West,0.03,3.0,12.0,D-231456
+2025Q3,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-231456
+2025Q3,NEM solar,substation,Waterfront,0.15,15.0,33.0,D-231456
+2025Q3,NEM solar,substation,Wesley,0.05,3.0,7.0,D-231456
+2025Q3,NEM solar,substation,Westmoreland,0.04,5.0,13.0,D-231456
+2025Q3,NEM solar,substation,Substation in MD,0.76,58.0,144.0,D-231456
+2025Q3,CREF solar,district,District,6.41,15.0,31.0,D-231456
+2025Q3,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,ward,Ward 5,4.73,3.0,6.0,D-231456
+2025Q3,CREF solar,ward,Ward 6,1.32,1.0,1.0,D-231456
+2025Q3,CREF solar,ward,Ward 7,0.28,9.0,11.0,D-231456
+2025Q3,CREF solar,ward,Ward 8,0.08,2.0,13.0,D-231456
+2025Q3,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,12th & Irving,4.73,3.0,5.0,D-231456
+2025Q3,CREF solar,substation,"53rd Street, SE",0.05,2.0,2.0,D-231456
+2025Q3,CREF solar,substation,Alabama Avenue,0.0,0.0,7.0,D-231456
+2025Q3,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Benning,0.23,7.0,7.0,D-231456
+2025Q3,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Champlain,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Chesapeake Street,0.08,2.0,2.0,D-231456
+2025Q3,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Fort Slocum,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Harrison,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Harvard,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,N.R.L.,0.0,0.0,4.0,D-231456
+2025Q3,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,New Jersey Ave.,1.32,1.0,1.0,D-231456
+2025Q3,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Northeast,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Palisades,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Quesada,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Southwest,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Takoma,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Tenth Street,0.0,0.0,1.0,D-231456
+2025Q3,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Twining City,0.0,0.0,2.0,D-231456
+2025Q3,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Wesley,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-231456
+2025Q3,CREF solar,substation,Substations in MD,0.0,0.0,0.0,D-231456
+2025Q3,Storage,district,District,0.03,4.0,15.0,D-231456
+2025Q3,Storage,ward,Ward 1,0.0,0.0,0.0,D-231456
+2025Q3,Storage,ward,Ward 2,0.0,0.0,0.0,D-231456
+2025Q3,Storage,ward,Ward 3,0.01,2.0,6.0,D-231456
+2025Q3,Storage,ward,Ward 4,0.02,1.0,7.0,D-231456
+2025Q3,Storage,ward,Ward 5,0.0,0.0,1.0,D-231456
+2025Q3,Storage,ward,Ward 6,0.0,0.0,0.0,D-231456
+2025Q3,Storage,ward,Ward 7,0.0,0.0,0.0,D-231456
+2025Q3,Storage,ward,Ward 8,0.0,1.0,1.0,D-231456
+2025Q3,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,12th & Irving,0.0,0.0,1.0,D-231456
+2025Q3,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Benning,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Champlain,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Fort Davis,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Fort Slocum,0.0,0.0,2.0,D-231456
+2025Q3,Storage,substation,Fulton Street,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Harrison,0.02,1.0,1.0,D-231456
+2025Q3,Storage,substation,Harvard,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Little Falls,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,N.R.L.,0.0,1.0,1.0,D-231456
+2025Q3,Storage,substation,Nebraska,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Ninth Street,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Northeast,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Oliver Street,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Palisades,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Quesada,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Southwest,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Takoma,0.0,0.0,3.0,D-231456
+2025Q3,Storage,substation,Tenth Street,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Twining City,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Van Ness,0.0,0.0,2.0,D-231456
+2025Q3,Storage,substation,Veazey East,0.01,2.0,3.0,D-231456
+2025Q3,Storage,substation,Veazey West,0.0,0.0,1.0,D-231456
+2025Q3,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Waterfront,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Wesley,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Westmoreland,0.0,0.0,0.0,D-231456
+2025Q3,Storage,substation,Substations in MD,0.0,0.0,1.0,D-231456
+2025Q4,NEM solar,district,District,2.58,241.0,2702.0,D-236639
+2025Q4,NEM solar,ward,Ward 1,0.16,16.0,186.0,D-236639
+2025Q4,NEM solar,ward,Ward 2,0.03,5.0,82.0,D-236639
+2025Q4,NEM solar,ward,Ward 3,0.78,24.0,192.0,D-236639
+2025Q4,NEM solar,ward,Ward 4,0.47,58.0,623.0,D-236639
+2025Q4,NEM solar,ward,Ward 5,0.38,47.0,534.0,D-236639
+2025Q4,NEM solar,ward,Ward 6,0.19,28.0,269.0,D-236639
+2025Q4,NEM solar,ward,Ward 7,0.31,37.0,511.0,D-236639
+2025Q4,NEM solar,ward,Ward 8,0.27,26.0,305.0,D-236639
+2025Q4,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,"""G"" Street, SE",0.05,8.0,52.0,D-236639
+2025Q4,NEM solar,substation,"""I"" Street",0.0,0.0,1.0,D-236639
+2025Q4,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,"""O"" Street",0.0,0.0,15.0,D-236639
+2025Q4,NEM solar,substation,12th & Irving,0.22,28.0,376.0,D-236639
+2025Q4,NEM solar,substation,"53rd Street, SE",0.04,5.0,115.0,D-236639
+2025Q4,NEM solar,substation,Alabama Avenue,0.2,17.0,255.0,D-236639
+2025Q4,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Benning,0.27,35.0,513.0,D-236639
+2025Q4,NEM solar,substation,Buzzard Point,0.0,0.0,4.0,D-236639
+2025Q4,NEM solar,substation,Champlain,0.0,0.0,5.0,D-236639
+2025Q4,NEM solar,substation,Chesapeake Street,0.01,1.0,30.0,D-236639
+2025Q4,NEM solar,substation,Florida Ave.,0.04,7.0,104.0,D-236639
+2025Q4,NEM solar,substation,Fort Chaplin,0.01,1.0,7.0,D-236639
+2025Q4,NEM solar,substation,Fort Davis,0.0,0.0,8.0,D-236639
+2025Q4,NEM solar,substation,Fort Dupont,0.01,1.0,25.0,D-236639
+2025Q4,NEM solar,substation,Fort Slocum,0.4,48.0,711.0,D-236639
+2025Q4,NEM solar,substation,Fulton Street,0.01,1.0,0.0,D-236639
+2025Q4,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Georgetown 13KV,0.0,0.0,37.0,D-236639
+2025Q4,NEM solar,substation,Harrison,0.08,7.0,17.0,D-236639
+2025Q4,NEM solar,substation,Harvard,0.13,11.0,112.0,D-236639
+2025Q4,NEM solar,substation,Little Falls,0.02,2.0,26.0,D-236639
+2025Q4,NEM solar,substation,MacArthur Blvd.,0.01,2.0,0.0,D-236639
+2025Q4,NEM solar,substation,Mt. Vernon,0.0,1.0,18.0,D-236639
+2025Q4,NEM solar,substation,N.R.L.,0.05,7.0,64.0,D-236639
+2025Q4,NEM solar,substation,Nebraska,0.0,0.0,10.0,D-236639
+2025Q4,NEM solar,substation,New Jersey Ave.,0.03,6.0,43.0,D-236639
+2025Q4,NEM solar,substation,Ninth Street,0.0,0.0,1.0,D-236639
+2025Q4,NEM solar,substation,Northeast,0.02,1.0,21.0,D-236639
+2025Q4,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Palisades,0.0,0.0,7.0,D-236639
+2025Q4,NEM solar,substation,Quesada,0.01,1.0,17.0,D-236639
+2025Q4,NEM solar,substation,Randle Highlands,0.0,0.0,14.0,D-236639
+2025Q4,NEM solar,substation,Seat Pleasant,0.01,1.0,61.0,D-236639
+2025Q4,NEM solar,substation,Southwest,0.0,0.0,29.0,D-236639
+2025Q4,NEM solar,substation,Takoma,0.06,9.0,134.0,D-236639
+2025Q4,NEM solar,substation,Tenth Street,0.0,0.0,12.0,D-236639
+2025Q4,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Twenty-Second St.,0.01,1.0,5.0,D-236639
+2025Q4,NEM solar,substation,Twining City,0.03,4.0,55.0,D-236639
+2025Q4,NEM solar,substation,Van Ness,0.07,9.0,115.0,D-236639
+2025Q4,NEM solar,substation,Veazey East,0.04,5.0,20.0,D-236639
+2025Q4,NEM solar,substation,Veazey West,0.05,3.0,15.0,D-236639
+2025Q4,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-236639
+2025Q4,NEM solar,substation,Waterfront,0.02,2.0,48.0,D-236639
+2025Q4,NEM solar,substation,Wesley,0.01,1.0,10.0,D-236639
+2025Q4,NEM solar,substation,Westmoreland,0.0,0.0,18.0,D-236639
+2025Q4,NEM solar,substation,Substation in MD,0.67,16.0,163.0,D-236639
+2025Q4,CREF solar,district,District,0.19,3.0,34.0,D-236639
+2025Q4,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,ward,Ward 4,0.08,1.0,1.0,D-236639
+2025Q4,CREF solar,ward,Ward 5,0.0,0.0,6.0,D-236639
+2025Q4,CREF solar,ward,Ward 6,0.0,0.0,1.0,D-236639
+2025Q4,CREF solar,ward,Ward 7,0.0,0.0,11.0,D-236639
+2025Q4,CREF solar,ward,Ward 8,0.11,2.0,15.0,D-236639
+2025Q4,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,12th & Irving,0.0,2.0,7.0,D-236639
+2025Q4,CREF solar,substation,"53rd Street, SE",0.0,0.0,2.0,D-236639
+2025Q4,CREF solar,substation,Alabama Avenue,0.0,0.0,7.0,D-236639
+2025Q4,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Benning,0.0,1.0,8.0,D-236639
+2025Q4,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Champlain,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Chesapeake Street,0.11,0.0,2.0,D-236639
+2025Q4,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Fort Slocum,0.08,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Harrison,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Harvard,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,N.R.L.,0.0,0.0,4.0,D-236639
+2025Q4,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,New Jersey Ave.,0.0,0.0,1.0,D-236639
+2025Q4,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Northeast,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Palisades,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Quesada,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Seat Pleasant,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Southwest,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Takoma,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Tenth Street,0.0,0.0,1.0,D-236639
+2025Q4,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Twining City,0.0,0.0,2.0,D-236639
+2025Q4,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Wesley,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-236639
+2025Q4,CREF solar,substation,Substations in MD,0.0,0.0,0.0,D-236639
+2025Q4,Storage,district,District,0.01,1.0,16.0,D-236639
+2025Q4,Storage,ward,Ward 1,0.0,0.0,0.0,D-236639
+2025Q4,Storage,ward,Ward 2,0.0,0.0,0.0,D-236639
+2025Q4,Storage,ward,Ward 3,0.0,0.0,6.0,D-236639
+2025Q4,Storage,ward,Ward 4,0.0,0.0,7.0,D-236639
+2025Q4,Storage,ward,Ward 5,0.01,1.0,2.0,D-236639
+2025Q4,Storage,ward,Ward 6,0.0,0.0,0.0,D-236639
+2025Q4,Storage,ward,Ward 7,0.0,0.0,0.0,D-236639
+2025Q4,Storage,ward,Ward 8,0.0,0.0,1.0,D-236639
+2025Q4,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,12th & Irving,0.0,0.0,1.0,D-236639
+2025Q4,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Benning,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Champlain,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Florida Ave.,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Fort Davis,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Fort Slocum,0.0,0.0,2.0,D-236639
+2025Q4,Storage,substation,Fulton Street,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Georgetown 13KV,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Harrison,0.0,0.0,1.0,D-236639
+2025Q4,Storage,substation,Harvard,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Little Falls,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,N.R.L.,0.0,0.0,1.0,D-236639
+2025Q4,Storage,substation,Nebraska,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Ninth Street,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Northeast,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Oliver Street,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Palisades,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Quesada,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Southwest,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Takoma,0.0,0.0,3.0,D-236639
+2025Q4,Storage,substation,Tenth Street,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Twining City,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Van Ness,0.0,0.0,2.0,D-236639
+2025Q4,Storage,substation,Veazey East,0.0,0.0,3.0,D-236639
+2025Q4,Storage,substation,Veazey West,0.0,0.0,1.0,D-236639
+2025Q4,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Waterfront,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Wesley,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Westmoreland,0.0,0.0,0.0,D-236639
+2025Q4,Storage,substation,Substations in MD,0.01,1.0,2.0,D-236639
+2026Q1,NEM solar,district,District,5.41,620.0,620.0,D-241256
+2026Q1,NEM solar,ward,Ward 1,0.41,55.0,55.0,D-241256
+2026Q1,NEM solar,ward,Ward 2,0.38,29.0,29.0,D-241256
+2026Q1,NEM solar,ward,Ward 3,0.57,46.0,46.0,D-241256
+2026Q1,NEM solar,ward,Ward 4,1.35,162.0,162.0,D-241256
+2026Q1,NEM solar,ward,Ward 5,0.94,121.0,121.0,D-241256
+2026Q1,NEM solar,ward,Ward 6,0.55,60.0,60.0,D-241256
+2026Q1,NEM solar,ward,Ward 7,0.67,90.0,90.0,D-241256
+2026Q1,NEM solar,ward,Ward 8,0.55,57.0,57.0,D-241256
+2026Q1,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,"""G"" Street, SE",0.09,13.0,13.0,D-241256
+2026Q1,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,"""O"" Street",0.02,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,12th & Irving,0.61,72.0,72.0,D-241256
+2026Q1,NEM solar,substation,"53rd Street, SE",0.12,19.0,19.0,D-241256
+2026Q1,NEM solar,substation,Alabama Avenue,0.36,34.0,34.0,D-241256
+2026Q1,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Benning,0.52,66.0,66.0,D-241256
+2026Q1,NEM solar,substation,Buzzard Point,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Champlain,0.02,2.0,2.0,D-241256
+2026Q1,NEM solar,substation,Chesapeake Street,0.05,7.0,7.0,D-241256
+2026Q1,NEM solar,substation,Florida Ave.,0.19,28.0,28.0,D-241256
+2026Q1,NEM solar,substation,Fort Chaplin,0.01,2.0,2.0,D-241256
+2026Q1,NEM solar,substation,Fort Davis,0.06,6.0,6.0,D-241256
+2026Q1,NEM solar,substation,Fort Dupont,0.04,5.0,5.0,D-241256
+2026Q1,NEM solar,substation,Fort Slocum,0.98,128.0,128.0,D-241256
+2026Q1,NEM solar,substation,Fulton Street,0.01,1.0,1.0,D-241256
+2026Q1,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Georgetown 13KV,0.04,5.0,5.0,D-241256
+2026Q1,NEM solar,substation,Harrison,0.1,8.0,8.0,D-241256
+2026Q1,NEM solar,substation,Harvard,0.22,30.0,30.0,D-241256
+2026Q1,NEM solar,substation,Little Falls,0.05,6.0,6.0,D-241256
+2026Q1,NEM solar,substation,MacArthur Blvd.,0.01,1.0,1.0,D-241256
+2026Q1,NEM solar,substation,Mt. Vernon,0.06,7.0,7.0,D-241256
+2026Q1,NEM solar,substation,N.R.L.,0.1,10.0,10.0,D-241256
+2026Q1,NEM solar,substation,Nebraska,0.02,3.0,3.0,D-241256
+2026Q1,NEM solar,substation,New Jersey Ave.,0.06,9.0,9.0,D-241256
+2026Q1,NEM solar,substation,Ninth Street,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Northeast,0.03,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Palisades,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Quesada,0.04,5.0,5.0,D-241256
+2026Q1,NEM solar,substation,Randle Highlands,0.03,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,Seat Pleasant,0.01,3.0,3.0,D-241256
+2026Q1,NEM solar,substation,Southwest,0.02,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,Takoma,0.28,35.0,35.0,D-241256
+2026Q1,NEM solar,substation,Tenth Street,0.04,2.0,2.0,D-241256
+2026Q1,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Twenty-Second St.,0.13,2.0,2.0,D-241256
+2026Q1,NEM solar,substation,Twining City,0.12,17.0,17.0,D-241256
+2026Q1,NEM solar,substation,Van Ness,0.32,15.0,15.0,D-241256
+2026Q1,NEM solar,substation,Veazey East,0.06,8.0,8.0,D-241256
+2026Q1,NEM solar,substation,Veazey West,0.01,2.0,2.0,D-241256
+2026Q1,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-241256
+2026Q1,NEM solar,substation,Waterfront,0.16,8.0,8.0,D-241256
+2026Q1,NEM solar,substation,Wesley,0.04,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,Westmoreland,0.03,4.0,4.0,D-241256
+2026Q1,NEM solar,substation,Substation in MD,0.35,37.0,37.0,D-241256
+2026Q1,CREF solar,district,District,3.99,5.0,5.0,D-241256
+2026Q1,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 5,3.79,2.0,2.0,D-241256
+2026Q1,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 7,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,ward,Ward 8,0.2,3.0,3.0,D-241256
+2026Q1,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,12th & Irving,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"53rd Street, SE",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Alabama Avenue,0.2,3.0,3.0,D-241256
+2026Q1,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Benning,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Champlain,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Chesapeake Street,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Fort Slocum,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Harrison,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Harvard,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Northeast,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Palisades,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Quesada,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Seat Pleasant,0.05,1.0,1.0,D-241256
+2026Q1,CREF solar,substation,Southwest,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Takoma,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Tenth Street,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Twining City,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Wesley,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-241256
+2026Q1,CREF solar,substation,Substations in MD,3.74,1.0,1.0,D-241256
+2026Q1,Storage,district,District,0.09,11.0,11.0,D-241256
+2026Q1,Storage,ward,Ward 1,0.01,1.0,1.0,D-241256
+2026Q1,Storage,ward,Ward 2,0.01,1.0,1.0,D-241256
+2026Q1,Storage,ward,Ward 3,0.0,1.0,1.0,D-241256
+2026Q1,Storage,ward,Ward 4,0.07,7.0,7.0,D-241256
+2026Q1,Storage,ward,Ward 5,0.0,0.0,0.0,D-241256
+2026Q1,Storage,ward,Ward 6,0.0,0.0,0.0,D-241256
+2026Q1,Storage,ward,Ward 7,0.0,0.0,0.0,D-241256
+2026Q1,Storage,ward,Ward 8,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,12th & Irving,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Benning,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Champlain,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Florida Ave.,0.01,1.0,1.0,D-241256
+2026Q1,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Fort Davis,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Fort Slocum,0.03,4.0,4.0,D-241256
+2026Q1,Storage,substation,Fulton Street,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Georgetown 13KV,0.01,1.0,1.0,D-241256
+2026Q1,Storage,substation,Harrison,0.01,1.0,1.0,D-241256
+2026Q1,Storage,substation,Harvard,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Little Falls,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,N.R.L.,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Nebraska,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Ninth Street,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Northeast,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Oliver Street,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Palisades,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Quesada,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Southwest,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Takoma,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Tenth Street,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Twining City,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Van Ness,0.01,2.0,2.0,D-241256
+2026Q1,Storage,substation,Veazey East,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Veazey West,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Waterfront,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Wesley,0.0,1.0,1.0,D-241256
+2026Q1,Storage,substation,Westmoreland,0.0,0.0,0.0,D-241256
+2026Q1,Storage,substation,Substations in MD,0.1,1.0,1.0,D-241256
+2026Q2,NEM solar,district,District,3.87,436.0,1056.0,D-247099
+2026Q2,NEM solar,ward,Ward 1,0.36,33.0,88.0,D-247099
+2026Q2,NEM solar,ward,Ward 2,0.11,13.0,42.0,D-247099
+2026Q2,NEM solar,ward,Ward 3,0.39,40.0,86.0,D-247099
+2026Q2,NEM solar,ward,Ward 4,0.87,104.0,266.0,D-247099
+2026Q2,NEM solar,ward,Ward 5,0.73,89.0,210.0,D-247099
+2026Q2,NEM solar,ward,Ward 6,0.44,39.0,99.0,D-247099
+2026Q2,NEM solar,ward,Ward 7,0.65,76.0,166.0,D-247099
+2026Q2,NEM solar,ward,Ward 8,0.32,42.0,99.0,D-247099
+2026Q2,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,"""G"" Street, SE",0.07,10.0,23.0,D-247099
+2026Q2,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,"""O"" Street",0.02,3.0,7.0,D-247099
+2026Q2,NEM solar,substation,12th & Irving,0.54,65.0,137.0,D-247099
+2026Q2,NEM solar,substation,"53rd Street, SE",0.07,9.0,28.0,D-247099
+2026Q2,NEM solar,substation,Alabama Avenue,0.26,27.0,61.0,D-247099
+2026Q2,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Benning,0.43,54.0,120.0,D-247099
+2026Q2,NEM solar,substation,Buzzard Point,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Champlain,0.01,3.0,5.0,D-247099
+2026Q2,NEM solar,substation,Chesapeake Street,0.02,2.0,9.0,D-247099
+2026Q2,NEM solar,substation,Florida Ave.,0.13,17.0,45.0,D-247099
+2026Q2,NEM solar,substation,Fort Chaplin,0.02,2.0,4.0,D-247099
+2026Q2,NEM solar,substation,Fort Davis,0.04,5.0,11.0,D-247099
+2026Q2,NEM solar,substation,Fort Dupont,0.03,3.0,8.0,D-247099
+2026Q2,NEM solar,substation,Fort Slocum,0.67,81.0,209.0,D-247099
+2026Q2,NEM solar,substation,Fulton Street,0.01,1.0,2.0,D-247099
+2026Q2,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Georgetown 13KV,0.0,0.0,5.0,D-247099
+2026Q2,NEM solar,substation,Harrison,0.04,5.0,13.0,D-247099
+2026Q2,NEM solar,substation,Harvard,0.25,16.0,46.0,D-247099
+2026Q2,NEM solar,substation,Little Falls,0.11,7.0,13.0,D-247099
+2026Q2,NEM solar,substation,MacArthur Blvd.,0.01,1.0,2.0,D-247099
+2026Q2,NEM solar,substation,Mt. Vernon,0.04,7.0,14.0,D-247099
+2026Q2,NEM solar,substation,N.R.L.,0.05,7.0,17.0,D-247099
+2026Q2,NEM solar,substation,Nebraska,0.0,0.0,3.0,D-247099
+2026Q2,NEM solar,substation,New Jersey Ave.,0.04,6.0,15.0,D-247099
+2026Q2,NEM solar,substation,Ninth Street,0.16,1.0,1.0,D-247099
+2026Q2,NEM solar,substation,Northeast,0.13,4.0,8.0,D-247099
+2026Q2,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Palisades,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Quesada,0.02,2.0,7.0,D-247099
+2026Q2,NEM solar,substation,Randle Highlands,0.06,6.0,10.0,D-247099
+2026Q2,NEM solar,substation,Seat Pleasant,0.03,5.0,8.0,D-247099
+2026Q2,NEM solar,substation,Southwest,0.03,5.0,9.0,D-247099
+2026Q2,NEM solar,substation,Takoma,0.19,24.0,59.0,D-247099
+2026Q2,NEM solar,substation,Tenth Street,0.0,0.0,2.0,D-247099
+2026Q2,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Twenty-Second St.,0.01,2.0,4.0,D-247099
+2026Q2,NEM solar,substation,Twining City,0.07,11.0,28.0,D-247099
+2026Q2,NEM solar,substation,Van Ness,0.15,19.0,34.0,D-247099
+2026Q2,NEM solar,substation,Veazey East,0.03,4.0,12.0,D-247099
+2026Q2,NEM solar,substation,Veazey West,0.03,3.0,5.0,D-247099
+2026Q2,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-247099
+2026Q2,NEM solar,substation,Waterfront,0.02,4.0,12.0,D-247099
+2026Q2,NEM solar,substation,Wesley,0.02,1.0,5.0,D-247099
+2026Q2,NEM solar,substation,Westmoreland,0.04,5.0,9.0,D-247099
+2026Q2,NEM solar,substation,Substation in MD,0.26,29.0,66.0,D-247099
+2026Q2,CREF solar,district,District,0.0,0.0,5.0,D-247099
+2026Q2,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 4,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 5,0.0,0.0,2.0,D-247099
+2026Q2,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 7,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,ward,Ward 8,0.0,0.0,3.0,D-247099
+2026Q2,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,12th & Irving,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"53rd Street, SE",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Alabama Avenue,0.0,0.0,3.0,D-247099
+2026Q2,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Benning,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Champlain,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Chesapeake Street,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Fort Slocum,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Harrison,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Harvard,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Northeast,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Palisades,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Quesada,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Seat Pleasant,0.0,0.0,1.0,D-247099
+2026Q2,CREF solar,substation,Southwest,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Takoma,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Tenth Street,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Twining City,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Wesley,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-247099
+2026Q2,CREF solar,substation,Substations in MD,0.0,0.0,1.0,D-247099
+2026Q2,Storage,district,District,0.09,7.0,17.0,D-247099
+2026Q2,Storage,ward,Ward 1,0.0,0.0,1.0,D-247099
+2026Q2,Storage,ward,Ward 2,0.0,0.0,1.0,D-247099
+2026Q2,Storage,ward,Ward 3,0.01,1.0,2.0,D-247099
+2026Q2,Storage,ward,Ward 4,0.0,0.0,7.0,D-247099
+2026Q2,Storage,ward,Ward 5,0.0,0.0,0.0,D-247099
+2026Q2,Storage,ward,Ward 6,0.0,0.0,0.0,D-247099
+2026Q2,Storage,ward,Ward 7,0.0,0.0,0.0,D-247099
+2026Q2,Storage,ward,Ward 8,0.03,6.0,6.0,D-247099
+2026Q2,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,12th & Irving,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Alabama Avenue,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Benning,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Champlain,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Florida Ave.,0.0,0.0,1.0,D-247099
+2026Q2,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Fort Davis,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Fort Slocum,0.0,0.0,4.0,D-247099
+2026Q2,Storage,substation,Fulton Street,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Georgetown 13KV,0.0,0.0,1.0,D-247099
+2026Q2,Storage,substation,Harrison,0.0,0.0,1.0,D-247099
+2026Q2,Storage,substation,Harvard,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Little Falls,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,N.R.L.,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Nebraska,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Ninth Street,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Northeast,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Oliver Street,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Palisades,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Quesada,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Southwest,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Takoma,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Tenth Street,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Twining City,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Van Ness,0.0,0.0,2.0,D-247099
+2026Q2,Storage,substation,Veazey East,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Veazey West,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Waterfront,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Wesley,0.0,0.0,1.0,D-247099
+2026Q2,Storage,substation,Westmoreland,0.0,0.0,0.0,D-247099
+2026Q2,Storage,substation,Substations in MD,0.04,7.0,8.0,D-247099
+2026Q3,NEM solar,district,District,6.06,635.0,1691.0,D-251503
+2026Q3,NEM solar,ward,Ward 1,0.41,39.0,127.0,D-251503
+2026Q3,NEM solar,ward,Ward 2,0.47,25.0,67.0,D-251503
+2026Q3,NEM solar,ward,Ward 3,0.43,36.0,122.0,D-251503
+2026Q3,NEM solar,ward,Ward 4,1.41,141.0,407.0,D-251503
+2026Q3,NEM solar,ward,Ward 5,1.11,136.0,346.0,D-251503
+2026Q3,NEM solar,ward,Ward 6,0.57,68.0,167.0,D-251503
+2026Q3,NEM solar,ward,Ward 7,1.0,117.0,283.0,D-251503
+2026Q3,NEM solar,ward,Ward 8,0.67,73.0,172.0,D-251503
+2026Q3,NEM solar,substation,"""F"" Street",0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,"""G"" Street, SE",0.0,0.0,23.0,D-251503
+2026Q3,NEM solar,substation,"""I"" Street",0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,"""L"" Street",0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,"""O"" Street",0.0,0.0,7.0,D-251503
+2026Q3,NEM solar,substation,12th & Irving,0.0,0.0,137.0,D-251503
+2026Q3,NEM solar,substation,"53rd Street, SE",0.0,0.0,28.0,D-251503
+2026Q3,NEM solar,substation,Alabama Avenue,0.5,54.0,115.0,D-251503
+2026Q3,NEM solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Benning,0.78,98.0,218.0,D-251503
+2026Q3,NEM solar,substation,Buzzard Point,0.01,2.0,2.0,D-251503
+2026Q3,NEM solar,substation,Champlain,0.02,1.0,6.0,D-251503
+2026Q3,NEM solar,substation,Chesapeake Street,0.01,1.0,10.0,D-251503
+2026Q3,NEM solar,substation,Florida Ave.,0.0,0.0,45.0,D-251503
+2026Q3,NEM solar,substation,Fort Chaplin,0.02,2.0,6.0,D-251503
+2026Q3,NEM solar,substation,Fort Davis,0.04,3.0,14.0,D-251503
+2026Q3,NEM solar,substation,Fort Dupont,0.02,3.0,11.0,D-251503
+2026Q3,NEM solar,substation,Fort Slocum,1.18,120.0,329.0,D-251503
+2026Q3,NEM solar,substation,Fulton Street,0.0,0.0,2.0,D-251503
+2026Q3,NEM solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Georgetown 13KV,0.06,6.0,11.0,D-251503
+2026Q3,NEM solar,substation,Harrison,0.23,14.0,27.0,D-251503
+2026Q3,NEM solar,substation,Harvard,0.29,27.0,73.0,D-251503
+2026Q3,NEM solar,substation,Little Falls,0.04,4.0,17.0,D-251503
+2026Q3,NEM solar,substation,MacArthur Blvd.,0.0,0.0,2.0,D-251503
+2026Q3,NEM solar,substation,Mt. Vernon,0.0,0.0,14.0,D-251503
+2026Q3,NEM solar,substation,N.R.L.,0.0,0.0,17.0,D-251503
+2026Q3,NEM solar,substation,Nebraska,0.02,1.0,4.0,D-251503
+2026Q3,NEM solar,substation,New Jersey Ave.,0.0,0.0,15.0,D-251503
+2026Q3,NEM solar,substation,Ninth Street,0.0,0.0,1.0,D-251503
+2026Q3,NEM solar,substation,Northeast,0.04,2.0,10.0,D-251503
+2026Q3,NEM solar,substation,Oliver Street,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Palisades,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Quesada,0.01,2.0,9.0,D-251503
+2026Q3,NEM solar,substation,Randle Highlands,0.02,3.0,13.0,D-251503
+2026Q3,NEM solar,substation,Seat Pleasant,0.07,8.0,16.0,D-251503
+2026Q3,NEM solar,substation,Southwest,0.06,9.0,18.0,D-251503
+2026Q3,NEM solar,substation,Takoma,0.2,26.0,85.0,D-251503
+2026Q3,NEM solar,substation,Tenth Street,0.11,2.0,4.0,D-251503
+2026Q3,NEM solar,substation,Texas Avenue,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Twenty-Second St.,0.0,0.0,4.0,D-251503
+2026Q3,NEM solar,substation,Twining City,0.1,11.0,39.0,D-251503
+2026Q3,NEM solar,substation,Van Ness,0.11,12.0,46.0,D-251503
+2026Q3,NEM solar,substation,Veazey East,0.03,4.0,16.0,D-251503
+2026Q3,NEM solar,substation,Veazey West,0.04,4.0,9.0,D-251503
+2026Q3,NEM solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-251503
+2026Q3,NEM solar,substation,Waterfront,0.08,9.0,21.0,D-251503
+2026Q3,NEM solar,substation,Wesley,0.03,3.0,8.0,D-251503
+2026Q3,NEM solar,substation,Westmoreland,0.01,2.0,11.0,D-251503
+2026Q3,NEM solar,substation,Substation in MD,1.92,202.0,268.0,D-251503
+2026Q3,CREF solar,district,District,0.73,9.0,14.0,D-251503
+2026Q3,CREF solar,ward,Ward 1,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,ward,Ward 2,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,ward,Ward 3,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,ward,Ward 4,0.11,2.0,2.0,D-251503
+2026Q3,CREF solar,ward,Ward 5,0.0,0.0,2.0,D-251503
+2026Q3,CREF solar,ward,Ward 6,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,ward,Ward 7,0.2,1.0,1.0,D-251503
+2026Q3,CREF solar,ward,Ward 8,0.42,6.0,9.0,D-251503
+2026Q3,CREF solar,substation,"""F"" Street",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"""G"" Street, SE",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"""I"" Street",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"""L"" Street",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"""O"" Street",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,12th & Irving,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"53rd Street, SE",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Alabama Avenue,0.0,0.0,3.0,D-251503
+2026Q3,CREF solar,substation,Anacostia 4KV,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Anacostia 13KV,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Benning,0.2,1.0,1.0,D-251503
+2026Q3,CREF solar,substation,Buzzard Point,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Champlain,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Chesapeake Street,0.11,1.0,1.0,D-251503
+2026Q3,CREF solar,substation,Florida Ave.,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Fort Chaplin,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Fort Davis,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Fort Dupont,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Fort Slocum,0.11,2.0,2.0,D-251503
+2026Q3,CREF solar,substation,Fulton Street,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Georgetown 4KV,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Georgetown 13KV,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Harrison,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Harvard,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Little Falls,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,MacArthur Blvd.,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Mt. Vernon,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,N.R.L.,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Nebraska,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,New Jersey Ave.,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Ninth Street,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Northeast,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Oliver Street,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Palisades,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Quesada,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Randle Highlands,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Seat Pleasant,0.0,0.0,1.0,D-251503
+2026Q3,CREF solar,substation,Southwest,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Takoma,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Tenth Street,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Texas Avenue,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,"Twelfth St., SW",0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Twenty-Second St.,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Twining City,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Van Ness,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Veazey East,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Veazey West,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Waterfront,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Wesley,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Westmoreland,0.0,0.0,0.0,D-251503
+2026Q3,CREF solar,substation,Substations in MD,0.31,5.0,6.0,D-251503
+2026Q3,Storage,district,District,0.57,7.0,24.0,D-251503
+2026Q3,Storage,ward,Ward 1,0.0,0.0,1.0,D-251503
+2026Q3,Storage,ward,Ward 2,0.02,1.0,2.0,D-251503
+2026Q3,Storage,ward,Ward 3,0.0,0.0,2.0,D-251503
+2026Q3,Storage,ward,Ward 4,0.0,1.0,8.0,D-251503
+2026Q3,Storage,ward,Ward 5,0.01,2.0,2.0,D-251503
+2026Q3,Storage,ward,Ward 6,0.0,1.0,1.0,D-251503
+2026Q3,Storage,ward,Ward 7,0.0,1.0,1.0,D-251503
+2026Q3,Storage,ward,Ward 8,0.54,1.0,7.0,D-251503
+2026Q3,Storage,substation,"""F"" Street",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"""G"" Street, SE",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"""I"" Street",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"""L"" Street",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"""O"" Street",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,12th & Irving,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"53rd Street, SE",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Alabama Avenue,0.54,1.0,1.0,D-251503
+2026Q3,Storage,substation,Anacostia 4KV,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Anacostia 13KV,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Benning,0.0,2.0,2.0,D-251503
+2026Q3,Storage,substation,Buzzard Point,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Champlain,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Chesapeake Street,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Florida Ave.,0.0,0.0,1.0,D-251503
+2026Q3,Storage,substation,Fort Chaplin,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Fort Davis,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Fort Dupont,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Fort Slocum,0.0,0.0,4.0,D-251503
+2026Q3,Storage,substation,Fulton Street,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Georgetown 4KV,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Georgetown 13KV,0.02,1.0,2.0,D-251503
+2026Q3,Storage,substation,Harrison,0.0,0.0,1.0,D-251503
+2026Q3,Storage,substation,Harvard,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Little Falls,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,MacArthur Blvd.,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Mt. Vernon,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,N.R.L.,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Nebraska,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,New Jersey Ave.,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Ninth Street,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Northeast,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Oliver Street,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Palisades,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Quesada,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Randle Highlands,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Seat Pleasant,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Southwest,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Takoma,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Tenth Street,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Texas Avenue,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,"Twelfth St., SW",0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Twenty-Second St.,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Twining City,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Van Ness,0.0,0.0,2.0,D-251503
+2026Q3,Storage,substation,Veazey East,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Veazey West,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Ward 8 Area Sub,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Waterfront,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Wesley,0.0,0.0,1.0,D-251503
+2026Q3,Storage,substation,Westmoreland,0.0,0.0,0.0,D-251503
+2026Q3,Storage,substation,Substations in MD,0.01,3.0,11.0,D-251503

@@ -1,0 +1,427 @@
+year,demand_measure,jurisdiction,class_code,kw_at_meter,kw_at_power_supply,peak_date,peak_hour_ending,customer_count,source_page,source_id
+2018,coincident_peak,DC,DSGT,121882,130313,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,GS-HV,198,207,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,GS-LV,50015,53474,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,GT-LV,348556,371923,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,GTHV69KV,24646,25351,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,GTHV<69KV,433762,460706,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,MGT-LV,596707,643586,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,MMA,59014,62968,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,RAD,33970,36288,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,RESIDNTL,461824,493343,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,RT,64512,67815,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,RTM,3864,4127,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,ST LIGHTS,2,2,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,TN,317,341,2018-09-06,17,,12,B03
+2018,coincident_peak,DC,TRAFFIC SIGNALS,1248,1345,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,GS-LV,81169,86783,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,GT-LV,202604,216186,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,GTHV69KV,46514,47844,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,GTHV<69KV,292816,311004,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,MGT-HV,16333,17289,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,MGT-LV,920806,993146,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,RESIDNTL,1238816,1323364,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,RT,37866,39806,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,RTM,237694,253916,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,ST LIGHTS,6,7,2018-09-06,17,,12,B03
+2018,coincident_peak,MD,TN,2110,2276,2018-09-06,17,,12,B03
+2019,coincident_peak,DC,DSGT,114302,121648,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,GS-HV,222,234,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,GS-LV,44599,47466,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,GT-LV,316924,337291,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,GTHV69KV,25398,26170,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,GTHV<69KV,366123,384488,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,MGT-LV,525845,559639,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,MMA,57115,60785,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,RAD,34433,36645,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,RESIDNTL,505226,537694,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,RT,69105,72572,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,RTM,3598,3830,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,ST LIGHTS,4,5,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,TN,303,323,2019-07-19,18,,13,B03
+2019,coincident_peak,DC,TRAFFIC SIGNALS,1193,1269,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,GS-LV,67758,72112,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,GT-LV,177393,188794,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,GTHV69KV,47845,49298,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,GTHV<69KV,273502,287220,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,MGT-HV,17514,18393,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,MGT-LV,836198,889936,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,RESIDNTL,1327024,1412304,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,RT,47104,49466,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,RTM,246886,262752,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,ST LIGHTS,15,16,2019-07-19,18,,13,B03
+2019,coincident_peak,MD,TN,2017,2147,2019-07-19,18,,13,B03
+2020,coincident_peak,DC,DSGT,92141,98062,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,GS-HV,240,252,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,GS-LV,37521,39933,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,GT-LV,273881,291482,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,GTHV69KV,18742,19311,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,GTHV<69KV,346308,363679,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,MGT-LV,469709,499895,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,MMA,59180,62982,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,RAD,32302,34379,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,RESIDNTL,525676,559458,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,RT,39743,41737,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,RTM,3531,3758,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,ST LIGHTS,1,1,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,TN,304,322,2020-07-20,17,,14,B03
+2020,coincident_peak,DC,TRAFFIC SIGNALS,1195,1272,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,GS-LV,56546,60179,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,GTHV<69KV,255442,268256,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,GTHV69KV,45700,47088,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,GT-LV,172596,183687,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,MGT-HV,18107,19015,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,MGT-LV,774342,824104,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,PC-PIV,4,4,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,RESIDNTL,1349365,1436082,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,RT,28271,29689,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,RTM,243423,259067,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,ST LIGHTS,16,16,2020-07-20,17,,14,B03
+2020,coincident_peak,MD,TN,2021,2150,2020-07-20,17,,14,B03
+2021,coincident_peak,DC,DSGT,90394,96203,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,GS-HV,220,232,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,GS-LV,43586,46387,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,GT-LV,276613,294390,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,GTHV69KV,22768,23460,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,GTHV<69KV,338940,355941,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,MGT-LV,475375,505925,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,MMA,51773,55100,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,RAD,30661,32632,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,RESIDNTL,488259,519638,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,RT,54679,57422,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,RTM,2933,3122,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,ST LIGHTS,3,3,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,TN,309,328,2021-08-12,18,,15,B03
+2021,coincident_peak,DC,TRAFFIC SIGNALS,1196,1273,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,GS-LV,56759,60407,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,GT-LV,170880,181862,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,GTHV69KV,39199,40390,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,GTHV<69KV,275786,289619,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,MGT-HV,14738,15477,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,MGT-LV,774457,824226,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,PC-PIV,4,4,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,RESIDNTL,1320722,1405596,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,RT,31266,32834,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,RTM,238320,253636,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,ST LIGHTS,7,7,2021-08-12,18,,15,B03
+2021,coincident_peak,MD,TN,2023,2152,2021-08-12,18,,15,B03
+2018,class_noncoincident_peak,DC,DSGT,115088,123049,,,,16,B03
+2018,class_noncoincident_peak,DC,GS-HV,194,203,,,,16,B03
+2018,class_noncoincident_peak,DC,GS-LV,54140,57885,,,,16,B03
+2018,class_noncoincident_peak,DC,GT-LV,368527,393233,,,,16,B03
+2018,class_noncoincident_peak,DC,GTHV69KV,38020,39107,,,,16,B03
+2018,class_noncoincident_peak,DC,GTHV<69KV,454319,482541,,,,16,B03
+2018,class_noncoincident_peak,DC,MGT-LV,616214,664625,,,,16,B03
+2018,class_noncoincident_peak,DC,MMA,64216,68519,,,,16,B03
+2018,class_noncoincident_peak,DC,RAD,37852,40435,,,,16,B03
+2018,class_noncoincident_peak,DC,RESIDNTL,537127,573785,,,,16,B03
+2018,class_noncoincident_peak,DC,RT,70491,74100,,,,16,B03
+2018,class_noncoincident_peak,DC,RTM,4065,4341,,,,16,B03
+2018,class_noncoincident_peak,DC,ST LIGHTS,19677,21216,,,,16,B03
+2018,class_noncoincident_peak,DC,TN,317,341,,,,16,B03
+2018,class_noncoincident_peak,DC,TRAFFIC SIGNALS,1254,1352,,,,16,B03
+2018,class_noncoincident_peak,MD,GS-LV,93603,100078,,,,16,B03
+2018,class_noncoincident_peak,MD,GT-LV,214054,228404,,,,16,B03
+2018,class_noncoincident_peak,MD,GTHV69KV,51244,52710,,,,16,B03
+2018,class_noncoincident_peak,MD,GTHV<69KV,299596,318206,,,,16,B03
+2018,class_noncoincident_peak,MD,MGT-HV,16152,17097,,,,16,B03
+2018,class_noncoincident_peak,MD,MGT-LV,941447,1015409,,,,16,B03
+2018,class_noncoincident_peak,MD,RESIDNTL,1432442,1530205,,,,16,B03
+2018,class_noncoincident_peak,MD,RT,40927,43025,,,,16,B03
+2018,class_noncoincident_peak,MD,RTM,265885,284031,,,,16,B03
+2018,class_noncoincident_peak,MD,ST LIGHTS,16853,18171,,,,16,B03
+2018,class_noncoincident_peak,MD,TN,2110,2276,,,,16,B03
+2019,class_noncoincident_peak,DC,DSGT,107913,114847,,,,17,B03
+2019,class_noncoincident_peak,DC,GS-HV,207,218,,,,17,B03
+2019,class_noncoincident_peak,DC,GS-LV,51766,55093,,,,17,B03
+2019,class_noncoincident_peak,DC,GT-LV,346786,369072,,,,17,B03
+2019,class_noncoincident_peak,DC,GTHV69KV,34182,35220,,,,17,B03
+2019,class_noncoincident_peak,DC,GTHV<69KV,416366,437251,,,,17,B03
+2019,class_noncoincident_peak,DC,MGT-LV,578671,615859,,,,17,B03
+2019,class_noncoincident_peak,DC,MMA,61851,65825,,,,17,B03
+2019,class_noncoincident_peak,DC,RAD,38219,40675,,,,17,B03
+2019,class_noncoincident_peak,DC,RESIDNTL,568737,605286,,,,17,B03
+2019,class_noncoincident_peak,DC,RT,74561,78301,,,,17,B03
+2019,class_noncoincident_peak,DC,RTM,3670,3906,,,,17,B03
+2019,class_noncoincident_peak,DC,ST LIGHTS,18809,20018,,,,17,B03
+2019,class_noncoincident_peak,DC,TN,303,323,,,,17,B03
+2019,class_noncoincident_peak,DC,TRAFFIC SIGNALS,1199,1276,,,,17,B03
+2019,class_noncoincident_peak,MD,GS-LV,84897,90353,,,,17,B03
+2019,class_noncoincident_peak,MD,GT-LV,189257,201419,,,,17,B03
+2019,class_noncoincident_peak,MD,GTHV69KV,51812,53386,,,,17,B03
+2019,class_noncoincident_peak,MD,GTHV<69KV,278770,292753,,,,17,B03
+2019,class_noncoincident_peak,MD,MGT-HV,17047,17902,,,,17,B03
+2019,class_noncoincident_peak,MD,MGT-LV,883738,940531,,,,17,B03
+2019,class_noncoincident_peak,MD,RESIDNTL,1410924,1501596,,,,17,B03
+2019,class_noncoincident_peak,MD,RT,49788,52285,,,,17,B03
+2019,class_noncoincident_peak,MD,RTM,256247,272715,,,,17,B03
+2019,class_noncoincident_peak,MD,ST LIGHTS,16071,17104,,,,17,B03
+2019,class_noncoincident_peak,MD,TN,2017,2147,,,,17,B03
+2020,class_noncoincident_peak,DC,DSGT,86285,91831,2020-01-21,18,,18,B03
+2020,class_noncoincident_peak,DC,GS-HV,229,241,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,DC,GS-LV,39363,41893,2020-01-21,18,,18,B03
+2020,class_noncoincident_peak,DC,GT-LV,283672,301901,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,DC,GTHV69KV,36555,37665,2020-07-07,10,,18,B03
+2020,class_noncoincident_peak,DC,GTHV<69KV,347897,365347,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,DC,MGT-LV,476020,506612,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,DC,MMA,59554,63382,2020-07-19,21,,18,B03
+2020,class_noncoincident_peak,DC,RAD,33277,35416,2020-07-19,19,,18,B03
+2020,class_noncoincident_peak,DC,RESIDNTL,561682,597779,2020-07-19,19,,18,B03
+2020,class_noncoincident_peak,DC,RT,62788,65938,2020-01-21,9,,18,B03
+2020,class_noncoincident_peak,DC,RTM,3456,3679,2020-07-19,19,,18,B03
+2020,class_noncoincident_peak,DC,ST LIGHTS,15960,16985,2020-01-31,6,,18,B03
+2020,class_noncoincident_peak,DC,TN,304,322,2020-01-31,6,,18,B03
+2020,class_noncoincident_peak,DC,TRAFFIC SIGNALS,1201,1278,2020-01-31,6,,18,B03
+2020,class_noncoincident_peak,MD,GS-LV,61738,65705,2020-01-21,18,,18,B03
+2020,class_noncoincident_peak,MD,GTHV<69KV,261012,274104,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,MD,GTHV69KV,44509,45861,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,MD,GT-LV,176895,188263,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,MD,MGT-HV,17990,18893,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,MD,MGT-LV,793814,844828,2020-07-20,14,,18,B03
+2020,class_noncoincident_peak,MD,PC-PIV,13,13,2020-12-26,14,,18,B03
+2020,class_noncoincident_peak,MD,RESIDNTL,1448202,1541271,2020-07-19,19,,18,B03
+2020,class_noncoincident_peak,MD,RT,52859,55511,2020-01-21,9,,18,B03
+2020,class_noncoincident_peak,MD,RTM,261598,278410,2020-07-19,19,,18,B03
+2020,class_noncoincident_peak,MD,ST LIGHTS,11875,12638,2020-01-31,6,,18,B03
+2020,class_noncoincident_peak,MD,TN,2021,2150,2020-01-31,6,,18,B03
+2021,class_noncoincident_peak,DC,DSGT,90903,96745,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,GS-HV,207,218,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,GS-LV,44269,47114,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,GT-LV,286095,304481,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,GTHV69KV,40092,41310,2021-03-02,14,,19,B03
+2021,class_noncoincident_peak,DC,GTHV<69KV,352899,370600,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,MGT-LV,491554,523143,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,DC,MMA,60418,64300,2021-05-18,21,,19,B03
+2021,class_noncoincident_peak,DC,RAD,30538,32501,2021-06-30,19,,19,B03
+2021,class_noncoincident_peak,DC,RESIDNTL,509678,542432,2021-06-30,19,,19,B03
+2021,class_noncoincident_peak,DC,RT,59138,62105,2021-02-12,18,,19,B03
+2021,class_noncoincident_peak,DC,RTM,3109,3309,2021-06-30,19,,19,B03
+2021,class_noncoincident_peak,DC,ST LIGHTS,15274,16255,2021-05-18,22,,19,B03
+2021,class_noncoincident_peak,DC,TN,307,326,2021-05-18,22,,19,B03
+2021,class_noncoincident_peak,DC,TRAFFIC SIGNALS,1191,1268,2021-05-18,22,,19,B03
+2021,class_noncoincident_peak,MD,GS-LV,63712,67807,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,GT-LV,178835,190327,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,GTHV69KV,38432,39600,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,GTHV<69KV,274131,287881,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,MGT-HV,14375,15097,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,MGT-LV,812648,864873,2021-08-26,15,,19,B03
+2021,class_noncoincident_peak,MD,PC-PIV,103,108,2021-03-06,17,,19,B03
+2021,class_noncoincident_peak,MD,RESIDNTL,1355992,1443134,2021-06-30,19,,19,B03
+2021,class_noncoincident_peak,MD,RT,47573,49960,2021-02-12,18,,19,B03
+2021,class_noncoincident_peak,MD,RTM,243589,259242,2021-06-30,19,,19,B03
+2021,class_noncoincident_peak,MD,ST LIGHTS,14100,15006,2021-05-18,22,,19,B03
+2021,class_noncoincident_peak,MD,TN,2005,2133,2021-05-18,22,,19,B03
+2018,area_noncoincident_peak,DC,DSGT,125164,133822,,,,20,B03
+2018,area_noncoincident_peak,DC,GS-HV,194,203,,,,20,B03
+2018,area_noncoincident_peak,DC,GS-LV,51310,54859,,,,20,B03
+2018,area_noncoincident_peak,DC,GT-LV,368527,393233,,,,20,B03
+2018,area_noncoincident_peak,DC,GTHV69KV,38020,39107,,,,20,B03
+2018,area_noncoincident_peak,DC,GTHV<69KV,454319,482541,,,,20,B03
+2018,area_noncoincident_peak,DC,MGT-LV,616214,664625,,,,20,B03
+2018,area_noncoincident_peak,DC,MMA,64216,68519,,,,20,B03
+2018,area_noncoincident_peak,DC,RAD,37855,40438,,,,20,B03
+2018,area_noncoincident_peak,DC,RESIDNTL,545828,583080,,,,20,B03
+2018,area_noncoincident_peak,DC,RT,70491,74100,,,,20,B03
+2018,area_noncoincident_peak,DC,RTM,4240,4529,,,,20,B03
+2018,area_noncoincident_peak,DC,ST LIGHTS,19679,21218,,,,20,B03
+2018,area_noncoincident_peak,DC,TN,317,341,,,,20,B03
+2018,area_noncoincident_peak,DC,TRAFFIC SIGNALS,1254,1352,,,,20,B03
+2018,area_noncoincident_peak,MD,GS-LV,93930,100428,,,,20,B03
+2018,area_noncoincident_peak,MD,GT-LV,214158,228515,,,,20,B03
+2018,area_noncoincident_peak,MD,GTHV69KV,51735,53215,,,,20,B03
+2018,area_noncoincident_peak,MD,GTHV<69KV,300255,318905,,,,20,B03
+2018,area_noncoincident_peak,MD,MGT-HV,16478,17442,,,,20,B03
+2018,area_noncoincident_peak,MD,MGT-LV,946304,1020647,,,,20,B03
+2018,area_noncoincident_peak,MD,RESIDNTL,1432442,1530205,,,,20,B03
+2018,area_noncoincident_peak,MD,RT,45950,48304,,,,20,B03
+2018,area_noncoincident_peak,MD,RTM,265885,284031,,,,20,B03
+2018,area_noncoincident_peak,MD,ST LIGHTS,16853,18171,,,,20,B03
+2018,area_noncoincident_peak,MD,TN,2110,2276,,,,20,B03
+2019,area_noncoincident_peak,DC,DSGT,118415,126025,,,,21,B03
+2019,area_noncoincident_peak,DC,GS-HV,207,218,,,,21,B03
+2019,area_noncoincident_peak,DC,GS-LV,46206,49176,,,,21,B03
+2019,area_noncoincident_peak,DC,GT-LV,346786,369072,,,,21,B03
+2019,area_noncoincident_peak,DC,GTHV69KV,34182,35220,,,,21,B03
+2019,area_noncoincident_peak,DC,GTHV<69KV,416366,437251,,,,21,B03
+2019,area_noncoincident_peak,DC,MGT-LV,578671,615859,,,,21,B03
+2019,area_noncoincident_peak,DC,MMA,61851,65825,,,,21,B03
+2019,area_noncoincident_peak,DC,RAD,38219,40675,,,,21,B03
+2019,area_noncoincident_peak,DC,RESIDNTL,568737,605286,,,,21,B03
+2019,area_noncoincident_peak,DC,RT,75546,79335,,,,21,B03
+2019,area_noncoincident_peak,DC,RTM,3775,4018,,,,21,B03
+2019,area_noncoincident_peak,DC,ST LIGHTS,18811,20020,,,,21,B03
+2019,area_noncoincident_peak,DC,TN,303,323,,,,21,B03
+2019,area_noncoincident_peak,DC,TRAFFIC SIGNALS,1199,1276,,,,21,B03
+2019,area_noncoincident_peak,MD,GS-LV,85320,90804,,,,21,B03
+2019,area_noncoincident_peak,MD,GT-LV,189257,201419,,,,21,B03
+2019,area_noncoincident_peak,MD,GTHV69KV,51812,53386,,,,21,B03
+2019,area_noncoincident_peak,MD,GTHV<69KV,278770,292753,,,,21,B03
+2019,area_noncoincident_peak,MD,MGT-HV,17047,17902,,,,21,B03
+2019,area_noncoincident_peak,MD,MGT-LV,883738,940531,,,,21,B03
+2019,area_noncoincident_peak,MD,RESIDNTL,1414899,1505826,,,,21,B03
+2019,area_noncoincident_peak,MD,RT,51389,53966,,,,21,B03
+2019,area_noncoincident_peak,MD,RTM,256247,272715,,,,21,B03
+2019,area_noncoincident_peak,MD,ST LIGHTS,16071,17104,,,,21,B03
+2019,area_noncoincident_peak,MD,TN,2017,2147,,,,21,B03
+2019,area_noncoincident_peak,MD,TRAFFIC SIGNALS,16071,17104,,,,21,B03
+2020,area_noncoincident_peak,DC,DSGT,93147,99133,2020-01-21,11,,22,B03
+2020,area_noncoincident_peak,DC,GS-HV,239,251,2020-07-22,15,,22,B03
+2020,area_noncoincident_peak,DC,GS-LV,42393,45118,2020-01-21,11,,22,B03
+2020,area_noncoincident_peak,DC,GT-LV,278434,296328,2020-07-22,15,,22,B03
+2020,area_noncoincident_peak,DC,GTHV69KV,36555,37665,2020-07-07,10,,22,B03
+2020,area_noncoincident_peak,DC,GTHV<69KV,351647,369286,2020-07-22,15,,22,B03
+2020,area_noncoincident_peak,DC,MGT-LV,485343,516534,2020-07-22,15,,22,B03
+2020,area_noncoincident_peak,DC,MMA,59554,63382,2020-07-19,21,,22,B03
+2020,area_noncoincident_peak,DC,RAD,33277,35416,2020-07-19,19,,22,B03
+2020,area_noncoincident_peak,DC,RESIDNTL,561682,597779,2020-07-19,19,,22,B03
+2020,area_noncoincident_peak,DC,RT,68873,72328,2020-08-28,18,,22,B03
+2020,area_noncoincident_peak,DC,RTM,3531,3758,2020-07-20,17,,22,B03
+2020,area_noncoincident_peak,DC,ST LIGHTS,17951,19104,2020-01-31,3,,22,B03
+2020,area_noncoincident_peak,DC,TN,304,322,2020-01-31,3,,22,B03
+2020,area_noncoincident_peak,DC,TRAFFIC SIGNALS,1201,1278,2020-01-31,3,,22,B03
+2020,area_noncoincident_peak,MD,GS-LV,60821,64729,2020-01-09,18,,22,B03
+2020,area_noncoincident_peak,MD,GTHV<69KV,261012,274104,2020-07-20,14,,22,B03
+2020,area_noncoincident_peak,MD,GTHV69KV,44509,45861,2020-07-20,14,,22,B03
+2020,area_noncoincident_peak,MD,GT-LV,176895,188263,2020-07-20,14,,22,B03
+2020,area_noncoincident_peak,MD,MGT-HV,17990,18893,2020-07-20,14,,22,B03
+2020,area_noncoincident_peak,MD,MGT-LV,793814,844828,2020-07-20,14,,22,B03
+2020,area_noncoincident_peak,MD,PC-PIV,13,13,2020-12-26,14,,22,B03
+2020,area_noncoincident_peak,MD,RESIDNTL,1448202,1541271,2020-07-19,19,,22,B03
+2020,area_noncoincident_peak,MD,RT,52888,55541,2020-01-21,8,,22,B03
+2020,area_noncoincident_peak,MD,RTM,261598,278410,2020-07-19,19,,22,B03
+2020,area_noncoincident_peak,MD,ST LIGHTS,11875,12638,2020-01-31,6,,22,B03
+2020,area_noncoincident_peak,MD,TN,2021,2150,2020-01-31,6,,22,B03
+2021,area_noncoincident_peak,DC,DSGT,92641,98594,2021-08-13,16,,23,B03
+2021,area_noncoincident_peak,DC,GS-HV,181,190,2021-08-30,13,,23,B03
+2021,area_noncoincident_peak,DC,GS-LV,45459,48379,2021-08-13,16,,23,B03
+2021,area_noncoincident_peak,DC,GT-LV,286191,304582,2021-08-30,13,,23,B03
+2021,area_noncoincident_peak,DC,GTHV69KV,40092,41310,2021-03-02,14,,23,B03
+2021,area_noncoincident_peak,DC,GTHV<69KV,353659,371399,2021-08-30,13,,23,B03
+2021,area_noncoincident_peak,DC,MGT-LV,493641,525364,2021-08-30,13,,23,B03
+2021,area_noncoincident_peak,DC,MMA,60418,64300,2021-05-18,21,,23,B03
+2021,area_noncoincident_peak,DC,RAD,30538,32501,2021-06-30,19,,23,B03
+2021,area_noncoincident_peak,DC,RESIDNTL,509678,542432,2021-06-30,19,,23,B03
+2021,area_noncoincident_peak,DC,RT,65214,68485,2021-09-13,19,,23,B03
+2021,area_noncoincident_peak,DC,RTM,3170,3375,2021-06-30,17,,23,B03
+2021,area_noncoincident_peak,DC,ST LIGHTS,15749,16762,2021-02-16,1,,23,B03
+2021,area_noncoincident_peak,DC,TN,302,320,2021-02-16,1,,23,B03
+2021,area_noncoincident_peak,DC,TRAFFIC SIGNALS,1191,1268,2021-02-16,1,,23,B03
+2021,area_noncoincident_peak,MD,GS-LV,64915,69087,2021-05-18,22,,23,B03
+2021,area_noncoincident_peak,MD,GT-LV,151259,160979,2021-05-18,14,,23,B03
+2021,area_noncoincident_peak,MD,GTHV69KV,32400,33384,2021-05-18,14,,23,B03
+2021,area_noncoincident_peak,MD,GTHV<69KV,190419,199970,2021-05-18,14,,23,B03
+2021,area_noncoincident_peak,MD,MGT-HV,15000,15753,2021-05-18,14,,23,B03
+2021,area_noncoincident_peak,MD,MGT-LV,1037519,1104194,2021-05-18,14,,23,B03
+2021,area_noncoincident_peak,MD,PC-PIV,103,108,2021-03-06,17,,23,B03
+2021,area_noncoincident_peak,MD,RESIDNTL,1355992,1443134,2021-06-30,19,,23,B03
+2021,area_noncoincident_peak,MD,RT,48494,50926,2021-02-03,9,,23,B03
+2021,area_noncoincident_peak,MD,RTM,243589,259242,2021-06-30,19,,23,B03
+2021,area_noncoincident_peak,MD,ST LIGHTS,14100,15006,2021-05-18,22,,23,B03
+2021,area_noncoincident_peak,MD,TN,2005,2133,2021-05-18,22,,23,B03
+2018,sum_of_customer_maxima,DC,DSGT,212535,227236,,,,24,B03
+2018,sum_of_customer_maxima,DC,GS-HV,350,366,,,,24,B03
+2018,sum_of_customer_maxima,DC,GS-LV,139155,148780,,,,24,B03
+2018,sum_of_customer_maxima,DC,GT-LV,492456,525470,,,,24,B03
+2018,sum_of_customer_maxima,DC,GTHV69KV,38020,39107,,,,24,B03
+2018,sum_of_customer_maxima,DC,GTHV<69KV,528009,560808,,,,24,B03
+2018,sum_of_customer_maxima,DC,MGT-LV,888992,958833,,,,24,B03
+2018,sum_of_customer_maxima,DC,MMA,77731,82939,,,,24,B03
+2018,sum_of_customer_maxima,DC,RAD,151067,161375,,,,24,B03
+2018,sum_of_customer_maxima,DC,RESIDNTL,1775229,1896387,,,,24,B03
+2018,sum_of_customer_maxima,DC,RT,107730,113245,,,,24,B03
+2018,sum_of_customer_maxima,DC,RTM,7351,7852,,,,24,B03
+2018,sum_of_customer_maxima,DC,ST LIGHTS,19679,21218,,,,24,B03
+2018,sum_of_customer_maxima,DC,TN,317,341,,,,24,B03
+2018,sum_of_customer_maxima,DC,TRAFFIC SIGNALS,1254,1352,,,,24,B03
+2018,sum_of_customer_maxima,MD,GS-LV,234617,250847,,,,24,B03
+2018,sum_of_customer_maxima,MD,GT-LV,303406,323745,,,,24,B03
+2018,sum_of_customer_maxima,MD,GTHV69KV,78562,80809,,,,24,B03
+2018,sum_of_customer_maxima,MD,GTHV<69KV,395675,420252,,,,24,B03
+2018,sum_of_customer_maxima,MD,MGT-HV,24174,25589,,,,24,B03
+2018,sum_of_customer_maxima,MD,MGT-LV,1396606,1506327,,,,24,B03
+2018,sum_of_customer_maxima,MD,RESIDNTL,3966161,4236847,,,,24,B03
+2018,sum_of_customer_maxima,MD,RT,89344,93923,,,,24,B03
+2018,sum_of_customer_maxima,MD,RTM,635446,678812,,,,24,B03
+2018,sum_of_customer_maxima,MD,ST LIGHTS,16853,18171,,,,24,B03
+2018,sum_of_customer_maxima,MD,TN,2110,2276,,,,24,B03
+2019,sum_of_customer_maxima,DC,DSGT,202789,215821,,,,25,B03
+2019,sum_of_customer_maxima,DC,GS-HV,358,375,,,,25,B03
+2019,sum_of_customer_maxima,DC,GS-LV,128015,136242,,,,25,B03
+2019,sum_of_customer_maxima,DC,GT-LV,453249,482377,,,,25,B03
+2019,sum_of_customer_maxima,DC,GTHV69KV,34182,35220,,,,25,B03
+2019,sum_of_customer_maxima,DC,GTHV<69KV,482672,506883,,,,25,B03
+2019,sum_of_customer_maxima,DC,MGT-LV,803100,854710,,,,25,B03
+2019,sum_of_customer_maxima,DC,MMA,70727,75273,,,,25,B03
+2019,sum_of_customer_maxima,DC,RAD,143372,152585,,,,25,B03
+2019,sum_of_customer_maxima,DC,RESIDNTL,1704633,1814180,,,,25,B03
+2019,sum_of_customer_maxima,DC,RT,100279,105309,,,,25,B03
+2019,sum_of_customer_maxima,DC,RTM,6637,7063,,,,25,B03
+2019,sum_of_customer_maxima,DC,ST LIGHTS,18811,20020,,,,25,B03
+2019,sum_of_customer_maxima,DC,TN,303,323,,,,25,B03
+2019,sum_of_customer_maxima,DC,TRAFFIC SIGNALS,1199,1276,,,,25,B03
+2019,sum_of_customer_maxima,MD,GS-LV,217058,231007,,,,25,B03
+2019,sum_of_customer_maxima,MD,GT-LV,277047,294852,,,,25,B03
+2019,sum_of_customer_maxima,MD,GTHV69KV,72930,75145,,,,25,B03
+2019,sum_of_customer_maxima,MD,GTHV<69KV,366457,384838,,,,25,B03
+2019,sum_of_customer_maxima,MD,MGT-HV,24709,25949,,,,25,B03
+2019,sum_of_customer_maxima,MD,MGT-LV,1301498,1385138,,,,25,B03
+2019,sum_of_customer_maxima,MD,RESIDNTL,3744518,3985158,,,,25,B03
+2019,sum_of_customer_maxima,MD,RT,92372,97006,,,,25,B03
+2019,sum_of_customer_maxima,MD,RTM,590310,628246,,,,25,B03
+2019,sum_of_customer_maxima,MD,ST LIGHTS,16071,17104,,,,25,B03
+2019,sum_of_customer_maxima,MD,TN,2017,2147,,,,25,B03
+2020,sum_of_customer_maxima,DC,DSGT,193253,205672,,,5501,26,B03
+2020,sum_of_customer_maxima,DC,GS-HV,321,337,,,6,26,B03
+2020,sum_of_customer_maxima,DC,GS-LV,197702,210407,,,18952,26,B03
+2020,sum_of_customer_maxima,DC,GT-LV,426323,453720,,,375,26,B03
+2020,sum_of_customer_maxima,DC,GTHV69KV,36555,36467,,,1,26,B03
+2020,sum_of_customer_maxima,DC,GTHV<69KV,465255,488592,,,155,26,B03
+2020,sum_of_customer_maxima,DC,MGT-LV,700410,745421,,,3154,26,B03
+2020,sum_of_customer_maxima,DC,MMA,69520,73988,,,944,26,B03
+2020,sum_of_customer_maxima,DC,RAD,180134,191710,,,29759,26,B03
+2020,sum_of_customer_maxima,DC,RESIDNTL,1862185,1981857,,,293704,26,B03
+2020,sum_of_customer_maxima,DC,RT,96256,101084,,,96,26,B03
+2020,sum_of_customer_maxima,DC,RTM,6323,6729,,,362,26,B03
+2020,sum_of_customer_maxima,DC,ST LIGHTS,15414,16404,,,20,26,B03
+2020,sum_of_customer_maxima,DC,TN,304,322,,,,26,B03
+2020,sum_of_customer_maxima,DC,TRAFFIC SIGNALS,1201,1278,,,,26,B03
+2020,sum_of_customer_maxima,MD,GS-LV,210359,223878,,,31653,26,B03
+2020,sum_of_customer_maxima,MD,GTHV<69KV,375246,394068,,,80,26,B03
+2020,sum_of_customer_maxima,MD,GTHV69KV,74502,76765,,,11,26,B03
+2020,sum_of_customer_maxima,MD,GT-LV,289330,307924,,,277,26,B03
+2020,sum_of_customer_maxima,MD,MGT-HV,27602,28987,,,95,26,B03
+2020,sum_of_customer_maxima,MD,MGT-LV,1261173,1342222,,,18288,26,B03
+2020,sum_of_customer_maxima,MD,PC-PIV,33,35,,,4,26,B03
+2020,sum_of_customer_maxima,MD,RESIDNTL,3682793,3919466,,,482718,26,B03
+2020,sum_of_customer_maxima,MD,RT,173287,181979,,,71,26,B03
+2020,sum_of_customer_maxima,MD,RTM,570433,607092,,,53411,26,B03
+2020,sum_of_customer_maxima,MD,ST LIGHTS,511,544,,,77,26,B03
+2020,sum_of_customer_maxima,MD,TN,2021,2150,,,,26,B03
+2020,sum_of_customer_maxima,MD,VA POWER,2621,2752,,,1,26,B03
+2021,sum_of_customer_maxima,DC,DSGT,322961,343716,,,5549,27,B03
+2021,sum_of_customer_maxima,DC,GS-HV,289,303,,,6,27,B03
+2021,sum_of_customer_maxima,DC,GS-LV,258785,275416,,,19353,27,B03
+2021,sum_of_customer_maxima,DC,GT-LV,411800,438264,,,388,27,B03
+2021,sum_of_customer_maxima,DC,GTHV69KV,40280,41503,,,1,27,B03
+2021,sum_of_customer_maxima,DC,GTHV<69KV,454236,477021,,,150,27,B03
+2021,sum_of_customer_maxima,DC,MGT-LV,700129,745122,,,3164,27,B03
+2021,sum_of_customer_maxima,DC,MMA,65468,69675,,,941,27,B03
+2021,sum_of_customer_maxima,DC,RAD,232018,246929,,,40799,27,B03
+2021,sum_of_customer_maxima,DC,RESIDNTL,1809438,1925720,,,301198,27,B03
+2021,sum_of_customer_maxima,DC,RT,91924,96535,,,95,27,B03
+2021,sum_of_customer_maxima,DC,RTM,6103,6495,,,370,27,B03
+2021,sum_of_customer_maxima,DC,ST LIGHTS,15749,16762,,,20,27,B03
+2021,sum_of_customer_maxima,DC,TN,302,320,,,,27,B03
+2021,sum_of_customer_maxima,DC,TRAFFIC SIGNALS,1191,1268,,,,27,B03
+2021,sum_of_customer_maxima,MD,GS-LV,224235,238645,,,32055,27,B03
+2021,sum_of_customer_maxima,MD,GTHV<69KV,340522,357603,,,79,27,B03
+2021,sum_of_customer_maxima,MD,GTHV69KV,69373,71480,,,11,27,B03
+2021,sum_of_customer_maxima,MD,GT-LV,260280,277007,,,283,27,B03
+2021,sum_of_customer_maxima,MD,MGT-HV,28601,30036,,,92,27,B03
+2021,sum_of_customer_maxima,MD,MGT-LV,1241349,1321124,,,18334,27,B03
+2021,sum_of_customer_maxima,MD,PC-PIV,251,265,,,18,27,B03
+2021,sum_of_customer_maxima,MD,RESIDNTL,3712195,3950757,,,487080,27,B03
+2021,sum_of_customer_maxima,MD,RT,176337,185182,,,71,27,B03
+2021,sum_of_customer_maxima,MD,RTM,568139,604650,,,53433,27,B03
+2021,sum_of_customer_maxima,MD,ST LIGHTS,14100,15006,,,,27,B03
+2021,sum_of_customer_maxima,MD,TN,2005,2133,,,,27,B03

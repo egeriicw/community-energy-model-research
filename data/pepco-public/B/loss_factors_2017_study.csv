@@ -1,0 +1,39 @@
+table,quantity,voltage_or_segment,basis,value,source_page,source_id
+cumulative_loss_factor,demand_kw,Transmission,including_transmission,1.01676,1406,B04
+cumulative_loss_factor,demand_kw,Transmission,delivery_only,1.0,1406,B04
+cumulative_loss_factor,demand_kw,Subtransmission,including_transmission,1.03037,1406,B04
+cumulative_loss_factor,demand_kw,Subtransmission,delivery_only,1.01339,1406,B04
+cumulative_loss_factor,demand_kw,69 kV,including_transmission,1.02968,1406,B04
+cumulative_loss_factor,demand_kw,69 kV,delivery_only,1.01271,1406,B04
+cumulative_loss_factor,demand_kw,34 kV,including_transmission,1.03427,1406,B04
+cumulative_loss_factor,demand_kw,34 kV,delivery_only,1.01722,1406,B04
+cumulative_loss_factor,demand_kw,Primary line,including_transmission,1.05004,1406,B04
+cumulative_loss_factor,demand_kw,Primary line,delivery_only,1.03273,1406,B04
+cumulative_loss_factor,demand_kw,Secondary,including_transmission,1.06426,1406,B04
+cumulative_loss_factor,demand_kw,Secondary,delivery_only,1.04672,1406,B04
+cumulative_loss_factor,energy_kwh,Transmission,including_transmission,1.01026,1406,B04
+cumulative_loss_factor,energy_kwh,Transmission,delivery_only,1.0,1406,B04
+cumulative_loss_factor,energy_kwh,Subtransmission,including_transmission,1.01867,1406,B04
+cumulative_loss_factor,energy_kwh,Subtransmission,delivery_only,1.00833,1406,B04
+cumulative_loss_factor,energy_kwh,69 kV,including_transmission,1.01798,1406,B04
+cumulative_loss_factor,energy_kwh,69 kV,delivery_only,1.00764,1406,B04
+cumulative_loss_factor,energy_kwh,34 kV,including_transmission,1.02394,1406,B04
+cumulative_loss_factor,energy_kwh,34 kV,delivery_only,1.01354,1406,B04
+cumulative_loss_factor,energy_kwh,Primary line,including_transmission,1.0287,1406,B04
+cumulative_loss_factor,energy_kwh,Primary line,delivery_only,1.01826,1406,B04
+cumulative_loss_factor,energy_kwh,Secondary,including_transmission,1.04417,1406,B04
+cumulative_loss_factor,energy_kwh,Secondary,delivery_only,1.03357,1406,B04
+annual_losses,demand_mw,Service Drop,adjusted,11.6,1447,B04
+annual_losses,energy_mwh,Service Drop,adjusted,36757,1447,B04
+annual_losses,demand_mw,Secondary,adjusted,4.94,1447,B04
+annual_losses,energy_mwh,Secondary,adjusted,9084,1447,B04
+annual_losses,demand_mw,Line Transformer,adjusted,39.46,1447,B04
+annual_losses,energy_mwh,Line Transformer,adjusted,249965,1447,B04
+annual_losses,demand_mw,Primary Line,adjusted,87.07,1447,B04
+annual_losses,energy_mwh,Primary Line,adjusted,175076,1447,B04
+annual_losses,demand_mw,Distribution Substation,adjusted,20.51,1447,B04
+annual_losses,energy_mwh,Distribution Substation,adjusted,103562,1447,B04
+annual_losses,demand_mw,Subtransmission,adjusted,57.8,1447,B04
+annual_losses,energy_mwh,Subtransmission,adjusted,177054,1447,B04
+annual_losses,demand_mw,Transmission System,adjusted,87.9,1447,B04
+annual_losses,energy_mwh,Transmission System,adjusted,263448,1447,B04

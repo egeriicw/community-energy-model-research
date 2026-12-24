@@ -1,0 +1,41 @@
+model,class_or_equation,variable,coefficient,std_error,t_stat,units,source_page,source_id
+daily_class_spline,Residential,HDD60,38965.24,7313.54,5.33,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,HDD55,53988.08,10176.37,5.31,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,HDD45,52953.47,6207.86,8.53,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,HDD30,47992.96,8829.52,5.44,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,TDD65,144400.44,7329.96,19.7,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,TDD70,172663.65,9885.65,17.47,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Residential,TDD80,172076.04,17795.22,9.67,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,HDD55,39463.58,6784.2,5.82,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,HDD45,79375.44,10970.82,7.24,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,HDD30,98160.9,17078.55,5.75,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,TDD60,168397.53,15976.4,10.54,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,TDD65,58901.27,29602.19,1.99,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,TDD70,95173.79,21953.85,4.34,kWh per degree day (daily class sales),2014,B11
+daily_class_spline,Commercial,TDD80,198761.9,34606.25,5.74,kWh per degree day (daily class sales),2014,B11
+spline_weight,Residential,HDD60,0.201,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,HDD55,0.278,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,HDD45,0.273,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,HDD30,0.248,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,TDD65,0.295,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,TDD70,0.353,,,share of HDD or TDD index,2015,B11
+spline_weight,Residential,TDD80,0.352,,,share of HDD or TDD index,2015,B11
+spline_weight,Commercial,HDD55,0.182,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,HDD45,0.366,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,HDD30,0.452,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,TDD60,0.323,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,TDD65,0.113,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,TDD70,0.183,,,share of HDD or TDD index,2016,B11
+spline_weight,Commercial,TDD80,0.381,,,share of HDD or TDD index,2016,B11
+monthly_sales_model,Res_AvgUse,Res HDD,0.99,0.03,34.79,kWh per customer,2017,B11
+monthly_sales_model,Res_AvgUse,Res TDD,1.55,0.15,10.16,kWh per customer,2017,B11
+monthly_sales_model,MMA_MWh,Res HDD,5.57,1.29,4.34,MWh per weighted degree day,2017,B11
+monthly_sales_model,MMA_MWh,Res TDD,32.06,8.24,3.89,MWh per weighted degree day,2017,B11
+monthly_sales_model,GSND_MWh,Res HDD,28.22,1.97,14.35,MWh per weighted degree day,2017,B11
+monthly_sales_model,GSND_MWh,Res TDD,18.61,1.6,11.63,MWh per weighted degree day,2017,B11
+monthly_sales_model,GS3A_MWh,Res TDD,0.16,0.02,8.07,MWh per weighted degree day,2017,B11
+monthly_sales_model,GSLV_MWh,Com HDD,49.44,3.14,15.74,MWh per weighted degree day,2017,B11
+monthly_sales_model,GSLV_MWh,Com TDD,62.26,2.24,27.82,MWh per weighted degree day,2017,B11
+monthly_sales_model,GT3A_MWh,Com TDD,225.79,86.16,2.62,MWh per weighted degree day,2017,B11
+monthly_sales_model,MGTLV_GTLV_MWh,Com HDD,301.65,20.26,14.89,MWh per weighted degree day,2017,B11
+monthly_sales_model,MGTLV_GTLV_MWh,Com TDD,357.11,14.63,24.41,MWh per weighted degree day,2017,B11
