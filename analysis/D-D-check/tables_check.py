@@ -4,7 +4,7 @@ random.seed(20261224)
 T="/tmp/claude-0/s/105343616819/scratchpad/data-D/raw/txt/";D="/home/user/community-energy-model-research/data/pepco-public/D/"
 rd=lambda f:list(csv.DictReader(open(D+f))); c={}
 def L(s):
-    if s not in c: c[s]=[re.sub(r'(?<=\d),(?=\d)','',l) for l in open(glob.glob(T+s[2:]+'_*.txt')[0],errors='replace')]
+    if s not in c: c[s]=[re.sub(r'\s+',' ',re.sub(r'(?<=\d),(?=\d)','',re.sub(r'(?<=\s)-(?=\s+[-\d($]|\s*$)','0',l))) for l in open(glob.glob(T+s[2:]+'_*.txt')[0],errors='replace')]
     return c[s]
 def toks(l): return [t.strip('$()%') for t in l.split()]
 def has(l,v):

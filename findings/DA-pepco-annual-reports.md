@@ -1,6 +1,6 @@
 # DA. What Pepco's annual reports to the DC PSC publish
 
-**Status: draft, unchecked.** Lane A. Access date 2026-12-24. No fresh reviewer has read it.
+**Check status: passed with corrections** (see `## Check`). Lane A. Access date 2026-12-24.
 
 ## Answer to the hypothesis
 
@@ -215,3 +215,91 @@ Publisher: Potomac Electric Power Company, filed with the DC PSC. Download base:
 | DR2016-1-2A | 61499, 2016-07-15 | 104 | `attachId=20675&guidFileName=d75e7b08-896f-4394-9f06-1e5d8058a015.pdf` |
 
 Ward polygons: `maps2.dcgis.dc.gov`, `DCGIS_DATA/Administrative_Other_Boundaries_WebMercator/MapServer/53`. Lane D files used in join tests: `dlc_devices_by_feeder_quarterly.csv`, `feeder_customers_inferred.csv`, `feeder_ward_crosswalk_from_outages.csv`. Brattle counts: the study text already held for Q9.
+
+## Check
+
+**Verdict:** passed with corrections. The extracted tables are accurate. The corrections concern how three results are read, not the data. Checked 2026-12-24.
+
+**Claims checked:** all 13 CSV files, the headline results and inferences, and 19 of 20 catalogue rows (A14 was only re-extracted). All 22 cited PDFs were downloaded again and are byte-identical to the copies used. Re-running the scripts reproduces every CSV exactly. Check scripts: `analysis/D-A-check/`.
+
+### Tables
+
+| Table | Compared with the source | Errors |
+|---|---|---|
+| `substation_customers` | All 1,758 rows, by script against the source line | 0 |
+| `substation_peak_history` | All 1,542 rows, same | 0 |
+| `substation_peak_forecast` | 2,900 machine-read rows, same. The 560 hand-typed rows (2020, 2023) were read by eye against the page images. The 160 rows of the 2010 forecast reprinted in 2015 were not traced | 0 |
+| `feeder_cross_border_customers` | 530 machine-read rows by script; all 155 hand-typed rows by eye | 0 |
+| `priority_feeders` | All 64 image rows, all 7 "read by hand" rows, 16 of 84 other text rows | 0 |
+| `tree_outages_by_feeder` | All 3,891 rows, by script | 0 |
+| Losses, 2014–2024 | All 11 values, from the image | 0 |
+| Crosswalk, evidence, location, `feeder_long`, wards, ratings | Reproduced from the scripts; joins tested below. Not compared line by line | – |
+
+The script test confirms that each value stands on the right row, not that it sits under the right year. The match to printed yearly totals covers that for the substation tables.
+
+No table has to be withdrawn. Do not use `caidi_min` for ACR2020. Three rows in the ratings file have no substation number: Navy Yard 33 (two rows) and ACR2019 p. 36, which is Harvard 13.
+
+### Problems
+
+| Claim | What is wrong | Severity |
+|---|---|---|
+| "The 2016 report forecast 3,055.0 MVA for 2025, 42% above actual" | The arithmetic is right (3,055.0 / 2,151.4). It is not a like-for-like forecast error. Pepco says it forecasts at "90/10" loadings, the load expected in one-in-ten-year heat (filing 58024, answer 2; ACR2026 PDF 11 and 13). The history table has no such note, so it is presumably measured load. The 2016 report was already 16% above actual in its first year. The rest is 12% forecast growth against a 9% actual fall | Changes the reading |
+| "The pandemic explains part of the miss" | Not tested. Summed peaks were 2,305.8 in 2019 and 2,151.4 in 2025, still 7% lower | Minor |
+| "Summed peaks grew 6%" from 2020 to 2025 | Correct, but 2020 was a pandemic low. From 2019 to 2025 they fell 7% | Changes the reading |
+| "Alabama Avenue's 2035 forecast is above its last printed rating"; 86% loaded | The 127 MVA rating is out of date. Pepco's public map (lane C, 2026) gives 165 MVA: 66% loaded in 2025, and the 2035 forecast of 160.7 is 97%, not above. Pepco told the PSC in July 2024 that there is no load constraint there (filing 207166) | Changes a figure |
+| Feeder peak, rating, loading: "**No**, 0"; "Current ratings for about 20 substations" missing | True of the annual reports only. The map publishes rating and spare capacity for 670 DC feeders and ratings for the main substations. Peak can be calculated from them | Changes the answer if read as "not public" |
+| "Best next request": 772 feeders with substation, customers, rating, peak | Most of this is already on the map for 670 feeders. Ask for customers by class, measured peaks, and the feeders the map lacks | Changes the advice |
+| "Losses for DC alone" missing | Public. Pepco's supplier tariff filing of 2013-08-30 (filing 47528, FC945) gives DC loss factors by customer class, based on 2011 losses: residential 1.0572 for energy and 1.0963 for peak. Lanes B, D and E list later loss studies | Changes the answer for losses |
+| A20, "Substation and load narrative" for Ward 8 | It is the 90-day reply to Order 21987. On Ward 8 it says only that the new substation is deferred | Minor |
+| "This decoding is our inference" | Too cautious. The 2015 log heads the column "Device Coordinate" (PDF 43–89) | Minor, in its favour |
+| ACR2020 CAIDI "do not use" | Confirmed and fixable. Lane D's index file has the right values (feeder 328: 151, not 811). The ACR2020 SAIFI and SAIDI also differ from lane D for 14711, 15130, 15094 and 211 | Minor |
+| 12 forecast vintages | The 2018 vintage largely repeats 2017: only Tenth Street, Northeast and Benning differ, and the totals are the same. Do not count it as an independent forecast | Minor |
+
+### Inferences
+
+**Feeder locations: hold, strongly.** I wrote a separate projection routine, then measured each decoded point against the 2026 mapped line of the same feeder.
+
+- 212 of the 319 feeders are on the map (2,337 outage records). The median distance is 22 m; 81% are within 50 m and 95% within 500 m.
+- Against a random other feeder, the median is 5,172 m and 1% are within 50 m.
+- 197 of 212 feeders have a median distance under 100 m. Six exceed 500 m; the largest is 14717, at 821 m.
+- The points sit about 30 m too far south-west, because the NAD27 datum was not converted. Add roughly 27 m east and 12 m north.
+- The main ward matches the map for 192 of 212 feeders, and for 160 of 163 with a clear main ward.
+- Error to attach: about 30 m a point. The median point is where outages happened, not the feeder's centre. 91 feeders rest on one point.
+- 107 located feeders are not on the 2026 map, so those are untested.
+
+**Identifiers: stable, with one limit.** The one restated peak (168 in 2017) and no restated customers are confirmed. Of 314 feeders seen in two or more years outside the equipment-team lists, 296 always have one substation, and 11 of the other 18 are dual-fed by design. No 13 kV feeder moved, apart from the single 15003 row. A stable number does not mean stable customers: load moves between feeders, and rebuilt substations get new numbers.
+
+### Joins
+
+| Join | Result |
+|---|---|
+| A to C, `dc_feeders_2026.csv` | 456 feeders in common; no conflicts. 443 agree on substation (all 409 at 13 kV). For 13 at 4 kV the map names only a network. 213 are only in A, 214 only in C |
+| A feeders last seen in 2023 or later | 182 of 264 are on the map. Most of the rest are 4 kV or cross-border |
+| A to D, `feeder_master.csv` | All 669 are in D's 764, but D was partly built from A, so this proves nothing. D differs on four: 128, 14896, 14900, 365. For 14896 and 14900 the map supports A (Harrison 38), so D is wrong |
+| A to D's load-control file (independent) | 348 in common now, 341 agree by name (98%). The finding says 335 and 331; the files have probably changed since. Three misses are D's region label "POTOMAC" |
+| A, C and D together | 907 feeder numbers, above Pepco's 772, so the union includes retired and Maryland feeders |
+| Printed against inferred customers | 144 feeder-years: 100 within 5%, 117 within 10%, range 0.59 to 2.17. The finding has 164, 107 and 133: similar rates |
+| Vegetation wards | 310 of 339, reproduced |
+
+Format traps: A drops leading zeros and C and D keep them; keep the R and W suffixes; the map spells substations three ways (`Sub. 2`, `Sub 2`, `Sub.129`).
+
+**Unreproduced:** the finding's join counts have no script. I could not match "31 of 544" customer changes above 10%: cross-border tables alone give 49 of 611 (median change 0.7%, as stated). Nor "41 of 43" (not tested on the same subset), nor "32 at most" mainly Maryland feeders (I count 30).
+
+### "Not public" claims
+
+- **Wrong beyond the annual reports:** feeder ratings and spare capacity, and current substation ratings (lane C map); DC loss factors by class (filing 47528).
+- **Holds in a short test:** the 2025 and 2026 reports contain no mention of vacant accounts, bill frequency or master metering. Docket description searches for "bill frequency" and "vacant" found nothing relevant to Pepco.
+- **Holds:** the 2015 substation capacities (58023) are flagged confidential. The public half (58024) explains how firm capacity is set.
+- **Take care:** the docket interface returns file identifiers for confidential filings 58023 and 42272. I did not download them, and nobody should.
+
+### Publication care
+
+No names, home addresses, account numbers or confidential stamps were found in lane A's tables. A8 and A9 contain street addresses; review them before extracting. Lane C's `map-derived/` folder is excluded from git, and its reuse terms are unread, so clear the map ratings quoted here before publishing.
+
+### What the synthesis may rely on
+
+- **Yes:** substation customers, peaks and forecasts; cross-border and priority feeder tables except ACR2020 CAIDI; 13 kV feeder-to-substation links; feeder locations at about 30 m.
+- **With care:** 4 kV links; feeder customers inferred in lane D.
+- **No:** "Pepco over-forecast by 42%" without the one-in-ten-year heat caveat; the Alabama Avenue overload; any statement that feeder ratings or DC loss factors are not public.
+
+**Not reached:** the Brattle study itself. Its count of 827 feeders matches `findings/Q9.md`, which I did not re-verify. The "not public" searches used docket descriptions, not full text.
