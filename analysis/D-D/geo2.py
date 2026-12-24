@@ -20,6 +20,7 @@ for g in glob.glob(R+"txt/*.txt"):
     loc=re.findall(r'(?:Vicinity of|\d+ (?:Block|Blk)|\d{2,5} )[^\n]*?(?:NW|NE|SE|SW)\b',b); n+=1
     d=re.search(r'OUTAGE\s+([A-Z][a-z]+ \d+, ?\d{4})',t)
     rows.append([date[fid][0][:4],d.group(1) if d else 'filed '+date[fid][0],fe.pop(),w[0][1],w[0][0],(re.search(r'\((OH|UG)\)',b) or [0,''])[1],re.sub(r'\s+',' ',loc[0]) if loc else '', '',f'D-{fid}'])
+rows=[r[:6]+[re.sub(r'^\s*\d{2,5}[A-Z]?\s+(?!\s*(?:Bl|block))','',re.sub(r'& *\d{2,5} +','& ',r[6]),flags=re.I)]+r[7:] for r in rows]  # drop house numbers
 print(na,n,len(rows)); w=csv.writer(open(O+"outage_places_by_feeder_2022_2026.csv","w")); w.writerow("year,date,feeder,ward,quadrant,oh_ug,place,cause,source_id".split(',')); w.writerows(sorted(rows))
 fw=collections.defaultdict(collections.Counter)
 for r in rows: fw[r[2]][r[3]]+=1

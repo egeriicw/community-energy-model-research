@@ -75,7 +75,7 @@ Large files sometimes return the 21 characters "Internal server error". Retrying
 | D2 | Feeder reliability, Att. 1-6 | same | SAIFI, SAIDI, CAIDI, SPC; feeder, 12 months to September | `Feeder` | Monthly file; 2019 on | Feeder customers | Feeders with no outage are left out |
 | D3 | Non-major outages by place | same, plus one filing per event | Ward, quadrant, block or substation number, feeder | `(14014)`, `Substation# 133`, Ward 5 | Per event | Feeder to ward and substation | Outage place, not feeder route |
 | D4 | Tracking metrics Att. C | D-251503, FC1156, 36 pp | Air-conditioner devices, feeder and substation | `Feeder` 15198, `Substation` TAKOMA | Quarterly from Q4 2023 | Demand response; feeder to substation | kW is assumed per device |
-| D5 | Tracking metrics Att. B | D-236639, 37 pp | Solar MW off peak, 2020–2025, 51 areas | Substation name | Yearly table | Solar by substation | Pepco estimate |
+| D5 | Tracking metrics Att. B | D-236639, 37 pp | Solar MW off peak, 2020–2025, 52 areas | Substation name | Yearly table | Solar by substation | Pepco estimate |
 | D6 | Tracking metrics Att. D | D-251503 | MW and number added: net metering, community solar, storage, CHP; ward and substation | Ward 1–8; substation name | Quarterly | Solar and storage growth | Additions only |
 | D7 | Community solar meter report | D-206954, FC1171, 830 pp | Monthly kWh per site, two meters | Installation 7002225975; address | Once, July 2024 | Measured solar output | Columns split over page runs |
 | D8 | Community solar status | D-252360, FC1171, 35 pp | 310 meters: size-related fields, subscribers | Site address | Every two weeks | Community solar list | Read, not extracted |
@@ -122,13 +122,14 @@ SAIFI is customers interrupted divided by customers served. Pepco prints SAIFI b
 
 - **Metered output.** 7,776 site-months at 259 sites, November 2018 to August 2023. Site totals match the printed ones for both meters at 228 of 283 sites. The extract holds 76.9 of 78.4 GWh. Five of 182 pages did not line up and were left out.
 - **Yield.** For sites matched to a size, the median full year is 1,283 kWh per AC kW (228 site-years; 10th to 90th percentile 909 to 1,538). The size match is ours, and an address with several systems could be mismatched.
-- **By substation.** Pepco puts net-metered solar's peak reduction at 121.1 MW in 2025, up from 41.2 MW in 2020. Fort Slocum (16.9), Benning (16.4) and 12th & Irving (13.6) lead. Substations sum to the printed total within 0.5 MW from 2021 on. The 2020 rows did not parse cleanly; do not use them.
+- **By substation.** Pepco puts net-metered solar's peak reduction at 121.1 MW in 2025, up from 41.2 MW in 2020. Fort Slocum (16.9), Benning (16.4) and 12th & Irving (13.6) lead. Substations sum to the printed total in every year 2020–2025; the widest gap is 0.4 MW, in 2024.
 - **By ward.** From Q4 2023 to Q3 2026, Ward 4 added 1,698 net-metered systems and Ward 7 added 1,627; Ward 2 added 244. Ward sums match District totals in all but one quarter for storage.
 - **Approved list.** The December 2026 list has 24,407 systems and 314 MW AC, including a few generators and batteries. No printed total exists to check against.
 - **Requests.** Between 792 and 1,634 a quarter, highest in Q4 2025.
 
 ### Customers, sales and need
 
+- The market report has one row, October 2021 demand, where classes do not add to the printed total. We kept it as printed.
 - November 2026: 354,792 customers and 623,875 MWh. Calendar 2025: 9,097 GWh, of which 2,147 GWh residential.
 - November 2026: 81,587 residential customers in arrears owing $54.8 million; 1,329 disconnections in the month.
 - September 2026 payment plans: Ward 5 has 2,303 non-low-income customers and 716 low-income; Ward 8 has 2,283 and 829; Ward 2 has 23 and 1. Ward rows sum to every printed class total in all six filings. The low-income total of 2,850 equals the arrears report for the same month.
@@ -146,7 +147,7 @@ SAIFI is customers interrupted divided by customers served. Pepco prints SAIFI b
 - **The best source is the outage report.** It was never meant to give customers per feeder, yet it does.
 - **Bus charging is overstated a thousandfold.** The July 2026 EV report prints 336,851,994 kWh for six bus chargers in 2025, about 3.7% of all DC sales. Six 125 kW chargers can deliver at most 6.6 million kWh a year. The figure is almost certainly watt-hours, or 337,000 kWh (our judgment).
 - **MMA counts are apartments, not buildings.** The monthly update lists 51,405 "customers" on the master-metered apartment schedule. All schedules sum to 404,842, but Pepco reports about 355,000 customers. Without MMA the sum is 353,437. A 2026 data response (D-248787, question 14) says other totals count MMA by building, not unit. We infer that about 51,400 apartments sit behind perhaps 1,000 master meters. Lane B should confirm.
-- **The approvals list was wrong for 18 months.** It held about 6,720 systems every month from January 2024 to June 2025, then 20,374 in August 2025.
+- **The approvals list was incomplete for 18 months.** It held about 6,720 systems every month from January 2024 to June 2025, then 20,374 in August 2025.
 - **Two sales totals disagree.** The market report gives about 9.1 TWh a year. Pepco told a party in FC1176 10.14 TWh for the 12 months to August 2026 (D-248787). We have not explained the gap. Settle it before calibrating to either.
 
 ## What a third party may ask Pepco for
@@ -166,7 +167,7 @@ Order 22734 also shows a route. The Commission told Pepco to ask six named custo
 
 - **Approvals list (D9).** It prints home addresses with system sizes. It is public, but we kept only quadrant totals. It would give solar by building. Whether to use addresses is a decision for the client.
 - **Community solar files (D7, D8, D-223082).** These print addresses, and one prints account numbers. We kept the installation number, quadrant and matched size, and no addresses or accounts.
-- **Outage places.** `outage_places_by_feeder_2022_2026.csv` keeps the block or intersection as Pepco printed it. A few are single street addresses.
+- **Outage places.** `outage_places_by_feeder_2022_2026.csv` keeps the street, block or intersection. House numbers were removed.
 
 ## Do the keys match?
 

@@ -22,11 +22,10 @@ for fid,q in Q.items():
     if q in('2023Q4','2025Q4'):
         for l in L[ib:ic]:
             if re.search('^\\s*Tracking Metric',l) and any(x[1]=='NEM' and x[4]==f'D-{fid}' for x in pv): kind='CREF'
-            m=re.search(r'(District|Substation|MD Substations)\s+(\S.*?)?\s+((?:\d+(?:\.\d+)?\s+){3,5}\d+(?:\.\d+)?)\s*$',l)
+            ny=6 if q=='2025Q4' else 4
+            m=re.search(r'(District|Substation|MD Substations)\b(.*?)\s*((?:(?<![\d.])\d+(?:\.\d+)?\s+){%d}\d+(?:\.\d+)?)\s*$'%(ny-1),l)
             if m and 'by Substation' not in l:
-                v=[float(x) for x in m.group(3).split()]; name=(m.group(2) or m.group(1)).strip()
-                ny=6 if q=='2025Q4' else 4
-                if len(v)>ny: name=(name+' '+' '.join(m.group(3).split()[:len(v)-ny])).strip(); v=v[-ny:]
+                v=[float(x) for x in m.group(3).split()]; name=(m.group(2).strip() or m.group(1))
                 for y,x in zip(range(2020,2020+ny),v): pv.append([y,kind,'District' if m.group(1)=='District' else name,x,f'D-{fid}'])
     # Attachment D
     kinds=['NEM solar','CREF solar','Storage','CHP/cogeneration'];k=-1
