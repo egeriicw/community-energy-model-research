@@ -1,0 +1,23 @@
+#!/bin/bash
+D=$(cd "$(dirname "$0")/.." && pwd); H=$D/code/hub.sh; O=$D/raw/hub
+while read i l n; do $H $O $i $l $n & sleep 0.5; done <<X
+4a2397f93cea42b09db96a4f03e13daf 0 hc_oct26_0
+4a2397f93cea42b09db96a4f03e13daf 1 hc_oct26_1
+b5d316d2c7e740b6bc8e7849889a876f 1 hc_public_1
+358a62052e2942c1a33c358b7634678e 0 load_0
+358a62052e2942c1a33c358b7634678e 1 load_1
+2786e15efe6645feb67f30f643681579 0 restr_oct26_0
+2786e15efe6645feb67f30f643681579 1 restr_oct26_1
+bdf827b357b34694bb12c71280e096e4 0 heat_2025
+85aed005c35b4c9a8d70304089de6541 0 heat_2023
+a0050598fce4449293352a867b141c7c 0 section_hc
+f7e8ae43105c487db20aa4a014f26b61 0 hc_2024_0
+06e1787b25734185bcda4d782e9bd51a 0 hc_2021_0
+9438a1a9dd394abc8f166e9aadcaca1c 0 netsec_0
+9438a1a9dd394abc8f166e9aadcaca1c 1 netsec_1
+f60cb54d472042c5ba22569aa3865d60 1 ugsec_1
+cf206f405a7446008aac8b60af5d813f 0 xborder_0
+1cb519af49cb485aa279b6604ec38069 0 reverse
+570f99db2f4a4d67b24644080fba17cb 0 custsize
+X
+wait

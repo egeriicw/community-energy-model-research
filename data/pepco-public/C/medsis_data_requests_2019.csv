@@ -1,0 +1,12 @@
+data_type,status_2019,public_route_found_2026,source_id,source_page
+Hourly load profiles for each substation service area,Conditional: secure portal and NDA,None beyond one sample day for Waterfront Sub. 223 (C14),C24,82
+Customer class in each substation,Conditional: extra analysis at ratepayer cost,"Residential and commercial counts by substation, Annual Consolidated Report Table 1.1-A",C24,82
+Fall and spring load profiles during solar hours,Conditional: extra analysis at ratepayer cost,None found,C24,82
+Hourly DER supply and load per month by feeder,Conditional: secure portal and NDA,"None hourly; generation kW by feeder on the maps (C2, C3)",C24,82
+Voltage and power quality issues,Unavailable,None found,C24,82
+Peak hour and capacity used per month by substation and feeder group,Conditional: secure portal and NDA,"Forecast peak, rating and headroom for 670 feeders and 32 substation groups (C1); no monthly values",C24,82
+Network demand data,"Conditional: 5 or more customers, secure portal and NDA",Network feeder and network group headroom (C1),C24,82
+Network sizing,Conditional: secure portal and NDA,Feeder and substation ratings (C1),C24,83
+Aggregated load and demand by circuit or transformer,Conditional: secure portal and NDA,Forecast peak by feeder (C1); transformer level not found,C24,83
+Geographic awareness,Conditional: secure portal and NDA,Feeder line geometry in the load map (C1),C24,83
+"Voltage profile of feeders, transformers, reclosers",Conditional: secure portal and NDA,None; section voltage limit in kW only (C4),C24,83

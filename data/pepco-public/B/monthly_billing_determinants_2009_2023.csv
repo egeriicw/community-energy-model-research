@@ -5543,42 +5543,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2009,10,kwh,Detailed Residential Class,Total Detailed Residential,32611102,B07
 2009,11,kwh,Detailed Residential Class,Total Detailed Residential,32340197,B07
 2009,12,kwh,Detailed Residential Class,Total Detailed Residential,44540551,B07
-2009,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2009,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2009,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2009,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2009,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2009,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2009,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2009,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2010,1,kwh,Rate Schedule,Pepco DC Residential Svc,209997496,B07
 2010,2,kwh,Rate Schedule,Pepco DC Residential Svc,180375008,B07
 2010,3,kwh,Rate Schedule,Pepco DC Residential Svc,162614028,B07
@@ -5903,42 +5903,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2010,10,kwh,Detailed Residential Class,Total Detailed Residential,36318772,B07
 2010,11,kwh,Detailed Residential Class,Total Detailed Residential,33148053,B07
 2010,12,kwh,Detailed Residential Class,Total Detailed Residential,54198872,B07
-2010,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2010,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2010,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2010,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2010,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2010,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2010,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2010,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2011,1,kwh,Rate Schedule,Pepco DC Residential Svc,221387146,B07
 2011,2,kwh,Rate Schedule,Pepco DC Residential Svc,187031473,B07
 2011,3,kwh,Rate Schedule,Pepco DC Residential Svc,150503472,B07
@@ -6263,42 +6263,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2011,10,kwh,Detailed Residential Class,Total Detailed Residential,34565966,B07
 2011,11,kwh,Detailed Residential Class,Total Detailed Residential,33895756,B07
 2011,12,kwh,Detailed Residential Class,Total Detailed Residential,44200115,B07
-2011,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2011,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2011,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2011,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2011,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2011,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2011,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2011,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2012,1,kwh,Rate Schedule,Pepco DC Residential Svc,176605688,B07
 2012,2,kwh,Rate Schedule,Pepco DC Residential Svc,167899425,B07
 2012,3,kwh,Rate Schedule,Pepco DC Residential Svc,148175458,B07
@@ -6623,42 +6623,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2012,10,kwh,Detailed Residential Class,Total Detailed Residential,35381270,B07
 2012,11,kwh,Detailed Residential Class,Total Detailed Residential,35100525,B07
 2012,12,kwh,Detailed Residential Class,Total Detailed Residential,50673313,B07
-2012,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2012,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2012,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2012,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2012,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2012,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2012,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2012,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2013,1,kwh,Rate Schedule,Pepco DC Residential Svc,184512632,B07
 2013,2,kwh,Rate Schedule,Pepco DC Residential Svc,184750229,B07
 2013,3,kwh,Rate Schedule,Pepco DC Residential Svc,185174455,B07
@@ -6983,42 +6983,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2013,10,kwh,Detailed Residential Class,Total Detailed Residential,34606128,B07
 2013,11,kwh,Detailed Residential Class,Total Detailed Residential,36626546,B07
 2013,12,kwh,Detailed Residential Class,Total Detailed Residential,57886411,B07
-2013,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2013,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2013,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2013,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2013,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2013,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2013,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2013,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2014,1,kwh,Rate Schedule,Pepco DC Residential Svc,210332126,B07
 2014,2,kwh,Rate Schedule,Pepco DC Residential Svc,209029465,B07
 2014,3,kwh,Rate Schedule,Pepco DC Residential Svc,203773096,B07
@@ -7343,42 +7343,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2014,10,kwh,Detailed Residential Class,Total Detailed Residential,34880153,B07
 2014,11,kwh,Detailed Residential Class,Total Detailed Residential,35381791,B07
 2014,12,kwh,Detailed Residential Class,Total Detailed Residential,53958252,B07
-2014,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,0,B07
-2014,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2014,1,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,2,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,3,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,4,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,5,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,6,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,7,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,8,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,9,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,10,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,11,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
-2014,12,kwh,Detailed Residential Class,Total Detailed Commercial,0,B07
+2014,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,0,B07
+2014,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2014,1,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,2,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,3,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,4,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,5,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,6,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,7,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,8,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,9,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,10,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,11,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
+2014,12,kwh,Detailed Commercial Class,Total Detailed Commercial,0,B07
 2015,1,kwh,Rate Schedule,Pepco DC Residential Svc,240495413,B07
 2015,2,kwh,Rate Schedule,Pepco DC Residential Svc,210241363,B07
 2015,3,kwh,Rate Schedule,Pepco DC Residential Svc,223382850,B07
@@ -7703,42 +7703,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2015,10,kwh,Detailed Residential Class,Total Detailed Residential,37196454,B07
 2015,11,kwh,Detailed Residential Class,Total Detailed Residential,31098943,B07
 2015,12,kwh,Detailed Residential Class,Total Detailed Residential,44945566,B07
-2015,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,31005811,B07
-2015,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,29818712,B07
-2015,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,29321137,B07
-2015,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,27022336,B07
-2015,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21377966,B07
-2015,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,26114580,B07
-2015,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,29207271,B07
-2015,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,27553468,B07
-2015,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,27149552,B07
-2015,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,25411292,B07
-2015,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,22332754,B07
-2015,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20908295,B07
-2015,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,26498,B07
-2015,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,82124,B07
-2015,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2015,1,kwh,Detailed Residential Class,Total Detailed Commercial,31032309,B07
-2015,2,kwh,Detailed Residential Class,Total Detailed Commercial,29900836,B07
-2015,3,kwh,Detailed Residential Class,Total Detailed Commercial,29375448,B07
-2015,4,kwh,Detailed Residential Class,Total Detailed Commercial,27076647,B07
-2015,5,kwh,Detailed Residential Class,Total Detailed Commercial,21432277,B07
-2015,6,kwh,Detailed Residential Class,Total Detailed Commercial,26168891,B07
-2015,7,kwh,Detailed Residential Class,Total Detailed Commercial,29261582,B07
-2015,8,kwh,Detailed Residential Class,Total Detailed Commercial,27607779,B07
-2015,9,kwh,Detailed Residential Class,Total Detailed Commercial,27203863,B07
-2015,10,kwh,Detailed Residential Class,Total Detailed Commercial,25465603,B07
-2015,11,kwh,Detailed Residential Class,Total Detailed Commercial,22387065,B07
-2015,12,kwh,Detailed Residential Class,Total Detailed Commercial,20962606,B07
+2015,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,31005811,B07
+2015,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,29818712,B07
+2015,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,29321137,B07
+2015,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,27022336,B07
+2015,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21377966,B07
+2015,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,26114580,B07
+2015,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,29207271,B07
+2015,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,27553468,B07
+2015,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,27149552,B07
+2015,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,25411292,B07
+2015,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,22332754,B07
+2015,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20908295,B07
+2015,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,26498,B07
+2015,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,82124,B07
+2015,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2015,1,kwh,Detailed Commercial Class,Total Detailed Commercial,31032309,B07
+2015,2,kwh,Detailed Commercial Class,Total Detailed Commercial,29900836,B07
+2015,3,kwh,Detailed Commercial Class,Total Detailed Commercial,29375448,B07
+2015,4,kwh,Detailed Commercial Class,Total Detailed Commercial,27076647,B07
+2015,5,kwh,Detailed Commercial Class,Total Detailed Commercial,21432277,B07
+2015,6,kwh,Detailed Commercial Class,Total Detailed Commercial,26168891,B07
+2015,7,kwh,Detailed Commercial Class,Total Detailed Commercial,29261582,B07
+2015,8,kwh,Detailed Commercial Class,Total Detailed Commercial,27607779,B07
+2015,9,kwh,Detailed Commercial Class,Total Detailed Commercial,27203863,B07
+2015,10,kwh,Detailed Commercial Class,Total Detailed Commercial,25465603,B07
+2015,11,kwh,Detailed Commercial Class,Total Detailed Commercial,22387065,B07
+2015,12,kwh,Detailed Commercial Class,Total Detailed Commercial,20962606,B07
 2016,1,kwh,Rate Schedule,Pepco DC Residential Svc,182044743,B07
 2016,2,kwh,Rate Schedule,Pepco DC Residential Svc,196161025,B07
 2016,3,kwh,Rate Schedule,Pepco DC Residential Svc,179868089,B07
@@ -8063,42 +8063,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2016,10,kwh,Detailed Residential Class,Total Detailed Residential,36626493,B07
 2016,11,kwh,Detailed Residential Class,Total Detailed Residential,34726044,B07
 2016,12,kwh,Detailed Residential Class,Total Detailed Residential,52265442,B07
-2016,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,27558754,B07
-2016,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,29130612,B07
-2016,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,25558819,B07
-2016,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20993667,B07
-2016,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,23278262,B07
-2016,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21757553,B07
-2016,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,22175022,B07
-2016,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,23772877,B07
-2016,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21498773,B07
-2016,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19925605,B07
-2016,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16132086,B07
-2016,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16514484,B07
-2016,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,-64422,B07
-2016,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2016,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2016,1,kwh,Detailed Residential Class,Total Detailed Commercial,27613065,B07
-2016,2,kwh,Detailed Residential Class,Total Detailed Commercial,29184923,B07
-2016,3,kwh,Detailed Residential Class,Total Detailed Commercial,25613130,B07
-2016,4,kwh,Detailed Residential Class,Total Detailed Commercial,20929245,B07
-2016,5,kwh,Detailed Residential Class,Total Detailed Commercial,23332573,B07
-2016,6,kwh,Detailed Residential Class,Total Detailed Commercial,21811864,B07
-2016,7,kwh,Detailed Residential Class,Total Detailed Commercial,22229333,B07
-2016,8,kwh,Detailed Residential Class,Total Detailed Commercial,23827188,B07
-2016,9,kwh,Detailed Residential Class,Total Detailed Commercial,21553084,B07
-2016,10,kwh,Detailed Residential Class,Total Detailed Commercial,19925605,B07
-2016,11,kwh,Detailed Residential Class,Total Detailed Commercial,16186397,B07
-2016,12,kwh,Detailed Residential Class,Total Detailed Commercial,16568795,B07
+2016,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,27558754,B07
+2016,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,29130612,B07
+2016,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,25558819,B07
+2016,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20993667,B07
+2016,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,23278262,B07
+2016,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21757553,B07
+2016,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,22175022,B07
+2016,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,23772877,B07
+2016,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21498773,B07
+2016,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19925605,B07
+2016,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16132086,B07
+2016,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16514484,B07
+2016,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,-64422,B07
+2016,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2016,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2016,1,kwh,Detailed Commercial Class,Total Detailed Commercial,27613065,B07
+2016,2,kwh,Detailed Commercial Class,Total Detailed Commercial,29184923,B07
+2016,3,kwh,Detailed Commercial Class,Total Detailed Commercial,25613130,B07
+2016,4,kwh,Detailed Commercial Class,Total Detailed Commercial,20929245,B07
+2016,5,kwh,Detailed Commercial Class,Total Detailed Commercial,23332573,B07
+2016,6,kwh,Detailed Commercial Class,Total Detailed Commercial,21811864,B07
+2016,7,kwh,Detailed Commercial Class,Total Detailed Commercial,22229333,B07
+2016,8,kwh,Detailed Commercial Class,Total Detailed Commercial,23827188,B07
+2016,9,kwh,Detailed Commercial Class,Total Detailed Commercial,21553084,B07
+2016,10,kwh,Detailed Commercial Class,Total Detailed Commercial,19925605,B07
+2016,11,kwh,Detailed Commercial Class,Total Detailed Commercial,16186397,B07
+2016,12,kwh,Detailed Commercial Class,Total Detailed Commercial,16568795,B07
 2017,1,kwh,Rate Schedule,Pepco DC Residential Svc,199706373,B07
 2017,2,kwh,Rate Schedule,Pepco DC Residential Svc,178742154,B07
 2017,3,kwh,Rate Schedule,Pepco DC Residential Svc,162247273,B07
@@ -8423,42 +8423,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2017,10,kwh,Detailed Residential Class,Total Detailed Residential,160663112,B07
 2017,11,kwh,Detailed Residential Class,Total Detailed Residential,134816587,B07
 2017,12,kwh,Detailed Residential Class,Total Detailed Residential,161164824,B07
-2017,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20511993,B07
-2017,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,24635646,B07
-2017,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19002846,B07
-2017,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17927316,B07
-2017,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17323421,B07
-2017,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18740117,B07
-2017,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20144891,B07
-2017,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20808808,B07
-2017,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18219092,B07
-2017,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17067653,B07
-2017,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15414558,B07
-2017,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17586719,B07
-2017,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2017,1,kwh,Detailed Residential Class,Total Detailed Commercial,20566304,B07
-2017,2,kwh,Detailed Residential Class,Total Detailed Commercial,24689957,B07
-2017,3,kwh,Detailed Residential Class,Total Detailed Commercial,19057157,B07
-2017,4,kwh,Detailed Residential Class,Total Detailed Commercial,17981627,B07
-2017,5,kwh,Detailed Residential Class,Total Detailed Commercial,17377732,B07
-2017,6,kwh,Detailed Residential Class,Total Detailed Commercial,18794428,B07
-2017,7,kwh,Detailed Residential Class,Total Detailed Commercial,20199202,B07
-2017,8,kwh,Detailed Residential Class,Total Detailed Commercial,20863119,B07
-2017,9,kwh,Detailed Residential Class,Total Detailed Commercial,18273403,B07
-2017,10,kwh,Detailed Residential Class,Total Detailed Commercial,17121964,B07
-2017,11,kwh,Detailed Residential Class,Total Detailed Commercial,15468869,B07
-2017,12,kwh,Detailed Residential Class,Total Detailed Commercial,17641030,B07
+2017,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20511993,B07
+2017,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,24635646,B07
+2017,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19002846,B07
+2017,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17927316,B07
+2017,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17323421,B07
+2017,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18740117,B07
+2017,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20144891,B07
+2017,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20808808,B07
+2017,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18219092,B07
+2017,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17067653,B07
+2017,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15414558,B07
+2017,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17586719,B07
+2017,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2017,1,kwh,Detailed Commercial Class,Total Detailed Commercial,20566304,B07
+2017,2,kwh,Detailed Commercial Class,Total Detailed Commercial,24689957,B07
+2017,3,kwh,Detailed Commercial Class,Total Detailed Commercial,19057157,B07
+2017,4,kwh,Detailed Commercial Class,Total Detailed Commercial,17981627,B07
+2017,5,kwh,Detailed Commercial Class,Total Detailed Commercial,17377732,B07
+2017,6,kwh,Detailed Commercial Class,Total Detailed Commercial,18794428,B07
+2017,7,kwh,Detailed Commercial Class,Total Detailed Commercial,20199202,B07
+2017,8,kwh,Detailed Commercial Class,Total Detailed Commercial,20863119,B07
+2017,9,kwh,Detailed Commercial Class,Total Detailed Commercial,18273403,B07
+2017,10,kwh,Detailed Commercial Class,Total Detailed Commercial,17121964,B07
+2017,11,kwh,Detailed Commercial Class,Total Detailed Commercial,15468869,B07
+2017,12,kwh,Detailed Commercial Class,Total Detailed Commercial,17641030,B07
 2018,1,kwh,Rate Schedule,Pepco DC Residential Svc,245350390,B07
 2018,2,kwh,Rate Schedule,Pepco DC Residential Svc,199833557,B07
 2018,3,kwh,Rate Schedule,Pepco DC Residential Svc,174686799,B07
@@ -8783,42 +8783,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2018,10,kwh,Detailed Residential Class,Total Detailed Residential,166834372,B07
 2018,11,kwh,Detailed Residential Class,Total Detailed Residential,146665866,B07
 2018,12,kwh,Detailed Residential Class,Total Detailed Residential,184598083,B07
-2018,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,23678282,B07
-2018,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20219714,B07
-2018,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19356947,B07
-2018,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17683167,B07
-2018,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16953674,B07
-2018,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17538184,B07
-2018,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20000970,B07
-2018,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20633582,B07
-2018,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20175175,B07
-2018,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17437090,B07
-2018,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16276246,B07
-2018,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18862117,B07
-2018,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54310,B07
-2018,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2018,1,kwh,Detailed Residential Class,Total Detailed Commercial,23732593,B07
-2018,2,kwh,Detailed Residential Class,Total Detailed Commercial,20274025,B07
-2018,3,kwh,Detailed Residential Class,Total Detailed Commercial,19411258,B07
-2018,4,kwh,Detailed Residential Class,Total Detailed Commercial,17737478,B07
-2018,5,kwh,Detailed Residential Class,Total Detailed Commercial,17007985,B07
-2018,6,kwh,Detailed Residential Class,Total Detailed Commercial,17592495,B07
-2018,7,kwh,Detailed Residential Class,Total Detailed Commercial,20055281,B07
-2018,8,kwh,Detailed Residential Class,Total Detailed Commercial,20687893,B07
-2018,9,kwh,Detailed Residential Class,Total Detailed Commercial,20229485,B07
-2018,10,kwh,Detailed Residential Class,Total Detailed Commercial,17491401,B07
-2018,11,kwh,Detailed Residential Class,Total Detailed Commercial,16330557,B07
-2018,12,kwh,Detailed Residential Class,Total Detailed Commercial,18916428,B07
+2018,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,23678282,B07
+2018,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20219714,B07
+2018,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19356947,B07
+2018,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17683167,B07
+2018,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16953674,B07
+2018,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17538184,B07
+2018,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20000970,B07
+2018,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20633582,B07
+2018,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20175175,B07
+2018,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17437090,B07
+2018,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16276246,B07
+2018,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18862117,B07
+2018,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54310,B07
+2018,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2018,1,kwh,Detailed Commercial Class,Total Detailed Commercial,23732593,B07
+2018,2,kwh,Detailed Commercial Class,Total Detailed Commercial,20274025,B07
+2018,3,kwh,Detailed Commercial Class,Total Detailed Commercial,19411258,B07
+2018,4,kwh,Detailed Commercial Class,Total Detailed Commercial,17737478,B07
+2018,5,kwh,Detailed Commercial Class,Total Detailed Commercial,17007985,B07
+2018,6,kwh,Detailed Commercial Class,Total Detailed Commercial,17592495,B07
+2018,7,kwh,Detailed Commercial Class,Total Detailed Commercial,20055281,B07
+2018,8,kwh,Detailed Commercial Class,Total Detailed Commercial,20687893,B07
+2018,9,kwh,Detailed Commercial Class,Total Detailed Commercial,20229485,B07
+2018,10,kwh,Detailed Commercial Class,Total Detailed Commercial,17491401,B07
+2018,11,kwh,Detailed Commercial Class,Total Detailed Commercial,16330557,B07
+2018,12,kwh,Detailed Commercial Class,Total Detailed Commercial,18916428,B07
 2019,1,kwh,Rate Schedule,Pepco DC Residential Svc,204766855,B07
 2019,2,kwh,Rate Schedule,Pepco DC Residential Svc,214262991,B07
 2019,3,kwh,Rate Schedule,Pepco DC Residential Svc,181806767,B07
@@ -9143,42 +9143,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2019,10,kwh,Detailed Residential Class,Total Detailed Residential,170406080,B07
 2019,11,kwh,Detailed Residential Class,Total Detailed Residential,131542837,B07
 2019,12,kwh,Detailed Residential Class,Total Detailed Residential,179758982,B07
-2019,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21281680,B07
-2019,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21527581,B07
-2019,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19174466,B07
-2019,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17535004,B07
-2019,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16577512,B07
-2019,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18060932,B07
-2019,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20628962,B07
-2019,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21632714,B07
-2019,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18724323,B07
-2019,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17194358,B07
-2019,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,14025093,B07
-2019,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18081515,B07
-2019,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2019,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54310,B07
-2019,1,kwh,Detailed Residential Class,Total Detailed Commercial,21335991,B07
-2019,2,kwh,Detailed Residential Class,Total Detailed Commercial,21581892,B07
-2019,3,kwh,Detailed Residential Class,Total Detailed Commercial,19228777,B07
-2019,4,kwh,Detailed Residential Class,Total Detailed Commercial,17589315,B07
-2019,5,kwh,Detailed Residential Class,Total Detailed Commercial,16631823,B07
-2019,6,kwh,Detailed Residential Class,Total Detailed Commercial,18115243,B07
-2019,7,kwh,Detailed Residential Class,Total Detailed Commercial,20683273,B07
-2019,8,kwh,Detailed Residential Class,Total Detailed Commercial,21687025,B07
-2019,9,kwh,Detailed Residential Class,Total Detailed Commercial,18778634,B07
-2019,10,kwh,Detailed Residential Class,Total Detailed Commercial,17248669,B07
-2019,11,kwh,Detailed Residential Class,Total Detailed Commercial,14079404,B07
-2019,12,kwh,Detailed Residential Class,Total Detailed Commercial,18135825,B07
+2019,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21281680,B07
+2019,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21527581,B07
+2019,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19174466,B07
+2019,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17535004,B07
+2019,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16577512,B07
+2019,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18060932,B07
+2019,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20628962,B07
+2019,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21632714,B07
+2019,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18724323,B07
+2019,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17194358,B07
+2019,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,14025093,B07
+2019,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18081515,B07
+2019,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2019,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54310,B07
+2019,1,kwh,Detailed Commercial Class,Total Detailed Commercial,21335991,B07
+2019,2,kwh,Detailed Commercial Class,Total Detailed Commercial,21581892,B07
+2019,3,kwh,Detailed Commercial Class,Total Detailed Commercial,19228777,B07
+2019,4,kwh,Detailed Commercial Class,Total Detailed Commercial,17589315,B07
+2019,5,kwh,Detailed Commercial Class,Total Detailed Commercial,16631823,B07
+2019,6,kwh,Detailed Commercial Class,Total Detailed Commercial,18115243,B07
+2019,7,kwh,Detailed Commercial Class,Total Detailed Commercial,20683273,B07
+2019,8,kwh,Detailed Commercial Class,Total Detailed Commercial,21687025,B07
+2019,9,kwh,Detailed Commercial Class,Total Detailed Commercial,18778634,B07
+2019,10,kwh,Detailed Commercial Class,Total Detailed Commercial,17248669,B07
+2019,11,kwh,Detailed Commercial Class,Total Detailed Commercial,14079404,B07
+2019,12,kwh,Detailed Commercial Class,Total Detailed Commercial,18135825,B07
 2020,1,kwh,Rate Schedule,Pepco DC Residential Svc,200873246,B07
 2020,2,kwh,Rate Schedule,Pepco DC Residential Svc,180310256,B07
 2020,3,kwh,Rate Schedule,Pepco DC Residential Svc,167013133,B07
@@ -9503,42 +9503,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2020,10,kwh,Detailed Residential Class,Total Detailed Residential,150152482,B07
 2020,11,kwh,Detailed Residential Class,Total Detailed Residential,136086680,B07
 2020,12,kwh,Detailed Residential Class,Total Detailed Residential,169486682,B07
-2020,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21121721,B07
-2020,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18278277,B07
-2020,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17483887,B07
-2020,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,13777853,B07
-2020,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,11594656,B07
-2020,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,14068695,B07
-2020,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18242564,B07
-2020,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18052883,B07
-2020,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16795113,B07
-2020,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,14246872,B07
-2020,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,12795023,B07
-2020,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15652350,B07
-2020,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,108622,B07
-2020,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,0,B07
-2020,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54310,B07
-2020,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2020,1,kwh,Detailed Residential Class,Total Detailed Commercial,21176032,B07
-2020,2,kwh,Detailed Residential Class,Total Detailed Commercial,18386899,B07
-2020,3,kwh,Detailed Residential Class,Total Detailed Commercial,17483887,B07
-2020,4,kwh,Detailed Residential Class,Total Detailed Commercial,13832164,B07
-2020,5,kwh,Detailed Residential Class,Total Detailed Commercial,11648967,B07
-2020,6,kwh,Detailed Residential Class,Total Detailed Commercial,14123006,B07
-2020,7,kwh,Detailed Residential Class,Total Detailed Commercial,18296875,B07
-2020,8,kwh,Detailed Residential Class,Total Detailed Commercial,18107193,B07
-2020,9,kwh,Detailed Residential Class,Total Detailed Commercial,16849424,B07
-2020,10,kwh,Detailed Residential Class,Total Detailed Commercial,14301183,B07
-2020,11,kwh,Detailed Residential Class,Total Detailed Commercial,12849334,B07
-2020,12,kwh,Detailed Residential Class,Total Detailed Commercial,15706661,B07
+2020,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21121721,B07
+2020,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18278277,B07
+2020,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17483887,B07
+2020,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,13777853,B07
+2020,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,11594656,B07
+2020,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,14068695,B07
+2020,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18242564,B07
+2020,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18052883,B07
+2020,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16795113,B07
+2020,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,14246872,B07
+2020,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,12795023,B07
+2020,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15652350,B07
+2020,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,108622,B07
+2020,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,0,B07
+2020,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54310,B07
+2020,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2020,1,kwh,Detailed Commercial Class,Total Detailed Commercial,21176032,B07
+2020,2,kwh,Detailed Commercial Class,Total Detailed Commercial,18386899,B07
+2020,3,kwh,Detailed Commercial Class,Total Detailed Commercial,17483887,B07
+2020,4,kwh,Detailed Commercial Class,Total Detailed Commercial,13832164,B07
+2020,5,kwh,Detailed Commercial Class,Total Detailed Commercial,11648967,B07
+2020,6,kwh,Detailed Commercial Class,Total Detailed Commercial,14123006,B07
+2020,7,kwh,Detailed Commercial Class,Total Detailed Commercial,18296875,B07
+2020,8,kwh,Detailed Commercial Class,Total Detailed Commercial,18107193,B07
+2020,9,kwh,Detailed Commercial Class,Total Detailed Commercial,16849424,B07
+2020,10,kwh,Detailed Commercial Class,Total Detailed Commercial,14301183,B07
+2020,11,kwh,Detailed Commercial Class,Total Detailed Commercial,12849334,B07
+2020,12,kwh,Detailed Commercial Class,Total Detailed Commercial,15706661,B07
 2021,1,kwh,Rate Schedule,Pepco DC Residential Svc,220410240,B07
 2021,2,kwh,Rate Schedule,Pepco DC Residential Svc,210685223,B07
 2021,3,kwh,Rate Schedule,Pepco DC Residential Svc,203579829,B07
@@ -9863,42 +9863,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2021,10,kwh,Detailed Residential Class,Total Detailed Residential,162235264,B07
 2021,11,kwh,Detailed Residential Class,Total Detailed Residential,139421920,B07
 2021,12,kwh,Detailed Residential Class,Total Detailed Residential,176601337,B07
-2021,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19119313,B07
-2021,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18559824,B07
-2021,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18491313,B07
-2021,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15718075,B07
-2021,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,13631062,B07
-2021,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17257794,B07
-2021,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20538242,B07
-2021,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21205715,B07
-2021,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20743929,B07
-2021,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15914175,B07
-2021,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15289948,B07
-2021,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18131145,B07
-2021,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2021,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54310,B07
-2021,1,kwh,Detailed Residential Class,Total Detailed Commercial,19173624,B07
-2021,2,kwh,Detailed Residential Class,Total Detailed Commercial,18614135,B07
-2021,3,kwh,Detailed Residential Class,Total Detailed Commercial,18545624,B07
-2021,4,kwh,Detailed Residential Class,Total Detailed Commercial,15772386,B07
-2021,5,kwh,Detailed Residential Class,Total Detailed Commercial,13685373,B07
-2021,6,kwh,Detailed Residential Class,Total Detailed Commercial,17312105,B07
-2021,7,kwh,Detailed Residential Class,Total Detailed Commercial,20592553,B07
-2021,8,kwh,Detailed Residential Class,Total Detailed Commercial,21260026,B07
-2021,9,kwh,Detailed Residential Class,Total Detailed Commercial,20798240,B07
-2021,10,kwh,Detailed Residential Class,Total Detailed Commercial,15968486,B07
-2021,11,kwh,Detailed Residential Class,Total Detailed Commercial,15344259,B07
-2021,12,kwh,Detailed Residential Class,Total Detailed Commercial,18185455,B07
+2021,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19119313,B07
+2021,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18559824,B07
+2021,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18491313,B07
+2021,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15718075,B07
+2021,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,13631062,B07
+2021,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17257794,B07
+2021,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20538242,B07
+2021,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21205715,B07
+2021,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20743929,B07
+2021,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15914175,B07
+2021,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15289948,B07
+2021,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18131145,B07
+2021,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2021,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54310,B07
+2021,1,kwh,Detailed Commercial Class,Total Detailed Commercial,19173624,B07
+2021,2,kwh,Detailed Commercial Class,Total Detailed Commercial,18614135,B07
+2021,3,kwh,Detailed Commercial Class,Total Detailed Commercial,18545624,B07
+2021,4,kwh,Detailed Commercial Class,Total Detailed Commercial,15772386,B07
+2021,5,kwh,Detailed Commercial Class,Total Detailed Commercial,13685373,B07
+2021,6,kwh,Detailed Commercial Class,Total Detailed Commercial,17312105,B07
+2021,7,kwh,Detailed Commercial Class,Total Detailed Commercial,20592553,B07
+2021,8,kwh,Detailed Commercial Class,Total Detailed Commercial,21260026,B07
+2021,9,kwh,Detailed Commercial Class,Total Detailed Commercial,20798240,B07
+2021,10,kwh,Detailed Commercial Class,Total Detailed Commercial,15968486,B07
+2021,11,kwh,Detailed Commercial Class,Total Detailed Commercial,15344259,B07
+2021,12,kwh,Detailed Commercial Class,Total Detailed Commercial,18185455,B07
 2022,1,kwh,Rate Schedule,Pepco DC Residential Svc,221956989,B07
 2022,2,kwh,Rate Schedule,Pepco DC Residential Svc,210128707,B07
 2022,3,kwh,Rate Schedule,Pepco DC Residential Svc,183762915,B07
@@ -10223,42 +10223,42 @@ year,month,metric,section,rate_schedule,value,source_id
 2022,10,kwh,Detailed Residential Class,Total Detailed Residential,146600858,B07
 2022,11,kwh,Detailed Residential Class,Total Detailed Residential,136530839,B07
 2022,12,kwh,Detailed Residential Class,Total Detailed Residential,180593554,B07
-2022,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,22290213,B07
-2022,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21051303,B07
-2022,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19316266,B07
-2022,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,17265311,B07
-2022,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16330545,B07
-2022,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18706983,B07
-2022,7,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19523347,B07
-2022,8,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,21168472,B07
-2022,9,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,20519941,B07
-2022,10,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16303643,B07
-2022,11,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,15034282,B07
-2022,12,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18793030,B07
-2022,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,7,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,8,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,9,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,10,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,11,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,12,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2022,1,kwh,Detailed Residential Class,Total Detailed Commercial,22344524,B07
-2022,2,kwh,Detailed Residential Class,Total Detailed Commercial,21105614,B07
-2022,3,kwh,Detailed Residential Class,Total Detailed Commercial,19370577,B07
-2022,4,kwh,Detailed Residential Class,Total Detailed Commercial,17319622,B07
-2022,5,kwh,Detailed Residential Class,Total Detailed Commercial,16384856,B07
-2022,6,kwh,Detailed Residential Class,Total Detailed Commercial,18761294,B07
-2022,7,kwh,Detailed Residential Class,Total Detailed Commercial,19577658,B07
-2022,8,kwh,Detailed Residential Class,Total Detailed Commercial,21222783,B07
-2022,9,kwh,Detailed Residential Class,Total Detailed Commercial,20574252,B07
-2022,10,kwh,Detailed Residential Class,Total Detailed Commercial,16357954,B07
-2022,11,kwh,Detailed Residential Class,Total Detailed Commercial,15088593,B07
-2022,12,kwh,Detailed Residential Class,Total Detailed Commercial,18847341,B07
+2022,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,22290213,B07
+2022,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21051303,B07
+2022,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19316266,B07
+2022,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,17265311,B07
+2022,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16330545,B07
+2022,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18706983,B07
+2022,7,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19523347,B07
+2022,8,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,21168472,B07
+2022,9,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,20519941,B07
+2022,10,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16303643,B07
+2022,11,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,15034282,B07
+2022,12,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18793030,B07
+2022,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,7,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,8,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,9,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,10,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,11,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,12,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2022,1,kwh,Detailed Commercial Class,Total Detailed Commercial,22344524,B07
+2022,2,kwh,Detailed Commercial Class,Total Detailed Commercial,21105614,B07
+2022,3,kwh,Detailed Commercial Class,Total Detailed Commercial,19370577,B07
+2022,4,kwh,Detailed Commercial Class,Total Detailed Commercial,17319622,B07
+2022,5,kwh,Detailed Commercial Class,Total Detailed Commercial,16384856,B07
+2022,6,kwh,Detailed Commercial Class,Total Detailed Commercial,18761294,B07
+2022,7,kwh,Detailed Commercial Class,Total Detailed Commercial,19577658,B07
+2022,8,kwh,Detailed Commercial Class,Total Detailed Commercial,21222783,B07
+2022,9,kwh,Detailed Commercial Class,Total Detailed Commercial,20574252,B07
+2022,10,kwh,Detailed Commercial Class,Total Detailed Commercial,16357954,B07
+2022,11,kwh,Detailed Commercial Class,Total Detailed Commercial,15088593,B07
+2022,12,kwh,Detailed Commercial Class,Total Detailed Commercial,18847341,B07
 2023,1,kwh,Rate Schedule,Pepco DC Residential Svc,212006901,B07
 2023,2,kwh,Rate Schedule,Pepco DC Residential Svc,184504038,B07
 2023,3,kwh,Rate Schedule,Pepco DC Residential Svc,170170461,B07
@@ -10421,24 +10421,24 @@ year,month,metric,section,rate_schedule,value,source_id
 2023,4,kwh,Detailed Residential Class,Total Detailed Residential,150347323,B07
 2023,5,kwh,Detailed Residential Class,Total Detailed Residential,137047135,B07
 2023,6,kwh,Detailed Residential Class,Total Detailed Residential,159433700,B07
-2023,1,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,22345771,B07
-2023,2,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19052408,B07
-2023,3,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,18452589,B07
-2023,4,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16817473,B07
-2023,5,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,16536283,B07
-2023,6,kwh,Detailed Residential Class,Pepco DC Metered GS Non-Demand,19804941,B07
-2023,1,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2023,2,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54310,B07
-2023,3,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2023,4,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2023,5,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2023,6,kwh,Detailed Residential Class,Pepco DC Unmetered GS Non Demand,54311,B07
-2023,1,kwh,Detailed Residential Class,Total Detailed Commercial,22400082,B07
-2023,2,kwh,Detailed Residential Class,Total Detailed Commercial,19106718,B07
-2023,3,kwh,Detailed Residential Class,Total Detailed Commercial,18506900,B07
-2023,4,kwh,Detailed Residential Class,Total Detailed Commercial,16871784,B07
-2023,5,kwh,Detailed Residential Class,Total Detailed Commercial,16590594,B07
-2023,6,kwh,Detailed Residential Class,Total Detailed Commercial,19859252,B07
+2023,1,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,22345771,B07
+2023,2,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19052408,B07
+2023,3,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,18452589,B07
+2023,4,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16817473,B07
+2023,5,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,16536283,B07
+2023,6,kwh,Detailed Commercial Class,Pepco DC Metered GS Non-Demand,19804941,B07
+2023,1,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2023,2,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54310,B07
+2023,3,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2023,4,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2023,5,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2023,6,kwh,Detailed Commercial Class,Pepco DC Unmetered GS Non Demand,54311,B07
+2023,1,kwh,Detailed Commercial Class,Total Detailed Commercial,22400082,B07
+2023,2,kwh,Detailed Commercial Class,Total Detailed Commercial,19106718,B07
+2023,3,kwh,Detailed Commercial Class,Total Detailed Commercial,18506900,B07
+2023,4,kwh,Detailed Commercial Class,Total Detailed Commercial,16871784,B07
+2023,5,kwh,Detailed Commercial Class,Total Detailed Commercial,16590594,B07
+2023,6,kwh,Detailed Commercial Class,Total Detailed Commercial,19859252,B07
 2009,1,kw,Rate Schedule,Pepco DC GS-Low Voltage,132469,B07
 2009,2,kw,Rate Schedule,Pepco DC GS-Low Voltage,126729,B07
 2009,3,kw,Rate Schedule,Pepco DC GS-Low Voltage,127068,B07

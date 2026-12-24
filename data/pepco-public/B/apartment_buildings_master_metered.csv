@@ -1,0 +1,47 @@
+table,year,class_code,units_band,measure,value,source_page,source_id
+size_band,2016,MMA (R and AE),1-20,accounts,503,47,B16
+size_band,2016,MMA-R,1-20,average_units_per_account,10,7,B17
+size_band,2016,MMA-R,1-20,minimum_units,1,7,B17
+size_band,2016,MMA-R,1-20,maximum_units,20,7,B17
+size_band,2016,MMA (R and AE),21-100,accounts,336,47,B16
+size_band,2016,MMA-R,21-100,average_units_per_account,46,7,B17
+size_band,2016,MMA-R,21-100,minimum_units,21,7,B17
+size_band,2016,MMA-R,21-100,maximum_units,100,7,B17
+size_band,2016,MMA (R and AE),101-250,accounts,129,47,B16
+size_band,2016,MMA-R,101-250,average_units_per_account,151,7,B17
+size_band,2016,MMA-R,101-250,minimum_units,101,7,B17
+size_band,2016,MMA-R,101-250,maximum_units,250,7,B17
+size_band,2016,MMA (R and AE),over 250,accounts,46,47,B16
+size_band,2016,MMA-R,over 250,average_units_per_account,338,7,B17
+size_band,2016,MMA-R,over 250,minimum_units,251,7,B17
+size_band,2016,MMA-R,over 250,maximum_units,570,7,B17
+annual,2011,MMA-R,,accounts,1053,32,B18
+annual,2011,MMA-R,,dwelling_units,57153,32,B18
+annual,2011,MMA-R,,kwh,326868852,31,B18
+annual,2012,MMA-R,,accounts,1029,32,B18
+annual,2012,MMA-R,,dwelling_units,56623,32,B18
+annual,2012,MMA-R,,kwh,313314682,31,B18
+annual,2013,MMA-R,,accounts,1014,32,B18
+annual,2013,MMA-R,,dwelling_units,56136,32,B18
+annual,2013,MMA-R,,kwh,297063469,31,B18
+annual,2014,MMA-R,,accounts,1001,32,B18
+annual,2014,MMA-R,,dwelling_units,55485,32,B18
+annual,2014,MMA-R,,kwh,311075381,31,B18
+annual,2015,MMA-R,,accounts,1006,32,B18
+annual,2015,MMA-R,,dwelling_units,56278,32,B18
+annual,2015,MMA-R,,kwh,317314214,31,B18
+annual,2011,MMA-AE,,accounts,12,35,B18
+annual,2011,MMA-AE,,dwelling_units,859,35,B18
+annual,2011,MMA-AE,,kwh,6945435,34,B18
+annual,2012,MMA-AE,,accounts,13,35,B18
+annual,2012,MMA-AE,,dwelling_units,1003,35,B18
+annual,2012,MMA-AE,,kwh,5378593,34,B18
+annual,2013,MMA-AE,,accounts,12,35,B18
+annual,2013,MMA-AE,,dwelling_units,791,35,B18
+annual,2013,MMA-AE,,kwh,5692961,34,B18
+annual,2014,MMA-AE,,accounts,12,35,B18
+annual,2014,MMA-AE,,dwelling_units,692,35,B18
+annual,2014,MMA-AE,,kwh,7491474,34,B18
+annual,2015,MMA-AE,,accounts,12,35,B18
+annual,2015,MMA-AE,,dwelling_units,692,35,B18
+annual,2015,MMA-AE,,kwh,6782499,34,B18
