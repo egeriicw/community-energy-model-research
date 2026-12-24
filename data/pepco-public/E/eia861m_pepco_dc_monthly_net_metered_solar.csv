@@ -1,0 +1,691 @@
+year,month,measure,sector,value,file,source_id
+2017,1,Capacity MW,Residential,12.995,net_metering2017.xlsx,E-861M
+2017,1,Capacity MW,Commercial,15.707,net_metering2017.xlsx,E-861M
+2017,1,Capacity MW,Total,28.702,net_metering2017.xlsx,E-861M
+2017,1,Customers,Residential,2775.0,net_metering2017.xlsx,E-861M
+2017,1,Customers,Commercial,260.0,net_metering2017.xlsx,E-861M
+2017,1,Customers,Total,3035.0,net_metering2017.xlsx,E-861M
+2017,2,Capacity MW,Residential,13.331,net_metering2017.xlsx,E-861M
+2017,2,Capacity MW,Commercial,15.843,net_metering2017.xlsx,E-861M
+2017,2,Capacity MW,Total,29.174,net_metering2017.xlsx,E-861M
+2017,2,Customers,Residential,2844.0,net_metering2017.xlsx,E-861M
+2017,2,Customers,Commercial,263.0,net_metering2017.xlsx,E-861M
+2017,2,Customers,Total,3107.0,net_metering2017.xlsx,E-861M
+2017,3,Capacity MW,Residential,13.586,net_metering2017.xlsx,E-861M
+2017,3,Capacity MW,Commercial,16.218,net_metering2017.xlsx,E-861M
+2017,3,Capacity MW,Total,29.804,net_metering2017.xlsx,E-861M
+2017,3,Customers,Residential,2893.0,net_metering2017.xlsx,E-861M
+2017,3,Customers,Commercial,270.0,net_metering2017.xlsx,E-861M
+2017,3,Customers,Total,3163.0,net_metering2017.xlsx,E-861M
+2017,4,Capacity MW,Residential,13.865,net_metering2017.xlsx,E-861M
+2017,4,Capacity MW,Commercial,16.474,net_metering2017.xlsx,E-861M
+2017,4,Capacity MW,Total,30.339,net_metering2017.xlsx,E-861M
+2017,4,Customers,Residential,2957.0,net_metering2017.xlsx,E-861M
+2017,4,Customers,Commercial,273.0,net_metering2017.xlsx,E-861M
+2017,4,Customers,Total,3230.0,net_metering2017.xlsx,E-861M
+2017,5,Capacity MW,Residential,14.173,net_metering2017.xlsx,E-861M
+2017,5,Capacity MW,Commercial,16.667,net_metering2017.xlsx,E-861M
+2017,5,Capacity MW,Total,30.84,net_metering2017.xlsx,E-861M
+2017,5,Customers,Residential,2982.0,net_metering2017.xlsx,E-861M
+2017,5,Customers,Commercial,282.0,net_metering2017.xlsx,E-861M
+2017,5,Customers,Total,3264.0,net_metering2017.xlsx,E-861M
+2017,6,Capacity MW,Residential,14.478,net_metering2017.xlsx,E-861M
+2017,6,Capacity MW,Commercial,17.208,net_metering2017.xlsx,E-861M
+2017,6,Capacity MW,Total,31.686,net_metering2017.xlsx,E-861M
+2017,6,Customers,Residential,3054.0,net_metering2017.xlsx,E-861M
+2017,6,Customers,Commercial,292.0,net_metering2017.xlsx,E-861M
+2017,6,Customers,Total,3346.0,net_metering2017.xlsx,E-861M
+2017,7,Capacity MW,Residential,14.74,net_metering2017.xlsx,E-861M
+2017,7,Capacity MW,Commercial,18.016,net_metering2017.xlsx,E-861M
+2017,7,Capacity MW,Total,32.756,net_metering2017.xlsx,E-861M
+2017,7,Customers,Residential,3180.0,net_metering2017.xlsx,E-861M
+2017,7,Customers,Commercial,304.0,net_metering2017.xlsx,E-861M
+2017,7,Customers,Total,3484.0,net_metering2017.xlsx,E-861M
+2017,8,Capacity MW,Residential,15.1,net_metering2017.xlsx,E-861M
+2017,8,Capacity MW,Commercial,18.37,net_metering2017.xlsx,E-861M
+2017,8,Capacity MW,Total,33.47,net_metering2017.xlsx,E-861M
+2017,8,Customers,Residential,3245.0,net_metering2017.xlsx,E-861M
+2017,8,Customers,Commercial,309.0,net_metering2017.xlsx,E-861M
+2017,8,Customers,Total,3554.0,net_metering2017.xlsx,E-861M
+2017,9,Capacity MW,Residential,15.443,net_metering2017.xlsx,E-861M
+2017,9,Capacity MW,Commercial,18.665,net_metering2017.xlsx,E-861M
+2017,9,Capacity MW,Total,34.108,net_metering2017.xlsx,E-861M
+2017,9,Customers,Residential,3295.0,net_metering2017.xlsx,E-861M
+2017,9,Customers,Commercial,311.0,net_metering2017.xlsx,E-861M
+2017,9,Customers,Total,3606.0,net_metering2017.xlsx,E-861M
+2017,10,Capacity MW,Residential,15.662,net_metering2017.xlsx,E-861M
+2017,10,Capacity MW,Commercial,20.956,net_metering2017.xlsx,E-861M
+2017,10,Capacity MW,Total,36.618,net_metering2017.xlsx,E-861M
+2017,10,Customers,Residential,3333.0,net_metering2017.xlsx,E-861M
+2017,10,Customers,Commercial,322.0,net_metering2017.xlsx,E-861M
+2017,10,Customers,Total,3655.0,net_metering2017.xlsx,E-861M
+2017,11,Capacity MW,Residential,15.733,net_metering2017.xlsx,E-861M
+2017,11,Capacity MW,Commercial,20.956,net_metering2017.xlsx,E-861M
+2017,11,Capacity MW,Total,36.689,net_metering2017.xlsx,E-861M
+2017,11,Customers,Residential,3259.0,net_metering2017.xlsx,E-861M
+2017,11,Customers,Commercial,311.0,net_metering2017.xlsx,E-861M
+2017,11,Customers,Total,3570.0,net_metering2017.xlsx,E-861M
+2017,12,Capacity MW,Residential,16.114,net_metering2017.xlsx,E-861M
+2017,12,Capacity MW,Commercial,21.405,net_metering2017.xlsx,E-861M
+2017,12,Capacity MW,Total,37.519,net_metering2017.xlsx,E-861M
+2017,12,Customers,Residential,3301.0,net_metering2017.xlsx,E-861M
+2017,12,Customers,Commercial,318.0,net_metering2017.xlsx,E-861M
+2017,12,Customers,Total,3619.0,net_metering2017.xlsx,E-861M
+2018,1,Capacity MW,Residential,16.114,net_metering2018.xlsx,E-861M
+2018,1,Capacity MW,Commercial,21.405,net_metering2018.xlsx,E-861M
+2018,1,Capacity MW,Total,37.519,net_metering2018.xlsx,E-861M
+2018,1,Customers,Residential,3301.0,net_metering2018.xlsx,E-861M
+2018,1,Customers,Commercial,318.0,net_metering2018.xlsx,E-861M
+2018,1,Customers,Total,3619.0,net_metering2018.xlsx,E-861M
+2018,2,Capacity MW,Residential,16.484,net_metering2018.xlsx,E-861M
+2018,2,Capacity MW,Commercial,22.722,net_metering2018.xlsx,E-861M
+2018,2,Capacity MW,Total,39.206,net_metering2018.xlsx,E-861M
+2018,2,Customers,Residential,3359.0,net_metering2018.xlsx,E-861M
+2018,2,Customers,Commercial,325.0,net_metering2018.xlsx,E-861M
+2018,2,Customers,Total,3684.0,net_metering2018.xlsx,E-861M
+2018,3,Capacity MW,Residential,16.449,net_metering2018.xlsx,E-861M
+2018,3,Capacity MW,Commercial,24.158,net_metering2018.xlsx,E-861M
+2018,3,Capacity MW,Total,40.607,net_metering2018.xlsx,E-861M
+2018,3,Customers,Residential,3388.0,net_metering2018.xlsx,E-861M
+2018,3,Customers,Commercial,342.0,net_metering2018.xlsx,E-861M
+2018,3,Customers,Total,3730.0,net_metering2018.xlsx,E-861M
+2018,4,Capacity MW,Residential,16.677,net_metering2018.xlsx,E-861M
+2018,4,Capacity MW,Commercial,24.188,net_metering2018.xlsx,E-861M
+2018,4,Capacity MW,Total,40.865,net_metering2018.xlsx,E-861M
+2018,4,Customers,Residential,3440.0,net_metering2018.xlsx,E-861M
+2018,4,Customers,Commercial,342.0,net_metering2018.xlsx,E-861M
+2018,4,Customers,Total,3782.0,net_metering2018.xlsx,E-861M
+2018,5,Capacity MW,Residential,17.396,net_metering2018.xlsx,E-861M
+2018,5,Capacity MW,Commercial,26.453,net_metering2018.xlsx,E-861M
+2018,5,Capacity MW,Total,43.849,net_metering2018.xlsx,E-861M
+2018,5,Customers,Residential,3561.0,net_metering2018.xlsx,E-861M
+2018,5,Customers,Commercial,364.0,net_metering2018.xlsx,E-861M
+2018,5,Customers,Total,3925.0,net_metering2018.xlsx,E-861M
+2018,6,Capacity MW,Residential,17.396,net_metering2018.xlsx,E-861M
+2018,6,Capacity MW,Commercial,26.453,net_metering2018.xlsx,E-861M
+2018,6,Capacity MW,Total,43.849,net_metering2018.xlsx,E-861M
+2018,6,Customers,Residential,3561.0,net_metering2018.xlsx,E-861M
+2018,6,Customers,Commercial,364.0,net_metering2018.xlsx,E-861M
+2018,6,Customers,Total,3925.0,net_metering2018.xlsx,E-861M
+2018,7,Capacity MW,Residential,18.326,net_metering2018.xlsx,E-861M
+2018,7,Capacity MW,Commercial,27.43,net_metering2018.xlsx,E-861M
+2018,7,Capacity MW,Total,45.756,net_metering2018.xlsx,E-861M
+2018,7,Customers,Residential,3716.0,net_metering2018.xlsx,E-861M
+2018,7,Customers,Commercial,379.0,net_metering2018.xlsx,E-861M
+2018,7,Customers,Total,4095.0,net_metering2018.xlsx,E-861M
+2018,8,Capacity MW,Residential,18.999,net_metering2018.xlsx,E-861M
+2018,8,Capacity MW,Commercial,27.673,net_metering2018.xlsx,E-861M
+2018,8,Capacity MW,Total,46.672,net_metering2018.xlsx,E-861M
+2018,8,Customers,Residential,3823.0,net_metering2018.xlsx,E-861M
+2018,8,Customers,Commercial,383.0,net_metering2018.xlsx,E-861M
+2018,8,Customers,Total,4206.0,net_metering2018.xlsx,E-861M
+2018,9,Capacity MW,Residential,19.576,net_metering2018.xlsx,E-861M
+2018,9,Capacity MW,Commercial,28.061,net_metering2018.xlsx,E-861M
+2018,9,Capacity MW,Total,47.637,net_metering2018.xlsx,E-861M
+2018,9,Customers,Residential,3917.0,net_metering2018.xlsx,E-861M
+2018,9,Customers,Commercial,392.0,net_metering2018.xlsx,E-861M
+2018,9,Customers,Total,4309.0,net_metering2018.xlsx,E-861M
+2018,10,Capacity MW,Residential,20.369,net_metering2018.xlsx,E-861M
+2018,10,Capacity MW,Commercial,28.261,net_metering2018.xlsx,E-861M
+2018,10,Capacity MW,Total,48.63,net_metering2018.xlsx,E-861M
+2018,10,Customers,Residential,4025.0,net_metering2018.xlsx,E-861M
+2018,10,Customers,Commercial,400.0,net_metering2018.xlsx,E-861M
+2018,10,Customers,Total,4425.0,net_metering2018.xlsx,E-861M
+2018,11,Capacity MW,Residential,21.183,net_metering2018.xlsx,E-861M
+2018,11,Capacity MW,Commercial,28.568,net_metering2018.xlsx,E-861M
+2018,11,Capacity MW,Total,49.751,net_metering2018.xlsx,E-861M
+2018,11,Customers,Residential,4176.0,net_metering2018.xlsx,E-861M
+2018,11,Customers,Commercial,409.0,net_metering2018.xlsx,E-861M
+2018,11,Customers,Total,4585.0,net_metering2018.xlsx,E-861M
+2018,12,Capacity MW,Residential,21.94,net_metering2018.xlsx,E-861M
+2018,12,Capacity MW,Commercial,28.782,net_metering2018.xlsx,E-861M
+2018,12,Capacity MW,Total,50.722,net_metering2018.xlsx,E-861M
+2018,12,Customers,Residential,4322.0,net_metering2018.xlsx,E-861M
+2018,12,Customers,Commercial,415.0,net_metering2018.xlsx,E-861M
+2018,12,Customers,Total,4737.0,net_metering2018.xlsx,E-861M
+2019,1,Capacity MW,Residential,23.121,net_metering2019.xlsx,E-861M
+2019,1,Capacity MW,Commercial,29.716,net_metering2019.xlsx,E-861M
+2019,1,Capacity MW,Total,52.837,net_metering2019.xlsx,E-861M
+2019,1,Customers,Residential,4432.0,net_metering2019.xlsx,E-861M
+2019,1,Customers,Commercial,432.0,net_metering2019.xlsx,E-861M
+2019,1,Customers,Total,4864.0,net_metering2019.xlsx,E-861M
+2019,2,Capacity MW,Residential,23.739,net_metering2019.xlsx,E-861M
+2019,2,Capacity MW,Commercial,29.724,net_metering2019.xlsx,E-861M
+2019,2,Capacity MW,Total,53.463,net_metering2019.xlsx,E-861M
+2019,2,Customers,Residential,4530.0,net_metering2019.xlsx,E-861M
+2019,2,Customers,Commercial,433.0,net_metering2019.xlsx,E-861M
+2019,2,Customers,Total,4963.0,net_metering2019.xlsx,E-861M
+2019,3,Capacity MW,Residential,24.234,net_metering2019.xlsx,E-861M
+2019,3,Capacity MW,Commercial,29.863,net_metering2019.xlsx,E-861M
+2019,3,Capacity MW,Total,54.097,net_metering2019.xlsx,E-861M
+2019,3,Customers,Residential,4615.0,net_metering2019.xlsx,E-861M
+2019,3,Customers,Commercial,438.0,net_metering2019.xlsx,E-861M
+2019,3,Customers,Total,5053.0,net_metering2019.xlsx,E-861M
+2019,4,Capacity MW,Residential,25.176,net_metering2019.xlsx,E-861M
+2019,4,Capacity MW,Commercial,29.881,net_metering2019.xlsx,E-861M
+2019,4,Capacity MW,Total,55.057,net_metering2019.xlsx,E-861M
+2019,4,Customers,Residential,4773.0,net_metering2019.xlsx,E-861M
+2019,4,Customers,Commercial,439.0,net_metering2019.xlsx,E-861M
+2019,4,Customers,Total,5212.0,net_metering2019.xlsx,E-861M
+2019,5,Capacity MW,Residential,26.185,net_metering2019.xlsx,E-861M
+2019,5,Capacity MW,Commercial,31.643,net_metering2019.xlsx,E-861M
+2019,5,Capacity MW,Industrial,0.0,net_metering2019.xlsx,E-861M
+2019,5,Capacity MW,Transportation,0.0,net_metering2019.xlsx,E-861M
+2019,5,Capacity MW,Total,57.828,net_metering2019.xlsx,E-861M
+2019,5,Customers,Residential,4957.0,net_metering2019.xlsx,E-861M
+2019,5,Customers,Commercial,447.0,net_metering2019.xlsx,E-861M
+2019,5,Customers,Industrial,0.0,net_metering2019.xlsx,E-861M
+2019,5,Customers,Transportation,0.0,net_metering2019.xlsx,E-861M
+2019,5,Customers,Total,5404.0,net_metering2019.xlsx,E-861M
+2019,6,Capacity MW,Residential,27.027,net_metering2019.xlsx,E-861M
+2019,6,Capacity MW,Commercial,31.737,net_metering2019.xlsx,E-861M
+2019,6,Capacity MW,Industrial,0.0,net_metering2019.xlsx,E-861M
+2019,6,Capacity MW,Transportation,0.0,net_metering2019.xlsx,E-861M
+2019,6,Capacity MW,Total,58.764,net_metering2019.xlsx,E-861M
+2019,6,Customers,Residential,5104.0,net_metering2019.xlsx,E-861M
+2019,6,Customers,Commercial,450.0,net_metering2019.xlsx,E-861M
+2019,6,Customers,Industrial,0.0,net_metering2019.xlsx,E-861M
+2019,6,Customers,Transportation,0.0,net_metering2019.xlsx,E-861M
+2019,6,Customers,Total,5554.0,net_metering2019.xlsx,E-861M
+2019,7,Capacity MW,Residential,28.317,net_metering2019.xlsx,E-861M
+2019,7,Capacity MW,Commercial,31.813,net_metering2019.xlsx,E-861M
+2019,7,Capacity MW,Total,60.13,net_metering2019.xlsx,E-861M
+2019,7,Customers,Residential,5265.0,net_metering2019.xlsx,E-861M
+2019,7,Customers,Commercial,453.0,net_metering2019.xlsx,E-861M
+2019,7,Customers,Total,5718.0,net_metering2019.xlsx,E-861M
+2019,8,Capacity MW,Residential,29.274,net_metering2019.xlsx,E-861M
+2019,8,Capacity MW,Commercial,32.292,net_metering2019.xlsx,E-861M
+2019,8,Capacity MW,Total,61.566,net_metering2019.xlsx,E-861M
+2019,8,Customers,Residential,5426.0,net_metering2019.xlsx,E-861M
+2019,8,Customers,Commercial,464.0,net_metering2019.xlsx,E-861M
+2019,8,Customers,Total,5890.0,net_metering2019.xlsx,E-861M
+2019,9,Capacity MW,Residential,30.338,net_metering2019.xlsx,E-861M
+2019,9,Capacity MW,Commercial,32.95,net_metering2019.xlsx,E-861M
+2019,9,Capacity MW,Total,63.288,net_metering2019.xlsx,E-861M
+2019,9,Customers,Residential,5600.0,net_metering2019.xlsx,E-861M
+2019,9,Customers,Commercial,477.0,net_metering2019.xlsx,E-861M
+2019,9,Customers,Total,6077.0,net_metering2019.xlsx,E-861M
+2019,10,Capacity MW,Residential,31.563,net_metering2019.xlsx,E-861M
+2019,10,Capacity MW,Commercial,33.262,net_metering2019.xlsx,E-861M
+2019,10,Capacity MW,Total,64.825,net_metering2019.xlsx,E-861M
+2019,10,Customers,Residential,5815.0,net_metering2019.xlsx,E-861M
+2019,10,Customers,Commercial,485.0,net_metering2019.xlsx,E-861M
+2019,10,Customers,Total,6300.0,net_metering2019.xlsx,E-861M
+2019,11,Capacity MW,Residential,32.6,net_metering2019.xlsx,E-861M
+2019,11,Capacity MW,Commercial,33.665,net_metering2019.xlsx,E-861M
+2019,11,Capacity MW,Total,66.265,net_metering2019.xlsx,E-861M
+2019,11,Customers,Residential,5987.0,net_metering2019.xlsx,E-861M
+2019,11,Customers,Commercial,490.0,net_metering2019.xlsx,E-861M
+2019,11,Customers,Total,6477.0,net_metering2019.xlsx,E-861M
+2019,12,Capacity MW,Residential,33.999,net_metering2019.xlsx,E-861M
+2019,12,Capacity MW,Commercial,33.388,net_metering2019.xlsx,E-861M
+2019,12,Capacity MW,Total,67.387,net_metering2019.xlsx,E-861M
+2019,12,Customers,Residential,6194.0,net_metering2019.xlsx,E-861M
+2019,12,Customers,Commercial,494.0,net_metering2019.xlsx,E-861M
+2019,12,Customers,Total,6688.0,net_metering2019.xlsx,E-861M
+2020,1,Capacity MW,Residential,34.807,net_metering2020.xlsx,E-861M
+2020,1,Capacity MW,Commercial,33.831,net_metering2020.xlsx,E-861M
+2020,1,Capacity MW,Total,68.638,net_metering2020.xlsx,E-861M
+2020,1,Customers,Residential,6329.0,net_metering2020.xlsx,E-861M
+2020,1,Customers,Commercial,497.0,net_metering2020.xlsx,E-861M
+2020,1,Customers,Total,6826.0,net_metering2020.xlsx,E-861M
+2020,2,Capacity MW,Residential,35.112,net_metering2020.xlsx,E-861M
+2020,2,Capacity MW,Commercial,33.758,net_metering2020.xlsx,E-861M
+2020,2,Capacity MW,Industrial,0.0,net_metering2020.xlsx,E-861M
+2020,2,Capacity MW,Transportation,0.0,net_metering2020.xlsx,E-861M
+2020,2,Capacity MW,Total,68.87,net_metering2020.xlsx,E-861M
+2020,2,Customers,Residential,6372.0,net_metering2020.xlsx,E-861M
+2020,2,Customers,Commercial,499.0,net_metering2020.xlsx,E-861M
+2020,2,Customers,Industrial,0.0,net_metering2020.xlsx,E-861M
+2020,2,Customers,Transportation,0.0,net_metering2020.xlsx,E-861M
+2020,2,Customers,Total,6871.0,net_metering2020.xlsx,E-861M
+2020,3,Capacity MW,Residential,35.938,net_metering2020.xlsx,E-861M
+2020,3,Capacity MW,Commercial,33.97,net_metering2020.xlsx,E-861M
+2020,3,Capacity MW,Total,69.908,net_metering2020.xlsx,E-861M
+2020,3,Customers,Residential,6508.0,net_metering2020.xlsx,E-861M
+2020,3,Customers,Commercial,508.0,net_metering2020.xlsx,E-861M
+2020,3,Customers,Total,7016.0,net_metering2020.xlsx,E-861M
+2020,4,Capacity MW,Residential,36.714,net_metering2020.xlsx,E-861M
+2020,4,Capacity MW,Commercial,34.297,net_metering2020.xlsx,E-861M
+2020,4,Capacity MW,Total,71.011,net_metering2020.xlsx,E-861M
+2020,4,Customers,Residential,6633.0,net_metering2020.xlsx,E-861M
+2020,4,Customers,Commercial,514.0,net_metering2020.xlsx,E-861M
+2020,4,Customers,Total,7147.0,net_metering2020.xlsx,E-861M
+2020,5,Capacity MW,Residential,37.512,net_metering2020.xlsx,E-861M
+2020,5,Capacity MW,Commercial,34.462,net_metering2020.xlsx,E-861M
+2020,5,Capacity MW,Total,71.974,net_metering2020.xlsx,E-861M
+2020,5,Customers,Residential,6751.0,net_metering2020.xlsx,E-861M
+2020,5,Customers,Commercial,519.0,net_metering2020.xlsx,E-861M
+2020,5,Customers,Total,7270.0,net_metering2020.xlsx,E-861M
+2020,6,Capacity MW,Residential,38.2,net_metering2020.xlsx,E-861M
+2020,6,Capacity MW,Commercial,35.381,net_metering2020.xlsx,E-861M
+2020,6,Capacity MW,Total,73.581,net_metering2020.xlsx,E-861M
+2020,6,Customers,Residential,6853.0,net_metering2020.xlsx,E-861M
+2020,6,Customers,Commercial,527.0,net_metering2020.xlsx,E-861M
+2020,6,Customers,Total,7380.0,net_metering2020.xlsx,E-861M
+2020,7,Capacity MW,Residential,39.682,net_metering2020.xlsx,E-861M
+2020,7,Capacity MW,Commercial,35.597,net_metering2020.xlsx,E-861M
+2020,7,Capacity MW,Total,75.279,net_metering2020.xlsx,E-861M
+2020,7,Customers,Residential,7074.0,net_metering2020.xlsx,E-861M
+2020,7,Customers,Commercial,536.0,net_metering2020.xlsx,E-861M
+2020,7,Customers,Total,7610.0,net_metering2020.xlsx,E-861M
+2020,8,Capacity MW,Residential,40.928,net_metering2020.xlsx,E-861M
+2020,8,Capacity MW,Commercial,35.843,net_metering2020.xlsx,E-861M
+2020,8,Capacity MW,Total,76.771,net_metering2020.xlsx,E-861M
+2020,8,Customers,Residential,7286.0,net_metering2020.xlsx,E-861M
+2020,8,Customers,Commercial,563.0,net_metering2020.xlsx,E-861M
+2020,8,Customers,Total,7849.0,net_metering2020.xlsx,E-861M
+2020,9,Capacity MW,Residential,42.103,net_metering2020.xlsx,E-861M
+2020,9,Capacity MW,Commercial,36.186,net_metering2020.xlsx,E-861M
+2020,9,Capacity MW,Total,78.289,net_metering2020.xlsx,E-861M
+2020,9,Customers,Residential,7497.0,net_metering2020.xlsx,E-861M
+2020,9,Customers,Commercial,548.0,net_metering2020.xlsx,E-861M
+2020,9,Customers,Total,8045.0,net_metering2020.xlsx,E-861M
+2020,10,Capacity MW,Residential,43.645,net_metering2020.xlsx,E-861M
+2020,10,Capacity MW,Commercial,36.678,net_metering2020.xlsx,E-861M
+2020,10,Capacity MW,Total,80.323,net_metering2020.xlsx,E-861M
+2020,10,Customers,Residential,7746.0,net_metering2020.xlsx,E-861M
+2020,10,Customers,Commercial,556.0,net_metering2020.xlsx,E-861M
+2020,10,Customers,Total,8302.0,net_metering2020.xlsx,E-861M
+2020,11,Capacity MW,Residential,45.056,net_metering2020.xlsx,E-861M
+2020,11,Capacity MW,Commercial,37.32,net_metering2020.xlsx,E-861M
+2020,11,Capacity MW,Total,82.376,net_metering2020.xlsx,E-861M
+2020,11,Customers,Residential,7963.0,net_metering2020.xlsx,E-861M
+2020,11,Customers,Commercial,559.0,net_metering2020.xlsx,E-861M
+2020,11,Customers,Total,8522.0,net_metering2020.xlsx,E-861M
+2020,12,Capacity MW,Residential,46.376,net_metering2020.xlsx,E-861M
+2020,12,Capacity MW,Commercial,37.154,net_metering2020.xlsx,E-861M
+2020,12,Capacity MW,Total,83.53,net_metering2020.xlsx,E-861M
+2020,12,Customers,Residential,8178.0,net_metering2020.xlsx,E-861M
+2020,12,Customers,Commercial,560.0,net_metering2020.xlsx,E-861M
+2020,12,Customers,Total,8738.0,net_metering2020.xlsx,E-861M
+2022,1,Capacity MW,Residential,61.803,net_metering2022.xlsx,E-861M
+2022,1,Capacity MW,Commercial,43.02,net_metering2022.xlsx,E-861M
+2022,1,Capacity MW,Total,104.823,net_metering2022.xlsx,E-861M
+2022,1,Customers,Residential,10490.0,net_metering2022.xlsx,E-861M
+2022,1,Customers,Commercial,643.0,net_metering2022.xlsx,E-861M
+2022,1,Customers,Total,11133.0,net_metering2022.xlsx,E-861M
+2022,2,Capacity MW,Residential,62.663,net_metering2022.xlsx,E-861M
+2022,2,Capacity MW,Commercial,43.975,net_metering2022.xlsx,E-861M
+2022,2,Capacity MW,Total,106.638,net_metering2022.xlsx,E-861M
+2022,2,Customers,Residential,10614.0,net_metering2022.xlsx,E-861M
+2022,2,Customers,Commercial,650.0,net_metering2022.xlsx,E-861M
+2022,2,Customers,Total,11264.0,net_metering2022.xlsx,E-861M
+2022,3,Capacity MW,Residential,63.61,net_metering2022.xlsx,E-861M
+2022,3,Capacity MW,Commercial,44.133,net_metering2022.xlsx,E-861M
+2022,3,Capacity MW,Total,107.743,net_metering2022.xlsx,E-861M
+2022,3,Customers,Residential,10748.0,net_metering2022.xlsx,E-861M
+2022,3,Customers,Commercial,653.0,net_metering2022.xlsx,E-861M
+2022,3,Customers,Total,11401.0,net_metering2022.xlsx,E-861M
+2022,4,Capacity MW,Residential,64.549,net_metering2022.xlsx,E-861M
+2022,4,Capacity MW,Commercial,44.271,net_metering2022.xlsx,E-861M
+2022,4,Capacity MW,Total,108.82,net_metering2022.xlsx,E-861M
+2022,4,Customers,Residential,10884.0,net_metering2022.xlsx,E-861M
+2022,4,Customers,Commercial,656.0,net_metering2022.xlsx,E-861M
+2022,4,Customers,Total,11540.0,net_metering2022.xlsx,E-861M
+2022,5,Capacity MW,Residential,65.697,net_metering2022.xlsx,E-861M
+2022,5,Capacity MW,Commercial,44.359,net_metering2022.xlsx,E-861M
+2022,5,Capacity MW,Total,110.056,net_metering2022.xlsx,E-861M
+2022,5,Customers,Residential,11086.0,net_metering2022.xlsx,E-861M
+2022,5,Customers,Commercial,660.0,net_metering2022.xlsx,E-861M
+2022,5,Customers,Total,11746.0,net_metering2022.xlsx,E-861M
+2022,6,Capacity MW,Residential,66.852,net_metering2022.xlsx,E-861M
+2022,6,Capacity MW,Commercial,44.638,net_metering2022.xlsx,E-861M
+2022,6,Capacity MW,Total,111.49,net_metering2022.xlsx,E-861M
+2022,6,Customers,Residential,11261.0,net_metering2022.xlsx,E-861M
+2022,6,Customers,Commercial,663.0,net_metering2022.xlsx,E-861M
+2022,6,Customers,Total,11924.0,net_metering2022.xlsx,E-861M
+2022,7,Capacity MW,Residential,67.824,net_metering2022.xlsx,E-861M
+2022,7,Capacity MW,Commercial,44.765,net_metering2022.xlsx,E-861M
+2022,7,Capacity MW,Total,112.589,net_metering2022.xlsx,E-861M
+2022,7,Customers,Residential,11427.0,net_metering2022.xlsx,E-861M
+2022,7,Customers,Commercial,667.0,net_metering2022.xlsx,E-861M
+2022,7,Customers,Total,12094.0,net_metering2022.xlsx,E-861M
+2022,8,Capacity MW,Residential,69.955,net_metering2022.xlsx,E-861M
+2022,8,Capacity MW,Commercial,45.056,net_metering2022.xlsx,E-861M
+2022,8,Capacity MW,Total,115.011,net_metering2022.xlsx,E-861M
+2022,8,Customers,Residential,11601.0,net_metering2022.xlsx,E-861M
+2022,8,Customers,Commercial,671.0,net_metering2022.xlsx,E-861M
+2022,8,Customers,Total,12272.0,net_metering2022.xlsx,E-861M
+2022,9,Capacity MW,Residential,70.866,net_metering2022.xlsx,E-861M
+2022,9,Capacity MW,Commercial,45.199,net_metering2022.xlsx,E-861M
+2022,9,Capacity MW,Total,116.065,net_metering2022.xlsx,E-861M
+2022,9,Customers,Residential,11754.0,net_metering2022.xlsx,E-861M
+2022,9,Customers,Commercial,676.0,net_metering2022.xlsx,E-861M
+2022,9,Customers,Total,12430.0,net_metering2022.xlsx,E-861M
+2022,10,Capacity MW,Residential,72.486,net_metering2022.xlsx,E-861M
+2022,10,Capacity MW,Commercial,46.001,net_metering2022.xlsx,E-861M
+2022,10,Capacity MW,Total,118.487,net_metering2022.xlsx,E-861M
+2022,10,Customers,Residential,12220.0,net_metering2022.xlsx,E-861M
+2022,10,Customers,Commercial,680.0,net_metering2022.xlsx,E-861M
+2022,10,Customers,Total,12900.0,net_metering2022.xlsx,E-861M
+2022,11,Capacity MW,Residential,73.233,net_metering2022.xlsx,E-861M
+2022,11,Capacity MW,Commercial,45.456,net_metering2022.xlsx,E-861M
+2022,11,Capacity MW,Total,118.689,net_metering2022.xlsx,E-861M
+2022,11,Customers,Residential,12120.0,net_metering2022.xlsx,E-861M
+2022,11,Customers,Commercial,678.0,net_metering2022.xlsx,E-861M
+2022,11,Customers,Total,12798.0,net_metering2022.xlsx,E-861M
+2022,12,Capacity MW,Residential,74.246,net_metering2022.xlsx,E-861M
+2022,12,Capacity MW,Commercial,45.817,net_metering2022.xlsx,E-861M
+2022,12,Capacity MW,Total,120.063,net_metering2022.xlsx,E-861M
+2022,12,Customers,Residential,12273.0,net_metering2022.xlsx,E-861M
+2022,12,Customers,Commercial,681.0,net_metering2022.xlsx,E-861M
+2022,12,Customers,Total,12954.0,net_metering2022.xlsx,E-861M
+2023,12,Capacity MW,Residential,91.286,net_metering2023.xlsx,E-861M
+2023,12,Capacity MW,Commercial,53.631,net_metering2023.xlsx,E-861M
+2023,12,Capacity MW,Total,144.917,net_metering2023.xlsx,E-861M
+2023,11,Capacity MW,Residential,89.978,net_metering2023.xlsx,E-861M
+2023,11,Capacity MW,Commercial,51.207,net_metering2023.xlsx,E-861M
+2023,11,Capacity MW,Total,141.185,net_metering2023.xlsx,E-861M
+2023,10,Capacity MW,Residential,88.268,net_metering2023.xlsx,E-861M
+2023,10,Capacity MW,Commercial,50.298,net_metering2023.xlsx,E-861M
+2023,10,Capacity MW,Total,138.566,net_metering2023.xlsx,E-861M
+2023,9,Capacity MW,Residential,86.68,net_metering2023.xlsx,E-861M
+2023,9,Capacity MW,Commercial,49.86,net_metering2023.xlsx,E-861M
+2023,9,Capacity MW,Industrial,0.0,net_metering2023.xlsx,E-861M
+2023,9,Capacity MW,Transportation,0.0,net_metering2023.xlsx,E-861M
+2023,9,Capacity MW,Total,136.54,net_metering2023.xlsx,E-861M
+2023,8,Capacity MW,Residential,84.945,net_metering2023.xlsx,E-861M
+2023,8,Capacity MW,Commercial,49.253,net_metering2023.xlsx,E-861M
+2023,8,Capacity MW,Total,134.198,net_metering2023.xlsx,E-861M
+2023,7,Capacity MW,Residential,82.744,net_metering2023.xlsx,E-861M
+2023,7,Capacity MW,Commercial,48.311,net_metering2023.xlsx,E-861M
+2023,7,Capacity MW,Total,131.055,net_metering2023.xlsx,E-861M
+2023,6,Capacity MW,Residential,81.51,net_metering2023.xlsx,E-861M
+2023,6,Capacity MW,Commercial,47.888,net_metering2023.xlsx,E-861M
+2023,6,Capacity MW,Total,129.398,net_metering2023.xlsx,E-861M
+2023,5,Capacity MW,Residential,80.042,net_metering2023.xlsx,E-861M
+2023,5,Capacity MW,Commercial,47.551,net_metering2023.xlsx,E-861M
+2023,5,Capacity MW,Total,127.593,net_metering2023.xlsx,E-861M
+2023,4,Capacity MW,Residential,78.813,net_metering2023.xlsx,E-861M
+2023,4,Capacity MW,Commercial,47.461,net_metering2023.xlsx,E-861M
+2023,4,Capacity MW,Total,126.274,net_metering2023.xlsx,E-861M
+2023,3,Capacity MW,Residential,77.62,net_metering2023.xlsx,E-861M
+2023,3,Capacity MW,Commercial,47.839,net_metering2023.xlsx,E-861M
+2023,3,Capacity MW,Total,125.459,net_metering2023.xlsx,E-861M
+2023,2,Capacity MW,Residential,76.137,net_metering2023.xlsx,E-861M
+2023,2,Capacity MW,Commercial,46.833,net_metering2023.xlsx,E-861M
+2023,2,Capacity MW,Total,122.97,net_metering2023.xlsx,E-861M
+2023,1,Capacity MW,Residential,75.105,net_metering2023.xlsx,E-861M
+2023,1,Capacity MW,Commercial,46.24,net_metering2023.xlsx,E-861M
+2023,1,Capacity MW,Total,121.345,net_metering2023.xlsx,E-861M
+2025,12,Capacity MW,Residential,141.148,net_metering2025.xlsx,E-861M
+2025,12,Capacity MW,Commercial,66.751,net_metering2025.xlsx,E-861M
+2025,12,Capacity MW,Total,207.899,net_metering2025.xlsx,E-861M
+2025,12,Customers,Residential,21479.0,net_metering2025.xlsx,E-861M
+2025,12,Customers,Commercial,1052.0,net_metering2025.xlsx,E-861M
+2025,12,Customers,Total,22531.0,net_metering2025.xlsx,E-861M
+2025,11,Capacity MW,Residential,139.105,net_metering2025.xlsx,E-861M
+2025,11,Capacity MW,Commercial,66.557,net_metering2025.xlsx,E-861M
+2025,11,Capacity MW,Total,205.662,net_metering2025.xlsx,E-861M
+2025,11,Customers,Residential,21188.0,net_metering2025.xlsx,E-861M
+2025,11,Customers,Commercial,1041.0,net_metering2025.xlsx,E-861M
+2025,11,Customers,Total,22229.0,net_metering2025.xlsx,E-861M
+2025,10,Capacity MW,Residential,134.742,net_metering2025.xlsx,E-861M
+2025,10,Capacity MW,Commercial,66.08,net_metering2025.xlsx,E-861M
+2025,10,Capacity MW,Total,200.822,net_metering2025.xlsx,E-861M
+2025,10,Customers,Residential,20611.0,net_metering2025.xlsx,E-861M
+2025,10,Customers,Commercial,1019.0,net_metering2025.xlsx,E-861M
+2025,10,Customers,Total,21630.0,net_metering2025.xlsx,E-861M
+2025,9,Capacity MW,Residential,129.93,net_metering2025.xlsx,E-861M
+2025,9,Capacity MW,Commercial,65.451,net_metering2025.xlsx,E-861M
+2025,9,Capacity MW,Total,195.381,net_metering2025.xlsx,E-861M
+2025,9,Customers,Residential,20004.0,net_metering2025.xlsx,E-861M
+2025,9,Customers,Commercial,1000.0,net_metering2025.xlsx,E-861M
+2025,9,Customers,Total,21004.0,net_metering2025.xlsx,E-861M
+2025,8,Capacity MW,Residential,125.058,net_metering2025.xlsx,E-861M
+2025,8,Capacity MW,Commercial,64.562,net_metering2025.xlsx,E-861M
+2025,8,Capacity MW,Total,189.62,net_metering2025.xlsx,E-861M
+2025,8,Customers,Residential,19365.0,net_metering2025.xlsx,E-861M
+2025,8,Customers,Commercial,977.0,net_metering2025.xlsx,E-861M
+2025,8,Customers,Total,20342.0,net_metering2025.xlsx,E-861M
+2025,7,Capacity MW,Residential,123.741,net_metering2025.xlsx,E-861M
+2025,7,Capacity MW,Commercial,63.941,net_metering2025.xlsx,E-861M
+2025,7,Capacity MW,Total,187.682,net_metering2025.xlsx,E-861M
+2025,7,Customers,Residential,19308.0,net_metering2025.xlsx,E-861M
+2025,7,Customers,Commercial,970.0,net_metering2025.xlsx,E-861M
+2025,7,Customers,Total,20278.0,net_metering2025.xlsx,E-861M
+2025,6,Capacity MW,Residential,122.496,net_metering2025.xlsx,E-861M
+2025,6,Capacity MW,Commercial,64.079,net_metering2025.xlsx,E-861M
+2025,6,Capacity MW,Total,186.575,net_metering2025.xlsx,E-861M
+2025,6,Customers,Residential,19142.0,net_metering2025.xlsx,E-861M
+2025,6,Customers,Commercial,965.0,net_metering2025.xlsx,E-861M
+2025,6,Customers,Total,20107.0,net_metering2025.xlsx,E-861M
+2025,5,Capacity MW,Residential,135.856,net_metering2025.xlsx,E-861M
+2025,5,Capacity MW,Commercial,65.847,net_metering2025.xlsx,E-861M
+2025,5,Capacity MW,Total,201.703,net_metering2025.xlsx,E-861M
+2025,5,Customers,Residential,20567.0,net_metering2025.xlsx,E-861M
+2025,5,Customers,Commercial,1023.0,net_metering2025.xlsx,E-861M
+2025,5,Customers,Total,21590.0,net_metering2025.xlsx,E-861M
+2025,4,Capacity MW,Residential,135.025,net_metering2025.xlsx,E-861M
+2025,4,Capacity MW,Commercial,65.696,net_metering2025.xlsx,E-861M
+2025,4,Capacity MW,Total,200.721,net_metering2025.xlsx,E-861M
+2025,4,Customers,Residential,20435.0,net_metering2025.xlsx,E-861M
+2025,4,Customers,Commercial,1019.0,net_metering2025.xlsx,E-861M
+2025,4,Customers,Total,21454.0,net_metering2025.xlsx,E-861M
+2025,3,Capacity MW,Residential,134.227,net_metering2025.xlsx,E-861M
+2025,3,Capacity MW,Commercial,65.585,net_metering2025.xlsx,E-861M
+2025,3,Capacity MW,Total,199.812,net_metering2025.xlsx,E-861M
+2025,3,Customers,Residential,20311.0,net_metering2025.xlsx,E-861M
+2025,3,Customers,Commercial,1013.0,net_metering2025.xlsx,E-861M
+2025,3,Customers,Total,21324.0,net_metering2025.xlsx,E-861M
+2025,2,Capacity MW,Residential,133.483,net_metering2025.xlsx,E-861M
+2025,2,Capacity MW,Commercial,65.447,net_metering2025.xlsx,E-861M
+2025,2,Capacity MW,Total,198.93,net_metering2025.xlsx,E-861M
+2025,2,Customers,Residential,20189.0,net_metering2025.xlsx,E-861M
+2025,2,Customers,Commercial,1007.0,net_metering2025.xlsx,E-861M
+2025,2,Customers,Total,21196.0,net_metering2025.xlsx,E-861M
+2025,1,Capacity MW,Residential,132.77,net_metering2025.xlsx,E-861M
+2025,1,Capacity MW,Commercial,65.329,net_metering2025.xlsx,E-861M
+2025,1,Capacity MW,Total,198.099,net_metering2025.xlsx,E-861M
+2025,1,Customers,Residential,20075.0,net_metering2025.xlsx,E-861M
+2025,1,Customers,Commercial,1002.0,net_metering2025.xlsx,E-861M
+2025,1,Customers,Total,21077.0,net_metering2025.xlsx,E-861M
+2026,10,Capacity MW,Residential,154.84,net_metering2026.xlsx,E-861M
+2026,10,Capacity MW,Commercial,71.004,net_metering2026.xlsx,E-861M
+2026,10,Capacity MW,Total,225.844,net_metering2026.xlsx,E-861M
+2026,10,Customers,Residential,23016.0,net_metering2026.xlsx,E-861M
+2026,10,Customers,Commercial,1149.0,net_metering2026.xlsx,E-861M
+2026,10,Customers,Total,24165.0,net_metering2026.xlsx,E-861M
+2026,9,Capacity MW,Residential,153.573,net_metering2026.xlsx,E-861M
+2026,9,Capacity MW,Commercial,70.329,net_metering2026.xlsx,E-861M
+2026,9,Capacity MW,Total,223.902,net_metering2026.xlsx,E-861M
+2026,9,Customers,Residential,22877.0,net_metering2026.xlsx,E-861M
+2026,9,Customers,Commercial,1126.0,net_metering2026.xlsx,E-861M
+2026,9,Customers,Total,24003.0,net_metering2026.xlsx,E-861M
+2026,8,Capacity MW,Residential,153.767,net_metering2026.xlsx,E-861M
+2026,8,Capacity MW,Commercial,70.335,net_metering2026.xlsx,E-861M
+2026,8,Capacity MW,Total,224.102,net_metering2026.xlsx,E-861M
+2026,8,Customers,Residential,23028.0,net_metering2026.xlsx,E-861M
+2026,8,Customers,Commercial,1134.0,net_metering2026.xlsx,E-861M
+2026,8,Customers,Total,24162.0,net_metering2026.xlsx,E-861M
+2026,7,Capacity MW,Residential,149.208,net_metering2026.xlsx,E-861M
+2026,7,Capacity MW,Commercial,69.381,net_metering2026.xlsx,E-861M
+2026,7,Capacity MW,Total,218.589,net_metering2026.xlsx,E-861M
+2026,7,Customers,Residential,22340.0,net_metering2026.xlsx,E-861M
+2026,7,Customers,Commercial,1108.0,net_metering2026.xlsx,E-861M
+2026,7,Customers,Total,23448.0,net_metering2026.xlsx,E-861M
+2026,6,Capacity MW,Residential,149.208,net_metering2026.xlsx,E-861M
+2026,6,Capacity MW,Commercial,69.381,net_metering2026.xlsx,E-861M
+2026,6,Capacity MW,Total,218.589,net_metering2026.xlsx,E-861M
+2026,6,Customers,Residential,22340.0,net_metering2026.xlsx,E-861M
+2026,6,Customers,Commercial,1108.0,net_metering2026.xlsx,E-861M
+2026,6,Customers,Total,23448.0,net_metering2026.xlsx,E-861M
+2026,5,Capacity MW,Residential,150.03,net_metering2026.xlsx,E-861M
+2026,5,Capacity MW,Commercial,69.661,net_metering2026.xlsx,E-861M
+2026,5,Capacity MW,Total,219.691,net_metering2026.xlsx,E-861M
+2026,5,Customers,Residential,22488.0,net_metering2026.xlsx,E-861M
+2026,5,Customers,Commercial,1111.0,net_metering2026.xlsx,E-861M
+2026,5,Customers,Total,23599.0,net_metering2026.xlsx,E-861M
+2026,4,Capacity MW,Residential,147.784,net_metering2026.xlsx,E-861M
+2026,4,Capacity MW,Commercial,68.691,net_metering2026.xlsx,E-861M
+2026,4,Capacity MW,Total,216.475,net_metering2026.xlsx,E-861M
+2026,4,Customers,Residential,22299.0,net_metering2026.xlsx,E-861M
+2026,4,Customers,Commercial,1100.0,net_metering2026.xlsx,E-861M
+2026,4,Customers,Total,23399.0,net_metering2026.xlsx,E-861M
+2026,3,Capacity MW,Residential,147.784,net_metering2026.xlsx,E-861M
+2026,3,Capacity MW,Commercial,68.691,net_metering2026.xlsx,E-861M
+2026,3,Capacity MW,Total,216.475,net_metering2026.xlsx,E-861M
+2026,3,Customers,Residential,22299.0,net_metering2026.xlsx,E-861M
+2026,3,Customers,Commercial,1100.0,net_metering2026.xlsx,E-861M
+2026,3,Customers,Total,23399.0,net_metering2026.xlsx,E-861M
+2026,2,Capacity MW,Residential,146.482,net_metering2026.xlsx,E-861M
+2026,2,Capacity MW,Commercial,68.36,net_metering2026.xlsx,E-861M
+2026,2,Capacity MW,Total,214.842,net_metering2026.xlsx,E-861M
+2026,2,Customers,Residential,22129.0,net_metering2026.xlsx,E-861M
+2026,2,Customers,Commercial,1087.0,net_metering2026.xlsx,E-861M
+2026,2,Customers,Total,23216.0,net_metering2026.xlsx,E-861M
+2026,1,Capacity MW,Residential,144.874,net_metering2026.xlsx,E-861M
+2026,1,Capacity MW,Commercial,67.61,net_metering2026.xlsx,E-861M
+2026,1,Capacity MW,Total,212.484,net_metering2026.xlsx,E-861M
+2026,1,Customers,Residential,21939.0,net_metering2026.xlsx,E-861M
+2026,1,Customers,Commercial,1070.0,net_metering2026.xlsx,E-861M
+2026,1,Customers,Total,23009.0,net_metering2026.xlsx,E-861M
+2021,1,Capacity MW,Residential,47.623,net_metering_2021.xlsx,E-861M
+2021,1,Capacity MW,Commercial,37.827,net_metering_2021.xlsx,E-861M
+2021,1,Capacity MW,Total,85.45,net_metering_2021.xlsx,E-861M
+2021,1,Customers,Residential,8350.0,net_metering_2021.xlsx,E-861M
+2021,1,Customers,Commercial,574.0,net_metering_2021.xlsx,E-861M
+2021,1,Customers,Total,8924.0,net_metering_2021.xlsx,E-861M
+2021,2,Capacity MW,Residential,49.965,net_metering_2021.xlsx,E-861M
+2021,2,Capacity MW,Commercial,37.803,net_metering_2021.xlsx,E-861M
+2021,2,Capacity MW,Total,87.768,net_metering_2021.xlsx,E-861M
+2021,2,Customers,Residential,8573.0,net_metering_2021.xlsx,E-861M
+2021,2,Customers,Commercial,574.0,net_metering_2021.xlsx,E-861M
+2021,2,Customers,Total,9147.0,net_metering_2021.xlsx,E-861M
+2021,3,Capacity MW,Residential,50.072,net_metering_2021.xlsx,E-861M
+2021,3,Capacity MW,Commercial,38.398,net_metering_2021.xlsx,E-861M
+2021,3,Capacity MW,Total,88.47,net_metering_2021.xlsx,E-861M
+2021,3,Customers,Residential,8728.0,net_metering_2021.xlsx,E-861M
+2021,3,Customers,Commercial,582.0,net_metering_2021.xlsx,E-861M
+2021,3,Customers,Total,9310.0,net_metering_2021.xlsx,E-861M
+2021,4,Capacity MW,Residential,51.195,net_metering_2021.xlsx,E-861M
+2021,4,Capacity MW,Commercial,38.612,net_metering_2021.xlsx,E-861M
+2021,4,Capacity MW,Total,89.807,net_metering_2021.xlsx,E-861M
+2021,4,Customers,Residential,8899.0,net_metering_2021.xlsx,E-861M
+2021,4,Customers,Commercial,586.0,net_metering_2021.xlsx,E-861M
+2021,4,Customers,Total,9485.0,net_metering_2021.xlsx,E-861M
+2021,5,Capacity MW,Residential,52.274,net_metering_2021.xlsx,E-861M
+2021,5,Capacity MW,Commercial,38.952,net_metering_2021.xlsx,E-861M
+2021,5,Capacity MW,Total,91.226,net_metering_2021.xlsx,E-861M
+2021,5,Customers,Residential,9065.0,net_metering_2021.xlsx,E-861M
+2021,5,Customers,Commercial,591.0,net_metering_2021.xlsx,E-861M
+2021,5,Customers,Total,9656.0,net_metering_2021.xlsx,E-861M
+2021,6,Capacity MW,Residential,53.873,net_metering_2021.xlsx,E-861M
+2021,6,Capacity MW,Commercial,39.409,net_metering_2021.xlsx,E-861M
+2021,6,Capacity MW,Total,93.282,net_metering_2021.xlsx,E-861M
+2021,6,Customers,Residential,9282.0,net_metering_2021.xlsx,E-861M
+2021,6,Customers,Commercial,596.0,net_metering_2021.xlsx,E-861M
+2021,6,Customers,Total,9878.0,net_metering_2021.xlsx,E-861M
+2021,7,Capacity MW,Residential,55.344,net_metering_2021.xlsx,E-861M
+2021,7,Capacity MW,Commercial,39.732,net_metering_2021.xlsx,E-861M
+2021,7,Capacity MW,Total,95.076,net_metering_2021.xlsx,E-861M
+2021,7,Customers,Residential,9477.0,net_metering_2021.xlsx,E-861M
+2021,7,Customers,Commercial,604.0,net_metering_2021.xlsx,E-861M
+2021,7,Customers,Total,10081.0,net_metering_2021.xlsx,E-861M
+2021,8,Capacity MW,Residential,57.505,net_metering_2021.xlsx,E-861M
+2021,8,Capacity MW,Commercial,40.44,net_metering_2021.xlsx,E-861M
+2021,8,Capacity MW,Total,97.945,net_metering_2021.xlsx,E-861M
+2021,8,Customers,Residential,9914.0,net_metering_2021.xlsx,E-861M
+2021,8,Customers,Commercial,608.0,net_metering_2021.xlsx,E-861M
+2021,8,Customers,Total,10522.0,net_metering_2021.xlsx,E-861M
+2021,9,Capacity MW,Residential,56.95,net_metering_2021.xlsx,E-861M
+2021,9,Capacity MW,Commercial,40.44,net_metering_2021.xlsx,E-861M
+2021,9,Capacity MW,Total,97.39,net_metering_2021.xlsx,E-861M
+2021,9,Customers,Residential,9691.0,net_metering_2021.xlsx,E-861M
+2021,9,Customers,Commercial,608.0,net_metering_2021.xlsx,E-861M
+2021,9,Customers,Total,10299.0,net_metering_2021.xlsx,E-861M
+2021,10,Capacity MW,Residential,59.012,net_metering_2021.xlsx,E-861M
+2021,10,Capacity MW,Commercial,41.414,net_metering_2021.xlsx,E-861M
+2021,10,Capacity MW,Total,100.426,net_metering_2021.xlsx,E-861M
+2021,10,Customers,Residential,10024.0,net_metering_2021.xlsx,E-861M
+2021,10,Customers,Commercial,623.0,net_metering_2021.xlsx,E-861M
+2021,10,Customers,Total,10647.0,net_metering_2021.xlsx,E-861M
+2021,11,Capacity MW,Residential,59.906,net_metering_2021.xlsx,E-861M
+2021,11,Capacity MW,Commercial,41.648,net_metering_2021.xlsx,E-861M
+2021,11,Capacity MW,Total,101.554,net_metering_2021.xlsx,E-861M
+2021,11,Customers,Residential,10184.0,net_metering_2021.xlsx,E-861M
+2021,11,Customers,Commercial,625.0,net_metering_2021.xlsx,E-861M
+2021,11,Customers,Total,10809.0,net_metering_2021.xlsx,E-861M
+2021,12,Capacity MW,Residential,60.77,net_metering_2021.xlsx,E-861M
+2021,12,Capacity MW,Commercial,42.487,net_metering_2021.xlsx,E-861M
+2021,12,Capacity MW,Total,103.257,net_metering_2021.xlsx,E-861M
+2021,12,Customers,Residential,10332.0,net_metering_2021.xlsx,E-861M
+2021,12,Customers,Commercial,637.0,net_metering_2021.xlsx,E-861M
+2021,12,Customers,Total,10969.0,net_metering_2021.xlsx,E-861M
+2024,12,Capacity MW,Residential,112.902,net_metering_2024.xlsx,E-861M
+2024,12,Capacity MW,Commercial,60.566,net_metering_2024.xlsx,E-861M
+2024,12,Capacity MW,Total,173.468,net_metering_2024.xlsx,E-861M
+2024,12,Customers,Residential,17780.0,net_metering_2024.xlsx,E-861M
+2024,12,Customers,Commercial,883.0,net_metering_2024.xlsx,E-861M
+2024,12,Customers,Total,18663.0,net_metering_2024.xlsx,E-861M
+2024,11,Capacity MW,Residential,111.271,net_metering_2024.xlsx,E-861M
+2024,11,Capacity MW,Commercial,60.265,net_metering_2024.xlsx,E-861M
+2024,11,Capacity MW,Industrial,0.0,net_metering_2024.xlsx,E-861M
+2024,11,Capacity MW,Transportation,0.0,net_metering_2024.xlsx,E-861M
+2024,11,Capacity MW,Total,171.536,net_metering_2024.xlsx,E-861M
+2024,11,Customers,Residential,17559.0,net_metering_2024.xlsx,E-861M
+2024,11,Customers,Commercial,877.0,net_metering_2024.xlsx,E-861M
+2024,11,Customers,Industrial,0.0,net_metering_2024.xlsx,E-861M
+2024,11,Customers,Transportation,0.0,net_metering_2024.xlsx,E-861M
+2024,11,Customers,Total,18436.0,net_metering_2024.xlsx,E-861M
+2024,10,Capacity MW,Residential,108.679,net_metering_2024.xlsx,E-861M
+2024,10,Capacity MW,Commercial,59.486,net_metering_2024.xlsx,E-861M
+2024,10,Capacity MW,Total,168.165,net_metering_2024.xlsx,E-861M
+2024,10,Customers,Residential,17205.0,net_metering_2024.xlsx,E-861M
+2024,10,Customers,Commercial,865.0,net_metering_2024.xlsx,E-861M
+2024,10,Customers,Total,18070.0,net_metering_2024.xlsx,E-861M
+2024,9,Capacity MW,Residential,106.093,net_metering_2024.xlsx,E-861M
+2024,9,Capacity MW,Commercial,58.174,net_metering_2024.xlsx,E-861M
+2024,9,Capacity MW,Total,164.267,net_metering_2024.xlsx,E-861M
+2024,9,Customers,Residential,16881.0,net_metering_2024.xlsx,E-861M
+2024,9,Customers,Commercial,854.0,net_metering_2024.xlsx,E-861M
+2024,9,Customers,Total,17735.0,net_metering_2024.xlsx,E-861M
+2024,8,Capacity MW,Residential,104.367,net_metering_2024.xlsx,E-861M
+2024,8,Capacity MW,Commercial,58.002,net_metering_2024.xlsx,E-861M
+2024,8,Capacity MW,Total,162.369,net_metering_2024.xlsx,E-861M
+2024,8,Customers,Residential,16631.0,net_metering_2024.xlsx,E-861M
+2024,8,Customers,Commercial,846.0,net_metering_2024.xlsx,E-861M
+2024,8,Customers,Total,17477.0,net_metering_2024.xlsx,E-861M
+2024,7,Capacity MW,Residential,102.411,net_metering_2024.xlsx,E-861M
+2024,7,Capacity MW,Commercial,57.802,net_metering_2024.xlsx,E-861M
+2024,7,Capacity MW,Total,160.213,net_metering_2024.xlsx,E-861M
+2024,7,Customers,Residential,16339.0,net_metering_2024.xlsx,E-861M
+2024,7,Customers,Commercial,836.0,net_metering_2024.xlsx,E-861M
+2024,7,Customers,Total,17175.0,net_metering_2024.xlsx,E-861M
+2024,6,Capacity MW,Residential,101.097,net_metering_2024.xlsx,E-861M
+2024,6,Capacity MW,Commercial,57.285,net_metering_2024.xlsx,E-861M
+2024,6,Capacity MW,Total,158.382,net_metering_2024.xlsx,E-861M
+2024,6,Customers,Residential,16146.0,net_metering_2024.xlsx,E-861M
+2024,6,Customers,Commercial,822.0,net_metering_2024.xlsx,E-861M
+2024,6,Customers,Total,16968.0,net_metering_2024.xlsx,E-861M
+2024,5,Capacity MW,Residential,99.657,net_metering_2024.xlsx,E-861M
+2024,5,Capacity MW,Commercial,57.106,net_metering_2024.xlsx,E-861M
+2024,5,Capacity MW,Total,156.763,net_metering_2024.xlsx,E-861M
+2024,5,Customers,Residential,15926.0,net_metering_2024.xlsx,E-861M
+2024,5,Customers,Commercial,823.0,net_metering_2024.xlsx,E-861M
+2024,5,Customers,Total,16749.0,net_metering_2024.xlsx,E-861M
+2024,4,Capacity MW,Residential,98.049,net_metering_2024.xlsx,E-861M
+2024,4,Capacity MW,Commercial,56.328,net_metering_2024.xlsx,E-861M
+2024,4,Capacity MW,Total,154.377,net_metering_2024.xlsx,E-861M
+2024,4,Customers,Residential,15678.0,net_metering_2024.xlsx,E-861M
+2024,4,Customers,Commercial,809.0,net_metering_2024.xlsx,E-861M
+2024,4,Customers,Total,16487.0,net_metering_2024.xlsx,E-861M
+2024,3,Capacity MW,Residential,95.431,net_metering_2024.xlsx,E-861M
+2024,3,Capacity MW,Commercial,55.937,net_metering_2024.xlsx,E-861M
+2024,3,Capacity MW,Total,151.368,net_metering_2024.xlsx,E-861M
+2024,3,Customers,Residential,15342.0,net_metering_2024.xlsx,E-861M
+2024,3,Customers,Commercial,804.0,net_metering_2024.xlsx,E-861M
+2024,3,Customers,Total,16146.0,net_metering_2024.xlsx,E-861M
+2024,2,Capacity MW,Residential,94.012,net_metering_2024.xlsx,E-861M
+2024,2,Capacity MW,Commercial,54.92,net_metering_2024.xlsx,E-861M
+2024,2,Capacity MW,Total,148.932,net_metering_2024.xlsx,E-861M
+2024,2,Customers,Residential,15163.0,net_metering_2024.xlsx,E-861M
+2024,2,Customers,Commercial,793.0,net_metering_2024.xlsx,E-861M
+2024,2,Customers,Total,15956.0,net_metering_2024.xlsx,E-861M
+2024,1,Capacity MW,Residential,92.748,net_metering_2024.xlsx,E-861M
+2024,1,Capacity MW,Commercial,54.151,net_metering_2024.xlsx,E-861M
+2024,1,Capacity MW,Total,146.899,net_metering_2024.xlsx,E-861M
+2024,1,Customers,Residential,14975.0,net_metering_2024.xlsx,E-861M
+2024,1,Customers,Commercial,779.0,net_metering_2024.xlsx,E-861M
+2024,1,Customers,Total,15754.0,net_metering_2024.xlsx,E-861M

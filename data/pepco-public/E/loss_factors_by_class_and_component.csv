@@ -1,0 +1,79 @@
+jurisdiction,table,class_or_component,quantity,value,unit,loss_study,effective_from_or_period,source,source_page,source_id
+DC,"tariff factor, meter to zone",Residential,capacity_and_transmission,1.093,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service,capacity_and_transmission,1.093,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service Low Voltage,capacity_and_transmission,1.093,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service High Voltage,capacity_and_transmission,1.073,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT Low Voltage,capacity_and_transmission,1.089,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,capacity_and_transmission,1.052,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage 69 kV,capacity_and_transmission,1.037,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Rapid Transit,capacity_and_transmission,1.049,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Street Lighting,capacity_and_transmission,1.091,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Residential,hourly_energy,1.068,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service,hourly_energy,1.068,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service Low Voltage,hourly_energy,1.068,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",General Service High Voltage,hourly_energy,1.038,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT Low Voltage,hourly_energy,1.062,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,hourly_energy,1.038,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage 69 kV,hourly_energy,1.028,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Rapid Transit,hourly_energy,1.037,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Street Lighting,hourly_energy,1.067,multiplier,2000 study,2002-01-01,e-docket 59805,redline page,E-LOSS
+DC,"tariff factor, meter to zone",Residential,capacity_and_transmission,1.0963,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service,capacity_and_transmission,1.0964,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service Low Voltage,capacity_and_transmission,1.0964,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service High Voltage,capacity_and_transmission,1.077,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT Low Voltage,capacity_and_transmission,1.0941,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,capacity_and_transmission,1.0595,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage 69 kV,capacity_and_transmission,1.0442,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Rapid Transit,capacity_and_transmission,1.0589,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Street Lighting,capacity_and_transmission,1.0989,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Residential,hourly_energy,1.0572,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service,hourly_energy,1.0572,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service Low Voltage,hourly_energy,1.0572,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",General Service High Voltage,hourly_energy,1.0491,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT Low Voltage,hourly_energy,1.0559,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,hourly_energy,1.0347,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Large GT High Voltage 69 kV,hourly_energy,1.0268,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Rapid Transit,hourly_energy,1.0354,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+DC,"tariff factor, meter to zone",Street Lighting,hourly_energy,1.0624,multiplier,2011 study,2014-06-01,e-docket 28566,40,E-LOSS
+MD,"tariff factor, meter to zone",Residential,capacity_and_transmission,1.06867,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",General Service,capacity_and_transmission,1.06867,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",General Service Low Voltage,capacity_and_transmission,1.06867,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT Low Voltage,capacity_and_transmission,1.06867,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,capacity_and_transmission,1.05278,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT High Voltage 69 kV,capacity_and_transmission,1.03661,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Rapid Transit,capacity_and_transmission,1.05278,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Street Lighting,capacity_and_transmission,1.06867,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Residential,hourly_energy,1.06143,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",General Service,hourly_energy,1.06143,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",General Service Low Voltage,hourly_energy,1.06143,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT Low Voltage,hourly_energy,1.06143,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT High Voltage below 69 kV,hourly_energy,1.04244,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Large GT High Voltage 69 kV,hourly_energy,1.03238,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Rapid Transit,hourly_energy,1.04244,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+MD,"tariff factor, meter to zone",Street Lighting,hourly_energy,1.06143,multiplier,2024 study,2026-07-10,Pepco MD supplier tariff July 2026,Schedule 2,E-LOSS
+Pepco zone,component loss at 2011 peak,power supply,demand,1.4,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,subtransmission,demand,1.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV overhead: substation transformer,demand,0.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV overhead: primary feeder,demand,2.7,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV overhead: line transformer,demand,1.0,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV overhead: secondary and service,demand,0.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV underground: substation transformer,demand,0.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV underground: primary feeder,demand,0.3,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV underground: line transformer,demand,1.0,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,13 kV underground: secondary and service,demand,1.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV overhead: substation transformer,demand,0.7,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV overhead: primary feeder,demand,2.3,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV overhead: line transformer,demand,1.1,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV overhead: secondary and service,demand,0.3,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV underground: substation transformer,demand,0.7,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV underground: primary feeder,demand,1.3,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV underground: line transformer,demand,1.0,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,4 kV underground: secondary and service,demand,0.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,weighted average: substation transformer,demand,0.5,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,weighted average: primary feeder,demand,1.2,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,weighted average: line transformer,demand,0.7,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,component loss at 2011 peak,weighted average: secondary and service,demand,1.0,percent of input,2011 study,2011-07-22,e-docket 59805,14,E-LOSS
+Pepco zone,"substation energy by path, 2011",4 kV overhead,energy,462348642,kWh,2011 study,2011,e-docket 59805,22,E-LOSS
+Pepco zone,"substation energy by path, 2011",4 kV underground,energy,250501649,kWh,2011 study,2011,e-docket 59805,22,E-LOSS
+Pepco zone,"substation energy by path, 2011",13 kV overhead,energy,6550417952,kWh,2011 study,2011,e-docket 59805,22,E-LOSS
+Pepco zone,"substation energy by path, 2011",13 kV underground,energy,13462343551,kWh,2011 study,2011,e-docket 59805,22,E-LOSS

@@ -1,0 +1,458 @@
+component,schedule,charge,season,value,unit,effective_from,tariff_page,pdf_page,second_copy_check,source_id,source
+distribution,AE,customer charge,all year,6.65,$/month,2010-03-23,R-4,8,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,AE,customer charge,all year,9.25,$/month,2012-10-20,R-4,10,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,AE,customer charge,all year,13.0,$/month,2014-04-16,R-4,9,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,AE,customer charge,all year,15.09,$/month,2017-08-15,R-4,7,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,AE,"customer charge, master metered",all year,10.25,$/month,2014-04-16,R-4,9,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,AE,"energy, above first block",summer,0.02353,$/kWh,2010-03-23,R-4,8,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,AE,"energy, above first block",summer,0.02376,$/kWh,2012-10-20,R-4,10,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,AE,"energy, above first block",summer,0.02398,$/kWh,2014-04-16,R-4,9,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,AE,"energy, above first block",summer,0.02166,$/kWh,2017-08-15,R-4,7,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,AE,"energy, above first block",winter,0.01306,$/kWh,2010-03-23,R-4,8,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,AE,"energy, above first block",winter,0.01319,$/kWh,2012-10-20,R-4,10,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,AE,"energy, above first block",winter,0.01341,$/kWh,2014-04-16,R-4,9,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,AE,"energy, above first block",winter,0.01512,$/kWh,2017-08-15,R-4,7,no match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,AE,"energy, first 400 kWh",all year,0.00796,$/kWh,2010-03-23,R-4,8,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,AE,"energy, first 400 kWh",all year,0.00802,$/kWh,2012-10-20,R-4,10,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,AE,"energy, first 400 kWh",all year,0.00824,$/kWh,2014-04-16,R-4,9,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,AE,"energy, first 400 kWh",all year,0.00759,$/kWh,2017-08-15,R-4,7,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,customer charge,all year,15.67,$/month,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,customer charge,all year,15.69,$/month,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,customer charge,all year,209.04,$/month,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,customer charge,all year,89.41,$/month,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,customer charge,all year,89.41,$/month,2018-08-13,R-6.4,14,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS 3A,customer charge,all year,89.41,$/month,2021-07-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,customer charge,all year,89.41,$/month,2022-01-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,customer charge,all year,89.41,$/month,2023-01-01,R-6.4,15,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,customer charge,all year,89.41,$/month,2025-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,customer charge,all year,89.41,$/month,2026-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"demand, above first 25 kW",summer,8.07,$/kW,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"demand, above first 25 kW",winter,8.02,$/kW,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"demand, maximum",all year,6.46,$/kW,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,"demand, maximum",all year,10.61,$/kW,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,"demand, maximum",all year,10.82,$/kW,2018-08-13,R-6.4,14,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS 3A,"demand, maximum",all year,10.82,$/kW,2021-07-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"demand, maximum",all year,10.82,$/kW,2022-01-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"demand, maximum",all year,10.82,$/kW,2023-01-01,R-6.4,15,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"demand, maximum",all year,10.02,$/kW,2025-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"demand, maximum",all year,7.89,$/kW,2026-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"demand, maximum",summer,5.02,$/kW,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"demand, maximum",winter,4.99,$/kW,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"energy, above first block",summer,0.02577,$/kWh,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"energy, above first block",summer,0.03424,$/kWh,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"energy, above first block",summer,0.01317,$/kWh,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,"energy, above first block",summer,0.02015,$/kWh,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,"energy, above first block",winter,0.01666,$/kWh,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"energy, above first block",winter,0.0258,$/kWh,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"energy, above first block",winter,0.00993,$/kWh,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,"energy, above first block",winter,0.01448,$/kWh,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,"energy, all kWh",summer,0.02054,$/kWh,2018-08-13,R-6.4,14,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS 3A,"energy, all kWh",summer,0.02361,$/kWh,2021-07-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",summer,0.02188,$/kWh,2022-01-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",summer,0.02188,$/kWh,2023-01-01,R-6.4,15,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",summer,0.02026,$/kWh,2025-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"energy, all kWh",summer,0.01591,$/kWh,2026-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"energy, all kWh",winter,0.01476,$/kWh,2018-08-13,R-6.4,14,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS 3A,"energy, all kWh",winter,0.01697,$/kWh,2021-07-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",winter,0.01572,$/kWh,2022-01-01,R-6.4,15,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",winter,0.01572,$/kWh,2023-01-01,R-6.4,15,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS 3A,"energy, all kWh",winter,0.01456,$/kWh,2025-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"energy, all kWh",winter,0.01144,$/kWh,2026-01-01,R-6.4,14,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS 3A,"energy, first 6000 kWh",summer,0.04096,$/kWh,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"energy, first 6000 kWh",summer,0.03424,$/kWh,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"energy, first 6000 kWh",summer,0.01317,$/kWh,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,"energy, first 6000 kWh",summer,0.02015,$/kWh,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS 3A,"energy, first 6000 kWh",winter,0.03395,$/kWh,2010-03-23,R-6.4,16,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS 3A,"energy, first 6000 kWh",winter,0.0258,$/kWh,2012-10-20,R-6.4,18,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS 3A,"energy, first 6000 kWh",winter,0.00993,$/kWh,2014-04-16,R-6.4,19,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS 3A,"energy, first 6000 kWh",winter,0.01448,$/kWh,2017-08-15,R-6.4,17,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,customer charge,all year,15.74,$/month,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,customer charge,all year,15.76,$/month,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,customer charge,all year,27.11,$/month,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,customer charge,all year,35.17,$/month,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,customer charge,all year,35.17,$/month,2018-08-13,R-6.2,12,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS LV,customer charge,all year,38.75,$/month,2021-07-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,customer charge,all year,38.75,$/month,2022-01-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,customer charge,all year,38.75,$/month,2023-01-01,R-6.2,13,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,customer charge,all year,38.29,$/month,2025-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,customer charge,all year,38.29,$/month,2026-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"demand, above first 25 kW",summer,7.72,$/kW,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"demand, above first 25 kW",winter,7.67,$/kW,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"demand, maximum",all year,4.53,$/kW,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,"demand, maximum",all year,8.64,$/kW,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,"demand, maximum",all year,8.06,$/kW,2018-08-13,R-6.2,12,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS LV,"demand, maximum",all year,9.41,$/kW,2021-07-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"demand, maximum",all year,9.92,$/kW,2022-01-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"demand, maximum",all year,10.75,$/kW,2023-01-01,R-6.2,13,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"demand, maximum",all year,13.1,$/kW,2025-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"demand, maximum",all year,13.6,$/kW,2026-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"demand, maximum",summer,3.53,$/kW,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"demand, maximum",winter,3.5,$/kW,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"energy, above first block",summer,0.02888,$/kWh,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"energy, above first block",summer,0.04113,$/kWh,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"energy, above first block",summer,0.04535,$/kWh,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,"energy, above first block",summer,0.03009,$/kWh,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,"energy, above first block",winter,0.01871,$/kWh,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"energy, above first block",winter,0.03267,$/kWh,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"energy, above first block",winter,0.03602,$/kWh,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,"energy, above first block",winter,0.0228,$/kWh,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,"energy, all kWh",summer,0.02807,$/kWh,2018-08-13,R-6.2,12,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS LV,"energy, all kWh",summer,0.03643,$/kWh,2021-07-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",summer,0.03832,$/kWh,2022-01-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",summer,0.04156,$/kWh,2023-01-01,R-6.2,13,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",summer,0.05067,$/kWh,2025-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"energy, all kWh",summer,0.05264,$/kWh,2026-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"energy, all kWh",winter,0.02127,$/kWh,2018-08-13,R-6.2,12,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS LV,"energy, all kWh",winter,0.02761,$/kWh,2021-07-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",winter,0.02904,$/kWh,2022-01-01,R-6.2,13,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",winter,0.03149,$/kWh,2023-01-01,R-6.2,13,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS LV,"energy, all kWh",winter,0.03839,$/kWh,2025-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"energy, all kWh",winter,0.03988,$/kWh,2026-01-01,R-6.2,12,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS LV,"energy, first 6000 kWh",summer,0.04588,$/kWh,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"energy, first 6000 kWh",summer,0.04113,$/kWh,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"energy, first 6000 kWh",summer,0.04535,$/kWh,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,"energy, first 6000 kWh",summer,0.03009,$/kWh,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS LV,"energy, first 6000 kWh",winter,0.03805,$/kWh,2010-03-23,R-6.2,14,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS LV,"energy, first 6000 kWh",winter,0.03267,$/kWh,2012-10-20,R-6.2,16,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS LV,"energy, first 6000 kWh",winter,0.03602,$/kWh,2014-04-16,R-6.2,17,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS LV,"energy, first 6000 kWh",winter,0.0228,$/kWh,2017-08-15,R-6.2,15,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS ND,customer charge,all year,15.7,$/month,2010-03-23,R-6,12,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS ND,customer charge,all year,18.36,$/month,2012-10-20,R-6,14,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS ND,customer charge,all year,23.39,$/month,2014-04-16,R-6,15,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS ND,customer charge,all year,27.42,$/month,2017-08-15,R-6,13,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS ND,customer charge,all year,27.42,$/month,2018-08-13,R-6,10,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS ND,customer charge,all year,30.4,$/month,2021-07-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,customer charge,all year,32.88,$/month,2022-01-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,customer charge,all year,32.88,$/month,2023-01-01,R-6,11,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,customer charge,all year,35.59,$/month,2025-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS ND,customer charge,all year,38.3,$/month,2026-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS ND,"energy, all kWh",summer,0.04405,$/kWh,2010-03-23,R-6,12,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS ND,"energy, all kWh",summer,0.03701,$/kWh,2012-10-20,R-6,14,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS ND,"energy, all kWh",summer,0.0353,$/kWh,2014-04-16,R-6,15,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS ND,"energy, all kWh",summer,0.03125,$/kWh,2017-08-15,R-6,13,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS ND,"energy, all kWh",summer,0.04173,$/kWh,2018-08-13,R-6,10,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS ND,"energy, all kWh",summer,0.04776,$/kWh,2021-07-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",summer,0.05286,$/kWh,2022-01-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",summer,0.05992,$/kWh,2023-01-01,R-6,11,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",summer,0.07813,$/kWh,2025-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS ND,"energy, all kWh",summer,0.07778,$/kWh,2026-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS ND,"energy, all kWh",winter,0.03653,$/kWh,2010-03-23,R-6,12,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GS ND,"energy, all kWh",winter,0.03068,$/kWh,2012-10-20,R-6,14,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GS ND,"energy, all kWh",winter,0.02926,$/kWh,2014-04-16,R-6,15,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GS ND,"energy, all kWh",winter,0.02446,$/kWh,2017-08-15,R-6,13,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GS ND,"energy, all kWh",winter,0.03266,$/kWh,2018-08-13,R-6,10,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GS ND,"energy, all kWh",winter,0.03738,$/kWh,2021-07-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",winter,0.04137,$/kWh,2022-01-01,R-6,11,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",winter,0.04689,$/kWh,2023-01-01,R-6,11,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GS ND,"energy, all kWh",winter,0.06114,$/kWh,2025-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GS ND,"energy, all kWh",winter,0.06087,$/kWh,2026-01-01,R-6,10,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,customer charge,all year,72.99,$/month,2010-03-23,R-8.2,22,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3A,customer charge,all year,69.21,$/month,2012-10-20,R-8.2,24,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3A,customer charge,all year,152.63,$/month,2014-04-16,R-8.2,25,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3A,customer charge,all year,187.64,$/month,2017-08-15,R-8.2,23,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3A,customer charge,all year,187.64,$/month,2018-08-13,R-8.2,22,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3A,customer charge,all year,197.49,$/month,2021-07-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,customer charge,all year,197.49,$/month,2022-01-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,customer charge,all year,197.49,$/month,2023-01-01,R-8.2,23,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,customer charge,all year,218.22,$/month,2025-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,customer charge,all year,238.95,$/month,2026-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,"demand, maximum",all year,4.19,$/kW,2010-03-23,R-8.2,22,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3A,"demand, maximum",all year,4.49,$/kW,2012-10-20,R-8.2,24,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3A,"demand, maximum",all year,6.18,$/kW,2014-04-16,R-8.2,25,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3A,"demand, maximum",all year,8.36,$/kW,2017-08-15,R-8.2,23,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3A,"demand, maximum",all year,8.86,$/kW,2018-08-13,R-8.2,22,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3A,"demand, maximum",all year,9.62,$/kW,2021-07-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"demand, maximum",all year,10.02,$/kW,2022-01-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"demand, maximum",all year,10.81,$/kW,2023-01-01,R-8.2,23,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"demand, maximum",all year,14.49,$/kW,2025-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,"demand, maximum",all year,15.11,$/kW,2026-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,"energy, all kWh",all year,0.00691,$/kWh,2010-03-23,R-8.2,22,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3A,"energy, all kWh",all year,0.00642,$/kWh,2012-10-20,R-8.2,24,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3A,"energy, all kWh",all year,0.00483,$/kWh,2014-04-16,R-8.2,25,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3A,"energy, all kWh",all year,0.00727,$/kWh,2023-01-01,R-8.2,23,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"energy, all kWh",all year,0.00976,$/kWh,2025-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,"energy, all kWh",all year,0.01017,$/kWh,2026-01-01,R-8.2,22,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3A,"energy, all kWh",summer,0.00428,$/kWh,2017-08-15,R-8.2,23,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3A,"energy, all kWh",summer,0.00454,$/kWh,2018-08-13,R-8.2,22,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3A,"energy, all kWh",summer,0.00653,$/kWh,2021-07-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"energy, all kWh",summer,0.00674,$/kWh,2022-01-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"energy, all kWh",winter,0.00427,$/kWh,2017-08-15,R-8.2,23,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3A,"energy, all kWh",winter,0.00453,$/kWh,2018-08-13,R-8.2,22,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3A,"energy, all kWh",winter,0.00651,$/kWh,2021-07-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3A,"energy, all kWh",winter,0.00673,$/kWh,2022-01-01,R-8.2,23,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,customer charge,all year,77.77,$/month,2010-03-23,R-8.4,24,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3B,customer charge,all year,20.32,$/month,2012-10-20,R-8.4,26,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3B,customer charge,all year,1134.37,$/month,2014-04-16,R-8.4,27,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3B,customer charge,all year,423.38,$/month,2017-08-15,R-8.4,25,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3B,customer charge,all year,423.38,$/month,2018-08-13,R-8.4,24,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3B,customer charge,all year,311.66,$/month,2021-07-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,customer charge,all year,311.66,$/month,2022-01-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,customer charge,all year,311.66,$/month,2023-01-01,R-8.4,25,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,customer charge,all year,254.56,$/month,2025-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,customer charge,all year,197.46,$/month,2026-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"demand, maximum",all year,0.87,$/kW,2010-03-23,R-8.4,24,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3B,"demand, maximum",all year,1.25,$/kW,2012-10-20,R-8.4,26,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3B,"demand, maximum",all year,1.23,$/kW,2014-04-16,R-8.4,27,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3B,"demand, maximum",summer,1.4,$/kW,2017-08-15,R-8.4,25,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3B,"demand, maximum",summer,1.79,$/kW,2018-08-13,R-8.4,24,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3B,"demand, maximum",summer,1.94,$/kW,2021-07-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",summer,2.03,$/kW,2022-01-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",summer,2.15,$/kW,2023-01-01,R-8.4,25,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",summer,2.19,$/kW,2025-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"demand, maximum",summer,2.22,$/kW,2026-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"demand, maximum",winter,1.5,$/kW,2017-08-15,R-8.4,25,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3B,"demand, maximum",winter,1.92,$/kW,2018-08-13,R-8.4,24,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3B,"demand, maximum",winter,2.08,$/kW,2021-07-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",winter,2.18,$/kW,2022-01-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",winter,2.31,$/kW,2023-01-01,R-8.4,25,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"demand, maximum",winter,2.34,$/kW,2025-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"demand, maximum",winter,2.37,$/kW,2026-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"energy, all kWh",all year,0.00031,$/kWh,2010-03-23,R-8.4,24,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2012-10-20,R-8.4,26,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2014-04-16,R-8.4,27,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2017-08-15,R-8.4,25,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2018-08-13,R-8.4,24,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2021-07-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2022-01-01,R-8.4,25,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2023-01-01,R-8.4,25,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2025-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT 3B,"energy, all kWh",all year,0.0,$/kWh,2026-01-01,R-8.4,24,,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,customer charge,all year,152.51,$/month,2010-03-23,R-8,20,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT LV,customer charge,all year,178.8,$/month,2012-10-20,R-8,22,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT LV,customer charge,all year,379.03,$/month,2014-04-16,R-8,23,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT LV,customer charge,all year,456.76,$/month,2017-08-15,R-8,21,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT LV,customer charge,all year,456.76,$/month,2018-08-13,R-8,20,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT LV,customer charge,all year,1424.44,$/month,2021-07-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,customer charge,all year,1908.28,$/month,2022-01-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,customer charge,all year,1908.28,$/month,2023-01-01,R-8,21,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,customer charge,all year,1766.5,$/month,2025-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,customer charge,all year,1624.72,$/month,2026-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,"demand, maximum",all year,6.24,$/kW,2010-03-23,R-8,20,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT LV,"demand, maximum",all year,7.17,$/kW,2012-10-20,R-8,22,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT LV,"demand, maximum",all year,9.25,$/kW,2014-04-16,R-8,23,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT LV,"demand, maximum",all year,11.47,$/kW,2017-08-15,R-8,21,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT LV,"demand, maximum",all year,11.88,$/kW,2018-08-13,R-8,20,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT LV,"demand, maximum",all year,14.2,$/kW,2021-07-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"demand, maximum",all year,15.12,$/kW,2022-01-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"demand, maximum",all year,16.38,$/kW,2023-01-01,R-8,21,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"demand, maximum",all year,27.12,$/kW,2025-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,"demand, maximum",all year,28.15,$/kW,2026-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,"energy, all kWh",all year,0.011,$/kWh,2010-03-23,R-8,20,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,GT LV,"energy, all kWh",all year,0.01151,$/kWh,2012-10-20,R-8,22,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,GT LV,"energy, all kWh",all year,0.00864,$/kWh,2014-04-16,R-8,23,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,GT LV,"energy, all kWh",all year,0.00925,$/kWh,2017-08-15,R-8,21,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,GT LV,"energy, all kWh",all year,0.00958,$/kWh,2018-08-13,R-8,20,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,GT LV,"energy, all kWh",all year,0.01409,$/kWh,2021-07-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"energy, all kWh",all year,0.01485,$/kWh,2022-01-01,R-8,21,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"energy, all kWh",all year,0.0161,$/kWh,2023-01-01,R-8,21,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,GT LV,"energy, all kWh",all year,0.02667,$/kWh,2025-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,GT LV,"energy, all kWh",all year,0.02768,$/kWh,2026-01-01,R-8,20,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,customer charge,all year,38.29,$/month,2025-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,customer charge,all year,38.29,$/month,2026-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, off-peak",summer,0.05552,$/kWh,2025-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, off-peak",summer,0.05785,$/kWh,2026-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, off-peak",winter,0.05048,$/kWh,2025-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, off-peak",winter,0.05274,$/kWh,2026-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, on-peak",summer,0.12255,$/kWh,2025-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, on-peak",summer,0.12769,$/kWh,2026-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, on-peak",winter,0.11366,$/kWh,2025-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MDU-PIV,"energy, on-peak",winter,0.11875,$/kWh,2026-01-01,R-20,52,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,customer charge,all year,456.76,$/month,2018-08-13,R-6.6,16,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MGT LV,customer charge,all year,237.0,$/month,2021-07-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,customer charge,all year,237.0,$/month,2022-01-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,customer charge,all year,237.0,$/month,2023-01-01,R-6.6,17,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,customer charge,all year,298.59,$/month,2025-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,customer charge,all year,360.18,$/month,2026-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,"demand, maximum",all year,11.88,$/kW,2018-08-13,R-6.6,16,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MGT LV,"demand, maximum",all year,15.62,$/kW,2021-07-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"demand, maximum",all year,16.6,$/kW,2022-01-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"demand, maximum",all year,17.98,$/kW,2023-01-01,R-6.6,17,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"demand, maximum",all year,20.97,$/kW,2025-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,"demand, maximum",all year,21.13,$/kW,2026-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,"energy, all kWh",all year,0.00958,$/kWh,2018-08-13,R-6.6,16,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MGT LV,"energy, all kWh",all year,0.01525,$/kWh,2021-07-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"energy, all kWh",all year,0.01609,$/kWh,2022-01-01,R-6.6,17,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"energy, all kWh",all year,0.01744,$/kWh,2023-01-01,R-6.6,17,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MGT LV,"energy, all kWh",all year,0.02036,$/kWh,2025-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MGT LV,"energy, all kWh",all year,0.02053,$/kWh,2026-01-01,R-6.6,16,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MMA,customer charge,all year,11.84,$/month,2017-08-15,R-5.4,11,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,MMA,customer charge,all year,11.84,$/month,2018-08-13,R-5.4,8,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MMA,customer charge,all year,11.84,$/month,2021-07-01,R-5.4,9,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,customer charge,all year,8.64,$/month,2022-01-01,R-5.4,9,no match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,customer charge,all year,5.44,$/month,2023-01-01,R-5.4,9,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,customer charge,all year,2.01,$/month,2025-01-01,R-5.4,8,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MMA,customer charge,all year,1.78,$/month,2026-01-01,R-5.4,8,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MMA,"energy, above first block",all year,0.03012,$/kWh,2022-01-01,R-5.4,9,no match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, above first block",all year,0.04229,$/kWh,2023-01-01,R-5.4,9,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, above first block",summer,0.02166,$/kWh,2017-08-15,R-5.4,11,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,MMA,"energy, above first block",summer,0.02542,$/kWh,2018-08-13,R-5.4,8,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MMA,"energy, above first block",summer,0.03997,$/kWh,2021-07-01,R-5.4,9,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, above first block",winter,0.01512,$/kWh,2017-08-15,R-5.4,11,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,MMA,"energy, above first block",winter,0.01774,$/kWh,2018-08-13,R-5.4,8,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MMA,"energy, above first block",winter,0.02789,$/kWh,2021-07-01,R-5.4,9,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, all kWh",all year,0.05618,$/kWh,2025-01-01,R-5.4,8,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MMA,"energy, all kWh",all year,0.05928,$/kWh,2026-01-01,R-5.4,8,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,MMA,"energy, first 400 kWh",all year,0.00759,$/kWh,2017-08-15,R-5.4,11,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,MMA,"energy, first 400 kWh",all year,0.00891,$/kWh,2018-08-13,R-5.4,8,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,MMA,"energy, first 400 kWh",all year,0.01401,$/kWh,2021-07-01,R-5.4,9,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, first 400 kWh",all year,0.03012,$/kWh,2022-01-01,R-5.4,9,no match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,MMA,"energy, first 400 kWh",all year,0.04229,$/kWh,2023-01-01,R-5.4,9,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,customer charge,all year,8.76,$/month,2018-08-13,R-18,48,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,OL-LED,customer charge,all year,8.76,$/month,2021-07-01,R-18,40,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,customer charge,all year,8.76,$/month,2022-01-01,R-18,40,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,customer charge,all year,8.76,$/month,2023-01-01,R-18,40,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,"energy, all kWh",all year,0.00895,$/kWh,2018-08-13,R-18,48,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,OL-LED,"energy, all kWh",all year,0.00895,$/kWh,2021-07-01,R-18,40,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,"energy, all kWh",all year,0.00895,$/kWh,2022-01-01,R-18,40,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,OL-LED,"energy, all kWh",all year,0.00895,$/kWh,2023-01-01,R-18,40,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,customer charge,all year,6.65,$/month,2010-03-23,R-3,6,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R,customer charge,all year,9.25,$/month,2012-10-20,R-3,8,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R,customer charge,all year,13.0,$/month,2014-04-16,R-3,8,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R,customer charge,all year,15.09,$/month,2017-08-15,R-3,5,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R,customer charge,all year,15.09,$/month,2018-08-13,R-3,6,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,R,customer charge,all year,15.09,$/month,2021-07-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,customer charge,all year,16.09,$/month,2022-01-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,customer charge,all year,16.09,$/month,2023-01-01,R-3,7,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,customer charge,all year,17.09,$/month,2025-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,customer charge,all year,18.09,$/month,2026-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"customer charge, master metered",all year,10.25,$/month,2014-04-16,R-3,8,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R,"energy, above first block",summer,0.0212,$/kWh,2010-03-23,R-3,6,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R,"energy, above first block",summer,0.02144,$/kWh,2012-10-20,R-3,8,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R,"energy, above first block",summer,0.02166,$/kWh,2014-04-16,R-3,8,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R,"energy, above first block",summer,0.02166,$/kWh,2017-08-15,R-3,5,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R,"energy, above first block",summer,0.02283,$/kWh,2018-08-13,R-3,6,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,R,"energy, above first block",summer,0.02474,$/kWh,2021-07-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",summer,0.02528,$/kWh,2022-01-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",summer,0.03011,$/kWh,2023-01-01,R-3,7,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",summer,0.04895,$/kWh,2025-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"energy, above first block",summer,0.05659,$/kWh,2026-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"energy, above first block",winter,0.01473,$/kWh,2010-03-23,R-3,6,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R,"energy, above first block",winter,0.0149,$/kWh,2012-10-20,R-3,8,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R,"energy, above first block",winter,0.01512,$/kWh,2014-04-16,R-3,8,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R,"energy, above first block",winter,0.01512,$/kWh,2017-08-15,R-3,5,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R,"energy, above first block",winter,0.01594,$/kWh,2018-08-13,R-3,6,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,R,"energy, above first block",winter,0.01727,$/kWh,2021-07-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",winter,0.01765,$/kWh,2022-01-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",winter,0.02103,$/kWh,2023-01-01,R-3,7,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, above first block",winter,0.03419,$/kWh,2025-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"energy, above first block",winter,0.03952,$/kWh,2026-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"energy, first 400 kWh",all year,0.0073,$/kWh,2010-03-23,R-3,6,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R,"energy, first 400 kWh",all year,0.00737,$/kWh,2012-10-20,R-3,8,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R,"energy, first 400 kWh",all year,0.00759,$/kWh,2014-04-16,R-3,8,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R,"energy, first 400 kWh",all year,0.00759,$/kWh,2017-08-15,R-3,5,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R,"energy, first 400 kWh",all year,0.008,$/kWh,2018-08-13,R-3,6,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,R,"energy, first 400 kWh",all year,0.00867,$/kWh,2021-07-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, first 400 kWh",all year,0.00886,$/kWh,2022-01-01,R-3,7,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, first 400 kWh",all year,0.01055,$/kWh,2023-01-01,R-3,7,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,R,"energy, first 400 kWh",all year,0.01715,$/kWh,2025-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R,"energy, first 400 kWh",all year,0.01982,$/kWh,2026-01-01,R-3,6,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,R-TM,customer charge,all year,11.17,$/month,2010-03-23,R-5,10,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R-TM,customer charge,all year,13.77,$/month,2012-10-20,R-5,12,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R-TM,customer charge,all year,17.52,$/month,2014-04-16,R-5,10,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R-TM,customer charge,all year,15.09,$/month,2017-08-15,R-5,9,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R-TM,"energy, above first block",summer,0.02166,$/kWh,2017-08-15,R-5,9,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R-TM,"energy, above first block",winter,0.01512,$/kWh,2017-08-15,R-5,9,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,R-TM,"energy, all kWh",all year,0.04356,$/kWh,2010-03-23,R-5,10,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,R-TM,"energy, all kWh",all year,0.04277,$/kWh,2012-10-20,R-5,12,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,R-TM,"energy, all kWh",all year,0.04299,$/kWh,2014-04-16,R-5,10,,E-T06,"FC1103 revised filing 2014-04-15, attachId 19237"
+distribution,R-TM,"energy, first 400 kWh",all year,0.00759,$/kWh,2017-08-15,R-5,9,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,RT,customer charge,all year,112.92,$/month,2010-03-23,R-9,26,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,RT,customer charge,all year,5311.01,$/month,2012-10-20,R-9,28,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,RT,customer charge,all year,5592.49,$/month,2014-04-16,R-9,29,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,RT,customer charge,all year,6208.78,$/month,2017-08-15,R-9,27,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,RT,customer charge,all year,6216.22,$/month,2018-08-13,R-9,26,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,RT,customer charge,all year,6864.11,$/month,2021-07-01,R-9,27,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,RT,customer charge,all year,7259.39,$/month,2022-01-01,R-9,27,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,RT,customer charge,all year,7830.01,$/month,2023-01-01,R-9,27,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,RT,customer charge,all year,8830.78,$/month,2025-01-01,R-9,26,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,RT,customer charge,all year,8950.37,$/month,2026-01-01,R-9,26,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,RT,"energy, all kWh",all year,0.00823,$/kWh,2010-03-23,R-9,26,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,SL,"customer charge, metered",all year,8.86,$/month,2012-10-20,R-10,30,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,SL,"customer charge, metered",all year,17.19,$/month,2014-04-16,R-10,31,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,SL,"customer charge, metered",all year,17.19,$/month,2018-08-13,R-10,28,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,SL,"customer charge, metered",all year,22.51,$/month,2021-07-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, metered",all year,25.17,$/month,2022-01-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, metered",all year,25.17,$/month,2023-01-01,R-10,29,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, metered",all year,23.1,$/month,2025-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,"customer charge, metered",all year,21.03,$/month,2026-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,"customer charge, unmetered",all year,7.58,$/month,2012-10-20,R-10,30,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,SL,"customer charge, unmetered",all year,14.7,$/month,2014-04-16,R-10,31,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,SL,"customer charge, unmetered",all year,14.7,$/month,2018-08-13,R-10,28,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,SL,"customer charge, unmetered",all year,19.25,$/month,2021-07-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, unmetered",all year,21.52,$/month,2022-01-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, unmetered",all year,21.52,$/month,2023-01-01,R-10,29,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"customer charge, unmetered",all year,19.75,$/month,2025-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,"customer charge, unmetered",all year,17.98,$/month,2026-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,"energy, all kWh",all year,0.00615,$/kWh,2018-08-13,R-10,28,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,SL,"energy, all kWh",all year,0.00615,$/kWh,2021-07-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"energy, all kWh",all year,0.00655,$/kWh,2022-01-01,R-10,29,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"energy, all kWh",all year,0.00704,$/kWh,2023-01-01,R-10,29,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,SL,"energy, all kWh",all year,0.01012,$/kWh,2025-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,"energy, all kWh",all year,0.01049,$/kWh,2026-01-01,R-10,28,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,SL,per lamp charge,all year,0.17,$/lamp-month,2010-03-23,R-10,28,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,SL,per lamp charge,all year,0.28609,$/lamp-month,2012-10-20,R-10,30,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,SL,per lamp charge,all year,0.55497,$/lamp-month,2014-04-16,R-10,31,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,T,customer charge,all year,15.7,$/month,2010-03-23,R-7,18,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,T,customer charge,all year,18.36,$/month,2012-10-20,R-7,20,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,T,customer charge,all year,23.39,$/month,2014-04-16,R-7,21,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,T,customer charge,all year,27.42,$/month,2017-08-15,R-7,19,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,T,customer charge,all year,27.42,$/month,2018-08-13,R-7,18,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,T,customer charge,all year,30.4,$/month,2021-07-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,customer charge,all year,32.88,$/month,2022-01-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,customer charge,all year,32.88,$/month,2023-01-01,R-7,19,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,customer charge,all year,35.59,$/month,2025-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,T,customer charge,all year,38.3,$/month,2026-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,T,"energy, all kWh",summer,0.06399,$/kWh,2010-03-23,R-7,18,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,T,"energy, all kWh",summer,0.06666,$/kWh,2012-10-20,R-7,20,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,T,"energy, all kWh",summer,0.06838,$/kWh,2014-04-16,R-7,21,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,T,"energy, all kWh",summer,0.06362,$/kWh,2017-08-15,R-7,19,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,T,"energy, all kWh",summer,0.06223,$/kWh,2018-08-13,R-7,18,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,T,"energy, all kWh",summer,0.06377,$/kWh,2021-07-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",summer,0.07371,$/kWh,2022-01-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",summer,0.07979,$/kWh,2023-01-01,R-7,19,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",summer,0.08916,$/kWh,2025-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,T,"energy, all kWh",summer,0.09028,$/kWh,2026-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,T,"energy, all kWh",winter,0.0521,$/kWh,2010-03-23,R-7,18,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,T,"energy, all kWh",winter,0.05426,$/kWh,2012-10-20,R-7,20,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,T,"energy, all kWh",winter,0.05566,$/kWh,2014-04-16,R-7,21,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,T,"energy, all kWh",winter,0.04961,$/kWh,2017-08-15,R-7,19,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,T,"energy, all kWh",winter,0.04853,$/kWh,2018-08-13,R-7,18,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,T,"energy, all kWh",winter,0.04973,$/kWh,2021-07-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",winter,0.05748,$/kWh,2022-01-01,R-7,19,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",winter,0.06222,$/kWh,2023-01-01,R-7,19,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,T,"energy, all kWh",winter,0.06952,$/kWh,2025-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,T,"energy, all kWh",winter,0.07039,$/kWh,2026-01-01,R-7,18,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TN,customer charge,all year,16.2,$/month,2010-03-23,R-14,35,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,TN,customer charge,all year,12.97,$/month,2012-10-20,R-14,38,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,TN,customer charge,all year,13.12,$/month,2014-04-16,R-14,39,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,TN,customer charge,all year,15.31,$/month,2017-08-15,R-14,37,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,TN,customer charge,all year,15.43,$/month,2018-08-13,R-14,36,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,TN,customer charge,all year,15.43,$/month,2021-07-01,R-14,38,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,customer charge,all year,15.43,$/month,2022-01-01,R-14,38,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,customer charge,all year,15.43,$/month,2023-01-01,R-14,38,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,customer charge,all year,15.43,$/month,2025-01-01,R-14,37,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TN,customer charge,all year,15.43,$/month,2026-01-01,R-14,37,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TN,"energy, all kWh",all year,0.01877,$/kWh,2010-03-23,R-14,35,,E-T02,pepco.com archived tariff book eff. 2010-03-23
+distribution,TN,"energy, all kWh",all year,0.01503,$/kWh,2012-10-20,R-14,38,match,E-T03,"FC1087 compliance filing 2012-10-12, attachId 17144"
+distribution,TN,"energy, all kWh",all year,0.0152,$/kWh,2014-04-16,R-14,39,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,TN,"energy, all kWh",all year,0.01427,$/kWh,2017-08-15,R-14,37,match,E-T09,pepco.com archived tariff book eff. 2018-05-01
+distribution,TN,"energy, all kWh",all year,0.01288,$/kWh,2018-08-13,R-14,36,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,TN,"energy, all kWh",all year,0.01304,$/kWh,2021-07-01,R-14,38,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,"energy, all kWh",all year,0.0133,$/kWh,2022-01-01,R-14,38,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,"energy, all kWh",all year,0.0133,$/kWh,2023-01-01,R-14,38,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TN,"energy, all kWh",all year,0.00702,$/kWh,2025-01-01,R-14,37,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TN,"energy, all kWh",all year,0.00388,$/kWh,2026-01-01,R-14,37,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TS,customer charge,all year,8.03,$/month,2014-04-16,R-11.0,33,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"
+distribution,TS,customer charge,all year,8.03,$/month,2018-08-13,R-11,30,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,TS,customer charge,all year,4.26,$/month,2021-07-01,R-11,31,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,customer charge,all year,4.26,$/month,2022-01-01,R-11,31,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,customer charge,all year,4.26,$/month,2023-01-01,R-11,31,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,customer charge,all year,6.88,$/month,2025-01-01,R-11,30,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TS,customer charge,all year,9.5,$/month,2026-01-01,R-11,30,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TS,"energy, all kWh",all year,0.02203,$/kWh,2018-08-13,R-11,30,,E-T10,"FC1150 compliance filing 2018-08-10, attachId 80388"
+distribution,TS,"energy, all kWh",all year,0.02235,$/kWh,2021-07-01,R-11,31,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,"energy, all kWh",all year,0.02528,$/kWh,2022-01-01,R-11,31,match,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,"energy, all kWh",all year,0.02721,$/kWh,2023-01-01,R-11,31,,E-T12,"FC1156 CY2023 compliance filing 2023-01-11, attachId 184833"
+distribution,TS,"energy, all kWh",all year,0.03051,$/kWh,2025-01-01,R-11,30,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TS,"energy, all kWh",all year,0.03089,$/kWh,2026-01-01,R-11,30,match,E-T14,pepco.com current tariff book eff. 2026-10-01
+distribution,TS,per lamp charge,all year,0.30291,$/lamp-month,2014-04-16,R-11.0,33,,E-T05,"FC1103 compliance filing 2014-04-09, attachId 23994"

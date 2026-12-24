@@ -1,0 +1,1212 @@
+component,schedule,charge,unit,period_start,period_end,value,filings_agreeing,filings_disagreeing,source_document_and_page,source_id
+generation,AE,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.004,2,0,47285:12,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0035,6,0,23194:8,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0035,6,0,23194:8,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,10,0,41699:100,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,10,0,41699:100,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.003,6,0,41699:100,E-T16
+generation,AE,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.003,6,0,41699:100,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2014-06,2014-10,0.07135,2,0,47285:12,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2014-11,2015-05,0.06932,2,0,47285:12,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2015-06,2015-10,0.07448,6,0,23194:8,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2015-11,2016-05,0.07405,6,0,23194:8,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2016-06,2016-10,0.06859,8,4,23194:8,E-T16
+generation,AE,"energy, above 30 kWh",kwh,2016-11,2017-05,0.06917,8,4,23194:8,E-T16
+generation,AE,"energy, above 30 kWh",month,2014-06,2014-10,2.33,1,0,t2015:7,E-T16
+generation,AE,minimum charge (first 30 kWh),month,2014-06,2014-10,2.26,2,0,47285:12,E-T16
+generation,AE,minimum charge (first 30 kWh),month,2014-11,2015-05,2.2,2,0,47285:12,E-T16
+generation,AE,minimum charge (first 30 kWh),month,2015-06,2015-10,2.34,6,4,23194:8,E-T16
+generation,AE,minimum charge (first 30 kWh),month,2015-11,2016-05,2.33,6,4,23194:8,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.005,2,0,47285:15,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.005,2,0,47285:15,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.005,6,0,18604:32,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.005,6,0,18604:32,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.005,5,0,18604:32,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.005,5,0,18604:32,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,3,0,41699:103,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,3,0,41699:103,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:61,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:61,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:63,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:63,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:63,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:63,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:79,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:79,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:19,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:19,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,11,0,189313:12,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,11,0,189313:12,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,12,1,204739:15,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,14,1,204739:15,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,3,223272:17,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,3,223272:17,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:19,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:19,E-T16
+generation,GS 3A,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:19,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2014-06,2014-10,0.0641,1,0,47285:15,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2014-11,2015-05,0.0641,1,0,47285:15,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2015-06,2015-10,0.07913,5,0,18604:32,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2015-11,2016-05,0.085,5,0,18604:32,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2016-06,2016-10,0.06499,5,0,18604:32,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2016-11,2017-05,0.06893,5,0,18604:32,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2017-06,2017-10,0.0546,3,0,41699:103,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2017-11,2018-05,0.06091,3,0,41699:103,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2018-06,2018-10,0.05319,2,0,80388:61,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2018-11,2019-05,0.06797,2,0,80388:61,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2019-06,2019-10,0.05066,3,0,102357:63,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2019-11,2020-05,0.06392,3,0,102357:63,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2020-06,2020-10,0.05038,14,0,102357:63,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2020-11,2021-05,0.05679,14,0,102357:63,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2021-06,2021-10,0.05487,14,0,125824:79,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2021-11,2022-05,0.06062,14,0,125824:79,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2022-06,2022-10,0.07386,9,0,170809:19,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2022-11,2023-05,0.07974,9,0,170809:19,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2023-06,2023-10,0.1279,11,0,189313:12,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2023-11,2024-05,0.13309,11,0,189313:12,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2024-06,2024-10,0.11256,14,0,201719:16,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2024-11,2025-05,0.11351,14,2,201719:16,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2025-06,2025-10,0.13314,16,2,219311:16,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2025-11,2026-05,0.13607,16,2,219311:16,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2026-06,2026-06,0.13314,6,0,243515:19,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2026-07,2026-10,0.14152,6,0,243515:19,E-T16
+generation,GS 3A,"energy, above 6,000 kWh",kwh,2026-11,2027-05,0.1459,7,0,239099:19,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2014-06,2014-10,0.0641,1,0,47285:15,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2014-11,2015-05,0.0641,1,0,47285:15,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2015-06,2015-10,0.07913,5,0,18604:32,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2015-11,2016-05,0.085,5,0,18604:32,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2016-06,2016-10,0.06499,4,0,18604:32,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2016-11,2017-05,0.06893,4,0,18604:32,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2017-06,2017-10,0.0546,2,0,80388:61,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2017-11,2018-05,0.06091,2,0,80388:61,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2018-06,2018-10,0.05319,2,0,80388:61,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2018-11,2019-05,0.06797,2,0,80388:61,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2019-06,2019-10,0.05066,3,0,102357:63,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2019-11,2020-05,0.06392,3,0,102357:63,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2020-06,2020-10,0.05038,14,0,102357:63,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2020-11,2021-05,0.05679,14,0,102357:63,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2021-06,2021-10,0.05487,14,0,125824:79,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2021-11,2022-05,0.06062,14,0,125824:79,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2022-06,2022-10,0.07386,9,0,170809:19,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2022-11,2023-05,0.07974,9,0,170809:19,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2023-06,2023-10,0.1279,11,0,189313:12,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2023-11,2024-05,0.13309,11,0,189313:12,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2024-06,2024-10,0.11256,14,0,201719:16,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2024-11,2025-05,0.11351,14,2,201719:16,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2025-06,2025-10,0.13314,16,2,219311:16,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2025-11,2026-05,0.13607,16,2,219311:16,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2026-06,2026-06,0.13314,6,0,243515:19,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2026-07,2026-10,0.14152,6,0,243515:19,E-T16
+generation,GS 3A,"energy, first 6,000 kWh",kwh,2026-11,2027-05,0.1459,7,0,239099:19,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.005,2,0,47285:15,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.005,2,0,47285:15,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.005,5,0,23194:11,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.005,5,0,23194:11,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.005,4,0,41699:103,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.005,4,0,41699:103,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,3,0,41699:103,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,3,0,41699:103,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:61,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:61,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:63,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:63,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:63,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:63,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:79,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:79,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:19,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:19,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,12,0,189313:12,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,12,0,189313:12,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,15,2,204739:15,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,15,2,204739:15,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,2,223272:17,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,2,223272:17,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:19,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:19,E-T16
+generation,GS LV,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:19,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2014-06,2014-10,0.0641,1,0,47285:15,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2014-11,2015-05,0.0641,1,0,47285:15,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2015-06,2015-10,0.07679,4,0,23194:11,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2015-11,2016-05,0.079,4,0,23194:11,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2016-06,2016-10,0.06705,5,0,23194:11,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2016-11,2017-05,0.0694,4,0,23194:11,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2017-06,2017-10,0.05936,3,1,41699:103,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2017-11,2018-05,0.0661,3,1,41699:103,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2018-06,2018-10,0.05319,2,0,80388:61,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2018-11,2019-05,0.06797,2,0,80388:61,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2019-06,2019-10,0.05066,3,0,102357:63,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2019-11,2020-05,0.06392,3,0,102357:63,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2020-06,2020-10,0.05038,14,0,102357:63,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2020-11,2021-05,0.05679,14,0,102357:63,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2021-06,2021-10,0.05487,14,0,125824:79,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2021-11,2022-05,0.06062,14,0,125824:79,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2022-06,2022-10,0.07386,9,0,170809:19,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2022-11,2023-05,0.07974,9,0,170809:19,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2023-06,2023-10,0.1279,12,0,189313:12,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2023-11,2024-05,0.13309,12,0,189313:12,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2024-06,2024-10,0.11256,18,0,201719:16,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2024-11,2025-05,0.11351,18,0,201719:16,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2025-06,2025-10,0.13314,17,0,219311:16,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2025-11,2026-05,0.13607,17,0,219311:16,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2026-06,2026-06,0.13314,6,0,243515:19,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2026-07,2026-10,0.14152,6,0,243515:19,E-T16
+generation,GS LV,"energy, above 6,000 kWh",kwh,2026-11,2027-05,0.1459,7,0,239099:19,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2014-06,2014-10,0.0641,1,0,47285:15,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2014-11,2015-05,0.0641,1,0,47285:15,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2015-06,2015-10,0.07679,5,0,18604:32,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2015-11,2016-05,0.079,4,0,23194:11,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2016-06,2016-10,0.06705,4,1,23194:11,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2016-11,2017-05,0.0694,4,1,23194:11,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2017-06,2017-10,0.05936,3,0,41699:103,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2017-11,2018-05,0.0661,3,0,41699:103,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2018-06,2018-10,0.05319,2,0,80388:61,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2018-11,2019-05,0.06797,2,0,80388:61,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2019-06,2019-10,0.05066,3,0,102357:63,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2019-11,2020-05,0.06392,3,0,102357:63,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2020-06,2020-10,0.05038,14,0,102357:63,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2020-11,2021-05,0.05679,14,0,102357:63,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2021-06,2021-10,0.05487,14,0,125824:79,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2021-11,2022-05,0.06062,14,0,125824:79,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2022-06,2022-10,0.07386,9,0,170809:19,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2022-11,2023-05,0.07974,9,0,170809:19,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2023-06,2023-10,0.1279,12,0,189313:12,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2023-11,2024-05,0.13309,12,0,189313:12,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2024-06,2024-10,0.11256,18,0,201719:16,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2024-11,2025-05,0.11351,18,0,201719:16,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2025-06,2025-10,0.13314,17,0,219311:16,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2025-11,2026-05,0.13607,17,0,219311:16,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2026-06,2026-06,0.13314,6,0,243515:19,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2026-07,2026-10,0.14152,6,0,243515:19,E-T16
+generation,GS LV,"energy, first 6,000 kWh",kwh,2026-11,2027-05,0.1459,7,0,239099:19,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.0061,2,0,47285:28,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.0061,1,0,47285:28,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0061,6,0,23194:10,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0061,6,0,23194:10,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,8,0,23194:10,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,8,0,23194:10,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,6,0,64950:28,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,6,0,64950:28,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,2,0,80388:60,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,2,0,80388:60,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.0045,3,0,102357:62,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.0045,3,0,102357:62,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0045,14,0,102357:62,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0045,14,0,102357:62,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0035,14,0,125824:78,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0035,14,0,125824:78,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0025,9,0,189313:11,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0025,9,0,189313:11,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0061,11,0,189313:11,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0061,11,0,189313:11,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0069,13,1,204739:14,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0069,13,1,204739:14,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0045,8,2,223272:16,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0045,8,2,223272:16,E-T16
+generation,GS ND,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0045,1,0,239099:18,E-T16
+generation,GS ND,"energy, all kWh",kwh,2014-06,2014-10,0.07105,3,0,47285:14,E-T16
+generation,GS ND,"energy, all kWh",kwh,2014-11,2015-05,0.06951,2,0,47285:14,E-T16
+generation,GS ND,"energy, all kWh",kwh,2015-06,2015-10,0.07413,8,0,18604:31,E-T16
+generation,GS ND,"energy, all kWh",kwh,2015-11,2016-05,0.07392,8,0,18604:31,E-T16
+generation,GS ND,"energy, all kWh",kwh,2016-06,2016-10,0.0679,9,0,41699:45,E-T16
+generation,GS ND,"energy, all kWh",kwh,2016-11,2017-05,0.06827,9,0,41699:45,E-T16
+generation,GS ND,"energy, all kWh",kwh,2017-06,2017-10,0.06373,6,0,41699:45,E-T16
+generation,GS ND,"energy, all kWh",kwh,2017-11,2018-05,0.06767,6,0,41699:45,E-T16
+generation,GS ND,"energy, all kWh",kwh,2018-06,2018-10,0.05833,2,0,80388:60,E-T16
+generation,GS ND,"energy, all kWh",kwh,2018-11,2019-05,0.06394,2,0,80388:60,E-T16
+generation,GS ND,"energy, all kWh",kwh,2019-06,2019-10,0.05576,3,0,102357:62,E-T16
+generation,GS ND,"energy, all kWh",kwh,2019-11,2020-05,0.05724,3,0,102357:62,E-T16
+generation,GS ND,"energy, all kWh",kwh,2020-06,2020-10,0.05424,14,0,102357:62,E-T16
+generation,GS ND,"energy, all kWh",kwh,2020-11,2021-05,0.056,14,0,102357:62,E-T16
+generation,GS ND,"energy, all kWh",kwh,2021-06,2021-10,0.06093,14,0,125824:78,E-T16
+generation,GS ND,"energy, all kWh",kwh,2021-11,2022-05,0.06198,14,0,125824:78,E-T16
+generation,GS ND,"energy, all kWh",kwh,2022-06,2022-10,0.0611,9,0,170809:18,E-T16
+generation,GS ND,"energy, all kWh",kwh,2022-11,2023-05,0.06854,9,0,170809:18,E-T16
+generation,GS ND,"energy, all kWh",kwh,2023-06,2023-10,0.07668,11,0,189313:11,E-T16
+generation,GS ND,"energy, all kWh",kwh,2023-11,2024-05,0.08556,11,0,189313:11,E-T16
+generation,GS ND,"energy, all kWh",kwh,2024-06,2024-10,0.08977,15,0,201719:15,E-T16
+generation,GS ND,"energy, all kWh",kwh,2024-11,2025-05,0.09905,15,0,201719:15,E-T16
+generation,GS ND,"energy, all kWh",kwh,2025-06,2025-10,0.12602,11,0,219311:15,E-T16
+generation,GS ND,"energy, all kWh",kwh,2025-11,2026-05,0.13344,11,0,219311:15,E-T16
+generation,GS ND,"energy, all kWh",kwh,2026-11,2027-05,0.1444,1,0,239099:18,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.005,2,0,47285:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.005,2,0,47285:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.005,4,0,23345:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.005,4,0,23345:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.005,2,0,23345:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.005,2,0,23345:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,2,0,80388:62,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,2,0,80388:62,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:62,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:62,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:64,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:64,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:64,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:64,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:80,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:80,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:20,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:20,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,12,0,189313:13,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,12,0,189313:13,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,15,2,204739:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,15,2,204739:16,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,4,223272:18,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,4,223272:18,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:20,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:20,E-T16
+generation,GT 3A,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:20,E-T16
+generation,GT 3A,"demand, maximum",kw,2014-06,2014-10,0.03218,2,0,47285:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2014-11,2015-05,0.03218,2,0,47285:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2015-06,2015-10,0.0,4,0,23345:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2015-11,2016-05,0.0,4,0,23345:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2016-06,2016-10,0.0,2,0,23345:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2016-11,2017-05,0.0,2,0,23345:16,E-T16
+generation,GT 3A,"demand, maximum",kw,2017-06,2017-10,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, maximum",kw,2017-11,2018-05,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, maximum",kw,2018-06,2018-10,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, maximum",kw,2018-11,2019-05,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, maximum",kw,2019-06,2019-10,0.0,3,0,102357:64,E-T16
+generation,GT 3A,"demand, maximum",kw,2019-11,2020-05,0.0,3,0,102357:64,E-T16
+generation,GT 3A,"demand, maximum",kw,2020-06,2020-10,0.0,14,0,102357:64,E-T16
+generation,GT 3A,"demand, maximum",kw,2020-11,2021-05,0.0,14,0,102357:64,E-T16
+generation,GT 3A,"demand, maximum",kw,2021-06,2021-10,0.0,14,0,125824:80,E-T16
+generation,GT 3A,"demand, maximum",kw,2021-11,2022-05,0.0,14,0,125824:80,E-T16
+generation,GT 3A,"demand, maximum",kw,2022-06,2022-10,0.0,9,0,170809:20,E-T16
+generation,GT 3A,"demand, maximum",kw,2022-11,2023-05,0.0,9,0,170809:20,E-T16
+generation,GT 3A,"demand, maximum",kw,2023-06,2023-10,0.0,12,0,189313:13,E-T16
+generation,GT 3A,"demand, maximum",kw,2023-11,2024-05,0.0,12,0,189313:13,E-T16
+generation,GT 3A,"demand, maximum",kw,2024-06,2024-10,0.0,18,0,201719:17,E-T16
+generation,GT 3A,"demand, maximum",kw,2024-11,2025-05,0.0,18,0,201719:17,E-T16
+generation,GT 3A,"demand, maximum",kw,2025-06,2025-10,0.0,19,0,219311:17,E-T16
+generation,GT 3A,"demand, maximum",kw,2025-11,2026-05,0.0,19,0,219311:17,E-T16
+generation,GT 3A,"demand, maximum",kw,2026-06,2026-06,0.0,6,0,243515:20,E-T16
+generation,GT 3A,"demand, maximum",kw,2026-07,2026-10,0.0,6,0,243515:20,E-T16
+generation,GT 3A,"demand, maximum",kw,2026-11,2027-05,0.0,7,0,239099:20,E-T16
+generation,GT 3A,"demand, on peak",kw,2014-06,2014-10,0.03218,1,0,t2015:11,E-T16
+generation,GT 3A,"demand, on peak",kw,2015-06,2015-10,0.0,3,0,23345:16,E-T16
+generation,GT 3A,"demand, on peak",kw,2015-11,2016-05,0.0,2,0,23345:16,E-T16
+generation,GT 3A,"demand, on peak",kw,2016-06,2016-10,0.0,2,0,23345:16,E-T16
+generation,GT 3A,"demand, on peak",kw,2016-11,2017-05,0.0,2,0,23345:16,E-T16
+generation,GT 3A,"demand, on peak",kw,2017-06,2017-10,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, on peak",kw,2017-11,2018-05,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, on peak",kw,2018-06,2018-10,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, on peak",kw,2018-11,2019-05,0.0,2,0,80388:62,E-T16
+generation,GT 3A,"demand, on peak",kw,2019-06,2019-10,0.0,3,0,102357:64,E-T16
+generation,GT 3A,"demand, on peak",kw,2019-11,2020-05,0.0,3,0,102357:64,E-T16
+generation,GT 3A,"demand, on peak",kw,2020-06,2020-10,0.0,14,0,102357:64,E-T16
+generation,GT 3A,"demand, on peak",kw,2020-11,2021-05,0.0,14,0,102357:64,E-T16
+generation,GT 3A,"demand, on peak",kw,2021-06,2021-10,0.0,14,0,125824:80,E-T16
+generation,GT 3A,"demand, on peak",kw,2021-11,2022-05,0.0,14,0,125824:80,E-T16
+generation,GT 3A,"demand, on peak",kw,2022-06,2022-10,0.0,9,0,170809:20,E-T16
+generation,GT 3A,"demand, on peak",kw,2022-11,2023-05,0.0,9,0,170809:20,E-T16
+generation,GT 3A,"demand, on peak",kw,2023-06,2023-10,0.0,12,0,189313:13,E-T16
+generation,GT 3A,"demand, on peak",kw,2023-11,2024-05,0.0,12,0,189313:13,E-T16
+generation,GT 3A,"demand, on peak",kw,2024-06,2024-10,0.0,18,0,201719:17,E-T16
+generation,GT 3A,"demand, on peak",kw,2024-11,2025-05,0.0,18,0,201719:17,E-T16
+generation,GT 3A,"demand, on peak",kw,2025-06,2025-10,0.0,19,0,219311:17,E-T16
+generation,GT 3A,"demand, on peak",kw,2025-11,2026-05,0.0,19,0,219311:17,E-T16
+generation,GT 3A,"demand, on peak",kw,2026-06,2026-06,0.0,6,0,243515:20,E-T16
+generation,GT 3A,"demand, on peak",kw,2026-07,2026-10,0.0,6,0,243515:20,E-T16
+generation,GT 3A,"demand, on peak",kw,2026-11,2027-05,0.0,7,0,239099:20,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2014-06,2014-10,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2014-11,2015-05,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2015-06,2015-10,0.07601,4,3,23345:16,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2015-11,2016-05,0.08049,4,3,23345:16,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2017-06,2017-10,0.0532,2,0,80388:62,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2017-11,2018-05,0.06149,2,0,80388:62,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2018-06,2018-10,0.06369,2,0,80388:62,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2018-11,2019-05,0.05642,2,0,80388:62,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2019-06,2019-10,0.05902,3,0,102357:64,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2019-11,2020-05,0.0537,3,0,102357:64,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2020-06,2020-10,0.04893,14,0,102357:64,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2020-11,2021-05,0.05818,14,0,102357:64,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2021-06,2021-10,0.05119,14,0,125824:80,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2021-11,2022-05,0.05916,14,0,125824:80,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2022-06,2022-10,0.07313,9,0,170809:20,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2022-11,2023-05,0.08301,9,0,170809:20,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2023-06,2023-10,0.14894,12,0,189313:13,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2023-11,2024-05,0.15604,12,0,189313:13,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2024-06,2024-10,0.11852,16,0,201719:17,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2024-11,2025-05,0.1208,16,0,201719:17,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2025-06,2025-10,0.14273,17,0,219311:17,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2025-11,2026-05,0.14704,17,0,219311:17,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2026-06,2026-06,0.14273,6,0,243515:20,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2026-07,2026-10,0.14629,6,0,243515:20,E-T16
+generation,GT 3A,"energy, intermediate",kwh,2026-11,2027-05,0.15238,7,0,239099:20,E-T16
+generation,GT 3A,"energy, off peak",kwh,2014-06,2014-10,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, off peak",kwh,2014-11,2015-05,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, off peak",kwh,2015-06,2015-10,0.09508,4,3,23345:16,E-T16
+generation,GT 3A,"energy, off peak",kwh,2015-11,2016-05,0.09508,4,3,23345:16,E-T16
+generation,GT 3A,"energy, off peak",kwh,2017-06,2017-10,0.04486,2,0,80388:62,E-T16
+generation,GT 3A,"energy, off peak",kwh,2017-11,2018-05,0.05523,2,0,80388:62,E-T16
+generation,GT 3A,"energy, off peak",kwh,2018-06,2018-10,0.04788,2,0,80388:62,E-T16
+generation,GT 3A,"energy, off peak",kwh,2018-11,2019-05,0.06266,2,0,80388:62,E-T16
+generation,GT 3A,"energy, off peak",kwh,2019-06,2019-10,0.04522,3,0,102357:64,E-T16
+generation,GT 3A,"energy, off peak",kwh,2019-11,2020-05,0.05819,3,0,102357:64,E-T16
+generation,GT 3A,"energy, off peak",kwh,2020-06,2020-10,0.0444,14,0,102357:64,E-T16
+generation,GT 3A,"energy, off peak",kwh,2020-11,2021-05,0.05406,14,0,102357:64,E-T16
+generation,GT 3A,"energy, off peak",kwh,2021-06,2021-10,0.04561,14,0,125824:80,E-T16
+generation,GT 3A,"energy, off peak",kwh,2021-11,2022-05,0.0537,14,0,125824:80,E-T16
+generation,GT 3A,"energy, off peak",kwh,2022-06,2022-10,0.06814,9,0,170809:20,E-T16
+generation,GT 3A,"energy, off peak",kwh,2022-11,2023-05,0.07706,9,0,170809:20,E-T16
+generation,GT 3A,"energy, off peak",kwh,2023-06,2023-10,0.1432,12,0,189313:13,E-T16
+generation,GT 3A,"energy, off peak",kwh,2023-11,2024-05,0.15118,12,0,189313:13,E-T16
+generation,GT 3A,"energy, off peak",kwh,2024-06,2024-10,0.1172,16,0,201719:17,E-T16
+generation,GT 3A,"energy, off peak",kwh,2024-11,2025-05,0.11973,16,0,201719:17,E-T16
+generation,GT 3A,"energy, off peak",kwh,2025-06,2025-10,0.13796,17,0,219311:17,E-T16
+generation,GT 3A,"energy, off peak",kwh,2025-11,2026-05,0.14505,17,0,219311:17,E-T16
+generation,GT 3A,"energy, off peak",kwh,2026-06,2026-06,0.13796,6,0,243515:20,E-T16
+generation,GT 3A,"energy, off peak",kwh,2026-07,2026-10,0.14256,6,0,243515:20,E-T16
+generation,GT 3A,"energy, off peak",kwh,2026-11,2027-05,0.15113,7,0,239099:20,E-T16
+generation,GT 3A,"energy, on peak",kwh,2014-06,2014-10,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, on peak",kwh,2014-11,2015-05,0.0641,2,0,47285:16,E-T16
+generation,GT 3A,"energy, on peak",kwh,2017-06,2017-10,0.06745,2,0,80388:62,E-T16
+generation,GT 3A,"energy, on peak",kwh,2017-11,2018-05,0.0634,2,0,80388:62,E-T16
+generation,GT 3A,"energy, on peak",kwh,2018-06,2018-10,0.05837,2,0,80388:62,E-T16
+generation,GT 3A,"energy, on peak",kwh,2018-11,2019-05,0.07313,2,0,80388:62,E-T16
+generation,GT 3A,"energy, on peak",kwh,2019-06,2019-10,0.05491,3,0,102357:64,E-T16
+generation,GT 3A,"energy, on peak",kwh,2019-11,2020-05,0.06682,3,0,102357:64,E-T16
+generation,GT 3A,"energy, on peak",kwh,2020-06,2020-10,0.05924,14,0,102357:64,E-T16
+generation,GT 3A,"energy, on peak",kwh,2020-11,2021-05,0.05743,14,0,102357:64,E-T16
+generation,GT 3A,"energy, on peak",kwh,2021-06,2021-10,0.0606,14,0,125824:80,E-T16
+generation,GT 3A,"energy, on peak",kwh,2021-11,2022-05,0.05866,14,0,125824:80,E-T16
+generation,GT 3A,"energy, on peak",kwh,2022-06,2022-10,0.08501,9,0,170809:20,E-T16
+generation,GT 3A,"energy, on peak",kwh,2022-11,2023-05,0.08274,9,0,170809:20,E-T16
+generation,GT 3A,"energy, on peak",kwh,2023-06,2023-10,0.16156,12,0,189313:13,E-T16
+generation,GT 3A,"energy, on peak",kwh,2023-11,2024-05,0.15641,12,0,189313:13,E-T16
+generation,GT 3A,"energy, on peak",kwh,2024-06,2024-10,0.12486,16,0,201719:17,E-T16
+generation,GT 3A,"energy, on peak",kwh,2024-11,2025-05,0.12117,16,0,201719:17,E-T16
+generation,GT 3A,"energy, on peak",kwh,2025-06,2025-10,0.15503,17,0,219311:17,E-T16
+generation,GT 3A,"energy, on peak",kwh,2025-11,2026-05,0.14712,17,0,219311:17,E-T16
+generation,GT 3A,"energy, on peak",kwh,2026-06,2026-06,0.15503,6,0,243515:20,E-T16
+generation,GT 3A,"energy, on peak",kwh,2026-07,2026-10,0.15647,6,0,243515:20,E-T16
+generation,GT 3A,"energy, on peak",kwh,2026-11,2027-05,0.15247,7,0,239099:20,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,2,0,80388:62,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,2,0,80388:62,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:62,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:62,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:64,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:64,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:64,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:64,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:80,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:80,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:20,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:20,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,12,0,189313:13,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,12,0,189313:13,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,13,2,204739:16,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,13,2,204739:16,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,15,2,223272:18,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,15,2,223272:18,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:20,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:20,E-T16
+generation,GT 3B,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:20,E-T16
+generation,GT 3B,"demand, maximum",kw,2017-06,2017-10,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, maximum",kw,2017-11,2018-05,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, maximum",kw,2018-06,2018-10,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, maximum",kw,2018-11,2019-05,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, maximum",kw,2019-06,2019-10,0.0,3,0,102357:64,E-T16
+generation,GT 3B,"demand, maximum",kw,2019-11,2020-05,0.0,3,0,102357:64,E-T16
+generation,GT 3B,"demand, maximum",kw,2020-06,2020-10,0.0,14,0,102357:64,E-T16
+generation,GT 3B,"demand, maximum",kw,2020-11,2021-05,0.0,14,0,102357:64,E-T16
+generation,GT 3B,"demand, maximum",kw,2021-06,2021-10,0.0,14,0,125824:80,E-T16
+generation,GT 3B,"demand, maximum",kw,2021-11,2022-05,0.0,14,0,125824:80,E-T16
+generation,GT 3B,"demand, maximum",kw,2022-06,2022-10,0.0,9,0,170809:20,E-T16
+generation,GT 3B,"demand, maximum",kw,2022-11,2023-05,0.0,9,0,170809:20,E-T16
+generation,GT 3B,"demand, maximum",kw,2023-06,2023-10,0.0,12,0,189313:13,E-T16
+generation,GT 3B,"demand, maximum",kw,2023-11,2024-05,0.0,12,0,189313:13,E-T16
+generation,GT 3B,"demand, maximum",kw,2024-06,2024-10,0.0,18,0,201719:17,E-T16
+generation,GT 3B,"demand, maximum",kw,2024-11,2025-05,0.0,18,0,201719:17,E-T16
+generation,GT 3B,"demand, maximum",kw,2025-06,2025-10,0.0,19,0,219311:17,E-T16
+generation,GT 3B,"demand, maximum",kw,2025-11,2026-05,0.0,19,0,219311:17,E-T16
+generation,GT 3B,"demand, maximum",kw,2026-06,2026-06,0.0,6,0,243515:20,E-T16
+generation,GT 3B,"demand, maximum",kw,2026-07,2026-10,0.0,6,0,243515:20,E-T16
+generation,GT 3B,"demand, maximum",kw,2026-11,2027-05,0.0,7,0,239099:20,E-T16
+generation,GT 3B,"demand, on peak",kw,2017-06,2017-10,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, on peak",kw,2017-11,2018-05,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, on peak",kw,2018-06,2018-10,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, on peak",kw,2018-11,2019-05,0.0,2,0,80388:62,E-T16
+generation,GT 3B,"demand, on peak",kw,2019-06,2019-10,0.0,3,0,102357:64,E-T16
+generation,GT 3B,"demand, on peak",kw,2019-11,2020-05,0.0,3,0,102357:64,E-T16
+generation,GT 3B,"demand, on peak",kw,2020-06,2020-10,0.0,14,0,102357:64,E-T16
+generation,GT 3B,"demand, on peak",kw,2020-11,2021-05,0.0,14,0,102357:64,E-T16
+generation,GT 3B,"demand, on peak",kw,2021-06,2021-10,0.0,14,0,125824:80,E-T16
+generation,GT 3B,"demand, on peak",kw,2021-11,2022-05,0.0,14,0,125824:80,E-T16
+generation,GT 3B,"demand, on peak",kw,2022-06,2022-10,0.0,9,0,170809:20,E-T16
+generation,GT 3B,"demand, on peak",kw,2022-11,2023-05,0.0,9,0,170809:20,E-T16
+generation,GT 3B,"demand, on peak",kw,2023-06,2023-10,0.0,12,0,189313:13,E-T16
+generation,GT 3B,"demand, on peak",kw,2023-11,2024-05,0.0,12,0,189313:13,E-T16
+generation,GT 3B,"demand, on peak",kw,2024-06,2024-10,0.0,18,0,201719:17,E-T16
+generation,GT 3B,"demand, on peak",kw,2024-11,2025-05,0.0,18,0,201719:17,E-T16
+generation,GT 3B,"demand, on peak",kw,2025-06,2025-10,0.0,19,0,219311:17,E-T16
+generation,GT 3B,"demand, on peak",kw,2025-11,2026-05,0.0,19,0,219311:17,E-T16
+generation,GT 3B,"demand, on peak",kw,2026-06,2026-06,0.0,6,0,243515:20,E-T16
+generation,GT 3B,"demand, on peak",kw,2026-07,2026-10,0.0,6,0,243515:20,E-T16
+generation,GT 3B,"demand, on peak",kw,2026-11,2027-05,0.0,7,0,239099:20,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2017-06,2017-10,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2017-11,2018-05,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2018-06,2018-10,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2018-11,2019-05,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2019-06,2019-10,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2019-11,2020-05,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2020-06,2020-10,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2020-11,2021-05,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2021-06,2021-10,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2021-11,2022-05,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2022-06,2022-10,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2022-11,2023-05,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2023-06,2023-10,0.15648,12,0,189313:13,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2023-11,2024-05,0.16529,12,0,189313:13,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2024-06,2024-10,0.12212,16,0,201719:17,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2024-11,2025-05,0.12501,16,0,201719:17,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2025-06,2025-10,0.13855,18,0,219311:17,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2025-11,2026-05,0.14355,18,0,219311:17,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2026-06,2026-06,0.13855,6,0,243515:20,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2026-07,2026-10,0.14363,6,0,243515:20,E-T16
+generation,GT 3B,"energy, intermediate",kwh,2026-11,2027-05,0.14996,7,0,239099:20,E-T16
+generation,GT 3B,"energy, off peak",kwh,2017-06,2017-10,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, off peak",kwh,2017-11,2018-05,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, off peak",kwh,2018-06,2018-10,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, off peak",kwh,2018-11,2019-05,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, off peak",kwh,2019-06,2019-10,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, off peak",kwh,2019-11,2020-05,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, off peak",kwh,2020-06,2020-10,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, off peak",kwh,2020-11,2021-05,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, off peak",kwh,2021-06,2021-10,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, off peak",kwh,2021-11,2022-05,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, off peak",kwh,2022-06,2022-10,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, off peak",kwh,2022-11,2023-05,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, off peak",kwh,2023-06,2023-10,0.15091,12,0,189313:13,E-T16
+generation,GT 3B,"energy, off peak",kwh,2023-11,2024-05,0.16064,12,0,189313:13,E-T16
+generation,GT 3B,"energy, off peak",kwh,2024-06,2024-10,0.12104,16,0,201719:17,E-T16
+generation,GT 3B,"energy, off peak",kwh,2024-11,2025-05,0.12415,16,0,201719:17,E-T16
+generation,GT 3B,"energy, off peak",kwh,2025-06,2025-10,0.13497,18,0,219311:17,E-T16
+generation,GT 3B,"energy, off peak",kwh,2025-11,2026-05,0.14286,18,0,219311:17,E-T16
+generation,GT 3B,"energy, off peak",kwh,2026-06,2026-06,0.13497,6,0,243515:20,E-T16
+generation,GT 3B,"energy, off peak",kwh,2026-07,2026-10,0.14044,6,0,243515:20,E-T16
+generation,GT 3B,"energy, off peak",kwh,2026-11,2027-05,0.14931,7,0,239099:20,E-T16
+generation,GT 3B,"energy, on peak",kwh,2017-06,2017-10,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, on peak",kwh,2017-11,2018-05,0.10169,2,0,80388:62,E-T16
+generation,GT 3B,"energy, on peak",kwh,2018-06,2018-10,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, on peak",kwh,2018-11,2019-05,0.08537,2,0,80388:62,E-T16
+generation,GT 3B,"energy, on peak",kwh,2019-06,2019-10,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, on peak",kwh,2019-11,2020-05,0.07964,3,0,102357:64,E-T16
+generation,GT 3B,"energy, on peak",kwh,2020-06,2020-10,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, on peak",kwh,2020-11,2021-05,0.10153,14,0,102357:64,E-T16
+generation,GT 3B,"energy, on peak",kwh,2021-06,2021-10,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, on peak",kwh,2021-11,2022-05,0.10175,14,0,125824:80,E-T16
+generation,GT 3B,"energy, on peak",kwh,2022-06,2022-10,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, on peak",kwh,2022-11,2023-05,0.09703,9,0,170809:20,E-T16
+generation,GT 3B,"energy, on peak",kwh,2023-06,2023-10,0.16926,12,0,189313:13,E-T16
+generation,GT 3B,"energy, on peak",kwh,2023-11,2024-05,0.16493,12,0,189313:13,E-T16
+generation,GT 3B,"energy, on peak",kwh,2024-06,2024-10,0.12859,16,0,201719:17,E-T16
+generation,GT 3B,"energy, on peak",kwh,2024-11,2025-05,0.1251,16,0,201719:17,E-T16
+generation,GT 3B,"energy, on peak",kwh,2025-06,2025-10,0.1505,18,0,219311:17,E-T16
+generation,GT 3B,"energy, on peak",kwh,2025-11,2026-05,0.14289,18,0,219311:17,E-T16
+generation,GT 3B,"energy, on peak",kwh,2026-06,2026-06,0.1505,6,0,243515:20,E-T16
+generation,GT 3B,"energy, on peak",kwh,2026-07,2026-10,0.15386,6,0,243515:20,E-T16
+generation,GT 3B,"energy, on peak",kwh,2026-11,2027-05,0.14973,7,0,239099:20,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.005,1,0,47285:29,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.005,1,0,47285:29,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.005,4,0,23194:11,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.005,4,0,23194:11,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.005,3,0,23194:11,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.005,3,0,23194:11,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,2,0,80388:61,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,2,0,80388:61,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:61,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:61,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:63,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:63,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:63,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:63,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:79,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:79,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:19,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:19,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,12,0,189313:12,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,12,0,189313:12,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,15,2,204739:15,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,15,2,204739:15,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,4,223272:17,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,4,223272:17,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:19,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:19,E-T16
+generation,GT LV,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:19,E-T16
+generation,GT LV,"demand, maximum",kw,2014-06,2014-10,0.03218,1,0,47285:29,E-T16
+generation,GT LV,"demand, maximum",kw,2014-11,2015-05,0.03218,1,0,47285:29,E-T16
+generation,GT LV,"demand, maximum",kw,2015-06,2015-10,0.0,4,0,23194:11,E-T16
+generation,GT LV,"demand, maximum",kw,2015-11,2016-05,0.0,4,0,23194:11,E-T16
+generation,GT LV,"demand, maximum",kw,2016-06,2016-10,0.0,3,1,23194:11,E-T16
+generation,GT LV,"demand, maximum",kw,2016-11,2017-05,0.0,3,1,23194:11,E-T16
+generation,GT LV,"demand, maximum",kw,2017-06,2017-10,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, maximum",kw,2017-11,2018-05,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, maximum",kw,2018-06,2018-10,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, maximum",kw,2018-11,2019-05,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, maximum",kw,2019-06,2019-10,0.0,3,0,102357:63,E-T16
+generation,GT LV,"demand, maximum",kw,2019-11,2020-05,0.0,3,0,102357:63,E-T16
+generation,GT LV,"demand, maximum",kw,2020-06,2020-10,0.0,14,0,102357:63,E-T16
+generation,GT LV,"demand, maximum",kw,2020-11,2021-05,0.0,14,0,102357:63,E-T16
+generation,GT LV,"demand, maximum",kw,2021-06,2021-10,0.0,14,0,125824:79,E-T16
+generation,GT LV,"demand, maximum",kw,2021-11,2022-05,0.0,14,0,125824:79,E-T16
+generation,GT LV,"demand, maximum",kw,2022-06,2022-10,0.0,9,0,170809:19,E-T16
+generation,GT LV,"demand, maximum",kw,2022-11,2023-05,0.0,9,0,170809:19,E-T16
+generation,GT LV,"demand, maximum",kw,2023-06,2023-10,0.0,12,0,189313:12,E-T16
+generation,GT LV,"demand, maximum",kw,2023-11,2024-05,0.0,12,0,189313:12,E-T16
+generation,GT LV,"demand, maximum",kw,2024-06,2024-10,0.0,18,0,201719:16,E-T16
+generation,GT LV,"demand, maximum",kw,2024-11,2025-05,0.0,18,0,201719:16,E-T16
+generation,GT LV,"demand, maximum",kw,2025-06,2025-10,0.0,19,0,219311:16,E-T16
+generation,GT LV,"demand, maximum",kw,2025-11,2026-05,0.0,19,0,219311:16,E-T16
+generation,GT LV,"demand, maximum",kw,2026-06,2026-06,0.0,6,0,243515:19,E-T16
+generation,GT LV,"demand, maximum",kw,2026-07,2026-10,0.0,6,0,243515:19,E-T16
+generation,GT LV,"demand, maximum",kw,2026-11,2027-05,0.0,7,0,239099:19,E-T16
+generation,GT LV,"demand, on peak",kw,2014-06,2014-10,0.03218,1,0,t2015:10,E-T16
+generation,GT LV,"demand, on peak",kw,2015-06,2015-10,0.0,4,0,23194:11,E-T16
+generation,GT LV,"demand, on peak",kw,2015-11,2016-05,0.0,3,0,23194:11,E-T16
+generation,GT LV,"demand, on peak",kw,2016-06,2016-10,0.0,3,0,23194:11,E-T16
+generation,GT LV,"demand, on peak",kw,2016-11,2017-05,0.0,3,0,23194:11,E-T16
+generation,GT LV,"demand, on peak",kw,2017-06,2017-10,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, on peak",kw,2017-11,2018-05,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, on peak",kw,2018-06,2018-10,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, on peak",kw,2018-11,2019-05,0.0,2,0,80388:61,E-T16
+generation,GT LV,"demand, on peak",kw,2019-06,2019-10,0.0,3,0,102357:63,E-T16
+generation,GT LV,"demand, on peak",kw,2019-11,2020-05,0.0,3,0,102357:63,E-T16
+generation,GT LV,"demand, on peak",kw,2020-06,2020-10,0.0,14,0,102357:63,E-T16
+generation,GT LV,"demand, on peak",kw,2020-11,2021-05,0.0,14,0,102357:63,E-T16
+generation,GT LV,"demand, on peak",kw,2021-06,2021-10,0.0,14,0,125824:79,E-T16
+generation,GT LV,"demand, on peak",kw,2021-11,2022-05,0.0,14,0,125824:79,E-T16
+generation,GT LV,"demand, on peak",kw,2022-06,2022-10,0.0,9,0,170809:19,E-T16
+generation,GT LV,"demand, on peak",kw,2022-11,2023-05,0.0,9,0,170809:19,E-T16
+generation,GT LV,"demand, on peak",kw,2023-06,2023-10,0.0,12,0,189313:12,E-T16
+generation,GT LV,"demand, on peak",kw,2023-11,2024-05,0.0,12,0,189313:12,E-T16
+generation,GT LV,"demand, on peak",kw,2024-06,2024-10,0.0,18,0,201719:16,E-T16
+generation,GT LV,"demand, on peak",kw,2024-11,2025-05,0.0,18,0,201719:16,E-T16
+generation,GT LV,"demand, on peak",kw,2025-06,2025-10,0.0,19,0,219311:16,E-T16
+generation,GT LV,"demand, on peak",kw,2025-11,2026-05,0.0,19,0,219311:16,E-T16
+generation,GT LV,"demand, on peak",kw,2026-06,2026-06,0.0,6,0,243515:19,E-T16
+generation,GT LV,"demand, on peak",kw,2026-07,2026-10,0.0,6,0,243515:19,E-T16
+generation,GT LV,"demand, on peak",kw,2026-11,2027-05,0.0,7,0,239099:19,E-T16
+generation,GT LV,"energy, intermediate",kwh,2014-06,2014-10,0.0641,1,0,47285:29,E-T16
+generation,GT LV,"energy, intermediate",kwh,2014-11,2015-05,0.0641,1,0,47285:29,E-T16
+generation,GT LV,"energy, intermediate",kwh,2015-06,2015-10,0.07568,4,0,23194:11,E-T16
+generation,GT LV,"energy, intermediate",kwh,2015-11,2016-05,0.08081,4,0,23194:11,E-T16
+generation,GT LV,"energy, intermediate",kwh,2016-06,2016-10,0.0646,3,0,23194:11,E-T16
+generation,GT LV,"energy, intermediate",kwh,2016-11,2017-05,0.06994,3,0,23194:11,E-T16
+generation,GT LV,"energy, intermediate",kwh,2017-06,2017-10,0.05785,2,0,80388:61,E-T16
+generation,GT LV,"energy, intermediate",kwh,2017-11,2018-05,0.06711,2,0,80388:61,E-T16
+generation,GT LV,"energy, intermediate",kwh,2018-06,2018-10,0.05331,2,0,80388:61,E-T16
+generation,GT LV,"energy, intermediate",kwh,2018-11,2019-05,0.07609,2,0,80388:61,E-T16
+generation,GT LV,"energy, intermediate",kwh,2019-06,2019-10,0.05021,3,0,102357:63,E-T16
+generation,GT LV,"energy, intermediate",kwh,2019-11,2020-05,0.07048,3,0,102357:63,E-T16
+generation,GT LV,"energy, intermediate",kwh,2020-06,2020-10,0.04907,14,0,102357:63,E-T16
+generation,GT LV,"energy, intermediate",kwh,2020-11,2021-05,0.05893,14,0,102357:63,E-T16
+generation,GT LV,"energy, intermediate",kwh,2021-06,2021-10,0.05552,14,0,125824:79,E-T16
+generation,GT LV,"energy, intermediate",kwh,2021-11,2022-05,0.06455,14,0,125824:79,E-T16
+generation,GT LV,"energy, intermediate",kwh,2022-06,2022-10,0.07285,9,0,170809:19,E-T16
+generation,GT LV,"energy, intermediate",kwh,2022-11,2023-05,0.08361,9,0,170809:19,E-T16
+generation,GT LV,"energy, intermediate",kwh,2023-06,2023-10,0.12807,8,4,189313:12,E-T16
+generation,GT LV,"energy, intermediate",kwh,2023-11,2024-05,0.13688,12,0,189313:12,E-T16
+generation,GT LV,"energy, intermediate",kwh,2024-06,2024-10,0.11192,16,0,201719:16,E-T16
+generation,GT LV,"energy, intermediate",kwh,2024-11,2025-05,0.1148,16,0,201719:16,E-T16
+generation,GT LV,"energy, intermediate",kwh,2025-06,2025-10,0.13324,17,0,219311:16,E-T16
+generation,GT LV,"energy, intermediate",kwh,2025-11,2026-05,0.13833,17,0,219311:16,E-T16
+generation,GT LV,"energy, intermediate",kwh,2026-06,2026-06,0.13324,6,0,243515:19,E-T16
+generation,GT LV,"energy, intermediate",kwh,2026-07,2026-10,0.14036,6,0,243515:19,E-T16
+generation,GT LV,"energy, intermediate",kwh,2026-11,2027-05,0.14676,7,0,239099:19,E-T16
+generation,GT LV,"energy, off peak",kwh,2014-06,2014-10,0.0641,1,0,47285:29,E-T16
+generation,GT LV,"energy, off peak",kwh,2014-11,2015-05,0.0641,1,0,47285:29,E-T16
+generation,GT LV,"energy, off peak",kwh,2015-06,2015-10,0.07075,4,0,23194:11,E-T16
+generation,GT LV,"energy, off peak",kwh,2015-11,2016-05,0.07717,4,0,23194:11,E-T16
+generation,GT LV,"energy, off peak",kwh,2016-06,2016-10,0.05904,3,0,23194:11,E-T16
+generation,GT LV,"energy, off peak",kwh,2016-11,2017-05,0.06622,3,0,23194:11,E-T16
+generation,GT LV,"energy, off peak",kwh,2017-06,2017-10,0.05158,2,0,80388:61,E-T16
+generation,GT LV,"energy, off peak",kwh,2017-11,2018-05,0.06276,2,0,80388:61,E-T16
+generation,GT LV,"energy, off peak",kwh,2018-06,2018-10,0.05138,2,0,80388:61,E-T16
+generation,GT LV,"energy, off peak",kwh,2018-11,2019-05,0.05747,2,0,80388:61,E-T16
+generation,GT LV,"energy, off peak",kwh,2019-06,2019-10,0.04751,3,0,102357:63,E-T16
+generation,GT LV,"energy, off peak",kwh,2019-11,2020-05,0.05384,3,0,102357:63,E-T16
+generation,GT LV,"energy, off peak",kwh,2020-06,2020-10,0.04525,14,0,102357:63,E-T16
+generation,GT LV,"energy, off peak",kwh,2020-11,2021-05,0.05539,14,0,102357:63,E-T16
+generation,GT LV,"energy, off peak",kwh,2021-06,2021-10,0.05151,14,0,125824:79,E-T16
+generation,GT LV,"energy, off peak",kwh,2021-11,2022-05,0.06058,14,0,125824:79,E-T16
+generation,GT LV,"energy, off peak",kwh,2022-06,2022-10,0.06832,9,0,170809:19,E-T16
+generation,GT LV,"energy, off peak",kwh,2022-11,2023-05,0.07805,9,0,170809:19,E-T16
+generation,GT LV,"energy, off peak",kwh,2023-06,2023-10,0.1225,12,0,189313:12,E-T16
+generation,GT LV,"energy, off peak",kwh,2023-11,2024-05,0.13223,12,0,189313:12,E-T16
+generation,GT LV,"energy, off peak",kwh,2024-06,2024-10,0.11083,18,0,201719:16,E-T16
+generation,GT LV,"energy, off peak",kwh,2024-11,2025-05,0.11394,18,0,201719:16,E-T16
+generation,GT LV,"energy, off peak",kwh,2025-06,2025-10,0.1296,19,0,219311:16,E-T16
+generation,GT LV,"energy, off peak",kwh,2025-11,2026-05,0.13762,19,0,219311:16,E-T16
+generation,GT LV,"energy, off peak",kwh,2026-06,2026-06,0.1296,6,0,243515:19,E-T16
+generation,GT LV,"energy, off peak",kwh,2026-07,2026-10,0.1371,6,0,243515:19,E-T16
+generation,GT LV,"energy, off peak",kwh,2026-11,2027-05,0.14609,7,0,239099:19,E-T16
+generation,GT LV,"energy, on peak",kwh,2014-06,2014-10,0.0641,1,0,t2015:10,E-T16
+generation,GT LV,"energy, on peak",kwh,2015-06,2015-10,0.0874,3,1,23194:11,E-T16
+generation,GT LV,"energy, on peak",kwh,2015-11,2016-05,0.08014,3,0,23194:11,E-T16
+generation,GT LV,"energy, on peak",kwh,2016-06,2016-10,0.07783,3,0,23194:11,E-T16
+generation,GT LV,"energy, on peak",kwh,2016-11,2017-05,0.06923,3,0,23194:11,E-T16
+generation,GT LV,"energy, on peak",kwh,2017-06,2017-10,0.071,2,0,80388:61,E-T16
+generation,GT LV,"energy, on peak",kwh,2017-11,2018-05,0.06754,2,0,80388:61,E-T16
+generation,GT LV,"energy, on peak",kwh,2018-06,2018-10,0.06003,2,0,80388:61,E-T16
+generation,GT LV,"energy, on peak",kwh,2018-11,2019-05,0.08193,2,0,80388:61,E-T16
+generation,GT LV,"energy, on peak",kwh,2019-06,2019-10,0.0564,3,0,102357:63,E-T16
+generation,GT LV,"energy, on peak",kwh,2019-11,2020-05,0.07461,3,0,102357:63,E-T16
+generation,GT LV,"energy, on peak",kwh,2020-06,2020-10,0.05912,14,0,102357:63,E-T16
+generation,GT LV,"energy, on peak",kwh,2020-11,2021-05,0.05747,14,0,102357:63,E-T16
+generation,GT LV,"energy, on peak",kwh,2021-06,2021-10,0.06421,14,0,125824:79,E-T16
+generation,GT LV,"energy, on peak",kwh,2021-11,2022-05,0.06288,14,0,125824:79,E-T16
+generation,GT LV,"energy, on peak",kwh,2022-06,2022-10,0.0848,9,0,170809:19,E-T16
+generation,GT LV,"energy, on peak",kwh,2022-11,2023-05,0.08261,9,0,170809:19,E-T16
+generation,GT LV,"energy, on peak",kwh,2023-06,2023-10,0.14085,12,0,189313:12,E-T16
+generation,GT LV,"energy, on peak",kwh,2023-11,2024-05,0.13653,12,0,189313:12,E-T16
+generation,GT LV,"energy, on peak",kwh,2024-06,2024-10,0.11839,18,0,201719:16,E-T16
+generation,GT LV,"energy, on peak",kwh,2024-11,2025-05,0.11489,18,0,201719:16,E-T16
+generation,GT LV,"energy, on peak",kwh,2025-06,2025-10,0.1454,19,0,219311:16,E-T16
+generation,GT LV,"energy, on peak",kwh,2025-11,2026-05,0.13766,19,0,219311:16,E-T16
+generation,GT LV,"energy, on peak",kwh,2026-06,2026-06,0.1454,6,0,243515:19,E-T16
+generation,GT LV,"energy, on peak",kwh,2026-07,2026-10,0.15078,6,0,243515:19,E-T16
+generation,GT LV,"energy, on peak",kwh,2026-11,2027-05,0.14652,7,0,239099:19,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,1,0,80388:63,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,1,0,80388:63,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,1,0,80388:63,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,1,0,80388:63,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:65,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:65,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:65,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:65,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:81,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:81,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:21,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:21,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,11,0,189313:14,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,11,0,189313:14,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,13,1,204739:17,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,13,1,204739:17,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,2,223272:19,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,2,223272:19,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:21,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:21,E-T16
+generation,MGT LV,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,1,243515:21,E-T16
+generation,MGT LV,"demand, maximum",kw,2017-06,2017-10,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, maximum",kw,2017-11,2018-05,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, maximum",kw,2018-06,2018-10,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, maximum",kw,2018-11,2019-05,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, maximum",kw,2019-06,2019-10,0.0,3,0,102357:65,E-T16
+generation,MGT LV,"demand, maximum",kw,2019-11,2020-05,0.0,3,0,102357:65,E-T16
+generation,MGT LV,"demand, maximum",kw,2020-06,2020-10,0.0,14,0,102357:65,E-T16
+generation,MGT LV,"demand, maximum",kw,2020-11,2021-05,0.0,14,0,102357:65,E-T16
+generation,MGT LV,"demand, maximum",kw,2021-06,2021-10,0.0,14,0,125824:81,E-T16
+generation,MGT LV,"demand, maximum",kw,2021-11,2022-05,0.0,14,0,125824:81,E-T16
+generation,MGT LV,"demand, maximum",kw,2022-06,2022-10,0.0,9,0,170809:21,E-T16
+generation,MGT LV,"demand, maximum",kw,2022-11,2023-05,0.0,9,0,170809:21,E-T16
+generation,MGT LV,"demand, maximum",kw,2023-06,2023-10,0.0,12,0,189313:14,E-T16
+generation,MGT LV,"demand, maximum",kw,2023-11,2024-05,0.0,12,0,189313:14,E-T16
+generation,MGT LV,"demand, maximum",kw,2024-06,2024-10,0.0,18,0,201719:18,E-T16
+generation,MGT LV,"demand, maximum",kw,2024-11,2025-05,0.0,18,0,201719:18,E-T16
+generation,MGT LV,"demand, maximum",kw,2025-06,2025-10,0.0,19,0,219311:18,E-T16
+generation,MGT LV,"demand, maximum",kw,2025-11,2026-05,0.0,19,0,219311:18,E-T16
+generation,MGT LV,"demand, maximum",kw,2026-06,2026-06,0.0,6,0,243515:21,E-T16
+generation,MGT LV,"demand, maximum",kw,2026-07,2026-10,0.0,6,0,243515:21,E-T16
+generation,MGT LV,"demand, maximum",kw,2026-11,2027-05,0.0,7,0,239099:21,E-T16
+generation,MGT LV,"demand, on peak",kw,2017-06,2017-10,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, on peak",kw,2017-11,2018-05,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, on peak",kw,2018-06,2018-10,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, on peak",kw,2018-11,2019-05,0.0,1,0,80388:63,E-T16
+generation,MGT LV,"demand, on peak",kw,2019-06,2019-10,0.0,3,0,102357:65,E-T16
+generation,MGT LV,"demand, on peak",kw,2019-11,2020-05,0.0,3,0,102357:65,E-T16
+generation,MGT LV,"demand, on peak",kw,2020-06,2020-10,0.0,14,0,102357:65,E-T16
+generation,MGT LV,"demand, on peak",kw,2020-11,2021-05,0.0,14,0,102357:65,E-T16
+generation,MGT LV,"demand, on peak",kw,2021-06,2021-10,0.0,14,0,125824:81,E-T16
+generation,MGT LV,"demand, on peak",kw,2021-11,2022-05,0.0,14,0,125824:81,E-T16
+generation,MGT LV,"demand, on peak",kw,2022-06,2022-10,0.0,9,0,170809:21,E-T16
+generation,MGT LV,"demand, on peak",kw,2022-11,2023-05,0.0,9,0,170809:21,E-T16
+generation,MGT LV,"demand, on peak",kw,2023-06,2023-10,0.0,12,0,189313:14,E-T16
+generation,MGT LV,"demand, on peak",kw,2023-11,2024-05,0.0,12,0,189313:14,E-T16
+generation,MGT LV,"demand, on peak",kw,2024-06,2024-10,0.0,18,0,201719:18,E-T16
+generation,MGT LV,"demand, on peak",kw,2024-11,2025-05,0.0,18,0,201719:18,E-T16
+generation,MGT LV,"demand, on peak",kw,2025-06,2025-10,0.0,19,0,219311:18,E-T16
+generation,MGT LV,"demand, on peak",kw,2025-11,2026-05,0.0,19,0,219311:18,E-T16
+generation,MGT LV,"demand, on peak",kw,2026-06,2026-06,0.0,6,0,243515:21,E-T16
+generation,MGT LV,"demand, on peak",kw,2026-07,2026-10,0.0,6,0,243515:21,E-T16
+generation,MGT LV,"demand, on peak",kw,2026-11,2027-05,0.0,7,0,239099:21,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2017-06,2017-10,0.05785,1,0,80388:63,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2017-11,2018-05,0.06711,1,0,80388:63,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2018-06,2018-10,0.05331,1,0,80388:63,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2018-11,2019-05,0.07609,1,0,80388:63,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2019-06,2019-10,0.05021,3,0,102357:65,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2019-11,2020-05,0.07048,3,0,102357:65,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2020-06,2020-10,0.04907,14,0,102357:65,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2020-11,2021-05,0.05893,14,0,102357:65,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2021-06,2021-10,0.05552,14,0,125824:81,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2021-11,2022-05,0.06455,14,0,125824:81,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2022-06,2022-10,0.07285,9,0,170809:21,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2022-11,2023-05,0.08361,9,0,170809:21,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2023-06,2023-10,0.12807,12,0,189313:14,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2023-11,2024-05,0.13688,12,0,189313:14,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2024-06,2024-10,0.11192,16,0,201719:18,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2024-11,2025-05,0.1148,16,0,201719:18,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2025-06,2025-10,0.13324,17,0,219311:18,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2025-11,2026-05,0.13833,17,0,219311:18,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2026-06,2026-06,0.13324,6,0,243515:21,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2026-07,2026-10,0.14036,6,0,243515:21,E-T16
+generation,MGT LV,"energy, intermediate",kwh,2026-11,2027-05,0.14676,7,0,239099:21,E-T16
+generation,MGT LV,"energy, off peak",kwh,2017-06,2017-10,0.05158,1,0,80388:63,E-T16
+generation,MGT LV,"energy, off peak",kwh,2017-11,2018-05,0.06276,1,0,80388:63,E-T16
+generation,MGT LV,"energy, off peak",kwh,2018-06,2018-10,0.05138,1,0,80388:63,E-T16
+generation,MGT LV,"energy, off peak",kwh,2018-11,2019-05,0.05747,1,0,80388:63,E-T16
+generation,MGT LV,"energy, off peak",kwh,2019-06,2019-10,0.04751,3,0,102357:65,E-T16
+generation,MGT LV,"energy, off peak",kwh,2019-11,2020-05,0.05384,3,0,102357:65,E-T16
+generation,MGT LV,"energy, off peak",kwh,2020-06,2020-10,0.04525,14,0,102357:65,E-T16
+generation,MGT LV,"energy, off peak",kwh,2020-11,2021-05,0.05539,14,0,102357:65,E-T16
+generation,MGT LV,"energy, off peak",kwh,2021-06,2021-10,0.05151,14,0,125824:81,E-T16
+generation,MGT LV,"energy, off peak",kwh,2021-11,2022-05,0.06058,14,0,125824:81,E-T16
+generation,MGT LV,"energy, off peak",kwh,2022-06,2022-10,0.06832,9,0,170809:21,E-T16
+generation,MGT LV,"energy, off peak",kwh,2022-11,2023-05,0.07805,9,0,170809:21,E-T16
+generation,MGT LV,"energy, off peak",kwh,2023-06,2023-10,0.1225,8,4,189313:14,E-T16
+generation,MGT LV,"energy, off peak",kwh,2023-11,2024-05,0.13223,12,0,189313:14,E-T16
+generation,MGT LV,"energy, off peak",kwh,2024-06,2024-10,0.11083,16,0,201719:18,E-T16
+generation,MGT LV,"energy, off peak",kwh,2024-11,2025-05,0.11394,16,0,201719:18,E-T16
+generation,MGT LV,"energy, off peak",kwh,2025-06,2025-10,0.1296,17,0,219311:18,E-T16
+generation,MGT LV,"energy, off peak",kwh,2025-11,2026-05,0.13762,17,0,219311:18,E-T16
+generation,MGT LV,"energy, off peak",kwh,2026-06,2026-06,0.1296,6,0,243515:21,E-T16
+generation,MGT LV,"energy, off peak",kwh,2026-07,2026-10,0.1371,6,0,243515:21,E-T16
+generation,MGT LV,"energy, off peak",kwh,2026-11,2027-05,0.14609,7,0,239099:21,E-T16
+generation,MGT LV,"energy, on peak",kwh,2017-06,2017-10,0.071,1,0,80388:63,E-T16
+generation,MGT LV,"energy, on peak",kwh,2017-11,2018-05,0.06754,1,0,80388:63,E-T16
+generation,MGT LV,"energy, on peak",kwh,2018-06,2018-10,0.06003,1,0,80388:63,E-T16
+generation,MGT LV,"energy, on peak",kwh,2018-11,2019-05,0.08193,1,0,80388:63,E-T16
+generation,MGT LV,"energy, on peak",kwh,2019-06,2019-10,0.0564,3,0,102357:65,E-T16
+generation,MGT LV,"energy, on peak",kwh,2019-11,2020-05,0.07461,3,0,102357:65,E-T16
+generation,MGT LV,"energy, on peak",kwh,2020-06,2020-10,0.05912,14,0,102357:65,E-T16
+generation,MGT LV,"energy, on peak",kwh,2020-11,2021-05,0.05747,14,0,102357:65,E-T16
+generation,MGT LV,"energy, on peak",kwh,2021-06,2021-10,0.06421,14,0,125824:81,E-T16
+generation,MGT LV,"energy, on peak",kwh,2021-11,2022-05,0.06288,14,0,125824:81,E-T16
+generation,MGT LV,"energy, on peak",kwh,2022-06,2022-10,0.0848,9,0,170809:21,E-T16
+generation,MGT LV,"energy, on peak",kwh,2022-11,2023-05,0.08261,9,0,170809:21,E-T16
+generation,MGT LV,"energy, on peak",kwh,2023-06,2023-10,0.14085,12,0,189313:14,E-T16
+generation,MGT LV,"energy, on peak",kwh,2023-11,2024-05,0.13653,8,4,189313:14,E-T16
+generation,MGT LV,"energy, on peak",kwh,2024-06,2024-10,0.11839,16,0,201719:18,E-T16
+generation,MGT LV,"energy, on peak",kwh,2024-11,2025-05,0.11489,16,0,201719:18,E-T16
+generation,MGT LV,"energy, on peak",kwh,2025-06,2025-10,0.1454,17,0,219311:18,E-T16
+generation,MGT LV,"energy, on peak",kwh,2025-11,2026-05,0.13766,17,0,219311:18,E-T16
+generation,MGT LV,"energy, on peak",kwh,2026-06,2026-06,0.1454,6,0,243515:21,E-T16
+generation,MGT LV,"energy, on peak",kwh,2026-07,2026-10,0.15078,6,0,243515:21,E-T16
+generation,MGT LV,"energy, on peak",kwh,2026-11,2027-05,0.14652,7,0,239099:21,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.003,2,0,80388:58,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.003,2,0,80388:58,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.003,2,0,80388:58,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.003,2,0,80388:58,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:60,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:60,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0015,7,0,102357:60,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0015,7,0,102357:60,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0015,7,0,142789:9,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0015,7,0,142789:9,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0022,9,0,170809:16,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0022,9,0,170809:16,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0053,8,0,189313:9,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0053,8,0,189313:9,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0048,1,0,201719:13,E-T16
+generation,MMA,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0048,2,0,201719:13,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2017-06,2017-10,0.06659,2,0,80388:58,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2017-11,2018-05,0.0729,2,0,80388:58,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2018-06,2018-10,0.06257,2,0,80388:58,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2018-11,2019-05,0.06695,2,0,80388:58,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2019-06,2019-10,0.05078,3,0,102357:60,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2019-11,2020-05,0.06456,3,0,102357:60,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2020-06,2020-10,0.04872,7,0,102357:60,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2020-11,2021-05,0.06297,7,0,102357:60,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2021-06,2021-10,0.05306,7,0,142789:9,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2021-11,2022-05,0.07096,7,0,142789:9,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2022-06,2022-10,0.0626,9,0,170809:16,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2022-11,2023-05,0.07183,9,0,170809:16,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2023-06,2023-10,0.07756,8,0,189313:9,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2023-11,2024-05,0.08652,8,0,189313:9,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2024-06,2024-10,0.08967,1,0,201719:13,E-T16
+generation,MMA,"energy, above 30 kWh",kwh,2024-11,2025-05,0.09922,2,0,201719:13,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2017-06,2017-10,2.09,2,0,80388:58,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2017-11,2018-05,2.28,2,0,80388:58,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2018-06,2018-10,1.97,2,0,80388:58,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2018-11,2019-05,2.1,2,0,80388:58,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2019-06,2019-10,1.61,3,0,102357:60,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2019-11,2020-05,2.03,3,0,102357:60,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2020-06,2020-10,1.51,10,0,102357:60,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2020-11,2021-05,1.64,7,3,125824:76,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2021-06,2021-10,1.64,3,0,170809:16,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2021-11,2022-05,2.17,10,0,125824:76,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2022-06,2022-10,1.94,9,0,170809:16,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2022-11,2023-05,2.22,9,0,170809:16,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2023-06,2023-10,2.49,8,0,189313:9,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2023-11,2024-05,2.75,8,0,189313:9,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2024-06,2024-10,2.83,1,0,201719:13,E-T16
+generation,MMA,minimum charge (first 30 kWh),month,2024-11,2025-05,3.12,2,0,201719:13,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.004,2,0,47285:12,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.004,2,0,47285:12,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0035,7,0,18604:29,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0035,7,0,18604:29,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,5,0,18604:29,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,5,0,18604:29,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.003,2,0,80388:58,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.003,2,0,80388:58,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0015,11,0,125824:76,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0015,11,0,125824:76,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0015,14,0,125824:76,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0015,14,0,125824:76,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0022,9,0,170809:16,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0022,9,0,170809:16,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0053,11,0,189313:9,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0053,11,0,189313:9,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00465,12,1,204739:12,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00465,14,1,204739:12,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0032,14,1,223272:14,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0032,14,1,223272:14,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.0032,6,0,243515:16,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0044,6,0,243515:16,E-T16
+generation,R,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0044,6,1,243515:16,E-T16
+generation,R,"energy, above 30 kWh",kwh,2014-06,2014-10,0.07207,2,0,47285:12,E-T16
+generation,R,"energy, above 30 kWh",kwh,2014-11,2015-05,0.07104,2,0,47285:12,E-T16
+generation,R,"energy, above 30 kWh",kwh,2015-06,2015-10,0.07589,7,0,18604:29,E-T16
+generation,R,"energy, above 30 kWh",kwh,2015-11,2016-05,0.07692,7,0,18604:29,E-T16
+generation,R,"energy, above 30 kWh",kwh,2016-06,2016-10,0.07023,5,0,18604:29,E-T16
+generation,R,"energy, above 30 kWh",kwh,2016-11,2017-05,0.07266,5,0,18604:29,E-T16
+generation,R,"energy, above 30 kWh",kwh,2018-06,2018-10,0.06106,2,0,80388:58,E-T16
+generation,R,"energy, above 30 kWh",kwh,2018-11,2019-05,0.06863,2,0,80388:58,E-T16
+generation,R,"energy, above 30 kWh",kwh,2020-06,2020-10,0.05572,11,0,125824:76,E-T16
+generation,R,"energy, above 30 kWh",kwh,2020-11,2021-05,0.05848,11,0,125824:76,E-T16
+generation,R,"energy, above 30 kWh",kwh,2021-06,2021-10,0.06222,14,0,125824:76,E-T16
+generation,R,"energy, above 30 kWh",kwh,2021-11,2022-05,0.0646,14,0,125824:76,E-T16
+generation,R,"energy, above 30 kWh",kwh,2022-06,2022-10,0.06277,9,0,170809:16,E-T16
+generation,R,"energy, above 30 kWh",kwh,2022-11,2023-05,0.07144,9,0,170809:16,E-T16
+generation,R,"energy, above 30 kWh",kwh,2023-06,2023-10,0.07838,11,0,189313:9,E-T16
+generation,R,"energy, above 30 kWh",kwh,2023-11,2024-05,0.08816,11,0,189313:9,E-T16
+generation,R,"energy, above 30 kWh",kwh,2024-06,2024-10,0.09174,14,0,201719:13,E-T16
+generation,R,"energy, above 30 kWh",kwh,2024-11,2025-05,0.10182,13,3,201719:13,E-T16
+generation,R,"energy, above 30 kWh",kwh,2025-06,2025-10,0.128,16,0,219311:13,E-T16
+generation,R,"energy, above 30 kWh",kwh,2025-11,2026-05,0.13597,16,0,219311:13,E-T16
+generation,R,"energy, above 30 kWh",kwh,2026-06,2026-06,0.128,6,0,243515:16,E-T16
+generation,R,"energy, above 30 kWh",kwh,2026-07,2026-10,0.14238,6,0,243515:16,E-T16
+generation,R,"energy, above 30 kWh",kwh,2026-11,2027-05,0.14795,7,0,239099:16,E-T16
+generation,R,minimum charge (first 30 kWh),month,2014-06,2014-10,2.28,2,0,47285:12,E-T16
+generation,R,minimum charge (first 30 kWh),month,2014-11,2015-05,2.25,2,0,47285:12,E-T16
+generation,R,minimum charge (first 30 kWh),month,2015-06,2015-10,2.38,7,0,18604:29,E-T16
+generation,R,minimum charge (first 30 kWh),month,2015-11,2016-05,2.41,7,0,18604:29,E-T16
+generation,R,minimum charge (first 30 kWh),month,2016-06,2016-10,2.2,5,0,18604:29,E-T16
+generation,R,minimum charge (first 30 kWh),month,2016-11,2017-05,2.27,5,0,18604:29,E-T16
+generation,R,minimum charge (first 30 kWh),month,2018-06,2018-10,1.92,2,0,80388:58,E-T16
+generation,R,minimum charge (first 30 kWh),month,2018-11,2019-05,2.15,2,0,80388:58,E-T16
+generation,R,minimum charge (first 30 kWh),month,2020-06,2020-10,1.72,11,0,125824:76,E-T16
+generation,R,minimum charge (first 30 kWh),month,2020-11,2021-05,1.8,11,0,125824:76,E-T16
+generation,R,minimum charge (first 30 kWh),month,2021-06,2021-10,1.91,14,0,125824:76,E-T16
+generation,R,minimum charge (first 30 kWh),month,2021-11,2022-05,1.98,14,0,125824:76,E-T16
+generation,R,minimum charge (first 30 kWh),month,2022-06,2022-10,1.95,9,0,170809:16,E-T16
+generation,R,minimum charge (first 30 kWh),month,2022-11,2023-05,2.21,9,0,170809:16,E-T16
+generation,R,minimum charge (first 30 kWh),month,2023-06,2023-10,2.51,11,0,189313:9,E-T16
+generation,R,minimum charge (first 30 kWh),month,2023-11,2024-05,2.8,11,1,189313:9,E-T16
+generation,R,minimum charge (first 30 kWh),month,2024-06,2024-10,2.89,13,2,204739:12,E-T16
+generation,R,minimum charge (first 30 kWh),month,2024-11,2025-05,3.19,13,4,204739:12,E-T16
+generation,R,minimum charge (first 30 kWh),month,2025-06,2025-10,3.94,16,0,219311:13,E-T16
+generation,R,minimum charge (first 30 kWh),month,2025-11,2026-05,4.18,16,0,219311:13,E-T16
+generation,R,minimum charge (first 30 kWh),month,2026-06,2026-06,3.94,6,0,243515:16,E-T16
+generation,R,minimum charge (first 30 kWh),month,2026-07,2026-10,4.4,6,0,243515:16,E-T16
+generation,R,minimum charge (first 30 kWh),month,2026-11,2027-05,4.57,6,1,243515:16,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.004,2,0,47285:13,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.004,2,0,47285:13,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0035,6,0,18604:30,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0035,6,0,18604:30,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,7,0,18604:30,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,7,0,18604:30,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.003,3,0,41699:101,E-T16
+generation,R-TM,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.003,3,0,41699:101,E-T16
+generation,R-TM,"energy, intermediate",kwh,2014-06,2014-10,0.07178,2,0,47285:13,E-T16
+generation,R-TM,"energy, intermediate",kwh,2014-11,2015-05,0.07157,2,0,47285:13,E-T16
+generation,R-TM,"energy, intermediate",kwh,2015-06,2015-10,0.07509,5,0,23194:9,E-T16
+generation,R-TM,"energy, intermediate",kwh,2015-11,2016-05,0.07792,5,0,23194:9,E-T16
+generation,R-TM,"energy, intermediate",kwh,2016-06,2016-10,0.0693,7,0,23194:9,E-T16
+generation,R-TM,"energy, intermediate",kwh,2016-11,2017-05,0.07443,7,0,23194:9,E-T16
+generation,R-TM,"energy, intermediate",kwh,2017-06,2017-10,0.06613,3,1,41699:101,E-T16
+generation,R-TM,"energy, intermediate",kwh,2017-11,2018-05,0.07434,3,0,41699:101,E-T16
+generation,R-TM,"energy, off peak",kwh,2014-06,2014-10,0.06925,2,0,47285:13,E-T16
+generation,R-TM,"energy, off peak",kwh,2014-11,2015-05,0.07011,2,0,47285:13,E-T16
+generation,R-TM,"energy, off peak",kwh,2015-06,2015-10,0.07149,5,0,23194:9,E-T16
+generation,R-TM,"energy, off peak",kwh,2015-11,2016-05,0.07521,5,0,23194:9,E-T16
+generation,R-TM,"energy, off peak",kwh,2016-06,2016-10,0.06358,5,0,23194:9,E-T16
+generation,R-TM,"energy, off peak",kwh,2016-11,2017-05,0.07005,5,0,23194:9,E-T16
+generation,R-TM,"energy, off peak",kwh,2017-06,2017-10,0.06202,2,0,64950:13,E-T16
+generation,R-TM,"energy, off peak",kwh,2017-11,2018-05,0.07101,2,0,64950:13,E-T16
+generation,R-TM,"energy, on peak",kwh,2014-06,2014-10,0.07759,2,0,47285:13,E-T16
+generation,R-TM,"energy, on peak",kwh,2014-11,2015-05,0.07227,2,0,47285:13,E-T16
+generation,R-TM,"energy, on peak",kwh,2015-06,2015-10,0.08447,5,0,23194:9,E-T16
+generation,R-TM,"energy, on peak",kwh,2015-11,2016-05,0.07903,5,0,23194:9,E-T16
+generation,R-TM,"energy, on peak",kwh,2016-06,2016-10,0.08361,6,0,23194:9,E-T16
+generation,R-TM,"energy, on peak",kwh,2016-11,2017-05,0.07601,6,0,23194:9,E-T16
+generation,R-TM,"energy, on peak",kwh,2017-06,2017-10,0.07633,3,0,41699:101,E-T16
+generation,R-TM,"energy, on peak",kwh,2017-11,2018-05,0.07537,3,0,41699:101,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2014-06,2014-10,0.005,2,0,47285:16,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2014-11,2015-05,0.005,2,0,47285:16,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.005,5,0,18604:33,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.005,5,0,18604:33,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.005,3,0,18604:33,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.005,3,0,18604:33,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.005,2,0,80388:62,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.005,2,0,80388:62,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.005,2,0,80388:62,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.005,2,0,80388:62,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.003,3,0,102357:64,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.003,3,0,102357:64,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.002,14,0,102357:64,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.002,14,0,102357:64,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.004,14,0,125824:80,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.004,14,0,125824:80,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.00475,9,0,170809:20,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.00475,9,0,170809:20,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.00475,11,0,189313:13,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.00475,11,0,189313:13,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.00125,13,2,204739:16,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.00125,13,1,204739:16,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.004,14,2,223272:18,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.004,14,2,223272:18,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.004,6,0,243515:20,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0099,6,0,243515:20,E-T16
+generation,RT,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0099,6,0,243515:20,E-T16
+generation,RT,"energy, all kWh",kwh,2014-06,2014-10,0.0641,2,0,47285:16,E-T16
+generation,RT,"energy, all kWh",kwh,2014-11,2015-05,0.0641,2,0,47285:16,E-T16
+generation,RT,"energy, all kWh",kwh,2015-06,2015-10,0.09508,5,0,18604:33,E-T16
+generation,RT,"energy, all kWh",kwh,2015-11,2016-05,0.09508,5,0,18604:33,E-T16
+generation,RT,"energy, all kWh",kwh,2016-06,2016-10,0.09297,3,0,18604:33,E-T16
+generation,RT,"energy, all kWh",kwh,2016-11,2017-05,0.09297,3,0,18604:33,E-T16
+generation,RT,"energy, all kWh",kwh,2017-06,2017-10,0.10173,2,0,80388:62,E-T16
+generation,RT,"energy, all kWh",kwh,2017-11,2018-05,0.10173,2,0,80388:62,E-T16
+generation,RT,"energy, all kWh",kwh,2018-06,2018-10,0.08538,2,0,80388:62,E-T16
+generation,RT,"energy, all kWh",kwh,2018-11,2019-05,0.08538,2,0,80388:62,E-T16
+generation,RT,"energy, all kWh",kwh,2019-06,2019-10,0.07966,3,0,102357:64,E-T16
+generation,RT,"energy, all kWh",kwh,2019-11,2020-05,0.07966,3,0,102357:64,E-T16
+generation,RT,"energy, all kWh",kwh,2020-06,2020-10,0.10156,14,0,102357:64,E-T16
+generation,RT,"energy, all kWh",kwh,2020-11,2021-05,0.10156,14,0,102357:64,E-T16
+generation,RT,"energy, all kWh",kwh,2021-06,2021-10,0.10179,14,0,125824:80,E-T16
+generation,RT,"energy, all kWh",kwh,2021-11,2022-05,0.10179,14,0,125824:80,E-T16
+generation,RT,"energy, all kWh",kwh,2022-06,2022-10,0.09706,9,0,170809:20,E-T16
+generation,RT,"energy, all kWh",kwh,2022-11,2023-05,0.09706,9,0,170809:20,E-T16
+generation,RT,"energy, all kWh",kwh,2023-06,2023-10,0.14446,10,0,189313:13,E-T16
+generation,RT,"energy, all kWh",kwh,2023-11,2024-05,0.14965,10,0,189313:13,E-T16
+generation,RT,"energy, all kWh",kwh,2024-06,2024-10,0.11553,14,1,204739:16,E-T16
+generation,RT,"energy, all kWh",kwh,2024-11,2025-05,0.11648,14,0,204739:16,E-T16
+generation,RT,"energy, all kWh",kwh,2025-06,2025-10,0.13766,11,0,219311:17,E-T16
+generation,RT,"energy, all kWh",kwh,2025-11,2026-05,0.14051,11,0,219311:17,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0061,5,0,18604:31,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0061,5,0,18604:31,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,11,0,18604:31,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,11,0,18604:31,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,7,0,41699:102,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,7,0,41699:102,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,1,0,t20180501:65,E-T16
+generation,SL,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,1,0,t20180501:65,E-T16
+generation,SL,"energy, all kWh",kwh,2014-06,2014-10,0.06509,2,0,47285:14,E-T16
+generation,SL,"energy, all kWh",kwh,2014-11,2015-05,0.06509,2,0,47285:14,E-T16
+generation,SL,"energy, all kWh",kwh,2015-06,2015-10,0.06475,7,0,18604:31,E-T16
+generation,SL,"energy, all kWh",kwh,2015-11,2016-05,0.06475,7,0,18604:31,E-T16
+generation,SL,"energy, all kWh",kwh,2016-06,2016-10,0.05541,11,0,76404:27,E-T16
+generation,SL,"energy, all kWh",kwh,2016-11,2017-05,0.05541,11,0,76404:27,E-T16
+generation,SL,"energy, all kWh",kwh,2017-06,2017-10,0.05702,7,0,76404:27,E-T16
+generation,SL,"energy, all kWh",kwh,2017-11,2018-05,0.05702,7,0,76404:27,E-T16
+generation,SL,"energy, all kWh",kwh,2018-06,2018-10,0.05833,1,0,t20180501:65,E-T16
+generation,SL,"energy, all kWh",kwh,2018-11,2019-05,0.06394,1,0,t20180501:65,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,1,0,80388:60,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,1,0,80388:60,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,1,0,80388:60,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,1,0,80388:60,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.0045,3,0,102357:62,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.0045,3,0,102357:62,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0045,14,0,102357:62,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0045,14,0,102357:62,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0035,14,0,125824:78,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0035,14,0,125824:78,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0025,9,0,170809:18,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0025,9,0,170809:18,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0061,11,0,189313:11,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0061,11,0,189313:11,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0069,13,1,204739:14,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0069,13,1,204739:14,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0045,14,2,223272:16,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0045,14,2,223272:16,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.0045,6,0,243515:18,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0042,6,0,243515:18,E-T16
+generation,SL and OL LED,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0042,6,1,243515:18,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2017-06,2017-10,0.05702,1,0,80388:60,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2017-11,2018-05,0.05702,1,0,80388:60,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2018-06,2018-10,0.05833,1,0,80388:60,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2018-11,2019-05,0.06394,1,0,80388:60,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2019-06,2019-10,0.05576,3,0,102357:62,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2019-11,2020-05,0.05724,3,0,102357:62,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2020-06,2020-10,0.05424,14,0,102357:62,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2020-11,2021-05,0.056,14,0,102357:62,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2021-06,2021-10,0.06093,14,0,125824:78,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2021-11,2022-05,0.06198,14,0,125824:78,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2022-06,2022-10,0.0611,9,0,170809:18,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2022-11,2023-05,0.06854,9,0,170809:18,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2023-06,2023-10,0.07668,12,0,189313:11,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2023-11,2024-05,0.08556,12,0,189313:11,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2024-06,2024-10,0.08977,16,0,201719:15,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2024-11,2025-05,0.09905,16,0,201719:15,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2025-06,2025-10,0.12602,17,0,219311:15,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2025-11,2026-05,0.13344,17,0,219311:15,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2026-06,2026-06,0.12602,6,0,243515:18,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2026-07,2026-10,0.13874,6,0,243515:18,E-T16
+generation,SL and OL LED,"energy, all kWh",kwh,2026-11,2027-05,0.1444,7,0,239099:18,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0061,3,0,23194:10,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0061,3,0,23194:10,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,8,0,23194:10,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,8,0,23194:10,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,7,0,41699:102,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,7,0,41699:102,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,2,0,80388:60,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,2,0,80388:60,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.0045,3,0,102357:62,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.0045,3,0,102357:62,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0045,14,0,102357:62,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0045,14,0,102357:62,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0035,14,0,125824:78,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0035,14,0,125824:78,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0025,9,0,170809:18,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0025,9,1,170809:18,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0061,11,0,189313:11,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0061,12,0,189313:11,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0069,15,2,204739:14,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0069,15,2,204739:14,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0045,14,4,223272:16,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0045,14,4,223272:16,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.0045,6,0,243515:18,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0042,6,0,243515:18,E-T16
+generation,T,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0042,6,1,243515:18,E-T16
+generation,T,"energy, all kWh",kwh,2014-06,2014-10,0.06986,2,0,47285:14,E-T16
+generation,T,"energy, all kWh",kwh,2014-11,2015-05,0.06825,2,0,47285:14,E-T16
+generation,T,"energy, all kWh",kwh,2015-06,2015-10,0.07121,7,0,18604:31,E-T16
+generation,T,"energy, all kWh",kwh,2015-11,2016-05,0.07112,7,0,18604:31,E-T16
+generation,T,"energy, all kWh",kwh,2016-06,2016-10,0.06399,10,0,64950:28,E-T16
+generation,T,"energy, all kWh",kwh,2016-11,2017-05,0.06464,10,0,64950:28,E-T16
+generation,T,"energy, all kWh",kwh,2017-06,2017-10,0.06015,7,0,64950:28,E-T16
+generation,T,"energy, all kWh",kwh,2017-11,2018-05,0.06433,7,0,64950:28,E-T16
+generation,T,"energy, all kWh",kwh,2018-06,2018-10,0.05833,2,0,80388:60,E-T16
+generation,T,"energy, all kWh",kwh,2018-11,2019-05,0.06394,2,0,80388:60,E-T16
+generation,T,"energy, all kWh",kwh,2019-06,2019-10,0.05576,3,0,102357:62,E-T16
+generation,T,"energy, all kWh",kwh,2019-11,2020-05,0.05724,3,0,102357:62,E-T16
+generation,T,"energy, all kWh",kwh,2020-06,2020-10,0.05424,14,0,102357:62,E-T16
+generation,T,"energy, all kWh",kwh,2020-11,2021-05,0.056,14,0,102357:62,E-T16
+generation,T,"energy, all kWh",kwh,2021-06,2021-10,0.06093,14,0,125824:78,E-T16
+generation,T,"energy, all kWh",kwh,2021-11,2022-05,0.06198,14,0,125824:78,E-T16
+generation,T,"energy, all kWh",kwh,2022-06,2022-10,0.0611,9,0,170809:18,E-T16
+generation,T,"energy, all kWh",kwh,2022-11,2023-05,0.06854,9,1,170809:18,E-T16
+generation,T,"energy, all kWh",kwh,2023-06,2023-10,0.07668,11,0,189313:11,E-T16
+generation,T,"energy, all kWh",kwh,2023-11,2024-05,0.08556,11,1,189313:11,E-T16
+generation,T,"energy, all kWh",kwh,2024-06,2024-10,0.08977,17,1,201719:15,E-T16
+generation,T,"energy, all kWh",kwh,2024-11,2025-05,0.09905,17,1,201719:15,E-T16
+generation,T,"energy, all kWh",kwh,2025-06,2025-10,0.12602,19,0,219311:15,E-T16
+generation,T,"energy, all kWh",kwh,2025-11,2026-05,0.13344,19,0,219311:15,E-T16
+generation,T,"energy, all kWh",kwh,2026-06,2026-06,0.12602,6,0,243515:18,E-T16
+generation,T,"energy, all kWh",kwh,2026-07,2026-10,0.13874,6,0,243515:18,E-T16
+generation,T,"energy, all kWh",kwh,2026-11,2027-05,0.1444,7,0,239099:18,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0061,4,0,18604:31,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0061,4,0,18604:31,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,9,0,18604:31,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,9,0,18604:31,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,7,0,41699:102,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,7,0,41699:102,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,2,0,80388:60,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,2,0,80388:60,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.0045,3,0,102357:62,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.0045,3,0,102357:62,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0045,14,0,102357:62,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0045,14,0,102357:62,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0035,14,0,125824:78,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0035,14,0,125824:78,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0025,9,0,170809:18,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0025,9,0,170809:18,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0061,11,0,189313:11,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0061,11,0,189313:11,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0069,15,1,204739:14,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0069,15,1,204739:14,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0045,14,4,223272:16,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0045,14,4,223272:16,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.0045,6,0,243515:18,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0042,6,0,243515:18,E-T16
+generation,TN,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0042,6,1,243515:18,E-T16
+generation,TN,"energy, all kWh",kwh,2014-06,2014-10,0.08253,2,0,47285:14,E-T16
+generation,TN,"energy, all kWh",kwh,2014-11,2015-05,0.08233,2,0,47285:14,E-T16
+generation,TN,"energy, all kWh",kwh,2015-06,2015-10,0.08645,7,0,18604:31,E-T16
+generation,TN,"energy, all kWh",kwh,2015-11,2016-05,0.08627,7,0,18604:31,E-T16
+generation,TN,"energy, all kWh",kwh,2016-06,2016-10,0.09224,10,0,18604:31,E-T16
+generation,TN,"energy, all kWh",kwh,2016-11,2017-05,0.09209,10,0,18604:31,E-T16
+generation,TN,"energy, all kWh",kwh,2017-06,2017-10,0.08451,7,0,41699:102,E-T16
+generation,TN,"energy, all kWh",kwh,2017-11,2018-05,0.08656,7,0,41699:102,E-T16
+generation,TN,"energy, all kWh",kwh,2018-06,2018-10,0.05833,2,0,80388:60,E-T16
+generation,TN,"energy, all kWh",kwh,2018-11,2019-05,0.06394,2,0,80388:60,E-T16
+generation,TN,"energy, all kWh",kwh,2019-06,2019-10,0.05576,3,0,102357:62,E-T16
+generation,TN,"energy, all kWh",kwh,2019-11,2020-05,0.05724,3,0,102357:62,E-T16
+generation,TN,"energy, all kWh",kwh,2020-06,2020-10,0.05424,14,0,102357:62,E-T16
+generation,TN,"energy, all kWh",kwh,2020-11,2021-05,0.056,14,0,102357:62,E-T16
+generation,TN,"energy, all kWh",kwh,2021-06,2021-10,0.06093,14,0,125824:78,E-T16
+generation,TN,"energy, all kWh",kwh,2021-11,2022-05,0.06198,14,0,125824:78,E-T16
+generation,TN,"energy, all kWh",kwh,2022-06,2022-10,0.0611,9,0,170809:18,E-T16
+generation,TN,"energy, all kWh",kwh,2022-11,2023-05,0.06854,9,0,170809:18,E-T16
+generation,TN,"energy, all kWh",kwh,2023-06,2023-10,0.07668,11,0,189313:11,E-T16
+generation,TN,"energy, all kWh",kwh,2023-11,2024-05,0.08556,11,0,189313:11,E-T16
+generation,TN,"energy, all kWh",kwh,2024-06,2024-10,0.08977,17,0,201719:15,E-T16
+generation,TN,"energy, all kWh",kwh,2024-11,2025-05,0.09905,17,0,201719:15,E-T16
+generation,TN,"energy, all kWh",kwh,2025-06,2025-10,0.12602,19,0,219311:15,E-T16
+generation,TN,"energy, all kWh",kwh,2025-11,2026-05,0.13344,19,0,219311:15,E-T16
+generation,TN,"energy, all kWh",kwh,2026-06,2026-06,0.12602,6,0,243515:18,E-T16
+generation,TN,"energy, all kWh",kwh,2026-07,2026-10,0.13874,6,0,243515:18,E-T16
+generation,TN,"energy, all kWh",kwh,2026-11,2027-05,0.1444,7,0,239099:18,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2015-06,2015-10,0.0061,4,0,18604:31,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2015-11,2016-05,0.0061,4,0,18604:31,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2016-06,2016-10,0.003,9,0,18604:31,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2016-11,2017-05,0.003,9,0,18604:31,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2017-06,2017-10,0.0045,7,0,41699:102,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2017-11,2018-05,0.0045,7,0,41699:102,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2018-06,2018-10,0.0045,2,0,80388:60,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2018-11,2019-05,0.0045,2,0,80388:60,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2019-06,2019-10,0.0045,3,0,102357:62,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2019-11,2020-05,0.0045,3,0,102357:62,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2020-06,2020-10,0.0045,14,0,102357:62,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2020-11,2021-05,0.0045,14,0,102357:62,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2021-06,2021-10,0.0035,14,0,125824:78,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2021-11,2022-05,0.0035,14,0,125824:78,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2022-06,2022-10,0.0025,9,0,170809:18,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2022-11,2023-05,0.0025,9,0,170809:18,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2023-06,2023-10,0.0061,12,0,189313:11,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2023-11,2024-05,0.0061,12,0,189313:11,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2024-06,2024-10,0.0069,15,2,204739:14,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2024-11,2025-05,0.0069,15,2,204739:14,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2025-06,2025-10,0.0045,14,4,223272:16,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2025-11,2026-05,0.0045,14,4,223272:16,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2026-06,2026-06,0.0045,6,0,243515:18,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2026-07,2026-10,0.0042,6,0,243515:18,E-T16
+generation,TS,administrative charge (included in generation rate),kwh,2026-11,2027-05,0.0042,6,1,243515:18,E-T16
+generation,TS,"energy, all kWh",kwh,2014-06,2014-10,0.08242,3,0,47285:14,E-T16
+generation,TS,"energy, all kWh",kwh,2014-11,2015-05,0.08242,2,0,47285:14,E-T16
+generation,TS,"energy, all kWh",kwh,2015-06,2015-10,0.08636,7,1,18604:31,E-T16
+generation,TS,"energy, all kWh",kwh,2015-11,2016-05,0.08636,7,0,18604:31,E-T16
+generation,TS,"energy, all kWh",kwh,2016-06,2016-10,0.09229,10,0,76404:27,E-T16
+generation,TS,"energy, all kWh",kwh,2016-11,2017-05,0.09229,10,0,76404:27,E-T16
+generation,TS,"energy, all kWh",kwh,2017-06,2017-10,0.08628,7,0,76404:27,E-T16
+generation,TS,"energy, all kWh",kwh,2017-11,2018-05,0.08628,7,0,76404:27,E-T16
+generation,TS,"energy, all kWh",kwh,2018-06,2018-10,0.05833,2,0,80388:60,E-T16
+generation,TS,"energy, all kWh",kwh,2018-11,2019-05,0.06394,2,0,80388:60,E-T16
+generation,TS,"energy, all kWh",kwh,2019-06,2019-10,0.05576,3,0,102357:62,E-T16
+generation,TS,"energy, all kWh",kwh,2019-11,2020-05,0.05724,3,0,102357:62,E-T16
+generation,TS,"energy, all kWh",kwh,2020-06,2020-10,0.05424,14,0,102357:62,E-T16
+generation,TS,"energy, all kWh",kwh,2020-11,2021-05,0.056,14,0,102357:62,E-T16
+generation,TS,"energy, all kWh",kwh,2021-06,2021-10,0.06093,14,0,125824:78,E-T16
+generation,TS,"energy, all kWh",kwh,2021-11,2022-05,0.06198,14,0,125824:78,E-T16
+generation,TS,"energy, all kWh",kwh,2022-06,2022-10,0.0611,9,0,170809:18,E-T16
+generation,TS,"energy, all kWh",kwh,2022-11,2023-05,0.06854,9,0,170809:18,E-T16
+generation,TS,"energy, all kWh",kwh,2023-06,2023-10,0.07668,12,0,189313:11,E-T16
+generation,TS,"energy, all kWh",kwh,2023-11,2024-05,0.08556,12,0,189313:11,E-T16
+generation,TS,"energy, all kWh",kwh,2024-06,2024-10,0.08977,16,0,201719:15,E-T16
+generation,TS,"energy, all kWh",kwh,2024-11,2025-05,0.09905,16,0,201719:15,E-T16
+generation,TS,"energy, all kWh",kwh,2025-06,2025-10,0.12602,17,0,219311:15,E-T16
+generation,TS,"energy, all kWh",kwh,2025-11,2026-05,0.13344,17,0,219311:15,E-T16
+generation,TS,"energy, all kWh",kwh,2026-06,2026-06,0.12602,6,0,243515:18,E-T16
+generation,TS,"energy, all kWh",kwh,2026-07,2026-10,0.13874,6,0,243515:18,E-T16
+generation,TS,"energy, all kWh",kwh,2026-11,2027-05,0.1444,7,0,239099:18,E-T16

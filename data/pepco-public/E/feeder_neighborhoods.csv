@@ -1,0 +1,357 @@
+feeder,neighborhoods,substation,table,text_may_be_cut,edocket_attachment_id,pdf_page,source_id
+00030,Columbia Heights,,priority feeder list,no,58518,353,E-NBHD
+00043,Georgetown,Georgetown,inspection plan,no,84036,315,E-NBHD
+00052,"Berkley, The Palisades",MacArthur Blvd.,inspection plan,no,84036,315,E-NBHD
+00053,"Brookland, Columbia Heights",,priority feeder list,no,49290,255,E-NBHD
+00053,"Columbia Heights, Park View",,priority feeder list,no,221776,156,E-NBHD
+00056,Anacostia,Anacostia,inspection plan,no,78934,82,E-NBHD
+00060,"Cathedral Heights, Glover Park",Fulton Street,inspection plan,no,84036,315,E-NBHD
+00063,"Heights, Observatory Circle, Woodland-Normanstone",Veazey West,inspection plan,no,84036,315,E-NBHD
+00064,"Kent, Spring Valley, Wesley Heights",Wesley,inspection plan,no,84036,315,E-NBHD
+00065,"Chevy Chase, Friendship Heights, North Cleveland Park",Veazey West,inspection plan,no,84036,315,E-NBHD
+00066,"Park View, Petworth, Sixteenth Street Heights",Harvard,inspection plan,no,84036,315,E-NBHD
+00075,"American University Park, Spring Valley, Wesley",Wesley,inspection plan,no,84036,315,E-NBHD
+00076,Columbia Heights,,priority feeder list,no,49290,255,E-NBHD
+00082,"Chevy Chase, Forest Hills, North Cleveland Park",Veazey East,inspection plan,no,84036,315,E-NBHD
+00082,"Chevy Chase, Forest Hills, North Cleveland Park, Tenleytown Wakefield",,priority feeder list,no,221776,156,E-NBHD
+00082,"Chevy Chase, Forest Hills, North Cleveland Park, Wakefield",,priority feeder list,no,49290,255,E-NBHD
+00087,"American University Park, Cathedral Heights, Cleveland",Wesley,inspection plan,no,84036,315,E-NBHD
+00097,Deanwood,Fort Chaplin,inspection plan,no,78934,82,E-NBHD
+00099,Fort Dupont Park,Randle Highlands,inspection plan,no,78934,82,E-NBHD
+00101,"Cleveland Park, North Cleveland Park, Observatory",Veazey East,inspection plan,no,84036,315,E-NBHD
+00102,"Forest Hills, North Cleveland Park, Tenleytown",Veazey West,inspection plan,no,84036,315,E-NBHD
+00104,"Observatory Circle, Grover Park",Fulton St,inspection plan,no,84036,315,E-NBHD
+00117,"Chevy Chase, Forest Hills",Nebraska,inspection plan,no,84036,315,E-NBHD
+00118,"Dupont Park, Fort Davis, Greenway, Penn Branch",Randle Highlands,inspection plan,no,84036,315,E-NBHD
+00119,Congress Heights,Chesapeake Street,inspection plan,no,78934,82,E-NBHD
+00120,Congress Heights,Chesapeake Street,inspection plan,no,78934,82,E-NBHD
+00128,Chevy Chase,Veazey East,inspection plan,no,78934,82,E-NBHD
+00132,Berkley,Wesley,inspection plan,no,78934,82,E-NBHD
+00133,Chevy Chase,Nebraska,inspection plan,no,84036,315,E-NBHD
+00141,"Howard University, LeDroit Park",,priority feeder list,no,49589,229,E-NBHD
+00141,"Ledroit Park, Old City 2",,priority feeder list,no,58518,353,E-NBHD
+00144,"American University Park, Kent, Spring Valley",Westmoreland,inspection plan,no,84036,315,E-NBHD
+00164,Washington Highlands,Chesapeake,inspection plan,no,84036,315,E-NBHD
+00165,Washington Highlands,Chesapeake,inspection plan,no,84036,315,E-NBHD
+00166,Georgetown,,priority feeder list,no,58518,353,E-NBHD
+00167,Deanwood,Fort Chaplin,inspection plan,no,78934,82,E-NBHD
+00177,Anacostia,Anacostia,inspection plan,no,78934,82,E-NBHD
+00178,Congress Heights,Congress Hts.,inspection plan,no,78934,82,E-NBHD
+00181,Berkley,Palisades,inspection plan,no,78934,82,E-NBHD
+00183,Congress Heights,Chesapeake Street,inspection plan,no,78934,82,E-NBHD
+00205,"Benning Heights, East Corner, Hillbrook, Lincoln",Fort Chaplin,inspection plan,no,84036,315,E-NBHD
+00208,"Barney Circle, Capitol Hill",,priority feeder list,no,221776,156,E-NBHD
+00211,Capitol Hill,,priority feeder list,no,221776,156,E-NBHD
+00212,Capitol Hill,,priority feeder list,no,221776,156,E-NBHD
+00212,Old City 1,,priority feeder list,no,48015,158,E-NBHD
+00227,"Barney Circle, Capitol Hill",,priority feeder list,no,221776,156,E-NBHD
+00227,Old City 1,,priority feeder list,no,48015,158,E-NBHD
+00227,Old City 1,"""G"" Street, SE",inspection plan,no,78934,82,E-NBHD
+00228,"Barney Circle, Capitol Hill, Navy Yard",,priority feeder list,no,221776,156,E-NBHD
+00228,"Barney Circle, Capitol Hill, Navy Yard",G Street,inspection plan,no,84036,315,E-NBHD
+00229,"Barney Circle, Kingman Park",,priority feeder list,yes,221776,156,E-NBHD
+00229,DC Stadium,"""G"" Street, SE",inspection plan,no,78934,82,E-NBHD
+00233,"East Potomac Park, LadyBird Johnson Park, National Mall - West Potomac Park, Southwest Federal Center",,priority feeder list,no,168274,155,E-NBHD
+00233,"Mall East, Potomac Park",,priority feeder list,no,48015,158,E-NBHD
+00233,Southwest Federal Center,,priority feeder list,yes,221776,156,E-NBHD
+00244,Dupont Park,Fort Davis,inspection plan,no,84036,315,E-NBHD
+00292,"Berkley, Kent, Spring Valley, Wesley Heights",Wesley,inspection plan,no,84036,315,E-NBHD
+00308,American University,Westmoreland,inspection plan,no,78934,82,E-NBHD
+00309,Cleveland Park,Veazey East,inspection plan,no,78934,82,E-NBHD
+00324,Congress Heights,Chesapeake Street,inspection plan,no,78934,82,E-NBHD
+00333,Congress Heights,Chesapeake Street,inspection plan,no,78934,82,E-NBHD
+00345,Anacostia,Twining City,inspection plan,no,78934,82,E-NBHD
+00347,Hillcrest,Twining City,inspection plan,no,78934,82,E-NBHD
+00366,Deanwood,Seat Pleasant,inspection plan,no,78934,82,E-NBHD
+00367,Deanwood,"53rd Street, SE",inspection plan,no,78934,82,E-NBHD
+00368,Fort Dupont Park,"53rd Street, SE",inspection plan,no,78934,82,E-NBHD
+00369,Deanwood,"53rd Street, SE",inspection plan,no,78934,82,E-NBHD
+00385,Fort Dupont Park,"53rd Street, SE",inspection plan,no,78934,82,E-NBHD
+00386,Fort Dupont Park,"53rd Street, SE",inspection plan,no,78934,83,E-NBHD
+00388,Deanwood,"53rd Street, SE",inspection plan,no,78934,83,E-NBHD
+00394,American University,Veazey West,inspection plan,no,78934,83,E-NBHD
+00413,American University,Veazey East,inspection plan,no,78934,83,E-NBHD
+00476,Chevy Chase,Quesada,inspection plan,no,78934,83,E-NBHD
+00479,Anacostia,Twining City,inspection plan,no,78934,83,E-NBHD
+00481,Brookland,North Capitol,inspection plan,no,78934,83,E-NBHD
+00482,Chillum,North Capitol,inspection plan,no,78934,83,E-NBHD
+00485,Petworth,North Capitol,inspection plan,no,78934,83,E-NBHD
+00489,Brookland,North Capitol,inspection plan,no,78934,83,E-NBHD
+00495,Anacostia,Twining City,inspection plan,no,78934,83,E-NBHD
+14001,"Bloomingdale, Eckington, Edgewood, Ledroit Park, Pleasant Plains",,priority feeder list,no,221776,156,E-NBHD
+14001,"Bloomingdale, Eckington, Edgewood, Ledroit Park, Pleasant Plains",,priority feeder list,yes,203727,134,E-NBHD
+14001,"Brookland, Eckington, Ledroit Park",,priority feeder list,no,49290,255,E-NBHD
+14004,"Bloomingdale, Eckington, Ledroit Park",,priority feeder list,no,221776,156,E-NBHD
+14004,"Eckington, Ledroit Park",,priority feeder list,no,58518,353,E-NBHD
+14004,Glenwood,,priority feeder list,no,49589,229,E-NBHD
+14005,"Fort Lincoln, Gateway, Langdon",,priority feeder list,no,221776,156,E-NBHD
+14006,"BrookIand, Edgewood, Stronghold",,priority feeder list,no,168274,155,E-NBHD
+14006,"BrookIand, Edgewood, Stronghold",,priority feeder list,yes,221776,156,E-NBHD
+14006,Brookland,12th & Irving,inspection plan,no,78934,83,E-NBHD
+14006,"Brookland, Woodridge",,priority feeder list,no,49290,255,E-NBHD
+14007,"Brookland, Michigan Park, Woodbridge, Catholic University, North Michigan Park",,priority feeder list,no,168274,155,E-NBHD
+14007,"Brookland, Michigan Park, Woodridge",,priority feeder list,no,58518,353,E-NBHD
+14007,"Fort Bunker, Langdon",,priority feeder list,no,49589,229,E-NBHD
+14007,Park,,priority feeder list,yes,221776,156,E-NBHD
+14008,"Brentwood, Woodridge",,priority feeder list,no,58518,353,E-NBHD
+14008,"Brentwood, lvy City, Langdon",,priority feeder list,no,221776,156,E-NBHD
+14008,"Brookland, Langdon",,priority feeder list,no,49589,229,E-NBHD
+14009,"Brookland, Catholic University, Eckington, Edgewood, Stronghold",,priority feeder list,no,221776,156,E-NBHD
+14014,"Brookland, Langdon, Woodridge",,priority feeder list,no,221776,156,E-NBHD
+14014,"Brookland, Langdon, Woodridge",,priority feeder list,yes,203727,134,E-NBHD
+14014,"Brookland, Woodridge",,priority feeder list,no,58518,353,E-NBHD
+14014,"Mount Rainier, Brentwood",,priority feeder list,no,49589,229,E-NBHD
+14015,"Brookland, Michigan Park, Riggs Park, Woodridge",,priority feeder list,no,58518,353,E-NBHD
+14015,"Brookland, Michigan Park, Woodbridge, Catholic University, North Michigan Park",,priority feeder list,no,168274,155,E-NBHD
+14015,"North Michigan Park, Woodridge",,priority feeder list,no,49589,229,E-NBHD
+14015,Park,,priority feeder list,yes,221776,157,E-NBHD
+14016,"Arboretum, Fort Lincoln, Gateway, Ivy City, Langdon, National Arboretum, Woodridge",,priority feeder list,no,168274,155,E-NBHD
+14016,Brentwood,,priority feeder list,no,48015,158,E-NBHD
+14016,Woodridge,,priority feeder list,yes,221776,157,E-NBHD
+14017,Brookland,,priority feeder list,no,49290,255,E-NBHD
+14017,"Brookland, Catholic University, Michigan Park, Stronghold",,priority feeder list,no,221776,157,E-NBHD
+14023,"Brentwood, Brookland, Eckington",,priority feeder list,no,221776,157,E-NBHD
+14031,"Dupont Park, Fairfax Village, Good Hope, Hillcrest, Naylor Gardens, Penn Branch",,priority feeder list,no,221776,157,E-NBHD
+14035,"Fairfax Village, Fort Davis, Penn Branch, Suitland",,priority feeder list,no,221776,157,E-NBHD
+14035,Fort Dupont Park,Suitland,inspection plan,no,78934,83,E-NBHD
+14054,Columbia Heights,,priority feeder list,no,58518,353,E-NBHD
+14054,Columbia Heights,Harvard,inspection plan,no,78934,83,E-NBHD
+14054,"Columbia Heights, Sixteenth Street Heights",,priority feeder list,no,221776,157,E-NBHD
+14054,"Park View, Columbia Heights",,priority feeder list,no,49589,229,E-NBHD
+14055,Deanwood,Benning,inspection plan,no,78934,83,E-NBHD
+14058,Deanwood,Benning,inspection plan,no,78934,83,E-NBHD
+14093,"Arboretum, Brentwood, Brookland, Gateway, Langdon, National Arboretum",,priority feeder list,no,221776,157,E-NBHD
+14132,American University,Van Ness,inspection plan,no,78934,83,E-NBHD
+14133,Forest Hills,Van Ness,inspection plan,no,78934,83,E-NBHD
+14133,"Forest Hills, North Cleveland Park",,priority feeder list,no,221776,157,E-NBHD
+14134,Garfield,Van Ness,inspection plan,no,78934,83,E-NBHD
+14135,Chevy Chase,Van Ness,inspection plan,no,78934,83,E-NBHD
+14136,"Cathedral Heights, Cleveland Park, Glover Park, McLean Gardens",,priority feeder list,no,221776,157,E-NBHD
+14136,Cleveland Park,Van Ness,inspection plan,no,78934,83,E-NBHD
+14136,"Cleveland Park, Glover Park, North Cleveland Park, Observatory Circle",,priority feeder list,no,49290,255,E-NBHD
+14136,"Cleveland Park, Glover Park, North Cleveland Park, Observatory Circle",,priority feeder list,yes,58518,353,E-NBHD
+14136,"McLean Gardens, Embassy Row",,priority feeder list,no,49589,229,E-NBHD
+14139,Cleveland Park,Van Ness,inspection plan,no,78934,83,E-NBHD
+14140,Cleveland Park,Van Ness,inspection plan,no,78934,83,E-NBHD
+14145,Cleveland Park,Van Ness,inspection plan,no,78934,83,E-NBHD
+14146,"Cleveland Park, Georgetown",,priority feeder list,no,49589,229,E-NBHD
+14146,Garfield,Van Ness,inspection plan,no,78934,83,E-NBHD
+14146,"Georgetown, Observatory Circle, Woodland-Normanstone Terrace, Woodley Park",,priority feeder list,no,221776,157,E-NBHD
+14150,"American University Park, Cleveland Park, McLean Gardens",,priority feeder list,no,221776,157,E-NBHD
+14150,Cleveland Park,Van Ness,inspection plan,no,78934,83,E-NBHD
+14158,Deanwood,Benning,inspection plan,no,78934,83,E-NBHD
+14159,Deanwood,Benning,inspection plan,no,78934,84,E-NBHD
+14200,"Bloomingdale, Brookland, Catholic University, Edgewood, Stronghold",,priority feeder list,no,221776,157,E-NBHD
+14200,Brookland,12th & Irving,inspection plan,no,78934,84,E-NBHD
+14200,"Brookland, Ledroit Park",,priority feeder list,no,49290,255,E-NBHD
+14200,"Brookland, Ledroit Park",,priority feeder list,yes,58518,353,E-NBHD
+14200,"Michigan Park, Edgewood",,priority feeder list,no,49589,229,E-NBHD
+14261,"Garfield Heights, Good Hope, Hillcrest, Naylor Gardens",,priority feeder list,no,221776,157,E-NBHD
+14700,"Anacostia, Barry Farms, Hillcrest, Randle Heights",,priority feeder list,yes,58518,353,E-NBHD
+14700,Historic Anacostia,,priority feeder list,no,49589,229,E-NBHD
+14701,"Barry Farm, Historic Anacostia",,priority feeder list,no,49589,229,E-NBHD
+14701,Buena Vista,,priority feeder list,no,168274,155,E-NBHD
+14701,Buena Vista,,priority feeder list,yes,221776,157,E-NBHD
+14702,"Anacostia, Fairlawn, Good Hope, Greenway, Baylor Gardens, Randle Highlands, Twining",,priority feeder list,no,168274,155,E-NBHD
+14702,Twining,,priority feeder list,yes,221776,157,E-NBHD
+14703,"Anacostia, Barry Farms, Randle Heights",,priority feeder list,yes,58518,353,E-NBHD
+14703,"Anacostia, Garfield Heights",,priority feeder list,no,49589,229,E-NBHD
+14712,"Kingman Park, Mayfair, Near Northeast, Trinidad",,priority feeder list,no,221776,157,E-NBHD
+14712,"Kingmand Park, Mayfair, Near Northeast, Trinidad",,priority feeder list,no,203727,135,E-NBHD
+14713,DC Stadium,Benning,inspection plan,no,78934,84,E-NBHD
+14715,Fort Dupont Park,Benning,inspection plan,no,78934,84,E-NBHD
+14716,Deanwood,Benning,inspection plan,no,78934,84,E-NBHD
+14717,"Burrville, Deanwood, East Corner, Lincoln Heights, Mayfair",,priority feeder list,no,221776,157,E-NBHD
+14717,DC Stadium,Benning,inspection plan,no,78934,84,E-NBHD
+14717,"DC Stadium, Deanwood, Lily Ponds",,priority feeder list,no,58518,353,E-NBHD
+14717,"DC Stadium, Deanwood, Lily Ponds",,priority feeder list,yes,49290,255,E-NBHD
+14717,"Mayfair Parkside, Deanwood, Lincoln Heights, Burrville",,priority feeder list,no,49589,229,E-NBHD
+14718,Anacostia,Anacostia,inspection plan,no,78934,84,E-NBHD
+14719,Randle Heights,Anacostia,inspection plan,no,78934,84,E-NBHD
+14729,"Columbia Heights, Park View, Petworth, Sixteenth Street Heights",,priority feeder list,no,221776,157,E-NBHD
+14729,"Columbia Heights, Petworth",,priority feeder list,no,58518,353,E-NBHD
+14729,ColumbiaHeights.Petworth,,priority feeder list,no,27137,353,E-NBHD
+14729,"Park View, Petworth",,priority feeder list,no,49589,229,E-NBHD
+14752,"Bellevue, Congress Heights",,priority feeder list,no,221776,157,E-NBHD
+14752,Congress Heights,N.R.L.,inspection plan,no,78934,84,E-NBHD
+14753,"Bellevue, DC Village",,priority feeder list,no,49589,229,E-NBHD
+14753,"Bellevue, Washington Highlands",,priority feeder list,no,221776,157,E-NBHD
+14753,Congress Heights,N.R.L.,inspection plan,no,78934,84,E-NBHD
+14753,"Congress Heights, DC Village",,priority feeder list,no,58518,353,E-NBHD
+14755,"Bellevue, Congress Heights, Washington Highlands",,priority feeder list,no,221776,157,E-NBHD
+14755,Congress Heights,N.R.L.,inspection plan,no,78934,84,E-NBHD
+14756,Congress Heights,N.R.L.,inspection plan,no,78934,84,E-NBHD
+14758,"Anacostia Naval Station - Bolling Air Force Base, Bellevue, Washington Highlands",,priority feeder list,no,168274,155,E-NBHD
+14758,Bellevue,,priority feeder list,no,49589,229,E-NBHD
+14758,Bolling Air Force Base,N.R.L.,inspection plan,no,78934,84,E-NBHD
+14758,"Bolling Air Force Base, Congress Heights, DC Village",,priority feeder list,no,58518,353,E-NBHD
+14758,Highlands,,priority feeder list,no,221776,157,E-NBHD
+14766,"American University Park, Potomac Heights, Spring Valley",,priority feeder list,no,221776,157,E-NBHD
+14766,"American University, Spring Valley",,priority feeder list,no,58518,353,E-NBHD
+14766,Spring Valley,,priority feeder list,no,49589,229,E-NBHD
+14767,"Berkley, Fort Drive, Kent, Palisades, Wesley Heights",,priority feeder list,no,58518,353,E-NBHD
+14767,"Berkley, Kent, Potomac Heights, The Palisades, Wesley Heights",,priority feeder list,no,168274,155,E-NBHD
+14767,"Berkley, Kent, Potomac Heights, The Palisades, Wesley Heights",,priority feeder list,yes,221776,157,E-NBHD
+14767,"Palisades, Foxhall",,priority feeder list,no,49589,229,E-NBHD
+14768,(MD) Brookmont,,priority feeder list,no,49589,229,E-NBHD
+14768,Spring Valley,,priority feeder list,no,58518,353,E-NBHD
+14769,"(MD) West Moreland Hills, Westhaven, Westgate",,priority feeder list,no,49589,229,E-NBHD
+14769,"(MD) WestMoreland Heights, Westhaven, Westgate",,priority feeder list,no,58518,353,E-NBHD
+14769,N/A,,priority feeder list,no,49290,255,E-NBHD
+14786,"Brentwood, Capitol Hill, Gallaudet, Judiciary Square, Mount Vernon Square, Near Northeast",,priority feeder list,no,168274,155,E-NBHD
+14786,"Brentwood, Central Tri 3, Old City 1, Old City 2",,priority feeder list,no,49290,255,E-NBHD
+14786,Northeast,,priority feeder list,yes,221776,157,E-NBHD
+14787,"Brentwood, Capitol Hill, Old City 1, Old City 2",,priority feeder list,no,58518,353,E-NBHD
+14787,"Capitol Hill, Gallaudet, Mount Vernon Square, Near Northeast, NoMa",,priority feeder list,no,221776,157,E-NBHD
+14787,"Trinidad, Stanton Park",,priority feeder list,no,49589,229,E-NBHD
+14788,"Capitol Hill, Near Northeast, NoMa",,priority feeder list,no,221776,157,E-NBHD
+14788,"Old City 1, Old City 2, RLA NE",,priority feeder list,no,49290,255,E-NBHD
+14811,Marshall Heights,Benning,inspection plan,no,78934,84,E-NBHD
+14812,Fort Dupont Park,Benning,inspection plan,no,78934,84,E-NBHD
+14890,"* American University, Chevy Chase",,priority feeder list,no,58518,353,E-NBHD
+14890,"American University Park, Chevy Chase, Friendship Heights",,priority feeder list,no,221776,157,E-NBHD
+14890,Chevy Chase Village,,priority feeder list,no,49589,229,E-NBHD
+14896,(MD) Chevy Chase,,priority feeder list,no,49589,229,E-NBHD
+14896,"Chevy Chase, Hawthorne",,priority feeder list,no,58518,353,E-NBHD
+14900,"Bamaby Woods, Chevy Chase, Hawthorne",,priority feeder list,no,221776,157,E-NBHD
+14900,Chevy Chase,Harrison,inspection plan,no,78934,84,E-NBHD
+14900,"Chevy Chase, Hawthorne, Rock Creek Park 1",,priority feeder list,no,58518,353,E-NBHD
+14900,Hawthorne,,priority feeder list,no,49589,229,E-NBHD
+14987,"Shepherd Park, Takoma",,priority feeder list,no,221776,158,E-NBHD
+15001,16th Street Heights,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15004,"Brightwood, Columbia Heights, Manor Park, Park View, Sixteenth Street Heights",,priority feeder list,no,221776,158,E-NBHD
+15006,16th Street Heights,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15006,"Brightwood Park, Petworth, Sixteenth Street Heights",,priority feeder list,no,221776,158,E-NBHD
+15007,Brightwood,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15008,Brightwood,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15009,Brightwood,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15009,"Brightwood, Chillum",,priority feeder list,no,58518,353,E-NBHD
+15009,"Manor Park, Riggs Park, Takoma",,priority feeder list,no,221776,158,E-NBHD
+15009,"Takoma, Brightwood",,priority feeder list,no,49589,229,E-NBHD
+15010,16th Street Heights,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15010,"Brightwood, Manor Park, Sixteenth Street Heights",,priority feeder list,no,221776,158,E-NBHD
+15011,16th Street Heights,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15011,"16th Street Heights, Brightwood, Rock Creek Park 2",,priority feeder list,no,58518,353,E-NBHD
+15011,Brighttwood,,priority feeder list,no,48015,158,E-NBHD
+15011,Brightwood,,priority feeder list,no,49589,229,E-NBHD
+15011,"Brightwood, Sixteenth Street Heights",,priority feeder list,no,221776,158,E-NBHD
+15012,Chillum,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15012,"Manor Park, Petworth, Sixteenth Street Heights",,priority feeder list,no,168274,155,E-NBHD
+15012,"Manor Park, Petworth, Sixteenth Street Heights",,priority feeder list,yes,221776,158,E-NBHD
+15013,Brookland,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15013,"Brookland, Chillum",,priority feeder list,no,58518,353,E-NBHD
+15013,"Catholic University, Fort Totten, Manor Park, Pleasant Hill, Riggs Park, Stronghold",,priority feeder list,no,168274,155,E-NBHD
+15013,"Manor Park, Fort Totten",,priority feeder list,no,49589,229,E-NBHD
+15013,Stronghold,,priority feeder list,yes,221776,158,E-NBHD
+15014,Brookland,Fort Slocum,inspection plan,no,78934,84,E-NBHD
+15014,"Brookland, Chillum, Riggs Park, Takoma Park",,priority feeder list,no,58518,353,E-NBHD
+15014,"Fort Totten, Manor Park, Riggs Park",,priority feeder list,no,221776,158,E-NBHD
+15014,"Lamond Riggs, Manor Park",,priority feeder list,no,49589,229,E-NBHD
+15016,"Brookland, Chillum, Riggs Park",,priority feeder list,no,58518,353,E-NBHD
+15016,"Manor Park, Riggs Park",,priority feeder list,no,221776,158,E-NBHD
+15016,North Michigan Park,,priority feeder list,no,49589,229,E-NBHD
+15021,"Brightwood, Brightwood Park, Manor Park, Shepherd Park",,priority feeder list,no,221776,158,E-NBHD
+15021,"Brightwood, Chillum, Petworth, Shepherd Park",,priority feeder list,no,48015,158,E-NBHD
+15021,"Brightwood, Chillum, Petworth, Shepherd Park",,priority feeder list,yes,49290,255,E-NBHD
+15085,Congress Heights,St. Barnabas Road,inspection plan,no,78934,84,E-NBHD
+15085,Washington Highlands,,priority feeder list,no,221776,158,E-NBHD
+15094,"Fort Lincoln, Woodridge",,priority feeder list,no,221776,158,E-NBHD
+15130,"Benning Ridge, Civic Betterment, Fort Davis, Marshall Heights",,priority feeder list,no,221776,158,E-NBHD
+15130,Fort Dupont Park,,priority feeder list,yes,48015,158,E-NBHD
+15130,Fort Dupont Park,Walker Mill Road,inspection plan,no,78934,85,E-NBHD
+15165,Congress Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15166,"Congress Heights, Shipley Terrace, Washington Highlands",,priority feeder list,no,221776,158,E-NBHD
+15169,Congress Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15170,Barry Farms,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15170,"Barry Farms, Hillcrest, Randle Heights",,priority feeder list,no,58518,353,E-NBHD
+15170,"Barry Farms, Hillcrest, Randle Heights",,priority feeder list,yes,49290,255,E-NBHD
+15170,"Douglas, Good Hope, Naylor Gardens, Skyland",,priority feeder list,no,221776,158,E-NBHD
+15170,"Douglass, Skyland, Hillcrest, Fairfax Village",,priority feeder list,no,49589,229,E-NBHD
+15171,Congress Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15171,"Congress Heights, Randle Heights",,priority feeder list,no,58518,353,E-NBHD
+15171,"Congress Heights, Shipley Terrace, Washington Highlands",,priority feeder list,no,221776,158,E-NBHD
+15171,Congress Park,,priority feeder list,no,49589,229,E-NBHD
+15172,Barry Farms,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15172,"Barry Farms, Randle Heights, St Elizabeths Hospital",,priority feeder list,no,58518,353,E-NBHD
+15172,"Buena Vista, Douglas, Saint Elizabeths",,priority feeder list,no,168274,155,E-NBHD
+15172,"Buena Vista, Douglas, Saint Elizabeths",,priority feeder list,yes,221776,158,E-NBHD
+15172,"Fort Stanton, Douglass, Fort Stanton",,priority feeder list,no,49589,229,E-NBHD
+15173,"Anacostia, Buena Vista, Douglas, Garfield Heights, Knox Hill, Naylor Gardens, Shipley Terrace, Woodlands",,priority feeder list,no,168274,155,E-NBHD
+15173,Randle Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15173,"Shipley Terrace, Woodlands",,priority feeder list,yes,221776,158,E-NBHD
+15174,"Garfield Heights, Knox Hill, Shipley Terrace, Skyland, Woodlands",,priority feeder list,no,221776,158,E-NBHD
+15174,"Garfield Heights, Knox Hill, Shipley Terrace, Skyland, Woodlands",,priority feeder list,yes,203727,136,E-NBHD
+15174,Randle Heights,,priority feeder list,no,49290,255,E-NBHD
+15174,Randle Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15175,Barry Farms,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15177,Randle Heights,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15197,16th Street Heights,Fort Slocum,inspection plan,no,78934,85,E-NBHD
+15197,"Crestwood, Petworth, Sixteenth Street Heights",,priority feeder list,no,221776,158,E-NBHD
+15197,"Manor Park, Petworth, Brookland",,priority feeder list,no,49589,229,E-NBHD
+15198,Riggs Park,,priority feeder list,no,221776,158,E-NBHD
+15198,Riggs Park,Takoma,inspection plan,no,78934,85,E-NBHD
+15199,Brightwood,Takoma,inspection plan,no,78934,85,E-NBHD
+15199,"Brightwood, Colonial Village, Riggs Park, Shepherd Park, Takoma",,priority feeder list,no,221776,158,E-NBHD
+15199,"Brightwood, Shepherd Park, Takoma Park",,priority feeder list,yes,58518,353,E-NBHD
+15199,"Shepherd Park, Lamond Riggs, Takoma",,priority feeder list,no,49589,229,E-NBHD
+15206,"Bloomingdale, Ledroit Park, Logan Circle, Mount Vernon Square, Shaw, Tuxton Circle",,priority feeder list,no,168274,155,E-NBHD
+15206,Circle,,priority feeder list,yes,221776,158,E-NBHD
+15206,"Eckington, Ledroit Park, Old City 2",,priority feeder list,no,58518,353,E-NBHD
+15206,"Mount Vernon Square, Truxton Circle, LeDroit Park",,priority feeder list,no,49589,229,E-NBHD
+15247,"Benning, Benning Heights, Benning Ridge, Fort Dupont, Marshall Heights",,priority feeder list,no,221776,158,E-NBHD
+15457,Brentwood,Northeast,inspection plan,no,78934,85,E-NBHD
+15458,Brentwood,Northeast,inspection plan,no,78934,85,E-NBHD
+15459,Brentwood,Northeast,inspection plan,no,78934,85,E-NBHD
+15632,Bolling Air Force Base,Alabama Avenue,inspection plan,no,78934,85,E-NBHD
+15701,"Benning, Carver/Langston, Bladensburg & Mt Olivet, Trinidad, Arboretum",,priority feeder list,no,49589,229,E-NBHD
+15701,Brentwood,Benning,inspection plan,no,78934,85,E-NBHD
+15701,"Brentwood, Carver, Gallaudet, Ivy City, Kingman Park, Langston, Trinidad",,priority feeder list,no,221776,158,E-NBHD
+15701,"Brentwood, Old City 1, Trinidad",,priority feeder list,no,58518,353,E-NBHD
+15701,"Brentwood, Old City1, Trinidad",,priority feeder list,no,27137,353,E-NBHD
+15702,"Capitol Hill, Carver, Langston, National Arboretum, Near Northeast, Trinidad",,priority feeder list,no,221776,159,E-NBHD
+15702,"Capitol Hill, National Arboretum, Old City 1, Trinidad",,priority feeder list,no,49290,255,E-NBHD
+15703,"Bamey Circle, Capitol Hill, Carver, Kingman Park, Langston",,priority feeder list,no,221776,159,E-NBHD
+15703,"DC Stadium, Old City 1, Trinidad",,priority feeder list,no,58518,353,E-NBHD
+15703,"DC Stadium, Old City1, Trinidad",,priority feeder list,no,27137,353,E-NBHD
+15703,"Kingman Park, Stanton Park",,priority feeder list,no,49589,229,E-NBHD
+15705,DC Stadium,Benning,inspection plan,no,78934,85,E-NBHD
+15705,"DC Stadium, Deanwood, Lily Ponds",,priority feeder list,no,58518,353,E-NBHD
+15705,"Deanwood, Eastland Gardens, Kenilworth, Mayfair",,priority feeder list,no,168274,155,E-NBHD
+15705,"Deanwood, Eastland Gardens, Kenilworth, Mayfair",,priority feeder list,yes,221776,159,E-NBHD
+15705,"Eastland Gardens, Kenilworth",,priority feeder list,no,49589,229,E-NBHD
+15706,"Benning, Benning Heights, Benning Ridge, Fort Dupont, Hillbrook, Mahaning Heights, Marshall Heights",,priority feeder list,no,168274,155,E-NBHD
+15706,"Benning, Langston, Marshall Heights, Benning Ridge",,priority feeder list,no,49589,229,E-NBHD
+15706,"Deanwood, Fort Dupont Park, Marshall Heights",,priority feeder list,no,58518,353,E-NBHD
+15706,"Heights, Marshall Heights",,priority feeder list,yes,221776,159,E-NBHD
+15707,Deanwood,,priority feeder list,no,58518,353,E-NBHD
+15707,"Deanwood, Hillbrook, Lincoln Heights, Mahaning Heights",,priority feeder list,no,221776,159,E-NBHD
+15707,"Deanwood, Hillbrook, Lincoln Heights, Mahaning Heights",,priority feeder list,yes,203727,136,E-NBHD
+15707,"Lower Central NE, Upper Central NE, Burrville, Deanwood",,priority feeder list,no,49589,229,E-NBHD
+15709,"Benning, Dupont Park, Fort Dupont, Greenway, River Terrace",,priority feeder list,no,168274,155,E-NBHD
+15709,"Benning, Dupont Park, Fort Dupont, Greenway, River Terrace",,priority feeder list,yes,221776,159,E-NBHD
+15709,"Deanwood, Fort Dupont Park",,priority feeder list,no,58518,353,E-NBHD
+15709,"Fort Dupont, Benning",,priority feeder list,no,49589,229,E-NBHD
+15710,"Benning, Benning Heights, Fort Dupont, Greenway, Kingman Park, Mahaning Heights, River Terrace",,priority feeder list,no,168274,155,E-NBHD
+15710,"Heights, River Terrace",,priority feeder list,yes,221776,159,E-NBHD
+15711,"Burrville, Capitol Heights, Deanwood, East Corner, Lincoln Heights, Mayfair",,priority feeder list,no,221776,159,E-NBHD
+15755,Old City 1,Buzzard Point,inspection plan,no,78934,85,E-NBHD
+15756,Old City 1,Buzzard Point,inspection plan,no,78934,85,E-NBHD
+15777,"Columbia Heights, Sixteenth Street Heights, U Street Corridor",,priority feeder list,no,221776,159,E-NBHD
+15777,"Columbia Heights, Sixteenth Street Heights, U Street Corridor",,priority feeder list,yes,203727,136,E-NBHD
+15801,Foxhall,Little Falls,inspection plan,no,78934,85,E-NBHD
+15801,"Foxhall, Georgetown, Kent, Palisades",,priority feeder list,no,27137,353,E-NBHD
+15801,"Foxhall, Georgetown, Kent, Palisades",,priority feeder list,yes,58518,353,E-NBHD
+15801,"Kent, Potomac Heights, The Palisades",,priority feeder list,no,168274,155,E-NBHD
+15801,"Kent, Potomac Heights, The Palisades",,priority feeder list,yes,221776,159,E-NBHD
+15801,Palisades,,priority feeder list,no,49589,229,E-NBHD
+15867,"Cleveland Park, Forest Hills, Massachusetts Avenue Heights, North",,priority feeder list,yes,27137,353,E-NBHD
+15867,"Cleveland Park, Forest Hills, North Cleveland Park, Woodland-Norman stone Terrace, Woodley Park",,priority feeder list,no,168274,155,E-NBHD
+15867,"Tenleytown, Palisades, Cleveland Park",,priority feeder list,no,49589,229,E-NBHD
+15867,"Terrace, Woodley Park",,priority feeder list,yes,221776,159,E-NBHD
+15875,Capitol Hill,,priority feeder list,no,221776,159,E-NBHD
+15875,Capitol Hill,,priority feeder list,yes,203727,136,E-NBHD
+15943,"Burleith, Georgetown, Glover Park",,priority feeder list,no,221776,159,E-NBHD
+15943,"Cleveland Park, Burleith - Hillandale",,priority feeder list,no,49589,229,E-NBHD
+15943,Palisades,,priority feeder list,yes,27137,353,E-NBHD
+15945,"American University Park, Tenleytown",,priority feeder list,no,221776,159,E-NBHD
+15945,"American University, Chevy Chase",,priority feeder list,yes,49290,255,E-NBHD

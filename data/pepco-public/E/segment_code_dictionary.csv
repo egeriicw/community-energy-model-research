@@ -1,0 +1,27 @@
+profile_code,meaning,basis_of_meaning,evidence,source_id
+RDNS,"DC residential, no electric space heating (Schedule R)",inference,Same hourly curve as code RAD from 2014 to July 2017; Schedule AE tariff wording; pair with RDSH,E-SEG
+RDSH,"DC residential, electric space heating (former Schedule AE)",inference,"Same hourly curve as code RADAE from 2014 to July 2017; AE definition in the tariff effective 2014-03-01, p. R-4",E-SEG
+RAD,DC Residential Aid Discount,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCRAD",E-SEG
+RADAE,"DC Residential Aid Discount, all-electric","primary for DCRADAE as a class code (e-docket 86380, PDF p.46)",Class code DCRADAE,E-SEG
+DRTM,DC residential time-metered (Schedule R-TM),primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCRTM, ""Residential TOD""",E-SEG
+DCMMA,DC master-metered apartments,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCMMA, ""Master Metered Apts.""",E-SEG
+MMA1,"Master-metered apartments, variant",inference,Same curve as MMA2,E-SEG
+MMA2,"Master-metered apartments, variant",inference,Same curve as MMA1,E-SEG
+DCND,"DC General Service, non-demand (GS ND)",primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCDSND, General Service Low Voltage",E-SEG
+DCNDT,"DC General Service non-demand, temporary service",inference,Same curve as DCND; tariff has Schedule T,E-SEG
+DCGS,"DC General Service, demand-metered (GS LV)",inference,DCDSGT and DCGS-HV are printed in Exhibit 4A; DCGS alone is not,E-SEG
+DSGT,"DC General Service, demand-metered",primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCDSGT",E-SEG
+DCGT,DC General Service Primary/time-metered large (GT low voltage),primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCGT-LV",E-SEG
+DCGTHV,"DC large time-metered, high voltage",primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCGTHV<69KV and DCGTHV69KV",E-SEG
+DCHV,DC high voltage,inference,Same curve as DCGTHV,E-SEG
+MGTLV,Medium time-metered low voltage,inference,"Schedule MGT LV, created 2018-08-13",E-SEG
+SL,Street lighting,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCST LIGHTS",E-SEG
+TS,Traffic signals,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCTS",E-SEG
+TN,Telecommunications network,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as DCTN",E-SEG
+MRTMNS,"Maryland residential time-metered, no space heating",inference,MDRTM printed; NS and SH read as for DC,E-SEG
+MRTMSH,"Maryland residential time-metered, space heating",inference,as above,E-SEG
+RMNS,"Maryland residential, no electric space heating",inference,MDRESIDNTL printed,E-SEG
+RMSH,"Maryland residential, electric space heating",inference,as above,E-SEG
+MDND,Maryland General Service non-demand,inference,MDGS-LV printed; ND read as for DC,E-SEG
+MDMGT,Maryland medium time-metered,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as MDMGT-LV / MDMGT-HV",E-SEG
+MDGT,Maryland large time-metered,primary,"Printed in the 2011 loss study, Exhibit 4A, PDF p.46 (e-docket 59805), as MDGT-LV / MDGTHV",E-SEG

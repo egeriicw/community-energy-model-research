@@ -1,0 +1,337 @@
+report_year,substation_no,place,function,primary_kv,secondary_kv,capacity_mva,transformers_in_service,edocket_attachment_id,pdf_page,source_id
+2019,2,"Washington, DC",Distribution,138.00,13.80,212,4,102772,210,E-FERC1
+2019,2,"Washington, DC",Transmission,138.00,138.00,,1,102772,210,E-FERC1
+2019,4,"Riverdale, MD",Distribution,34.50,13.80,67,2,102772,210,E-FERC1
+2019,6,"Bethesda, MD",Distribution,34.50,13.80,132,4,102772,210,E-FERC1
+2019,6,"Bethesda, MD",Distribution,138.00,34.50,300,4,102772,210,E-FERC1
+2019,7,"Washington, DC",Distribution,230.00,13.80,206,4,102772,210,E-FERC1
+2019,8,"Washington, DC",Distribution,34.50,4.00,10,2,102772,210,E-FERC1
+2019,8,"Washington, DC",Distribution,34.50,13.80,45,3,102772,210,E-FERC1
+2019,9,"Silver Spring, MD",Distribution,69.00,13.80,84,2,102772,210,E-FERC1
+2019,9,"Silver Spring, MD",Distribution,34.50,13.80,40,2,102772,210,E-FERC1
+2019,10,"Washington, DC",Distribution,69.00,13.80,200,4,102772,210,E-FERC1
+2019,12,"Washington, DC",Distribution,13.80,4.00,23,3,102772,210,E-FERC1
+2019,12,"Washington, DC",Distribution,69.00,13.80,120,4,102772,210,E-FERC1
+2019,13,"Washington, DC",Distribution,34.50,4.00,23,4,102772,210,E-FERC1
+2019,13,"Washington, DC",Distribution,34.50,13.80,65,3,102772,210,E-FERC1
+2019,15,"Oakland, MD",Distribution,69.00,13.80,90,3,102772,210,E-FERC1
+2019,18,"Washington, DC",Distribution,138.00,13.80,212,4,102772,210,E-FERC1
+2019,20,"Potomac, MD",Distribution,69.00,13.80,90,3,102772,210,E-FERC1
+2019,21,"Washington, DC",Distribution,34.50,13.80,124,4,102772,210,E-FERC1
+2019,24,"Rockville, MD",Distribution,69.00,13.80,90,3,102772,210,E-FERC1
+2019,25,"Washington, DC",Distribution,69.00,13.80,101,3,102772,210,E-FERC1
+2019,26,"Silver Spring, MD",Distribution,69.00,13.80,90,3,102772,210,E-FERC1
+2019,27,"Takoma Park, MD",Distribution,34.50,13.80,65,3,102772,210,E-FERC1
+2019,27,"Takoma Park, MD",Distribution,230.00,34.50,324,3,102772,210,E-FERC1
+2019,27,"Takoma Park, MD",Distribution,230.00,69.00,672,3,102772,210,E-FERC1
+2019,28,"Washington, DC",Distribution,13.80,4.00,24,4,102772,210,E-FERC1
+2019,30,"Seat Pleasant, MD",Distribution,13.80,4.00,7,1,102772,210,E-FERC1
+2019,31,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,102772,210,E-FERC1
+2019,33,"Washington, DC",Distribution,34.50,13.80,30,2,102772,210,E-FERC1
+2019,38,"Washington, DC",Distribution,34.50,13.80,66,4,102772,210,E-FERC1
+2019,40,"Washington, DC",Distribution,13.80,4.00,18,4,102772,210,E-FERC1
+2019,41,"Washington, DC",Distribution,230.00,69.00,724,3,102772,210,E-FERC1
+2019,41,"Washington, DC",Distribution,69.00,34.50,20,1,102772,210,E-FERC1
+2019,42,"Washington, DC",Transmission,230.00,138.00,1030,4,102772,210,E-FERC1
+2019,42,"Washington, DC",Distribution,138.00,13.80,300,6,102772,210,E-FERC1
+2019,44,"Colesville, MD",Distribution,69.00,13.80,94,3,102772,210,E-FERC1
+2019,45,"Washington, DC",Transmission,230.00,115.00,448,2,102772,210,E-FERC1
+2019,48,"Washington, DC",Distribution,13.80,4.00,27,4,102772,210,E-FERC1
+2019,49,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,102772,210,E-FERC1
+2019,52,"Washington, DC",Distribution,138.00,13.80,224,4,102772,210,E-FERC1
+2019,56,"Montgomery Village, MD",Distribution,69.00,13.80,94,3,102772,211,E-FERC1
+2019,58,"Coral Hills, MD",Distribution,13.80,4.00,5,1,102772,211,E-FERC1
+2019,59,"Oxon Hill, MD",Distribution,69.00,13.80,90,3,102772,211,E-FERC1
+2019,61,"Washington, DC",Distribution,13.80,4.00,6,1,102772,211,E-FERC1
+2019,64,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,66,"Brighton, MD",Transmission,500.00,230.00,2000,6,102772,211,E-FERC1
+2019,69,"Branchville, MD",Distribution,69.00,13.80,90,3,102772,211,E-FERC1
+2019,70,"Washington, DC",Distribution,13.80,4.00,5,1,102772,211,E-FERC1
+2019,71,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,72,"Camp Springs, MD",Distribution,69.00,13.80,60,2,102772,211,E-FERC1
+2019,74,"Washington, DC",Distribution,69.00,13.80,101,3,102772,211,E-FERC1
+2019,75,"Silver Spring, MD",Distribution,69.00,13.80,60,3,102772,211,E-FERC1
+2019,77,"Washington, DC",Distribution,69.00,13.80,126,3,102772,211,E-FERC1
+2019,79,"Rockville, MD",Distribution,69.00,13.80,97,3,102772,211,E-FERC1
+2019,80,"Bethesda, MD",Distribution,34.50,13.80,99,4,102772,211,E-FERC1
+2019,83,"Washington, DC",Transmission,230.00,230.00,,,102772,211,E-FERC1
+2019,84,"Oxon Hill, MD",Distribution,230.00,69.00,896,4,102772,211,E-FERC1
+2019,84,"Oxon Hill, MD",Transmission,230.00,230.00,,,102772,211,E-FERC1
+2019,85,"Kingswood, MD",Distribution,69.00,13.80,101,3,102772,211,E-FERC1
+2019,89,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,90 E,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,90 W,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,92,"Washington, DC",Distribution,13.80,4.00,6,1,102772,211,E-FERC1
+2019,93,"Westmoreland Hills, MD",Distribution,34.50,4.00,6,1,102772,211,E-FERC1
+2019,97,"Green Meadows, MD",Distribution,34.50,13.80,90,3,102772,211,E-FERC1
+2019,100,"Washington, DC",Distribution,13.80,4.00,7,1,102772,211,E-FERC1
+2019,105,"Clinton, MD",Distribution,69.00,13.80,60,2,102772,211,E-FERC1
+2019,111,"Washington, DC",Distribution,13.80,4.00,5,1,102772,211,E-FERC1
+2019,117,"Washington, DC",Distribution,69.00,13.80,150,4,102772,211,E-FERC1
+2019,118,"Germantown, MD",Distribution,230.00,69.00,524,4,102772,211,E-FERC1
+2019,118,"Germantown, MD",Distribution,69.00,13.80,90,3,102772,211,E-FERC1
+2019,119,"Gaithersburg, MD",Distribution,69.00,13.80,90,3,102772,211,E-FERC1
+2019,121,"Rockville, MD",Distribution,230.00,34.50,150,2,102772,211,E-FERC1
+2019,121,"Rockville, MD",Distribution,230.00,69.00,904,4,102772,211,E-FERC1
+2019,121,"Rockville, MD",Transmission,230.00,138.00,600,4,102772,211,E-FERC1
+2019,121,"Rockville, MD",Distribution,138.00,34.50,75,1,102772,211,E-FERC1
+2019,121,"Rockville, MD",Distribution,34.50,13.80,90,3,102772,211,E-FERC1
+2019,122,"Upper Marlboro, MD",Distribution,69.00,13.80,90,3,102772,211,E-FERC1
+2019,123,"Seat Pleasant, MD",Distribution,230.00,69.00,824,4,102772,211,E-FERC1
+2019,124,"Washington, DC",Distribution,69.00,13.80,150,4,102772,211,E-FERC1
+2019,125,"Germantown, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,126,"Washington, DC",Distribution,13.80,4.00,10,2,102772,212,E-FERC1
+2019,129,"Washington, DC",Distribution,138.00,13.80,200,4,102772,212,E-FERC1
+2019,130,"Washington, DC",Distribution,13.80,4.00,6,1,102772,212,E-FERC1
+2019,131,"Washington, DC",Distribution,13.80,4.00,6,1,102772,212,E-FERC1
+2019,133,"Washington, DC",Distribution,69.00,13.80,150,4,102772,212,E-FERC1
+2019,134,"Suitland, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,136,"Washington, DC",Distribution,230.00,13.80,224,4,102772,212,E-FERC1
+2019,136,"Washington, DC",Transmission,230.00,230.00,,,102772,212,E-FERC1
+2019,140,"Adelphi, MD",Distribution,69.00,13.80,87,3,102772,212,E-FERC1
+2019,143,"Montgomery County, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,145,"Washington, DC",Distribution,34.50,4.00,7,1,102772,212,E-FERC1
+2019,146,"Washington, DC",Distribution,34.50,4.00,7,1,102772,212,E-FERC1
+2019,148,"Cheverly, MD",Distribution,115.00,13.80,90,3,102772,212,E-FERC1
+2019,149,"West Lanham, MD",Distribution,115.00,13.80,90,3,102772,212,E-FERC1
+2019,149,"West Lanham, MD",Distribution,115.00,34.50,150,3,102772,212,E-FERC1
+2019,150,"Washington, DC",Distribution,13.80,4.00,14,2,102772,212,E-FERC1
+2019,151,"Prince George's County, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,152,"Washington, DC",Distribution,13.80,4.00,7,1,102772,212,E-FERC1
+2019,153,"White Oak, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,154,"Bethesda, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,155,"Croom, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,156,"Silver Spring, MD",Distribution,69.00,13.80,94,3,102772,212,E-FERC1
+2019,157,"Washington, DC",Distribution,13.80,4.00,7,1,102772,212,E-FERC1
+2019,158,"Rockville, MD",Distribution,230.00,69.00,872,4,102772,212,E-FERC1
+2019,158,"Rockville, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,159,"Oxon Hill, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,160,"Gaithersburg, MD",Distribution,69.00,13.80,113,3,102772,212,E-FERC1
+2019,161,"Washington, DC",Distribution,69.00,13.80,154,4,102772,212,E-FERC1
+2019,162,"Jericho Park, MD",Transmission,230.00,115.00,448,2,102772,212,E-FERC1
+2019,163,"College Park, MD",Distribution,230.00,69.00,896,4,102772,212,E-FERC1
+2019,164,"Clinton, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,165,"Brookville, MD",Distribution,69.00,13.80,60,2,102772,212,E-FERC1
+2019,165,"Brookville, MD",Transmission,230.00,230.00,,,102772,212,E-FERC1
+2019,167,"Bethesda, MD",Distribution,34.50,13.80,60,3,102772,212,E-FERC1
+2019,168,"Washington, DC",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,169,"Wheaton, MD",Distribution,69.00,13.80,101,3,102772,212,E-FERC1
+2019,171,"Rockville, MD",Distribution,69.00,13.80,90,3,102772,212,E-FERC1
+2019,172,"Rockville, MD",Distribution,69.00,13.80,94,3,102772,212,E-FERC1
+2019,173,"Greenbelt, MD",Distribution,34.50,13.80,60,3,102772,212,E-FERC1
+2019,174,"Adelphi, MD",Distribution,69.00,13.80,40,2,102772,213,E-FERC1
+2019,175,"Bladensburg, MD",Distribution,115.00,13.80,60,2,102772,213,E-FERC1
+2019,176,"Clinton, MD",Distribution,69.00,13.80,90,3,102772,213,E-FERC1
+2019,177,"Silver Spring, MD",Distribution,69.00,13.80,90,3,102772,213,E-FERC1
+2019,178,"Lanham, MD",Distribution,115.00,13.80,90,3,102772,213,E-FERC1
+2019,181,"Washington, DC",Distribution,13.80,4.00,18,3,102772,213,E-FERC1
+2019,183,"Takoma Park, MD",Distribution,34.50,13.80,90,3,102772,213,E-FERC1
+2019,185,"Capitol Heights, MD",Distribution,69.00,13.80,94,3,102772,213,E-FERC1
+2019,189,"Hyattsville, MD",Distribution,69.00,13.80,90,3,102772,213,E-FERC1
+2019,190,"Washington, DC",Distribution,69.00,13.80,150,4,102772,213,E-FERC1
+2019,190,"Washington, DC",Distribution,69.00,69.00,,,102772,213,E-FERC1
+2019,191,"Upper Marlboro, MD",Distribution,69.00,13.80,93,3,102772,213,E-FERC1
+2019,192,"West Bethesda, MD",Distribution,69.00,13.80,60,2,102772,213,E-FERC1
+2019,193,"Kensington, MD",Distribution,69.00,13.80,94,3,102772,213,E-FERC1
+2019,194,"Beltsville, MD",Distribution,69.00,13.80,90,3,102772,213,E-FERC1
+2019,197,"Washington, DC",Distribution,69.00,13.80,206,4,102772,213,E-FERC1
+2019,199,"Silver Spring, MD",Distribution,69.00,13.80,60,2,102772,213,E-FERC1
+2019,202,"Clinton, MD",Transmission,500.00,230.00,3000,9,102772,213,E-FERC1
+2019,209,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,102772,213,E-FERC1
+2019,211,"Rockville, MD",Distribution,69.00,13.80,90,3,102772,213,E-FERC1
+2019,212,"Washington, DC",Distribution,69.00,13.80,224,4,102772,213,E-FERC1
+2019,223,"Washington, DC",Distribution,138.00,13.80,168,3,102772,213,E-FERC1
+2019,225,"Darnestown, MD",Distribution,69.00,13.80,101,3,102772,213,E-FERC1
+2019,,Benning Generating Station,Distribution,69.00,13.80,38,1,102772,213,E-FERC1
+2019,,Buzzard Point Generating Station,Distribution,34.50,13.80,314,12,102772,213,E-FERC1
+2019,,Buzzard Point Generating Station,Distribution,138.00,34.50,312,6,102772,213,E-FERC1
+2019,,Buzzard Point Generating Station,Transmission,230.00,138.00,1030,4,102772,213,E-FERC1
+2019,,Potomac River Generating Station,Distribution,230.00,69.00,896,4,102772,213,E-FERC1
+2019,,Potomac River Generating Station,Distribution,69.00,69.00,,,102772,213,E-FERC1
+2019,,Chalk Point Generating Station,Transmission,500.00,230.00,2238,6,102772,213,E-FERC1
+2019,,Chalk Point Generating Station,Distribution,230.00,69.00,500,4,102772,213,E-FERC1
+2019,,Morgantown Generating Station,Distribution,230.00,69.00,100,2,102772,213,E-FERC1
+2019,,"Generating Station ""H""",Distribution,230.00,69.00,400,2,102772,213,E-FERC1
+2019,,"Generating Station ""H""",Transmission,230.00,230.00,,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,13.80,4.00,16,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,34.50,4.00,7,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,34.50,13.80,90,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,69.00,13.80,199,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,115.00,13.80,86,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,138.00,13.80,224,,102772,213,E-FERC1
+2019,,Spare Transformer,Distribution,138.00,34.50,84,,102772,214,E-FERC1
+2019,,Spare Transformer,Distribution,230.00,13.80,56,,102772,214,E-FERC1
+2019,,Spare Transformer,Distribution,230.00,34.50,112,,102772,214,E-FERC1
+2019,,Spare Transformer,Distribution,230.00,69.00,1344,,102772,214,E-FERC1
+2019,,Spare Transformer,Transmission,230.00,115.00,224,,102772,214,E-FERC1
+2019,,Spare Transformer,Transmission,230.00,138.00,224,,102772,214,E-FERC1
+2019,,Spare Reactor,Transmission,230.00,230.00,,,102772,214,E-FERC1
+2019,,Spare Transformer,Transmission,500.00,230.00,333,,102772,214,E-FERC1
+2020,2,"Washington, DC",Distribution,138.00,13.80,212,4,124207,226,E-FERC1
+2020,2,"Washington, DC",Transmission,138.00,138.00,,1,124207,226,E-FERC1
+2020,4,"Riverdale, MD",Distribution,34.50,13.80,67,2,124207,226,E-FERC1
+2020,6,"Bethesda, MD",Distribution,34.50,13.80,132,4,124207,226,E-FERC1
+2020,6,"Bethesda, MD",Distribution,138.00,34.50,300,4,124207,226,E-FERC1
+2020,7,"Washington, DC",Distribution,230.00,13.80,206,4,124207,226,E-FERC1
+2020,8,"Washington, DC",Distribution,34.50,4.00,10,2,124207,226,E-FERC1
+2020,8,"Washington, DC",Distribution,34.50,13.80,45,3,124207,226,E-FERC1
+2020,9,"Silver Spring, MD",Distribution,69.00,13.80,84,2,124207,226,E-FERC1
+2020,9,"Silver Spring, MD",Distribution,34.50,13.80,40,2,124207,226,E-FERC1
+2020,10,"Washington, DC",Distribution,69.00,13.80,200,4,124207,226,E-FERC1
+2020,12,"Washington, DC",Distribution,13.80,4.00,23,3,124207,226,E-FERC1
+2020,12,"Washington, DC",Distribution,69.00,13.80,120,4,124207,226,E-FERC1
+2020,13,"Washington, DC",Distribution,34.50,4.00,23,4,124207,226,E-FERC1
+2020,13,"Washington, DC",Distribution,34.50,13.80,65,3,124207,226,E-FERC1
+2020,15,"Oakland, MD",Distribution,69.00,13.80,90,3,124207,226,E-FERC1
+2020,18,"Washington, DC",Distribution,138.00,13.80,212,4,124207,226,E-FERC1
+2020,20,"Potomac, MD",Distribution,69.00,13.80,90,3,124207,226,E-FERC1
+2020,21,"Washington, DC",Distribution,34.50,13.80,124,4,124207,226,E-FERC1
+2020,24,"Rockville, MD",Distribution,69.00,13.80,90,3,124207,226,E-FERC1
+2020,25,"Washington, DC",Distribution,69.00,13.80,101,3,124207,226,E-FERC1
+2020,26,"Silver Spring, MD",Distribution,69.00,13.80,90,3,124207,226,E-FERC1
+2020,27,"Takoma Park, MD",Distribution,34.50,13.80,65,3,124207,226,E-FERC1
+2020,27,"Takoma Park, MD",Distribution,230.00,34.50,324,3,124207,226,E-FERC1
+2020,27,"Takoma Park, MD",Distribution,230.00,69.00,672,3,124207,226,E-FERC1
+2020,28,"Washington, DC",Distribution,13.80,4.00,24,4,124207,226,E-FERC1
+2020,30,"Seat Pleasant, MD",Distribution,13.80,4.00,7,1,124207,226,E-FERC1
+2020,31,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,124207,226,E-FERC1
+2020,33,"Washington, DC",Distribution,34.50,13.80,30,2,124207,226,E-FERC1
+2020,38,"Washington, DC",Distribution,34.50,13.80,66,4,124207,226,E-FERC1
+2020,40,"Washington, DC",Distribution,13.80,4.00,18,4,124207,226,E-FERC1
+2020,41,"Washington, DC",Distribution,230.00,69.00,724,3,124207,226,E-FERC1
+2020,41,"Washington, DC",Distribution,69.00,34.50,20,1,124207,226,E-FERC1
+2020,42,"Washington, DC",Transmission,230.00,138.00,1030,4,124207,226,E-FERC1
+2020,42,"Washington, DC",Distribution,138.00,13.80,300,6,124207,226,E-FERC1
+2020,44,"Colesville, MD",Distribution,69.00,13.80,94,3,124207,226,E-FERC1
+2020,45,"Washington, DC",Transmission,230.00,115.00,448,2,124207,226,E-FERC1
+2020,48,"Washington, DC",Distribution,13.80,4.00,27,4,124207,226,E-FERC1
+2020,49,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,124207,226,E-FERC1
+2020,52,"Washington, DC",Distribution,138.00,13.80,224,4,124207,226,E-FERC1
+2020,56,"Montgomery Village, MD",Distribution,69.00,13.80,94,3,124207,227,E-FERC1
+2020,58,"Coral Hills, MD",Distribution,13.80,4.00,5,1,124207,227,E-FERC1
+2020,59,"Oxon Hill, MD",Distribution,69.00,13.80,90,3,124207,227,E-FERC1
+2020,61,"Washington, DC",Distribution,13.80,4.00,6,1,124207,227,E-FERC1
+2020,64,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,66,"Brighton, MD",Transmission,500.00,230.00,2000,6,124207,227,E-FERC1
+2020,69,"Branchville, MD",Distribution,69.00,13.80,90,3,124207,227,E-FERC1
+2020,70,"Washington, DC",Distribution,13.80,4.00,5,1,124207,227,E-FERC1
+2020,71,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,72,"Camp Springs, MD",Distribution,69.00,13.80,60,2,124207,227,E-FERC1
+2020,74,"Washington, DC",Distribution,69.00,13.80,101,3,124207,227,E-FERC1
+2020,75,"Silver Spring, MD",Distribution,69.00,13.80,60,3,124207,227,E-FERC1
+2020,77,"Washington, DC",Distribution,69.00,13.80,126,3,124207,227,E-FERC1
+2020,79,"Rockville, MD",Distribution,69.00,13.80,97,3,124207,227,E-FERC1
+2020,80,"Bethesda, MD",Distribution,34.50,13.80,99,4,124207,227,E-FERC1
+2020,83,"Washington, DC",Transmission,230.00,230.00,,,124207,227,E-FERC1
+2020,84,"Oxon Hill, MD",Distribution,230.00,69.00,896,4,124207,227,E-FERC1
+2020,84,"Oxon Hill, MD",Transmission,230.00,230.00,,,124207,227,E-FERC1
+2020,85,"Kingswood, MD",Distribution,69.00,13.80,101,3,124207,227,E-FERC1
+2020,89,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,90 E,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,90 W,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,92,"Washington, DC",Distribution,13.80,4.00,6,1,124207,227,E-FERC1
+2020,93,"Westmoreland Hills, MD",Distribution,34.50,4.00,6,1,124207,227,E-FERC1
+2020,97,"Green Meadows, MD",Distribution,34.50,13.80,90,3,124207,227,E-FERC1
+2020,100,"Washington, DC",Distribution,13.80,4.00,7,1,124207,227,E-FERC1
+2020,105,"Clinton, MD",Distribution,69.00,13.80,60,2,124207,227,E-FERC1
+2020,111,"Washington, DC",Distribution,13.80,4.00,5,1,124207,227,E-FERC1
+2020,117,"Washington, DC",Distribution,69.00,13.80,150,4,124207,227,E-FERC1
+2020,118,"Germantown, MD",Distribution,230.00,69.00,524,4,124207,227,E-FERC1
+2020,118,"Germantown, MD",Distribution,69.00,13.80,90,3,124207,227,E-FERC1
+2020,119,"Gaithersburg, MD",Distribution,69.00,13.80,90,3,124207,227,E-FERC1
+2020,121,"Rockville, MD",Distribution,230.00,34.50,150,2,124207,227,E-FERC1
+2020,121,"Rockville, MD",Distribution,230.00,69.00,904,4,124207,227,E-FERC1
+2020,121,"Rockville, MD",Transmission,230.00,138.00,600,4,124207,227,E-FERC1
+2020,121,"Rockville, MD",Distribution,138.00,34.50,75,1,124207,227,E-FERC1
+2020,121,"Rockville, MD",Distribution,34.50,13.80,90,3,124207,227,E-FERC1
+2020,122,"Upper Marlboro, MD",Distribution,69.00,13.80,90,3,124207,227,E-FERC1
+2020,123,"Seat Pleasant, MD",Distribution,230.00,69.00,824,4,124207,227,E-FERC1
+2020,124,"Washington, DC",Distribution,69.00,13.80,150,4,124207,227,E-FERC1
+2020,125,"Germantown, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,126,"Washington, DC",Distribution,13.80,4.00,10,2,124207,228,E-FERC1
+2020,129,"Washington, DC",Distribution,138.00,13.80,200,4,124207,228,E-FERC1
+2020,130,"Washington, DC",Distribution,13.80,4.00,6,1,124207,228,E-FERC1
+2020,131,"Washington, DC",Distribution,13.80,4.00,6,1,124207,228,E-FERC1
+2020,133,"Washington, DC",Distribution,69.00,13.80,150,4,124207,228,E-FERC1
+2020,134,"Suitland, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,136,"Washington, DC",Distribution,230.00,13.80,224,4,124207,228,E-FERC1
+2020,136,"Washington, DC",Transmission,230.00,230.00,,,124207,228,E-FERC1
+2020,140,"Adelphi, MD",Distribution,69.00,13.80,87,3,124207,228,E-FERC1
+2020,143,"Montgomery County, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,145,"Washington, DC",Distribution,34.50,4.00,7,1,124207,228,E-FERC1
+2020,146,"Washington, DC",Distribution,34.50,4.00,7,1,124207,228,E-FERC1
+2020,148,"Cheverly, MD",Distribution,115.00,13.80,90,3,124207,228,E-FERC1
+2020,149,"West Lanham, MD",Distribution,115.00,13.80,90,3,124207,228,E-FERC1
+2020,149,"West Lanham, MD",Distribution,115.00,34.50,150,3,124207,228,E-FERC1
+2020,150,"Washington, DC",Distribution,13.80,4.00,14,2,124207,228,E-FERC1
+2020,151,"Prince George's County, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,152,"Washington, DC",Distribution,13.80,4.00,7,1,124207,228,E-FERC1
+2020,153,"White Oak, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,154,"Bethesda, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,155,"Croom, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,156,"Silver Spring, MD",Distribution,69.00,13.80,94,3,124207,228,E-FERC1
+2020,157,"Washington, DC",Distribution,13.80,4.00,7,1,124207,228,E-FERC1
+2020,158,"Rockville, MD",Distribution,230.00,69.00,872,4,124207,228,E-FERC1
+2020,158,"Rockville, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,159,"Oxon Hill, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,160,"Gaithersburg, MD",Distribution,69.00,13.80,113,3,124207,228,E-FERC1
+2020,161,"Washington, DC",Distribution,69.00,13.80,154,4,124207,228,E-FERC1
+2020,162,"Jericho Park, MD",Transmission,230.00,115.00,448,2,124207,228,E-FERC1
+2020,163,"College Park, MD",Distribution,230.00,69.00,896,4,124207,228,E-FERC1
+2020,164,"Clinton, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,165,"Brookville, MD",Distribution,69.00,13.80,60,2,124207,228,E-FERC1
+2020,165,"Brookville, MD",Transmission,230.00,230.00,,,124207,228,E-FERC1
+2020,167,"Bethesda, MD",Distribution,34.50,13.80,60,3,124207,228,E-FERC1
+2020,168,"Washington, DC",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,169,"Wheaton, MD",Distribution,69.00,13.80,101,3,124207,228,E-FERC1
+2020,171,"Rockville, MD",Distribution,69.00,13.80,90,3,124207,228,E-FERC1
+2020,172,"Rockville, MD",Distribution,69.00,13.80,94,3,124207,228,E-FERC1
+2020,173,"Greenbelt, MD",Distribution,34.50,13.80,60,3,124207,228,E-FERC1
+2020,174,"Adelphi, MD",Distribution,69.00,13.80,40,2,124207,229,E-FERC1
+2020,175,"Bladensburg, MD",Distribution,115.00,13.80,60,2,124207,229,E-FERC1
+2020,176,"Clinton, MD",Distribution,69.00,13.80,90,3,124207,229,E-FERC1
+2020,177,"Silver Spring, MD",Distribution,69.00,13.80,90,3,124207,229,E-FERC1
+2020,178,"Lanham, MD",Distribution,115.00,13.80,90,3,124207,229,E-FERC1
+2020,181,"Washington, DC",Distribution,13.80,4.00,18,3,124207,229,E-FERC1
+2020,183,"Takoma Park, MD",Distribution,34.50,13.80,90,3,124207,229,E-FERC1
+2020,185,"Capitol Heights, MD",Distribution,69.00,13.80,94,3,124207,229,E-FERC1
+2020,189,"Hyattsville, MD",Distribution,69.00,13.80,90,3,124207,229,E-FERC1
+2020,190,"Washington, DC",Distribution,69.00,13.80,150,4,124207,229,E-FERC1
+2020,190,"Washington, DC",Distribution,69.00,69.00,,,124207,229,E-FERC1
+2020,191,"Upper Marlboro, MD",Distribution,69.00,13.80,93,3,124207,229,E-FERC1
+2020,192,"West Bethesda, MD",Distribution,69.00,13.80,60,2,124207,229,E-FERC1
+2020,193,"Kensington, MD",Distribution,69.00,13.80,94,3,124207,229,E-FERC1
+2020,194,"Beltsville, MD",Distribution,69.00,13.80,90,3,124207,229,E-FERC1
+2020,197,"Washington, DC",Distribution,69.00,13.80,206,4,124207,229,E-FERC1
+2020,199,"Silver Spring, MD",Distribution,69.00,13.80,60,2,124207,229,E-FERC1
+2020,202,"Clinton, MD",Transmission,500.00,230.00,3000,9,124207,229,E-FERC1
+2020,209,"Gaithersburg, MD",Distribution,69.00,13.80,94,3,124207,229,E-FERC1
+2020,211,"Rockville, MD",Distribution,69.00,13.80,90,3,124207,229,E-FERC1
+2020,212,"Washington, DC",Distribution,69.00,13.80,224,4,124207,229,E-FERC1
+2020,223,"Washington, DC",Distribution,138.00,13.80,168,3,124207,229,E-FERC1
+2020,225,"Darnestown, MD",Distribution,69.00,13.80,101,3,124207,229,E-FERC1
+2020,,Benning Generating Station,Distribution,69.00,13.80,38,1,124207,229,E-FERC1
+2020,,Buzzard Point Generating Station,Distribution,34.50,13.80,314,12,124207,229,E-FERC1
+2020,,Buzzard Point Generating Station,Distribution,138.00,34.50,312,6,124207,229,E-FERC1
+2020,,Buzzard Point Generating Station,Transmission,230.00,138.00,1030,4,124207,229,E-FERC1
+2020,,Potomac River Generating Station,Distribution,230.00,69.00,896,4,124207,229,E-FERC1
+2020,,Potomac River Generating Station,Distribution,69.00,69.00,,,124207,229,E-FERC1
+2020,,Chalk Point Generating Station,Transmission,500.00,230.00,2238,6,124207,229,E-FERC1
+2020,,Chalk Point Generating Station,Distribution,230.00,69.00,500,4,124207,229,E-FERC1
+2020,,Morgantown Generating Station,Distribution,230.00,69.00,100,2,124207,229,E-FERC1
+2020,,"Generating Station ""H""",Distribution,230.00,69.00,400,2,124207,229,E-FERC1
+2020,,"Generating Station ""H""",Transmission,230.00,230.00,,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,13.80,4.00,16,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,34.50,4.00,7,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,34.50,13.80,90,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,69.00,13.80,199,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,115.00,13.80,86,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,138.00,13.80,224,,124207,229,E-FERC1
+2020,,Spare Transformer,Distribution,138.00,34.50,84,,124207,230,E-FERC1
+2020,,Spare Transformer,Distribution,230.00,13.80,56,,124207,230,E-FERC1
+2020,,Spare Transformer,Distribution,230.00,34.50,112,,124207,230,E-FERC1
+2020,,Spare Transformer,Distribution,230.00,69.00,1344,,124207,230,E-FERC1
+2020,,Spare Transformer,Transmission,230.00,115.00,224,,124207,230,E-FERC1
+2020,,Spare Transformer,Transmission,230.00,138.00,224,,124207,230,E-FERC1
+2020,,Spare Reactor,Transmission,230.00,230.00,,,124207,230,E-FERC1
+2020,,Spare Transformer,Transmission,500.00,230.00,333,,124207,230,E-FERC1

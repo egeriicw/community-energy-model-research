@@ -1,0 +1,313 @@
+zone,year,measure,value,unit,pjm_table_or_file,source_id
+PEPCO zone,2026,summer non-coincident peak,6003.0,MW,Table B1,E-PJM
+PEPCO zone,2027,summer non-coincident peak,5992.0,MW,Table B1,E-PJM
+PEPCO zone,2028,summer non-coincident peak,5980.0,MW,Table B1,E-PJM
+PEPCO zone,2029,summer non-coincident peak,5989.0,MW,Table B1,E-PJM
+PEPCO zone,2030,summer non-coincident peak,6143.0,MW,Table B1,E-PJM
+PEPCO zone,2031,summer non-coincident peak,6247.0,MW,Table B1,E-PJM
+PEPCO zone,2032,summer non-coincident peak,6485.0,MW,Table B1,E-PJM
+PEPCO zone,2033,summer non-coincident peak,6728.0,MW,Table B1,E-PJM
+PEPCO zone,2034,summer non-coincident peak,6936.0,MW,Table B1,E-PJM
+PEPCO zone,2035,summer non-coincident peak,7137.0,MW,Table B1,E-PJM
+PEPCO zone,2036,summer non-coincident peak,7334.0,MW,Table B1,E-PJM
+PEPCO zone,2037,summer non-coincident peak,7409.0,MW,Table B1,E-PJM
+PEPCO zone,2038,summer non-coincident peak,7476.0,MW,Table B1,E-PJM
+PEPCO zone,2039,summer non-coincident peak,7561.0,MW,Table B1,E-PJM
+PEPCO zone,2040,summer non-coincident peak,7640.0,MW,Table B1,E-PJM
+PEPCO zone,2041,summer non-coincident peak,7740.0,MW,Table B1,E-PJM
+PEPCO zone,2042,summer non-coincident peak,7829.0,MW,Table B1,E-PJM
+PEPCO zone,2043,summer non-coincident peak,7917.0,MW,Table B1,E-PJM
+PEPCO zone,2044,summer non-coincident peak,8001.0,MW,Table B1,E-PJM
+PEPCO zone,2045,summer non-coincident peak,8087.0,MW,Table B1,E-PJM
+PEPCO zone,2046,summer non-coincident peak,8170.0,MW,Table B1,E-PJM
+PEPCO zone,2026,winter non-coincident peak,5353.0,MW,Table B2,E-PJM
+PEPCO zone,2027,winter non-coincident peak,5355.0,MW,Table B2,E-PJM
+PEPCO zone,2028,winter non-coincident peak,5377.0,MW,Table B2,E-PJM
+PEPCO zone,2029,winter non-coincident peak,5372.0,MW,Table B2,E-PJM
+PEPCO zone,2030,winter non-coincident peak,5373.0,MW,Table B2,E-PJM
+PEPCO zone,2031,winter non-coincident peak,5560.0,MW,Table B2,E-PJM
+PEPCO zone,2032,winter non-coincident peak,5748.0,MW,Table B2,E-PJM
+PEPCO zone,2033,winter non-coincident peak,5979.0,MW,Table B2,E-PJM
+PEPCO zone,2034,winter non-coincident peak,6189.0,MW,Table B2,E-PJM
+PEPCO zone,2035,winter non-coincident peak,6374.0,MW,Table B2,E-PJM
+PEPCO zone,2036,winter non-coincident peak,6578.0,MW,Table B2,E-PJM
+PEPCO zone,2037,winter non-coincident peak,6677.0,MW,Table B2,E-PJM
+PEPCO zone,2038,winter non-coincident peak,6742.0,MW,Table B2,E-PJM
+PEPCO zone,2039,winter non-coincident peak,6807.0,MW,Table B2,E-PJM
+PEPCO zone,2040,winter non-coincident peak,6874.0,MW,Table B2,E-PJM
+PEPCO zone,2041,winter non-coincident peak,6969.0,MW,Table B2,E-PJM
+PEPCO zone,2042,winter non-coincident peak,7041.0,MW,Table B2,E-PJM
+PEPCO zone,2043,winter non-coincident peak,7111.0,MW,Table B2,E-PJM
+PEPCO zone,2044,winter non-coincident peak,7192.0,MW,Table B2,E-PJM
+PEPCO zone,2045,winter non-coincident peak,7271.0,MW,Table B2,E-PJM
+PEPCO zone,2046,winter non-coincident peak,7355.0,MW,Table B2,E-PJM
+PEPCO zone,2026,distributed solar cut to summer peak,260.122,MW,Table B8a,E-PJM
+PEPCO zone,2027,distributed solar cut to summer peak,269.543,MW,Table B8a,E-PJM
+PEPCO zone,2028,distributed solar cut to summer peak,278.648,MW,Table B8a,E-PJM
+PEPCO zone,2029,distributed solar cut to summer peak,286.702,MW,Table B8a,E-PJM
+PEPCO zone,2030,distributed solar cut to summer peak,295.06,MW,Table B8a,E-PJM
+PEPCO zone,2031,distributed solar cut to summer peak,298.231,MW,Table B8a,E-PJM
+PEPCO zone,2032,distributed solar cut to summer peak,307.247,MW,Table B8a,E-PJM
+PEPCO zone,2033,distributed solar cut to summer peak,314.007,MW,Table B8a,E-PJM
+PEPCO zone,2034,distributed solar cut to summer peak,324.44,MW,Table B8a,E-PJM
+PEPCO zone,2035,distributed solar cut to summer peak,332.965,MW,Table B8a,E-PJM
+PEPCO zone,2036,distributed solar cut to summer peak,341.146,MW,Table B8a,E-PJM
+PEPCO zone,2037,distributed solar cut to summer peak,339.308,MW,Table B8a,E-PJM
+PEPCO zone,2038,distributed solar cut to summer peak,345.887,MW,Table B8a,E-PJM
+PEPCO zone,2039,distributed solar cut to summer peak,352.024,MW,Table B8a,E-PJM
+PEPCO zone,2040,distributed solar cut to summer peak,353.36,MW,Table B8a,E-PJM
+PEPCO zone,2041,distributed solar cut to summer peak,355.519,MW,Table B8a,E-PJM
+PEPCO zone,2042,distributed solar cut to summer peak,361.499,MW,Table B8a,E-PJM
+PEPCO zone,2043,distributed solar cut to summer peak,368.946,MW,Table B8a,E-PJM
+PEPCO zone,2044,distributed solar cut to summer peak,376.916,MW,Table B8a,E-PJM
+PEPCO zone,2045,distributed solar cut to summer peak,382.883,MW,Table B8a,E-PJM
+PEPCO zone,2046,distributed solar cut to summer peak,399.124,MW,Table B8a,E-PJM
+PEPCO zone,2026,battery storage cut to summer peak,1.972,MW,Table B8b,E-PJM
+PEPCO zone,2027,battery storage cut to summer peak,4.329,MW,Table B8b,E-PJM
+PEPCO zone,2028,battery storage cut to summer peak,7.305,MW,Table B8b,E-PJM
+PEPCO zone,2029,battery storage cut to summer peak,10.777,MW,Table B8b,E-PJM
+PEPCO zone,2030,battery storage cut to summer peak,15.011,MW,Table B8b,E-PJM
+PEPCO zone,2031,battery storage cut to summer peak,20.204,MW,Table B8b,E-PJM
+PEPCO zone,2032,battery storage cut to summer peak,26.408,MW,Table B8b,E-PJM
+PEPCO zone,2033,battery storage cut to summer peak,33.121,MW,Table B8b,E-PJM
+PEPCO zone,2034,battery storage cut to summer peak,39.912,MW,Table B8b,E-PJM
+PEPCO zone,2035,battery storage cut to summer peak,46.575,MW,Table B8b,E-PJM
+PEPCO zone,2036,battery storage cut to summer peak,53.85,MW,Table B8b,E-PJM
+PEPCO zone,2037,battery storage cut to summer peak,61.569,MW,Table B8b,E-PJM
+PEPCO zone,2038,battery storage cut to summer peak,69.884,MW,Table B8b,E-PJM
+PEPCO zone,2039,battery storage cut to summer peak,77.29,MW,Table B8b,E-PJM
+PEPCO zone,2040,battery storage cut to summer peak,83.572,MW,Table B8b,E-PJM
+PEPCO zone,2041,battery storage cut to summer peak,88.789,MW,Table B8b,E-PJM
+PEPCO zone,2042,battery storage cut to summer peak,93.439,MW,Table B8b,E-PJM
+PEPCO zone,2043,battery storage cut to summer peak,97.961,MW,Table B8b,E-PJM
+PEPCO zone,2044,battery storage cut to summer peak,102.71,MW,Table B8b,E-PJM
+PEPCO zone,2045,battery storage cut to summer peak,107.717,MW,Table B8b,E-PJM
+PEPCO zone,2046,battery storage cut to summer peak,112.629,MW,Table B8b,E-PJM
+PEPCO zone,2026,plug-in vehicle addition to summer peak,45.256,MW,Table B8c,E-PJM
+PEPCO zone,2027,plug-in vehicle addition to summer peak,57.716,MW,Table B8c,E-PJM
+PEPCO zone,2028,plug-in vehicle addition to summer peak,72.825,MW,Table B8c,E-PJM
+PEPCO zone,2029,plug-in vehicle addition to summer peak,91.11,MW,Table B8c,E-PJM
+PEPCO zone,2030,plug-in vehicle addition to summer peak,112.86,MW,Table B8c,E-PJM
+PEPCO zone,2031,plug-in vehicle addition to summer peak,140.001,MW,Table B8c,E-PJM
+PEPCO zone,2032,plug-in vehicle addition to summer peak,168.157,MW,Table B8c,E-PJM
+PEPCO zone,2033,plug-in vehicle addition to summer peak,199.303,MW,Table B8c,E-PJM
+PEPCO zone,2034,plug-in vehicle addition to summer peak,231.545,MW,Table B8c,E-PJM
+PEPCO zone,2035,plug-in vehicle addition to summer peak,267.485,MW,Table B8c,E-PJM
+PEPCO zone,2036,plug-in vehicle addition to summer peak,305.17,MW,Table B8c,E-PJM
+PEPCO zone,2037,plug-in vehicle addition to summer peak,343.816,MW,Table B8c,E-PJM
+PEPCO zone,2038,plug-in vehicle addition to summer peak,381.023,MW,Table B8c,E-PJM
+PEPCO zone,2039,plug-in vehicle addition to summer peak,417.333,MW,Table B8c,E-PJM
+PEPCO zone,2040,plug-in vehicle addition to summer peak,450.728,MW,Table B8c,E-PJM
+PEPCO zone,2041,plug-in vehicle addition to summer peak,481.667,MW,Table B8c,E-PJM
+PEPCO zone,2042,plug-in vehicle addition to summer peak,514.343,MW,Table B8c,E-PJM
+PEPCO zone,2043,plug-in vehicle addition to summer peak,545.409,MW,Table B8c,E-PJM
+PEPCO zone,2044,plug-in vehicle addition to summer peak,575.005,MW,Table B8c,E-PJM
+PEPCO zone,2045,plug-in vehicle addition to summer peak,603.103,MW,Table B8c,E-PJM
+PEPCO zone,2046,plug-in vehicle addition to summer peak,633.495,MW,Table B8c,E-PJM
+PEPCO zone,2026,large-load addition to summer peak,0.0,MW,Table B9,E-PJM
+PEPCO zone,2027,large-load addition to summer peak,0.0,MW,Table B9,E-PJM
+PEPCO zone,2028,large-load addition to summer peak,0.0,MW,Table B9,E-PJM
+PEPCO zone,2029,large-load addition to summer peak,0.0,MW,Table B9,E-PJM
+PEPCO zone,2030,large-load addition to summer peak,142.0,MW,Table B9,E-PJM
+PEPCO zone,2031,large-load addition to summer peak,229.0,MW,Table B9,E-PJM
+PEPCO zone,2032,large-load addition to summer peak,437.0,MW,Table B9,E-PJM
+PEPCO zone,2033,large-load addition to summer peak,642.0,MW,Table B9,E-PJM
+PEPCO zone,2034,large-load addition to summer peak,799.0,MW,Table B9,E-PJM
+PEPCO zone,2035,large-load addition to summer peak,946.0,MW,Table B9,E-PJM
+PEPCO zone,2036,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2037,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2038,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2039,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2040,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2041,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2042,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2043,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2044,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2045,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2046,large-load addition to summer peak,1064.0,MW,Table B9,E-PJM
+PEPCO zone,2026,summer coincident peak,5778.0,MW,Table B10,E-PJM
+PEPCO zone,2027,summer coincident peak,5760.0,MW,Table B10,E-PJM
+PEPCO zone,2028,summer coincident peak,5758.0,MW,Table B10,E-PJM
+PEPCO zone,2029,summer coincident peak,5765.0,MW,Table B10,E-PJM
+PEPCO zone,2030,summer coincident peak,5900.0,MW,Table B10,E-PJM
+PEPCO zone,2031,summer coincident peak,6000.0,MW,Table B10,E-PJM
+PEPCO zone,2032,summer coincident peak,6229.0,MW,Table B10,E-PJM
+PEPCO zone,2033,summer coincident peak,6477.0,MW,Table B10,E-PJM
+PEPCO zone,2034,summer coincident peak,6679.0,MW,Table B10,E-PJM
+PEPCO zone,2035,summer coincident peak,6869.0,MW,Table B10,E-PJM
+PEPCO zone,2036,summer coincident peak,7055.0,MW,Table B10,E-PJM
+PEPCO zone,2037,summer coincident peak,7126.0,MW,Table B10,E-PJM
+PEPCO zone,2038,summer coincident peak,7188.0,MW,Table B10,E-PJM
+PEPCO zone,2039,summer coincident peak,7270.0,MW,Table B10,E-PJM
+PEPCO zone,2040,summer coincident peak,7352.0,MW,Table B10,E-PJM
+PEPCO zone,2041,summer coincident peak,7433.0,MW,Table B10,E-PJM
+PEPCO zone,2042,summer coincident peak,7516.0,MW,Table B10,E-PJM
+PEPCO zone,2043,summer coincident peak,7603.0,MW,Table B10,E-PJM
+PEPCO zone,2044,summer coincident peak,7681.0,MW,Table B10,E-PJM
+PEPCO zone,2045,summer coincident peak,7771.0,MW,Table B10,E-PJM
+PEPCO zone,2046,summer coincident peak,7860.0,MW,Table B10,E-PJM
+PEPCO zone,2026,summer extreme-weather (90/10) peak,6473.0,MW,Table D1,E-PJM
+PEPCO zone,2027,summer extreme-weather (90/10) peak,6452.0,MW,Table D1,E-PJM
+PEPCO zone,2028,summer extreme-weather (90/10) peak,6425.0,MW,Table D1,E-PJM
+PEPCO zone,2029,summer extreme-weather (90/10) peak,6423.0,MW,Table D1,E-PJM
+PEPCO zone,2030,summer extreme-weather (90/10) peak,6558.0,MW,Table D1,E-PJM
+PEPCO zone,2031,summer extreme-weather (90/10) peak,6672.0,MW,Table D1,E-PJM
+PEPCO zone,2032,summer extreme-weather (90/10) peak,6894.0,MW,Table D1,E-PJM
+PEPCO zone,2033,summer extreme-weather (90/10) peak,7142.0,MW,Table D1,E-PJM
+PEPCO zone,2034,summer extreme-weather (90/10) peak,7347.0,MW,Table D1,E-PJM
+PEPCO zone,2035,summer extreme-weather (90/10) peak,7549.0,MW,Table D1,E-PJM
+PEPCO zone,2036,summer extreme-weather (90/10) peak,7745.0,MW,Table D1,E-PJM
+PEPCO zone,2037,summer extreme-weather (90/10) peak,7808.0,MW,Table D1,E-PJM
+PEPCO zone,2038,summer extreme-weather (90/10) peak,7878.0,MW,Table D1,E-PJM
+PEPCO zone,2039,summer extreme-weather (90/10) peak,7965.0,MW,Table D1,E-PJM
+PEPCO zone,2040,summer extreme-weather (90/10) peak,8054.0,MW,Table D1,E-PJM
+PEPCO zone,2041,summer extreme-weather (90/10) peak,8144.0,MW,Table D1,E-PJM
+PEPCO zone,2042,summer extreme-weather (90/10) peak,8252.0,MW,Table D1,E-PJM
+PEPCO zone,2043,summer extreme-weather (90/10) peak,8328.0,MW,Table D1,E-PJM
+PEPCO zone,2044,summer extreme-weather (90/10) peak,8424.0,MW,Table D1,E-PJM
+PEPCO zone,2045,summer extreme-weather (90/10) peak,8508.0,MW,Table D1,E-PJM
+PEPCO zone,2046,summer extreme-weather (90/10) peak,8609.0,MW,Table D1,E-PJM
+PEPCO zone,2026,winter extreme-weather (90/10) peak,5832.0,MW,Table D2,E-PJM
+PEPCO zone,2027,winter extreme-weather (90/10) peak,5829.0,MW,Table D2,E-PJM
+PEPCO zone,2028,winter extreme-weather (90/10) peak,5867.0,MW,Table D2,E-PJM
+PEPCO zone,2029,winter extreme-weather (90/10) peak,5838.0,MW,Table D2,E-PJM
+PEPCO zone,2030,winter extreme-weather (90/10) peak,5835.0,MW,Table D2,E-PJM
+PEPCO zone,2031,winter extreme-weather (90/10) peak,6025.0,MW,Table D2,E-PJM
+PEPCO zone,2032,winter extreme-weather (90/10) peak,6227.0,MW,Table D2,E-PJM
+PEPCO zone,2033,winter extreme-weather (90/10) peak,6438.0,MW,Table D2,E-PJM
+PEPCO zone,2034,winter extreme-weather (90/10) peak,6642.0,MW,Table D2,E-PJM
+PEPCO zone,2035,winter extreme-weather (90/10) peak,6825.0,MW,Table D2,E-PJM
+PEPCO zone,2036,winter extreme-weather (90/10) peak,7024.0,MW,Table D2,E-PJM
+PEPCO zone,2037,winter extreme-weather (90/10) peak,7114.0,MW,Table D2,E-PJM
+PEPCO zone,2038,winter extreme-weather (90/10) peak,7175.0,MW,Table D2,E-PJM
+PEPCO zone,2039,winter extreme-weather (90/10) peak,7236.0,MW,Table D2,E-PJM
+PEPCO zone,2040,winter extreme-weather (90/10) peak,7318.0,MW,Table D2,E-PJM
+PEPCO zone,2041,winter extreme-weather (90/10) peak,7399.0,MW,Table D2,E-PJM
+PEPCO zone,2042,winter extreme-weather (90/10) peak,7474.0,MW,Table D2,E-PJM
+PEPCO zone,2043,winter extreme-weather (90/10) peak,7544.0,MW,Table D2,E-PJM
+PEPCO zone,2044,winter extreme-weather (90/10) peak,7642.0,MW,Table D2,E-PJM
+PEPCO zone,2045,winter extreme-weather (90/10) peak,7701.0,MW,Table D2,E-PJM
+PEPCO zone,2046,winter extreme-weather (90/10) peak,7768.0,MW,Table D2,E-PJM
+PEPCO zone,2026,annual net energy,28552.0,GWh,Table E1,E-PJM
+PEPCO zone,2027,annual net energy,28642.0,GWh,Table E1,E-PJM
+PEPCO zone,2028,annual net energy,28850.0,GWh,Table E1,E-PJM
+PEPCO zone,2029,annual net energy,28885.0,GWh,Table E1,E-PJM
+PEPCO zone,2030,annual net energy,29708.0,GWh,Table E1,E-PJM
+PEPCO zone,2031,annual net energy,31000.0,GWh,Table E1,E-PJM
+PEPCO zone,2032,annual net energy,33003.0,GWh,Table E1,E-PJM
+PEPCO zone,2033,annual net energy,34844.0,GWh,Table E1,E-PJM
+PEPCO zone,2034,annual net energy,36512.0,GWh,Table E1,E-PJM
+PEPCO zone,2035,annual net energy,38092.0,GWh,Table E1,E-PJM
+PEPCO zone,2036,annual net energy,39612.0,GWh,Table E1,E-PJM
+PEPCO zone,2037,annual net energy,39961.0,GWh,Table E1,E-PJM
+PEPCO zone,2038,annual net energy,40376.0,GWh,Table E1,E-PJM
+PEPCO zone,2039,annual net energy,40822.0,GWh,Table E1,E-PJM
+PEPCO zone,2040,annual net energy,41436.0,GWh,Table E1,E-PJM
+PEPCO zone,2041,annual net energy,41786.0,GWh,Table E1,E-PJM
+PEPCO zone,2042,annual net energy,42274.0,GWh,Table E1,E-PJM
+PEPCO zone,2043,annual net energy,42773.0,GWh,Table E1,E-PJM
+PEPCO zone,2044,annual net energy,43405.0,GWh,Table E1,E-PJM
+PEPCO zone,2045,annual net energy,43768.0,GWh,Table E1,E-PJM
+PEPCO zone,2046,annual net energy,44305.0,GWh,Table E1,E-PJM
+PEPCO zone,2026,plug-in vehicle energy,251.7,GWh,Table E4,E-PJM
+PEPCO zone,2027,plug-in vehicle energy,323.5,GWh,Table E4,E-PJM
+PEPCO zone,2028,plug-in vehicle energy,411.683,GWh,Table E4,E-PJM
+PEPCO zone,2029,plug-in vehicle energy,519.868,GWh,Table E4,E-PJM
+PEPCO zone,2030,plug-in vehicle energy,651.205,GWh,Table E4,E-PJM
+PEPCO zone,2031,plug-in vehicle energy,811.86,GWh,Table E4,E-PJM
+PEPCO zone,2032,plug-in vehicle energy,993.134,GWh,Table E4,E-PJM
+PEPCO zone,2033,plug-in vehicle energy,1188.998,GWh,Table E4,E-PJM
+PEPCO zone,2034,plug-in vehicle energy,1406.881,GWh,Table E4,E-PJM
+PEPCO zone,2035,plug-in vehicle energy,1644.983,GWh,Table E4,E-PJM
+PEPCO zone,2036,plug-in vehicle energy,1908.385,GWh,Table E4,E-PJM
+PEPCO zone,2037,plug-in vehicle energy,2176.427,GWh,Table E4,E-PJM
+PEPCO zone,2038,plug-in vehicle energy,2448.572,GWh,Table E4,E-PJM
+PEPCO zone,2039,plug-in vehicle energy,2716.411,GWh,Table E4,E-PJM
+PEPCO zone,2040,plug-in vehicle energy,2988.331,GWh,Table E4,E-PJM
+PEPCO zone,2041,plug-in vehicle energy,3244.877,GWh,Table E4,E-PJM
+PEPCO zone,2042,plug-in vehicle energy,3502.845,GWh,Table E4,E-PJM
+PEPCO zone,2043,plug-in vehicle energy,3760.328,GWh,Table E4,E-PJM
+PEPCO zone,2044,plug-in vehicle energy,4020.559,GWh,Table E4,E-PJM
+PEPCO zone,2045,plug-in vehicle energy,4261.317,GWh,Table E4,E-PJM
+PEPCO zone,2046,plug-in vehicle energy,4514.688,GWh,Table E4,E-PJM
+PEPCO zone,2026,distributed solar nameplate,805.885,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2027,distributed solar nameplate,862.732,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2028,distributed solar nameplate,926.5,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2029,distributed solar nameplate,996.788,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2030,distributed solar nameplate,1069.569,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2031,distributed solar nameplate,1149.664,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2032,distributed solar nameplate,1218.195,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2033,distributed solar nameplate,1287.898,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2034,distributed solar nameplate,1358.791,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2035,distributed solar nameplate,1426.888,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2036,distributed solar nameplate,1494.723,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2037,distributed solar nameplate,1561.867,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2038,distributed solar nameplate,1629.838,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2039,distributed solar nameplate,1687.569,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2040,distributed solar nameplate,1733.584,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2041,distributed solar nameplate,1771.437,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2042,distributed solar nameplate,1807.125,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2043,distributed solar nameplate,1840.94,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2044,distributed solar nameplate,1875.249,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2045,distributed solar nameplate,1909.993,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2046,distributed solar nameplate,1944.763,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2026,battery storage nameplate,1.972,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2027,battery storage nameplate,4.329,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2028,battery storage nameplate,7.305,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2029,battery storage nameplate,10.777,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2030,battery storage nameplate,15.011,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2031,battery storage nameplate,20.204,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2032,battery storage nameplate,26.408,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2033,battery storage nameplate,33.121,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2034,battery storage nameplate,39.912,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2035,battery storage nameplate,46.575,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2036,battery storage nameplate,53.85,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2037,battery storage nameplate,61.569,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2038,battery storage nameplate,69.884,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2039,battery storage nameplate,77.29,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2040,battery storage nameplate,83.572,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2041,battery storage nameplate,88.789,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2042,battery storage nameplate,93.439,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2043,battery storage nameplate,97.961,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2044,battery storage nameplate,102.71,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2045,battery storage nameplate,107.717,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2046,battery storage nameplate,112.629,MW,distributed-solar-battery-nameplate.xlsx,E-PJM
+PEPCO zone,2014,weather-normalized summer peak,5899,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2015,weather-normalized summer peak,5937,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2016,weather-normalized summer peak,6215,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2017,weather-normalized summer peak,6183,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2018,weather-normalized summer peak,6163,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2019,weather-normalized summer peak,6159,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2020,weather-normalized summer peak,5943,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2021,weather-normalized summer peak,5963,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2022,weather-normalized summer peak,5970,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2023,weather-normalized summer peak,5967,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2024,weather-normalized summer peak,6015,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2025,weather-normalized summer peak,6035,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2013,weather-normalized winter peak,5082,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2014,weather-normalized winter peak,5095,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2015,weather-normalized winter peak,5359,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2016,weather-normalized winter peak,5410,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2017,weather-normalized winter peak,5416,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2018,weather-normalized winter peak,5394,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2019,weather-normalized winter peak,5306,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2020,weather-normalized winter peak,5203,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2021,weather-normalized winter peak,5267,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2022,weather-normalized winter peak,5279,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2023,weather-normalized winter peak,5323,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2024,weather-normalized winter peak,5366,MW,weather-normalized-peaks.xlsx,E-PJM
+PEPCO zone,2026,"load at PJM coincident peak hour ending 18, 2026-07-02",5960.9,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+SMECO part,2026,"load at PJM coincident peak hour ending 18, 2026-07-02",867.8,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO less SMECO,2026,"load at PJM coincident peak hour ending 18, 2026-07-02",5093.1,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO zone,2026,"load at PJM coincident peak hour ending 18, 2026-07-01",5734.3,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+SMECO part,2026,"load at PJM coincident peak hour ending 18, 2026-07-01",815.4,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO less SMECO,2026,"load at PJM coincident peak hour ending 18, 2026-07-01",4918.9,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO zone,2026,"load at PJM coincident peak hour ending 18, 2026-07-15",5608.7,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+SMECO part,2026,"load at PJM coincident peak hour ending 18, 2026-07-15",789.6,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO less SMECO,2026,"load at PJM coincident peak hour ending 18, 2026-07-15",4819.1,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO zone,2026,"load at PJM coincident peak hour ending 18, 2026-07-16",5754.0,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+SMECO part,2026,"load at PJM coincident peak hour ending 18, 2026-07-16",816.0,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO less SMECO,2026,"load at PJM coincident peak hour ending 18, 2026-07-16",4938.0,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO zone,2026,"load at PJM coincident peak hour ending 18, 2026-09-01",5564.7,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+SMECO part,2026,"load at PJM coincident peak hour ending 18, 2026-09-01",777.2,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM
+PEPCO less SMECO,2026,"load at PJM coincident peak hour ending 18, 2026-09-01",4787.5,MW,summer-2026-peaks-and-5cps.pdf (revised 2026-11-16),E-PJM

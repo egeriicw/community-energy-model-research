@@ -1,0 +1,439 @@
+component,schedule,charge,unit,season,page_effective_date,value,filings_agreeing,filings_disagreeing,source_document_and_page,source_id
+transmission,AE,"energy, above 30 kWh",kwh,summer,2015-06-01,0.00478,1,0,t2015:7,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,summer,2015-09-06,0.00484,1,0,47285:12,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,summer,2016-06-01,0.00489,2,0,23194:23,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,summer,2016-09-29,0.00439,1,0,23345:12,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,winter,2015-06-01,0.00478,1,0,t2015:7,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,winter,2015-09-06,0.00484,1,0,47285:12,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,winter,2016-06-01,0.00489,2,0,23194:23,E-T16
+transmission,AE,"energy, above 30 kWh",kwh,winter,2016-09-29,0.00439,1,0,23345:12,E-T16
+transmission,AE,minimum charge (first 30 kWh),month,summer,2015-06-01,0.12,1,0,t2015:7,E-T16
+transmission,AE,minimum charge (first 30 kWh),month,winter,2015-06-01,0.12,1,0,t2015:7,E-T16
+transmission,GS 3A,"demand, maximum",kw,summer,2014-12-01,0.9706,1,0,29934:3,E-T16
+transmission,GS 3A,"demand, maximum",kw,winter,2014-12-01,0.9706,1,0,29934:3,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2015-06-01,0.00485,1,0,t2015:10,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2015-09-06,0.00624,1,0,47285:15,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2016-09-29,0.00516,1,0,23345:15,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2017-11-10,0.00548,1,0,76404:28,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2021-02-01,0.02237,1,0,110342:20,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2021-08-01,0.02382,1,0,125957:17,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2021-11-05,0.00802,1,0,142789:12,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2022-09-01,0.00902,1,0,170809:19,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2023-08-01,0.00853,2,0,191699:19,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2024-09-01,0.0117,1,0,207490:21,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2025-09-01,0.01291,1,0,225924:22,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,summer,2026-12-01,0.0111,1,0,252675:17,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2015-06-01,0.00485,1,0,t2015:10,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2015-09-06,0.00624,1,0,47285:15,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2016-09-29,0.00516,1,0,23345:15,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2017-11-10,60.00548,1,0,76404:28,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2018-08-13,0.00548,1,0,80388:61,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2021-02-01,0.02237,1,0,110342:20,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2021-08-01,0.02382,1,0,125957:17,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2021-11-05,0.00802,1,0,142789:12,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2022-09-01,0.00902,1,0,170809:19,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2023-08-01,0.00853,2,0,191699:19,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2024-09-01,0.0117,1,0,207490:21,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2025-09-01,0.01291,1,0,225924:22,E-T16
+transmission,GS 3A,"energy, all kWh",kwh,winter,2026-12-01,0.0111,1,0,252675:17,E-T16
+transmission,GS LV,"demand, on peak",kw,summer,2017-11-10,1.401,1,0,64950:15,E-T16
+transmission,GS LV,"demand, on peak",kw,winter,2017-11-10,0.0,1,0,64950:15,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2015-06-01,0.00663,1,0,t2015:10,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2015-09-06,0.00583,1,0,47285:15,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2016-09-29,0.00549,1,0,23345:15,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2018-08-13,0.00658,1,0,80388:61,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2021-02-01,0.00909,1,0,110342:20,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2021-08-01,0.00961,1,0,125957:17,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2021-11-05,0.00744,1,0,142789:12,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2022-09-01,0.00916,1,0,170809:19,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2023-08-01,0.01043,2,0,191699:19,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2024-09-01,0.01275,1,0,207490:21,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2025-09-01,0.01421,1,0,225924:22,E-T16
+transmission,GS LV,"energy, all kWh",kwh,summer,2026-12-01,0.01378,1,0,252675:17,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2015-06-01,0.00563,1,0,t2015:10,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2015-09-06,0.00583,1,0,47285:15,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2016-09-29,0.00549,1,0,23345:15,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2018-08-13,0.00658,1,0,80388:61,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2021-02-01,0.00909,1,0,110342:20,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2021-08-01,0.00961,1,0,125957:17,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2021-11-05,0.00744,1,0,142789:12,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2022-09-01,0.00916,1,0,170809:19,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2023-08-01,0.01043,2,0,191699:19,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2024-09-01,0.01275,1,0,207490:21,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2025-09-01,0.01421,1,0,225924:22,E-T16
+transmission,GS LV,"energy, all kWh",kwh,winter,2026-12-01,0.01378,1,0,252675:17,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2015-06-01,0.00536,1,0,t2015:9,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2015-09-06,0.0055,1,0,47285:14,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2016-09-29,0.00535,1,0,23345:14,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2017-11-10,0.0056,3,0,64950:28,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2021-02-01,0.00827,1,0,110342:19,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2021-08-01,0.00914,1,0,125957:16,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2021-11-05,0.00768,1,0,142789:11,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2022-09-01,0.00934,1,0,170809:18,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2023-10-01,0.01063,1,0,194243:11,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2024-09-01,0.01277,1,0,207490:20,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2025-09-01,0.01415,1,0,225924:21,E-T16
+transmission,GS ND,"energy, all kWh",kwh,summer,2026-12-01,0.01367,1,0,252675:16,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2015-06-01,0.00536,1,0,t2015:9,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2015-09-06,0.0055,1,0,47285:14,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2016-09-29,0.00535,1,0,23345:14,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2017-11-10,0.0056,3,0,64950:28,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2021-02-01,0.00827,1,0,110342:19,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2021-08-01,0.00914,1,0,125957:16,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2021-11-05,0.00768,1,0,142789:11,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2022-09-01,0.00934,1,0,170809:18,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2023-10-01,0.01063,1,0,194243:11,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2024-09-01,0.01277,1,0,207490:20,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2025-09-01,0.01415,1,0,225924:21,E-T16
+transmission,GS ND,"energy, all kWh",kwh,winter,2026-12-01,0.01367,1,0,252675:16,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2015-06-01,0.9383,1,0,t2015:11,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2016-06-01,0.9913,2,1,23194:12,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2017-11-10,0.7918,1,0,64950:16,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2018-08-13,1.0898,1,0,80388:62,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2021-02-01,1.1589,1,0,110342:21,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2021-08-01,1.3873,1,0,125957:18,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2022-09-01,1.6508,1,0,170809:20,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2023-10-01,2.0024,1,0,194243:13,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2024-09-01,2.2657,1,0,207490:22,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2025-09-01,2.3869,1,0,225924:23,E-T16
+transmission,GT 3A,"demand, maximum",kw,summer,2026-12-01,2.2689,1,0,252675:18,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2015-06-01,0.9383,1,0,t2015:11,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2016-06-01,0.9913,2,1,23194:12,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2017-11-10,0.7918,1,0,64950:16,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2018-08-13,1.0898,1,0,80388:62,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2021-02-01,1.1589,1,0,110342:21,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2021-08-01,1.3873,1,0,125957:18,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2022-09-01,1.6508,1,0,170809:20,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2023-10-01,2.0024,1,0,194243:13,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2024-09-01,2.2657,1,0,207490:22,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2025-09-01,2.3869,1,0,225924:23,E-T16
+transmission,GT 3A,"demand, maximum",kw,winter,2026-12-01,2.2689,1,0,252675:18,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2016-06-01,1.2092,2,1,23194:12,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2018-08-13,1.3296,1,0,80388:62,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2021-02-01,1.4139,1,0,110342:21,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2021-08-01,1.6924,1,0,125957:18,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2022-09-01,2.014,1,0,170809:20,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2023-10-01,2.4429,1,0,194243:13,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2024-09-01,2.7641,1,0,207490:22,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2025-09-01,2.912,1,0,225924:23,E-T16
+transmission,GT 3A,"demand, on peak",kw,summer,2026-12-01,2.768,1,0,252675:18,E-T16
+transmission,GT 3A,"demand, on peak",kw,winter,2016-06-01,0.0,2,0,23194:12,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2015-06-01,0.00172,1,0,t2015:11,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2016-06-01,0.00182,2,1,23194:12,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2017-11-10,0.002,1,0,64950:16,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2021-02-01,0.05199,1,0,110342:21,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2021-08-01,0.05241,1,0,125957:18,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2021-11-05,0.00255,1,0,142789:13,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2022-09-01,0.00303,1,0,170809:20,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2023-10-01,0.00368,1,0,194243:13,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2024-09-01,0.00416,1,0,207490:22,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2025-09-01,0.00438,1,0,225924:23,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,summer,2026-12-01,0.00416,1,0,252675:18,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2015-06-01,0.00172,1,0,t2015:11,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2016-06-01,0.00182,2,1,23194:12,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2017-11-10,0.002,1,0,64950:16,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2021-02-01,0.05199,1,0,110342:21,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2021-08-01,0.05241,1,0,125957:18,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2021-11-05,0.00255,1,0,142789:13,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2022-09-01,0.00303,1,0,170809:20,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2023-10-01,0.00368,1,0,194243:13,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2024-09-01,0.00416,1,0,207490:22,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2025-09-01,0.00438,1,0,225924:23,E-T16
+transmission,GT 3A,"energy, all kWh",kwh,winter,2026-12-01,0.00416,1,0,252675:18,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2015-06-01,0.8518,1,0,t2015:11,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2016-06-01,0.8729,1,0,23194:12,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2018-08-13,0.7918,1,0,80388:62,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2021-02-01,1.0048,1,0,110342:21,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2021-08-01,1.1541,1,0,125957:18,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2022-09-01,1.2423,1,0,170809:20,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2023-10-01,1.4546,1,0,194243:13,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2024-09-01,1.7331,1,0,207490:22,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2025-09-01,1.9894,1,0,225924:23,E-T16
+transmission,GT 3B,"demand, maximum",kw,summer,2026-12-01,1.8778,1,0,252675:18,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2015-06-01,0.8518,1,0,t2015:11,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2016-06-01,0.8729,1,0,23194:12,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2018-08-13,0.7918,1,0,80388:62,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2021-02-01,1.0048,1,0,110342:21,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2021-08-01,1.1541,1,0,125957:18,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2022-09-01,1.2423,1,0,170809:20,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2023-10-01,1.4546,1,0,194243:13,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2024-09-01,1.7331,1,0,207490:22,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2025-09-01,1.9894,1,0,225924:23,E-T16
+transmission,GT 3B,"demand, maximum",kw,winter,2026-12-01,1.8778,1,0,252675:18,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2016-06-01,1.0735,1,0,23194:12,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2018-08-13,0.973,1,0,80388:62,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2021-02-01,1.2348,1,0,110342:21,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2021-08-01,1.4183,1,0,125957:18,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2022-09-01,1.5267,1,0,170809:20,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2023-10-01,1.7875,1,0,194243:13,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2024-09-01,2.1298,1,0,207490:22,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2025-09-01,2.4447,1,0,225924:23,E-T16
+transmission,GT 3B,"demand, on peak",kw,summer,2026-12-01,2.3076,1,0,252675:18,E-T16
+transmission,GT 3B,"demand, on peak",kw,winter,2016-06-01,0.0,1,0,23194:12,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2016-06-01,0.00122,1,0,23194:12,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2018-08-13,0.0011,1,0,80388:62,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2021-02-01,0.00139,1,0,110342:21,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2021-08-01,0.0016,1,0,125957:18,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2022-09-01,0.00172,1,0,170809:20,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2023-10-01,0.00202,1,0,194243:13,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2024-09-01,0.00241,1,0,207490:22,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2025-09-01,0.00277,1,0,225924:23,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,summer,2026-12-01,0.00261,1,0,252675:18,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2016-06-01,0.00122,1,0,23194:12,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2018-08-13,0.0011,1,0,80388:62,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2021-02-01,0.00139,1,0,110342:21,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2021-08-01,0.0016,1,0,125957:18,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2022-09-01,0.00172,1,0,170809:20,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2023-10-01,0.00202,1,0,194243:13,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2024-09-01,0.00241,1,0,207490:22,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2025-09-01,0.00277,1,0,225924:23,E-T16
+transmission,GT 3B,"energy, all kWh",kwh,winter,2026-12-01,0.00261,1,0,252675:18,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2015-06-01,0.9706,1,0,t2015:10,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2015-09-06,1.0219,1,0,47285:15,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2016-09-29,0.9797,1,0,23345:15,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2018-08-13,1.1674,1,0,80388:61,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2021-02-01,1.1367,1,0,110342:20,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2021-08-01,1.3899,1,0,125957:17,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2022-09-01,1.6453,1,0,170809:19,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2023-10-01,1.9305,1,0,194243:12,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2024-09-01,2.1791,1,0,207490:21,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2025-09-01,2.3857,1,0,225924:22,E-T16
+transmission,GT LV,"demand, maximum",kw,summer,2026-12-01,2.4808,1,0,252675:17,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2015-06-01,0.9706,1,0,t2015:10,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2015-09-06,1.0219,1,0,47285:15,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2016-09-29,0.9797,1,0,23345:15,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2018-08-13,1.1674,1,0,80388:61,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2021-02-01,1.1367,1,0,110342:20,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2021-08-01,1.3899,1,0,125957:17,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2022-09-01,1.6453,1,0,170809:19,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2023-10-01,1.9305,1,0,194243:12,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2024-09-01,2.1791,1,0,207490:21,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2025-09-01,2.3857,1,0,225924:22,E-T16
+transmission,GT LV,"demand, maximum",kw,winter,2026-12-01,2.4808,1,0,252675:17,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2017-08-15,1.1759,1,0,41699:46,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2018-08-13,1.401,1,0,80388:61,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2021-02-01,1.3642,1,0,110342:20,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2021-08-01,1.668,1,0,125957:17,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2022-09-01,1.9746,1,0,170809:19,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2023-10-01,2.3169,1,0,194243:12,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2024-09-01,2.6152,1,0,207490:21,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2025-09-01,2.8632,1,0,225924:22,E-T16
+transmission,GT LV,"demand, on peak",kw,summer,2026-12-01,2.9773,1,0,252675:17,E-T16
+transmission,GT LV,"demand, on peak",kw,winter,2017-08-15,0.0,1,0,41699:46,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2015-09-06,0.00188,1,0,47285:15,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2016-09-29,0.0018,1,0,23345:15,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2018-08-13,0.00214,1,0,80388:61,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2021-02-01,0.02022,1,0,110342:20,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2021-08-01,0.02068,1,0,125957:17,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2021-11-05,0.00254,1,0,142789:12,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2022-09-01,0.00301,1,0,170809:19,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2023-10-01,0.00353,1,0,194243:12,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2024-09-01,0.00398,1,0,207490:21,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2025-09-01,0.00436,1,0,225924:22,E-T16
+transmission,GT LV,"energy, all kWh",kwh,summer,2026-12-01,0.00453,1,0,252675:17,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2015-09-06,0.00188,1,0,47285:15,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2016-09-29,0.0018,1,0,23345:15,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2018-08-13,0.00214,1,0,80388:61,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2021-02-01,0.02022,1,0,110342:20,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2021-08-01,0.02068,1,0,125957:17,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2021-11-05,0.00254,1,0,142789:12,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2022-09-01,0.00301,1,0,170809:19,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2023-10-01,0.00353,1,0,194243:12,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2024-09-01,0.00398,1,0,207490:21,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2025-09-01,0.00436,1,0,225924:22,E-T16
+transmission,GT LV,"energy, all kWh",kwh,winter,2026-12-01,0.00453,1,0,252675:17,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2018-08-13,1.1674,1,0,80388:63,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2021-02-01,1.243,1,0,110342:22,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2021-08-01,1.4948,1,0,125957:19,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2022-09-01,1.7313,1,0,170809:21,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2023-10-01,1.9888,1,0,194243:14,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2024-09-01,2.1719,1,0,207490:23,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2025-09-01,2.4515,1,0,225924:24,E-T16
+transmission,MGT LV,"demand, maximum",kw,summer,2026-12-01,2.4531,1,0,252675:19,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2018-08-13,1.1674,1,0,80388:63,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2021-02-01,1.243,1,0,110342:22,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2021-08-01,1.4948,1,0,125957:19,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2022-09-01,1.7313,1,0,170809:21,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2023-10-01,1.9888,1,0,194243:14,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2024-09-01,2.1719,1,0,207490:23,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2025-09-01,2.4515,1,0,225924:24,E-T16
+transmission,MGT LV,"demand, maximum",kw,winter,2026-12-01,2.4531,1,0,252675:19,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2018-08-13,1.401,1,0,80388:63,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2021-02-01,1.4918,1,0,110342:22,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2021-08-01,1.794,1,0,125957:19,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2022-09-01,2.0778,1,0,170809:21,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2023-10-01,2.3868,1,0,194243:14,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2024-09-01,2.6065,1,0,207490:23,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2025-09-01,2.9421,1,0,225924:24,E-T16
+transmission,MGT LV,"demand, on peak",kw,summer,2026-12-01,2.944,1,0,252675:19,E-T16
+transmission,MGT LV,"demand, on peak",kw,winter,2018-08-13,0.0,1,0,80388:63,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2018-08-13,0.00214,1,0,80388:63,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2021-02-01,0.00885,1,0,110342:22,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2021-08-01,0.00931,1,0,125957:19,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2021-11-05,0.00274,1,0,142789:14,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2022-09-01,0.00317,1,0,170809:21,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2023-10-01,0.00365,1,0,194243:14,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2024-09-01,0.00399,1,0,207490:23,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,summer,2025-09-01,0.0045,1,0,225924:24,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2018-08-13,0.00214,1,0,80388:63,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2021-02-01,0.00885,1,0,110342:22,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2021-08-01,0.00931,1,0,125957:19,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2021-11-05,0.00274,1,0,142789:14,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2022-09-01,0.00317,1,0,170809:21,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2023-10-01,0.00365,1,0,194243:14,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2024-09-01,0.00399,1,0,207490:23,E-T16
+transmission,MGT LV,"energy, all kWh",kwh,winter,2025-09-01,0.0045,1,0,225924:24,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2018-08-13,0.0071,1,0,80388:58,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2021-02-01,0.01442,1,0,110342:17,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2021-08-01,0.01554,1,0,125957:14,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2021-11-05,0.00845,1,0,142789:9,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2022-09-01,0.00918,1,0,170809:16,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2023-08-01,0.01114,2,0,191699:16,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2024-09-01,0.01526,1,0,207490:18,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,summer,2025-09-01,0.01548,1,0,225924:19,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2018-08-13,0.0071,1,0,80388:58,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2021-02-01,0.01442,1,0,110342:17,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2021-08-01,0.01554,1,0,125957:14,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2021-11-05,0.00845,1,0,142789:9,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2022-09-01,0.00918,1,0,170809:16,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2023-08-01,0.01114,2,0,191699:16,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2024-09-01,0.01526,1,0,207490:18,E-T16
+transmission,MMA,"energy, above 30 kWh",kwh,winter,2025-09-01,0.01548,1,0,225924:19,E-T16
+transmission,MMA,minimum charge (first 30 kWh),month,summer,2018-08-13,0.12,1,0,80388:58,E-T16
+transmission,MMA,minimum charge (first 30 kWh),month,winter,2018-08-13,0.12,1,0,80388:58,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2015-09-06,0.00728,1,0,47285:12,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2016-06-01,0.00731,2,0,18604:29,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2016-09-29,0.00665,1,0,23345:12,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2018-08-13,0.0079,1,0,80388:58,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2021-02-01,0.01107,1,0,110342:17,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2021-08-01,0.01233,1,0,125957:14,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2021-11-05,0.01095,1,0,142789:9,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2022-09-01,0.0119,1,0,170809:16,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2023-08-01,0.01336,2,0,191699:16,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2024-09-01,0.01751,1,0,207490:18,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2025-09-01,0.01924,1,0,225924:19,E-T16
+transmission,R,"energy, above 30 kWh",kwh,summer,2026-12-01,0.01837,1,0,252675:14,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2015-09-06,0.00728,1,0,47285:12,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2016-06-01,0.00731,2,0,18604:29,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2016-09-29,0.00665,1,0,23345:12,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2018-08-13,0.0079,1,0,80388:58,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2021-02-01,0.01107,1,0,110342:17,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2021-08-01,0.01233,1,0,125957:14,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2021-11-05,0.01095,1,0,142789:9,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2022-09-01,0.0119,1,0,170809:16,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2023-08-01,0.01336,2,0,191699:16,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2024-09-01,0.01751,1,0,207490:18,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2025-09-01,0.01924,1,0,225924:19,E-T16
+transmission,R,"energy, above 30 kWh",kwh,winter,2026-12-01,0.01837,1,0,252675:14,E-T16
+transmission,R,minimum charge (first 30 kWh),month,summer,2015-06-01,0.12,1,0,t2015:7,E-T16
+transmission,R,minimum charge (first 30 kWh),month,winter,2015-06-01,0.12,1,0,t2015:7,E-T16
+transmission,R-TM,"energy, all kWh",kwh,summer,2015-06-01,0.0068,1,0,t2015:8,E-T16
+transmission,R-TM,"energy, all kWh",kwh,summer,2015-09-06,0.00695,1,0,47285:13,E-T16
+transmission,R-TM,"energy, all kWh",kwh,summer,2017-11-10,0.00782,1,0,64950:13,E-T16
+transmission,R-TM,"energy, all kWh",kwh,winter,2015-06-01,0.0068,1,0,t2015:8,E-T16
+transmission,R-TM,"energy, all kWh",kwh,winter,2015-09-06,0.00695,1,0,47285:13,E-T16
+transmission,R-TM,"energy, all kWh",kwh,winter,2017-11-10,0.00782,1,0,64950:13,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2015-06-01,0.0022,1,0,t2015:11,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2015-09-06,0.00244,1,0,47285:16,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2016-09-29,0.00239,1,0,23345:16,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2017-11-10,0.00237,1,0,64950:16,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2021-02-01,0.00283,1,0,110342:21,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2021-08-01,0.00236,1,0,125957:18,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2022-09-01,0.00391,1,0,170809:20,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2023-08-01,0.00422,2,0,191699:20,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2024-09-01,0.00501,1,0,207490:22,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2025-09-01,0.00587,1,0,225924:23,E-T16
+transmission,RT,"energy, all kWh",kwh,summer,2026-12-01,0.00547,1,0,252675:18,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2015-06-01,0.0022,1,0,t2015:11,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2015-09-06,0.00244,1,0,47285:16,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2016-09-29,0.00239,1,0,23345:16,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2017-11-10,0.00237,1,0,64950:16,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2021-02-01,0.00283,1,0,110342:21,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2021-08-01,0.00236,1,0,125957:18,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2022-09-01,0.00391,1,0,170809:20,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2023-08-01,0.00422,2,0,191699:20,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2024-09-01,0.00501,1,0,207490:22,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2025-09-01,0.00587,1,0,225924:23,E-T16
+transmission,RT,"energy, all kWh",kwh,winter,2026-12-01,0.00547,1,0,252675:18,E-T16
+transmission,SL,"energy, all kWh",kwh,summer,2015-09-06,0.0,2,0,47285:28,E-T16
+transmission,SL,"energy, all kWh",kwh,winter,2015-09-06,0.0,2,0,47285:28,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,summer,2018-08-13,0.0,1,0,80388:60,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,summer,2021-02-01,6e-05,1,0,110342:19,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,summer,2021-11-05,0.0,1,0,142789:11,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,summer,2025-09-01,3e-05,1,0,225924:21,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,summer,2026-12-01,0.00109,1,0,252675:16,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,winter,2018-08-13,0.0,1,0,80388:60,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,winter,2021-02-01,6e-05,1,0,110342:19,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,winter,2021-11-05,0.0,1,0,142789:11,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,winter,2025-09-01,3e-05,1,0,225924:21,E-T16
+transmission,SL and OL LED,"energy, all kWh",kwh,winter,2026-12-01,0.00109,1,0,252675:16,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2015-06-01,0.00359,1,0,t2015:9,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2015-09-06,0.00247,1,0,47285:14,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2016-09-29,0.00206,1,0,23345:14,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2017-11-10,0.00454,3,0,64950:28,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2021-02-01,0.00373,1,0,110342:19,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2021-08-01,0.00434,1,0,125957:16,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2021-11-05,0.00383,1,0,142789:11,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2022-09-01,0.00476,1,0,170809:18,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2023-10-01,0.00521,1,0,194243:11,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2024-09-01,0.01096,1,0,207490:20,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2025-09-01,0.01167,1,0,225924:21,E-T16
+transmission,T,"energy, all kWh",kwh,summer,2026-12-01,0.01092,1,0,252675:16,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2015-06-01,0.00359,1,0,t2015:9,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2015-09-06,0.00247,1,0,47285:14,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2016-09-29,0.00206,1,0,23345:14,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2017-11-10,0.00454,3,0,64950:28,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2021-02-01,0.00373,1,0,110342:19,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2021-08-01,0.00434,1,0,125957:16,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2021-11-05,0.00383,1,0,142789:11,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2022-09-01,0.00476,1,0,170809:18,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2023-10-01,0.00521,1,0,194243:11,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2024-09-01,0.01096,1,0,207490:20,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2025-09-01,0.01167,1,0,225924:21,E-T16
+transmission,T,"energy, all kWh",kwh,winter,2026-12-01,0.01092,1,0,252675:16,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2015-06-01,0.00321,1,0,t2015:9,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2015-09-06,0.00351,1,0,47285:14,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2016-09-29,0.00342,1,0,23345:14,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2017-11-10,0.00379,2,1,64950:14,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2021-02-01,0.06012,1,0,110342:19,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2021-08-01,0.06053,1,0,125957:16,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2021-11-05,0.00474,1,0,142789:11,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2022-09-01,0.00575,1,0,170809:18,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2023-10-01,0.00651,1,0,194243:11,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2024-09-01,0.00766,1,0,207490:20,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2025-09-01,0.00844,1,0,225924:21,E-T16
+transmission,TN,"energy, all kWh",kwh,summer,2026-12-01,0.00853,1,0,252675:16,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2015-06-01,0.00321,1,0,t2015:9,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2015-09-06,0.00351,1,0,47285:14,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2016-09-29,0.00342,1,0,23345:14,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2017-11-10,0.00379,2,1,64950:14,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2021-02-01,0.06012,1,0,110342:19,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2021-08-01,0.06053,1,0,125957:16,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2021-11-05,0.00474,1,0,142789:11,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2022-09-01,0.00575,1,0,170809:18,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2023-10-01,0.00651,1,0,194243:11,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2024-09-01,0.00766,1,0,207490:20,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2025-09-01,0.00844,1,0,225924:21,E-T16
+transmission,TN,"energy, all kWh",kwh,winter,2026-12-01,0.00853,1,0,252675:16,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2015-06-01,0.00319,1,0,t2015:9,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2015-09-06,0.00352,1,0,47285:14,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2016-09-29,0.00345,1,0,23345:14,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2017-11-10,0.00379,4,0,76404:27,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2021-02-01,0.00432,1,0,110342:19,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2021-08-01,0.00473,1,0,125957:16,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2022-09-01,0.00571,1,0,170809:18,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2023-10-01,0.00651,1,0,194243:11,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2024-09-01,0.00763,1,0,207490:20,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2025-09-01,0.00842,1,0,225924:21,E-T16
+transmission,TS,"energy, all kWh",kwh,summer,2026-12-01,0.00851,1,0,252675:16,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2015-06-01,0.00319,1,0,t2015:9,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2015-09-06,0.00352,1,0,47285:14,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2016-09-29,0.00345,1,0,23345:14,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2018-08-13,0.00379,1,0,80388:60,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2021-02-01,0.00432,1,0,110342:19,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2021-08-01,0.00473,1,0,125957:16,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2022-09-01,0.00571,1,0,170809:18,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2023-10-01,0.00651,1,0,194243:11,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2024-09-01,0.00763,1,0,207490:20,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2025-09-01,0.00842,1,0,225924:21,E-T16
+transmission,TS,"energy, all kWh",kwh,winter,2026-12-01,0.00851,1,0,252675:16,E-T16

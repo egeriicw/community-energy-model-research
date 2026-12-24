@@ -1,0 +1,77 @@
+measure_and_period,jurisdiction,class,level,value,unit,source,source_page,source_id
+"2011 zone peak, July 22, hour 15",DC,Residential,at customer meter,479362,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Residential,at generation level,522088,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Residential Aid Discount,at customer meter,47408,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Residential Aid Discount,at generation level,51634,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Residential time-metered,at customer meter,5572,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Residential time-metered,at generation level,6069,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Master-metered apartments,at customer meter,72672,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Master-metered apartments,at generation level,79150,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS low voltage non-demand,at customer meter,51907,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS low voltage non-demand,at generation level,56534,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS low voltage demand,at customer meter,116853,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS low voltage demand,at generation level,127270,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS high voltage,at customer meter,286,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GS high voltage,at generation level,306,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT low voltage,at customer meter,944057,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT low voltage,at generation level,1026093,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT high voltage below 69 kV,at customer meter,493606,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT high voltage below 69 kV,at generation level,519531,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT high voltage 69 kV,at customer meter,24872,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,GT high voltage 69 kV,at generation level,25800,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Rapid transit,at customer meter,43287,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Rapid transit,at generation level,45533,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Street lights,at customer meter,1191,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Street lights,at generation level,1309,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Telecom network,at customer meter,299,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,Telecom network,at generation level,325,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,TOTAL,at customer meter,2281372,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",DC,TOTAL,at generation level,2461642,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",MD,TOTAL,at customer meter,3412816,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",MD,TOTAL,at generation level,3699413,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",SMECO,TOTAL,at customer meter,792481,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",SMECO,TOTAL,at generation level,815212,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Virginia,TOTAL,at customer meter,557,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Virginia,TOTAL,at generation level,584,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Company use,TOTAL,at customer meter,20324,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Company use,TOTAL,at generation level,22149,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Pepco zone,TOTAL company load,at customer meter,6507550,kW,e-docket 59805,48,E-ZONE
+"2011 zone peak, July 22, hour 15",Pepco zone,TOTAL company load,at generation level,6999000,kW,e-docket 59805,48,E-ZONE
+2011 annual energy,DC,Residential,at customer meter,1823717576,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Residential Aid Discount,at customer meter,217755821,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Residential time-metered,at customer meter,19918305,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Master-metered apartments,at customer meter,332814153,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,GS low voltage,at customer meter,912074384,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,GS high voltage,at customer meter,1610710,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,GT low voltage,at customer meter,4887404721,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,GT high voltage below 69 kV,at customer meter,2742595806,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,GT high voltage 69 kV,at customer meter,216260850,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Rapid transit,at customer meter,318865218,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Street lights,at customer meter,86418288,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,Telecom network,at customer meter,2619580,kWh,e-docket 59805,20 and 46,E-ZONE
+2015 annual energy,DC,Residential,at customer meter,1964085788,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Residential Aid Discount,at customer meter,193855864,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Residential time-metered,at customer meter,18245371,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Master-metered apartments,at customer meter,320423577,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,GS low voltage,at customer meter,986225474,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,GS high voltage,at customer meter,1774911,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,GT low voltage,at customer meter,4723426521,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,GT high voltage below 69 kV,at customer meter,2456984595,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,GT high voltage 69 kV,at customer meter,210137848,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Rapid transit,at customer meter,322451712,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Street lights,at customer meter,89508003,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,Telecom network,at customer meter,2643579,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2011 annual energy,DC,TOTAL,at customer meter,11562055412,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,DC,TOTAL,at generation level,12083924149,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,MD,TOTAL,at customer meter,15332820617,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,MD,TOTAL,at generation level,16073056743,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,SMECO,TOTAL,at customer meter,3599171274,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,SMECO,TOTAL,at generation level,3654617249,kWh,e-docket 59805,20 and 46,E-ZONE
+2011 annual energy,Pepco zone,TOTAL,at generation level,31968498820,kWh,e-docket 59805,20 and 46,E-ZONE
+2015 annual energy,DC,TOTAL,at customer meter,11289763243,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,DC,TOTAL,at generation level,11573535779,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,MD,TOTAL,at customer meter,14697668644,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,MD,TOTAL,at generation level,15102319609,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,SMECO,TOTAL,at customer meter,3646895842,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,Pepco zone,TOTAL,at customer meter,29726245512,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE
+2015 annual energy,Pepco zone,TOTAL,at generation level,30417191643,kWh,"e-docket 86380, OPC DR 6-36 Att. R",2 of 28,E-ZONE

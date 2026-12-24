@@ -1,0 +1,1069 @@
+year,utility,part,service_type,sheet,measure,column,value,source_id
+2020,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,221492.7,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,1879189,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,248659,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,119385.1,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,963642,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,17101,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,340877.8,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,2842831,EIA861-sales
+2020,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,265760,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,27489.4,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,571075,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,41807,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,310678.4,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,5838890,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,9569,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,2982.7,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,186344,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,12294.2,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,332282,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,353444.7,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,6928591,EIA861-sales
+2020,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,51380,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,RESIDENTIAL / Customers,Count,-534,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,530,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,10879,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,COMMERCIAL / Customers,Count,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,530,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TOTAL / Sales,Megawatthours,10879,EIA861-sales
+2020,Adjustment 2020,A,Bundled,States,TOTAL / Customers,Count,-534,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,27594.7,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,260116,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,RESIDENTIAL / Customers,Count,4772,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,-21014.9,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,COMMERCIAL / Sales,Megawatthours,-318104,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,COMMERCIAL / Customers,Count,-4807,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,10852.6,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,168397,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,INDUSTRIAL / Customers,Count,-15,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,3495.9,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,59022,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TOTAL / Revenues,Thousand Dollars,20928.2,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TOTAL / Sales,Megawatthours,169431,EIA861-sales
+2020,Adjustment 2020,B,Energy,States,TOTAL / Customers,Count,-48,EIA861-sales
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Residential,46.376,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Commercial,37.154,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Total,83.53,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Customers,Residential,8178,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Customers,Commercial,560,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Customers,Total,8738,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Capacity (MW),Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Customers,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Residential,0.014,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Commercial,0.149,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Total,0.163,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Residential,1,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Commercial,3,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Total,4,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Wind / Capacity MW,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Wind / Customers,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Other / Capacity MW,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Other / Customers,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Residential,46.39,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Commercial,37.303,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Total,83.693,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Customers,Residential,8179,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Customers,Commercial,563,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Customers,Industrial,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Customers,Transportation,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Customers,Total,8742,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2020,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,8,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,166,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,174,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,298039,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,30219,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,328258,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Home Area Network,Residential,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Home Area Network,Commercial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Home Area Network,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Home Area Network,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Home Area Network,Total,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,566,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,717,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1283,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,298613,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,31102,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,329715,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2576369,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,7720452,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,10296821,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Residential,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Commercial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Total,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,25133,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Commercial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Industrial,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Transportation,0,EIA861-meters
+2020,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,25133,EIA861-meters
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,25133,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,25133,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,0,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,0,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,20.6,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,20.6,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,20.6,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,20.6,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,928,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,928,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,684,EIA861-dr
+2020,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,684,EIA861-dr
+2020,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5114,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,4147,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Net Generation,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,9206053,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Received,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Delivered,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Received,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Delivered,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Transmission by Other Losses,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,9206053,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Retail Sales,8665315,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales for Resale,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Furnished without Charge,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,35850,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,504888,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,9206053,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,1146075.3,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,706146.7,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Sales for Resale,0,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,37661.4,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,168829.6,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,97994.6,EIA861-operational
+2020,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,2156707.6,EIA861-operational
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIDI With MED,44,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIFI With MED,0.4,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,CAIDI With MED,110,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIDI Without MED,39,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIFI Without MED,0.37,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,CAIDI Without MED,105.40541,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIDI With MED Minus LOS,44,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,SAIFI With MED Minus LOS,0.4,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,CAIDI Minus MED,110,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,Number of Customers,311590,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,Highest Dist. Voltage,34,EIA861-reliability
+2020,Potomac Electric Power Co,,,Reliability_States,IEEE Standard,Outages Recorded Automatically,Y,EIA861-reliability
+2020,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,773,EIA861-distribution
+2021,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,240743.4,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,1975732,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,257440,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,145880.8,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,1077458,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,17540,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,386624.2,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,3053190,EIA861-sales
+2021,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,274980,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,26281.9,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,549910,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,40897,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,349134.1,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,5954273,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,9241,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,4349.7,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,239501,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,11334.3,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,272113,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,391100,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,7015797,EIA861-sales
+2021,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,50142,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,RESIDENTIAL / Customers,Count,-544,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,531,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,10783,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,COMMERCIAL / Customers,Count,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,531,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TOTAL / Sales,Megawatthours,10783,EIA861-sales
+2021,Adjustment 2021,A,Bundled,States,TOTAL / Customers,Count,-544,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,27310.6,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,236450,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,RESIDENTIAL / Customers,Count,5265,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,-4894.3,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,COMMERCIAL / Sales,Megawatthours,-80225,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,COMMERCIAL / Customers,Count,-5146,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,2883,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,41675,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,INDUSTRIAL / Customers,Count,-20,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,-664.8,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,-13185,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TOTAL / Revenues,Thousand Dollars,24634.5,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TOTAL / Sales,Megawatthours,184715,EIA861-sales
+2021,Adjustment 2021,B,Energy,States,TOTAL / Customers,Count,101,EIA861-sales
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Residential,60.77,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Commercial,42.487,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Total,103.257,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Residential,10332,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Commercial,637,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Total,10969,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Capacity (MW),Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Installations,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Residential,0.014,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Commercial,0.149,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Total,0.163,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Residential,1,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Commercial,3,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Total,4,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Wind / Capacity MW,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Wind / Installations,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Other / Capacity MW,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Other / Installations,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Residential,60.784,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Commercial,42.636,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Total,103.42,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Residential,10333,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Commercial,640,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Industrial,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Transportation,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Total,10973,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2021,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,1,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,116,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,117,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,306157,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,30687,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,336844,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Home Area Network,Residential,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Home Area Network,Commercial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Home Area Network,Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Home Area Network,Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Home Area Network,Total,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,858,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,662,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,3,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,97,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1620,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,307016,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,31465,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,3,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,97,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,338581,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2620503,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,7940872,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,10561375,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Residential,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Commercial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Total,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,25530,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Commercial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Industrial,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Transportation,0,EIA861-meters
+2021,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,25530,EIA861-meters
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,25530,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,25530,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,107,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,107,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,20.9,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,20.9,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,20.9,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,20.9,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,920,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,920,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,916,EIA861-dr
+2021,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,916,EIA861-dr
+2021,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5058,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,3888,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,9735338,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Received,0,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Delivered,0,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,9735338,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Retail Sales,9175245,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,25164,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,534929,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,9735338,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,1210727.5,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,757936.9,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,45312.4,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,201331,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,77448.5,EIA861-operational
+2021,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,2292756.3,EIA861-operational
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIDI (minutes per year),52,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIFI (times per year),0.45,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),CAIDI (minutes per interruption),115.55556,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIDI (minutes per year),42,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIFI (times per year),0.41,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,CAIDI (minutes per interruption),102.43902,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIDI (minutes per year),52,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIFI (times per year),0.45,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),CAIDI (minutes per interruption),115.55556,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Number of Customers,320656,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Highest Dist. Voltage,34,EIA861-reliability
+2021,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Outages Recorded Automatically,Y,EIA861-reliability
+2021,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,765,EIA861-distribution
+2022,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,261653.5,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,2061710,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,267819,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,252677.3,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,1694346,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,19249,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,514330.8,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,3756056,EIA861-sales
+2022,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,287068,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,22594.5,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,454732,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,38645,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,371082.1,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,5584023,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,7885,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,3058.8,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,181716,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,11797.9,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,250662,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,408533.3,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,6471133,EIA861-sales
+2022,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,46534,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,RESIDENTIAL / Customers,Count,-587,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,520,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,10557,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,COMMERCIAL / Customers,Count,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,520,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TOTAL / Sales,Megawatthours,10557,EIA861-sales
+2022,Adjustment 2022,A,Bundled,States,TOTAL / Customers,Count,-588,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,30365.9,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,189668,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,RESIDENTIAL / Customers,Count,5330,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,6316.4,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,COMMERCIAL / Sales,Megawatthours,63423,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,COMMERCIAL / Customers,Count,-5949,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,-502,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,-4548,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,INDUSTRIAL / Customers,Count,-18,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,-5266.7,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,-22193,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TOTAL / Revenues,Thousand Dollars,30913.5,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TOTAL / Sales,Megawatthours,226350,EIA861-sales
+2022,Adjustment 2022,B,Energy,States,TOTAL / Customers,Count,-635,EIA861-sales
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Residential,74.246,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Commercial,45.817,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Total,120.063,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Residential,12273,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Commercial,681,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Total,12954,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Capacity (MW),Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Storage Installations,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Residential,0.014,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Commercial,0.149,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity (MW),Total,0.163,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Residential,1,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Commercial,3,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers,Total,4,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Wind / Capacity MW,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Wind / Installations,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Other / Capacity MW,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Other / Installations,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Residential,74.26,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Commercial,45.966,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Total,120.226,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Residential,12274,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Commercial,684,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Industrial,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Transportation,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Total,12958,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2022,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,1,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,95,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,96,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,314601,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,31312,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,345913,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,813,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,640,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,3,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,97,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1553,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,315415,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,32047,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,3,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,97,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,347562,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2604847,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,8073673,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,10678520,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,25187,EIA861-meters
+2022,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,25187,EIA861-meters
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,25187,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,25187,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,15.681,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,15.681,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,20.662,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,20.662,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,20.662,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,20.662,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,915.6,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,915.6,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,611.223,EIA861-dr
+2022,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,611.223,EIA861-dr
+2022,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5051,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,4221,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,10758797,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,10758797,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales to Ultimate Customers,10136291,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,5817,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,616689,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,10758797,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,1520083.8,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,781870.1,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,47510.3,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,203489.3,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,14921.8,EIA861-operational
+2022,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,2567875.3,EIA861-operational
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIDI (minutes per year),33.687,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIFI (times per year),0.302,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),CAIDI (minutes per interruption),111.54636,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIDI (minutes per year),26.331,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIFI (times per year),0.277,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,CAIDI (minutes per interruption),95.057762,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIDI (minutes per year),33.687,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIFI (times per year),0.302,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),CAIDI (minutes per interruption),111.54636,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Number of Customers,327571,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Highest Dist. Voltage,34,EIA861-reliability
+2022,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Outages Recorded Automatically,Y,EIA861-reliability
+2022,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,766,EIA861-distribution
+2023,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,295488.8,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,1973032,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,277874,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,285638.2,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,1470188,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,19155,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,581127,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,3443220,EIA861-sales
+2023,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,297029,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,22256.5,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,395747,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,35108,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,396376.9,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,5548658,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,8230,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,3165.4,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,176489,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,13703.5,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,301384,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,435502.3,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,6422278,EIA861-sales
+2023,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,43342,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,RESIDENTIAL / Customers,Count,-612,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,510,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,10153,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,COMMERCIAL / Customers,Count,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,510,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TOTAL / Sales,Megawatthours,10153,EIA861-sales
+2023,Adjustment 2023,A,Bundled,States,TOTAL / Customers,Count,-612,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,32310.4,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,179594,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,RESIDENTIAL / Customers,Count,4371,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,-3914.6,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,COMMERCIAL / Sales,Megawatthours,-60492,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,COMMERCIAL / Customers,Count,-4621,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,14199.2,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,155640,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,INDUSTRIAL / Customers,Count,-32,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,-1864.7,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,-33797,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TOTAL / Revenues,Thousand Dollars,40730.4,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TOTAL / Sales,Megawatthours,240945,EIA861-sales
+2023,Adjustment 2023,B,Energy,States,TOTAL / Customers,Count,-280,EIA861-sales
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Residential,91.286,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Commercial,53.631,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Total,144.917,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Residential,14763,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Commercial,770,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Total,15533,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- 1 MW and over (MW),Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- 1 MW and over,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Residential,0.014,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Commercial,0.149,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Total,0.163,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Residential,1,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Commercial,3,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Total,4,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Installations,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Installations,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Capacity MW,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Installations,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Other / Capacity MW,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Other / Installations,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Residential,91.3,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Commercial,53.78,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Total,145.08,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Residential,14764,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Commercial,773,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Industrial,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Transportation,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Total,15537,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2023,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,1,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,93,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,94,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,321919,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,31724,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,353643,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Home Area Network,Residential,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Home Area Network,Commercial,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Home Area Network,Total,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,770,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,623,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,3,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,95,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1491,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,322690,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,32440,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,3,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,95,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,355228,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2890240,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,9267892,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,12158132,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Residential,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Commercial,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Total,0,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,25069,EIA861-meters
+2023,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,25069,EIA861-meters
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,25069,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,25069,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,15.681,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,15.681,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,20.662,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,20.662,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,20.662,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,20.662,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,907.722,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,907.722,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,726.026,EIA861-dr
+2023,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,726.026,EIA861-dr
+2023,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5092,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,3979,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,9796907,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,9796907,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales to Ultimate Customers,9447252,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,5518,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,344137,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,9796907,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,1640857.1,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,812409.8,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Sales for Resale,0,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,81480,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,257996.3,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,43840.1,EIA861-operational
+2023,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,2836583.3,EIA861-operational
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIDI (minutes per year),71.87,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIFI (times per year),0.37,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),CAIDI (minutes per interruption),194.24324,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIDI (minutes per year),33.251,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIFI (times per year),0.318,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,CAIDI (minutes per interruption),104.56289,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIDI (minutes per year),71.87,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIFI (times per year),0.37,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),CAIDI (minutes per interruption),194.24324,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Number of Customers,336760,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Highest Dist. Voltage,34,EIA861-reliability
+2023,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Outages Recorded Automatically,Y,EIA861-reliability
+2023,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,762,EIA861-distribution
+2024,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,336777.9,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,2031842,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,285878,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,235079.7,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,1176842,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,18544,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,571857.6,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,3208684,EIA861-sales
+2024,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,304422,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,23282,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,411445,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,32902,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,424138.1,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,6005485,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,8975,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,3551,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,187468,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,13628.4,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,316348,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,464599.5,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,6920746,EIA861-sales
+2024,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,41881,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,RESIDENTIAL / Customers,Count,-622,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,492,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,9774,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,COMMERCIAL / Customers,Count,-1,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,492,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TOTAL / Sales,Megawatthours,9774,EIA861-sales
+2024,Adjustment 2024,A,Bundled,States,TOTAL / Customers,Count,-623,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,37104.6,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,209769,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,RESIDENTIAL / Customers,Count,4296,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,45567.5,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,COMMERCIAL / Sales,Megawatthours,473019,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,COMMERCIAL / Customers,Count,480,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,-30775.1,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,-312206,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,INDUSTRIAL / Customers,Count,-92,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,253.6,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,7035,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TOTAL / Revenues,Thousand Dollars,52150.6,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TOTAL / Sales,Megawatthours,377617,EIA861-sales
+2024,Adjustment 2024,B,Energy,States,TOTAL / Customers,Count,4686,EIA861-sales
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Residential,112.902,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Commercial,60.566,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Capacity MW,Total,173.468,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Residential,17780,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Commercial,883,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Installations,Total,18663,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity- 1 MW and over (MW),Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers- 1 MW and over,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity- under 1 MW (MW),Residential,4.249,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity- under 1 MW (MW),Commercial,1.33,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Capacity- under 1 MW (MW),Total,5.579,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers- under 1 MW,Residential,10591,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers- under 1 MW,Commercial,133,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Photovoltaic / Virtual Customers- under 1 MW,Total,10724,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / PV-Paired Installations,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / Not PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / Not PV-Paired Installations,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Battery / Not PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Wind / Capacity MW,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Wind / Installations,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Other / Capacity MW,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Other / Installations,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Residential,117.151,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Commercial,61.896,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Capacity MW,Total,179.047,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Residential,28371,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Commercial,1016,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Industrial,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Transportation,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Installations,Total,29387,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,AC,States,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2024,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,86,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,86,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,321571,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,29184,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,350755,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Home Area Network,Residential,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Home Area Network,Commercial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Home Area Network,Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Home Area Network,Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Home Area Network,Total,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,1018,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,524,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,3,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,95,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1640,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,322589,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,29794,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,3,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,95,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,352481,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2561713,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,7882546,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,10444259,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Residential,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Commercial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Total,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,24416,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Commercial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Industrial,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Transportation,0,EIA861-meters
+2024,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,24416,EIA861-meters
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,24416,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Commercial,0,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,24416,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,15,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,15,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,20,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,20,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,20,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,20,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,888,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,888,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,676,EIA861-dr
+2024,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,676,EIA861-dr
+2024,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5312,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,4330,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Net Generation,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,9965263,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Received,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Delivered,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Received,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Delivered,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Transmission by Other Losses,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,9965263,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales to Ultimate Customers,9469062,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales for Resale,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Furnished without Charge,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,5946,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,490255,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,9965263,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,1753194.6,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,866054.7,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Sales for Resale,0,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,67451.5,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,318365.4,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,31148,EIA861-operational
+2024,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,3036214.2,EIA861-operational
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIDI (minutes per year),32.582,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIFI (times per year),0.271,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),CAIDI (minutes per interruption),120.22878,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIDI (minutes per year),26.363,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIFI (times per year),0.246,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,CAIDI (minutes per interruption),107.16667,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIDI (minutes per year),32.582,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIFI (times per year),0.271,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),CAIDI (minutes per interruption),120.22878,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Number of Customers,342495,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Highest Dist. Voltage,34,EIA861-reliability
+2024,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Outages Recorded Automatically,Y,EIA861-reliability
+2024,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,761,EIA861-distribution
+2025,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,430671.5,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,2073701,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,RESIDENTIAL / Customers,Count,291516,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,273519.7,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,1158160,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,COMMERCIAL / Customers,Count,18534,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,704191.2,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TOTAL / Sales,Megawatthours,3231861,EIA861-sales
+2025,Potomac Electric Power Co,A,Bundled,States,TOTAL / Customers,Count,310050,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Revenues,Thousand Dollars,28448,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Sales,Megawatthours,414024,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,RESIDENTIAL / Customers,Count,33247,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Revenues,Thousand Dollars,527043,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Sales,Megawatthours,6060278,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,COMMERCIAL / Customers,Count,9071,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Revenues,Thousand Dollars,4123.3,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Sales,Megawatthours,197447,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,INDUSTRIAL / Customers,Count,1,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Revenues,Thousand Dollars,15564,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Sales,Megawatthours,334336,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TRANSPORTATION / Customers,Count,3,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TOTAL / Revenues,Thousand Dollars,575178.3,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TOTAL / Sales,Megawatthours,7006085,EIA861-sales
+2025,Potomac Electric Power Co,C,Delivery,States,TOTAL / Customers,Count,42322,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,RESIDENTIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,RESIDENTIAL / Sales,Megawatthours,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,RESIDENTIAL / Customers,Count,-558,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,COMMERCIAL / Revenues,Thousand Dollars,493,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,COMMERCIAL / Sales,Megawatthours,9566,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,COMMERCIAL / Customers,Count,-2,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,INDUSTRIAL / Revenues,Thousand Dollars,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,INDUSTRIAL / Sales,Megawatthours,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,INDUSTRIAL / Customers,Count,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TRANSPORTATION / Revenues,Thousand Dollars,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TRANSPORTATION / Sales,Megawatthours,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TRANSPORTATION / Customers,Count,0,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TOTAL / Revenues,Thousand Dollars,493,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TOTAL / Sales,Megawatthours,9566,EIA861-sales
+2025,Adjustment 2025,A,Bundled,States,TOTAL / Customers,Count,-560,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,RESIDENTIAL / Revenues,Thousand Dollars,44948.8,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,RESIDENTIAL / Sales,Megawatthours,214712,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,RESIDENTIAL / Customers,Count,4587,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,COMMERCIAL / Revenues,Thousand Dollars,44881,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,COMMERCIAL / Sales,Megawatthours,387930,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,COMMERCIAL / Customers,Count,977,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,INDUSTRIAL / Revenues,Thousand Dollars,-37587.7,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,INDUSTRIAL / Sales,Megawatthours,-338934,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,INDUSTRIAL / Customers,Count,-76,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TRANSPORTATION / Revenues,Thousand Dollars,-1262.3,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TRANSPORTATION / Sales,Megawatthours,-23289,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TRANSPORTATION / Customers,Count,2,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TOTAL / Revenues,Thousand Dollars,50979.7,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TOTAL / Sales,Megawatthours,240419,EIA861-sales
+2025,Adjustment 2025,B,Energy,States,TOTAL / Customers,Count,5490,EIA861-sales
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Residential,141.148,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Commercial,66.751,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Capacity MW,Total,207.899,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Residential,21479,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Commercial,1052,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Installations,Total,22531,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- 1 MW and over (MW),Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- 1 MW and over,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Residential,48.898,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Commercial,4.179,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Capacity- under 1 MW (MW),Total,53.077,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Residential,11639,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Commercial,150,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Photovoltaic / Virtual Customers- under 1 MW,Total,11789,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Installations,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Battery Capacity (MW),Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Installations,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Battery / Not PV-Paired Energy Capacity (MWh),Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Capacity MW,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Installations,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Wind / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Other / Capacity MW,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Other / Installations,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,Other / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Residential,190.046,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Commercial,70.93,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Industrial,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Transportation,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Capacity MW,Total,260.976,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Residential,33118,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Commercial,1202,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Industrial,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Transportation,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Installations,Total,34320,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Residential,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Commercial,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Industrial,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Transportation,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,AC,States- Utility Level,All Technologies / Energy Sold Back MWh,Total,0,EIA861-netmeter
+2025,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Residential,1,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Commercial,71,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMR- Automated Meter Reading,Total,72,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Residential,333557,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Commercial,33042,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number AMI- Advanced Metering Infrastructure,Total,366599,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Home Area Network,Residential,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Home Area Network,Commercial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Home Area Network,Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Home Area Network,Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Home Area Network,Total,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Residential,965,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Commercial,609,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Industrial,3,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Transportation,94,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Number Standard (non AMR/AMI) Meters,Total,1671,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Total Numbers of Meters,Residential,334523,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Total Numbers of Meters,Commercial,33722,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Total Numbers of Meters,Industrial,3,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Total Numbers of Meters,Transportation,94,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Total Numbers of Meters,Total,368342,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Residential,2360701,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Commercial,8164334,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Energy Served - AMI (MWh),Total,10525035,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Residential,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Commercial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Daily Digital Access,Total,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Residential,23887,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Commercial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Industrial,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Transportation,0,EIA861-meters
+2025,Potomac Electric Power Co,,,states,Customers with Direct Load Control,Total,23887,EIA861-meters
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Residential,37923,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Number of Customers Enrolled,Total,37923,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Residential,328,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Energy Savings (MWh),Total,328,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Residential,164,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Potential Peak Demand Savings (MW),Total,164,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Residential,0,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Yearly Energy and Demand Savings / Actual Peak Demand Savings (MW),Total,0,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Residential,870,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Program Costs / Customer Incentives (Thousand Dollars),Total,870,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Residential,837,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,Program Costs / All Other Costs (Thousand Dollars),Total,837,EIA861-dr
+2025,Potomac Electric Power Co,,,Demand Response_States,DSM Program / Grid Connected,Water Heater,0,EIA861-dr
+2025,Potomac Electric Power Co,,,States,Demand / (Megawatts),Summer Peak Demand,5176,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Demand / (Megawatts),Winter Peak Demand,4761,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Net Generation,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / (Megawatts),Wholesale Power Purchases,10487081,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Received,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Exchange Energy Delivered,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Power Exchanged,Net Power Exchanged,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Received,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Wheeled Power Delivered,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Net Wheeled Power,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Transmission by Other Losses,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Energy Sources (Megawatthours) / Wheeled Power,Total Sources,10487081,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales to Ultimate Customers,10074380,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Sales for Resale,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Furnished without Charge,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Consumed by Respondent without Charge,6388,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Energy Losses,406313,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Disposition / (Megawatthours),Total Disposition,10487081,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Retail Sales,2112142.1,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Delivery Customers,960547.6,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Sales for Resale,0,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Credits or Adjustments,52827,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Transmission,344888.5,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),From Other,6552.6,EIA861-operational
+2025,Potomac Electric Power Co,,,States,Electric Revenues / (Thousands Dollars),Total,3476957.8,EIA861-operational
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIDI (minutes per year),50.295,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),SAIFI (times per year),0.324,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / All Events (With Major Event Days),CAIDI (minutes per interruption),155.23148,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIDI (minutes per year),33.949,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,SAIFI (times per year),0.309,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Without Major Event Days,CAIDI (minutes per interruption),109.86731,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIDI (minutes per year),50.295,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),SAIFI (times per year),0.324,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),CAIDI (minutes per interruption),155.23148,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Number of Customers,347904,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Highest Dist. Voltage,34,EIA861-reliability
+2025,Potomac Electric Power Co,,,Reliability_States,IEEE Standard / Loss of Supply Removed (With Major Event Days),Outages Recorded Automatically,Y,EIA861-reliability
+2025,Potomac Electric Power Co,,,Distribution_Systems_States,,Distribution Circuits,765,EIA861-distribution
