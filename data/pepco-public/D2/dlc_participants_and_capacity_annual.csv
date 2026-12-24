@@ -1,0 +1,14 @@
+source_id,measure,period,value,unit
+D-60544,participants,2013,22107,premises
+D-60544,participants,2014,23746,premises
+D-60544,participants,2015,25385,premises
+D2-4,participants,2018,25252,premises
+D2-4,participants,2019,25269,premises
+D2-4,participants,2020,25133,premises
+D2-4,pjm_capacity_cleared,2017/18,18.4,MW
+D2-4,pjm_capacity_cleared,2018/19,19.5,MW
+D2-4,pjm_capacity_cleared,2019/20,18.0,MW
+D2-4,pjm_capacity_cleared,2020/21,8.0,MW
+D2-4,claimed_energy_savings,2018,2875649,kWh at generation
+D2-4,claimed_energy_savings,2019,2810469,kWh at generation
+D2-4,claimed_energy_savings,2020,2745129,kWh at generation

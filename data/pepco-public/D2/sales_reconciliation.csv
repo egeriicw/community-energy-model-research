@@ -1,0 +1,7 @@
+period,market_monitoring_gwh,billed_gwh,gap_gwh,gap_pct_of_billed,residential_gap_gwh,non_residential_gap_gwh,source_id
+2009,9149.907,11845.607,2695.7,22.8,,,D2-12
+2020,8833.9,9859.6,1025.7,10.4,-1.0,1026.7,D-252326; lane B monthly_sales_actual_weather_corrected_2018_2023.csv
+2021,8936.5,10158.7,1222.2,12.0,22.0,1200.2,D-252326; lane B monthly_sales_actual_weather_corrected_2018_2023.csv
+2022,9114.5,10185.8,1071.3,10.5,17.6,1053.7,D-252326; lane B monthly_sales_actual_weather_corrected_2018_2023.csv
+2023 Jan-May,3524.0,3941.6,417.6,10.6,51.1,366.5,D-252326; lane B monthly_sales_actual_weather_corrected_2018_2023.csv
+12 months to 2026-08,9128.2,10137.2,1009.0,10.0,,,D-252326; D-248787

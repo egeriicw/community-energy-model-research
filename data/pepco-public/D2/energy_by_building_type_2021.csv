@@ -1,0 +1,21 @@
+source_id,year,sector,segment,gwh,kwh_per_sqft,million_sqft,households,kwh_per_household
+D2-9,2021,non_residential,Small Office,450,14.3,31.4,,
+D2-9,2021,non_residential,Large Office,4201,18.0,233.8,,
+D2-9,2021,non_residential,Restaurant,69,39.5,1.7,,
+D2-9,2021,non_residential,Small Retail,7,11.7,0.6,,
+D2-9,2021,non_residential,Large Retail,53,14.8,3.6,,
+D2-9,2021,non_residential,Grocery,16,43.2,0.4,,
+D2-9,2021,non_residential,College,562,15.9,35.4,,
+D2-9,2021,non_residential,School,268,9.8,27.3,,
+D2-9,2021,non_residential,Hospital,135,31.1,4.3,,
+D2-9,2021,non_residential,Health,191,17.5,10.9,,
+D2-9,2021,non_residential,Lodging,242,12.6,19.2,,
+D2-9,2021,non_residential,Warehouse,7,9.5,0.8,,
+D2-9,2021,non_residential,Miscellaneous,507,10.7,47.3,,
+D2-9,2021,non_residential,Industrial (water and wastewater),432,29.8,14.5,,
+D2-9,2021,residential,Single Family - Market Rate,671.29,,,60198,11151
+D2-9,2021,residential,Multifamily - Market Rate,302.244,,,57808,5228
+D2-9,2021,residential,Single Family - Moderate Income,366.339,,,37182,9853
+D2-9,2021,residential,Multifamily - Moderate Income,239.295,,,43316,5524
+D2-9,2021,residential,Single Family - Low Income,520.329,,,62233,8361
+D2-9,2021,residential,Multifamily - Low Income,454.845,,,89841,5063

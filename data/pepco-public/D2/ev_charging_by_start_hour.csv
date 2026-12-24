@@ -199,162 +199,162 @@ D-207213,2024-H1,kWh,23,Volta,792,label,6707
 D-207213,2024-H1,kWh,23,EVgo,5518,label,6707
 D-207213,2024-H1,kWh,23,Enel X,368,label,6707
 D-207213,2024-H1,kWh,23,ChargePoint,28,label,6707
-D-216562,2024-H2,kWh,0,ChargePoint,2285,label,89692
-D-216562,2024-H2,kWh,0,Tesla,73125,label,89692
-D-216562,2024-H2,kWh,0,EVgo,13711,label,89692
-D-216562,2024-H2,kWh,0,Blink,571,label,89692
-D-216562,2024-H2,kWh,1,ChargePoint,1164,label,75631
-D-216562,2024-H2,kWh,1,Tesla,61087,label,75631
-D-216562,2024-H2,kWh,1,EVgo,13381,label,75631
-D-216562,2024-H2,kWh,2,ChargePoint,1723,label,58012
-D-216562,2024-H2,kWh,2,Tesla,47673,label,58012
-D-216562,2024-H2,kWh,2,EVgo,8616,label,58012
-D-216562,2024-H2,kWh,3,ChargePoint,2788,label,42942
-D-216562,2024-H2,kWh,3,Tesla,34577,label,42942
-D-216562,2024-H2,kWh,3,EVgo,5577,label,42942
-D-216562,2024-H2,kWh,4,ChargePoint,1153,pixel,39770
-D-216562,2024-H2,kWh,4,Tesla,29972,pixel,39770
-D-216562,2024-H2,kWh,4,EVgo,8069,pixel,39770
-D-216562,2024-H2,kWh,4,Blink,576,pixel,39770
-D-216562,2024-H2,kWh,5,Tesla,16048,label,30908
-D-216562,2024-H2,kWh,5,EVgo,8916,label,30908
-D-216562,2024-H2,kWh,5,ChargePoint,5944,label,30908
-D-216562,2024-H2,kWh,6,ChargePoint,4611,pixel,29972
-D-216562,2024-H2,kWh,6,Tesla,9222,pixel,29972
-D-216562,2024-H2,kWh,6,EVgo,14986,pixel,29972
-D-216562,2024-H2,kWh,6,Blink,1153,pixel,29972
-D-216562,2024-H2,kWh,7,ChargePoint,6464,label,35012
-D-216562,2024-H2,kWh,7,Tesla,7002,label,35012
-D-216562,2024-H2,kWh,7,EVgo,20469,label,35012
-D-216562,2024-H2,kWh,7,Blink,1077,label,35012
-D-216562,2024-H2,kWh,8,ChargePoint,15969,label,46197
-D-216562,2024-H2,kWh,8,Tesla,6274,label,46197
-D-216562,2024-H2,kWh,8,EVgo,23954,label,46197
-D-216562,2024-H2,kWh,9,Tesla,8646,pixel,40923
-D-216562,2024-H2,kWh,9,EVgo,25937,pixel,40923
-D-216562,2024-H2,kWh,9,ChargePoint,6340,pixel,40923
-D-216562,2024-H2,kWh,10,ChargePoint,5234,label,44195
-D-216562,2024-H2,kWh,10,Tesla,13375,label,44195
-D-216562,2024-H2,kWh,10,EVgo,25587,label,44195
-D-216562,2024-H2,kWh,11,ChargePoint,4517,label,54772
-D-216562,2024-H2,kWh,11,Tesla,23716,label,54772
-D-216562,2024-H2,kWh,11,EVgo,25974,label,54772
-D-216562,2024-H2,kWh,11,Blink,565,label,54772
-D-216562,2024-H2,kWh,12,ChargePoint,6640,label,68616
-D-216562,2024-H2,kWh,12,Tesla,35415,label,68616
-D-216562,2024-H2,kWh,12,EVgo,26561,label,68616
-D-216562,2024-H2,kWh,13,ChargePoint,4604,label,84598
-D-216562,2024-H2,kWh,13,Tesla,51795,label,84598
-D-216562,2024-H2,kWh,13,EVgo,28199,label,84598
-D-216562,2024-H2,kWh,14,ChargePoint,2925,label,93030
-D-216562,2024-H2,kWh,14,Tesla,62020,label,93030
-D-216562,2024-H2,kWh,14,EVgo,28085,label,93030
-D-216562,2024-H2,kWh,15,Tesla,67436,pixel,96831
-D-216562,2024-H2,kWh,15,ChargePoint,1729,pixel,96831
-D-216562,2024-H2,kWh,15,EVgo,27090,pixel,96831
-D-216562,2024-H2,kWh,15,Blink,576,pixel,96831
-D-216562,2024-H2,kWh,16,ChargePoint,1166,label,106074
-D-216562,2024-H2,kWh,16,Tesla,75767,label,106074
-D-216562,2024-H2,kWh,16,EVgo,29141,label,106074
-D-216562,2024-H2,kWh,17,ChargePoint,2325,label,111584
-D-216562,2024-H2,kWh,17,Tesla,80201,label,111584
-D-216562,2024-H2,kWh,17,EVgo,29058,label,111584
-D-216562,2024-H2,kWh,18,Tesla,79540,pixel,106053
-D-216562,2024-H2,kWh,18,EVgo,25937,pixel,106053
-D-216562,2024-H2,kWh,18,ChargePoint,576,pixel,106053
-D-216562,2024-H2,kWh,19,ChargePoint,1729,label,109495
-D-216562,2024-H2,kWh,19,Tesla,81833,label,109495
-D-216562,2024-H2,kWh,19,EVgo,25357,label,109495
-D-216562,2024-H2,kWh,19,Blink,576,label,109495
-D-216562,2024-H2,kWh,20,ChargePoint,583,label,114887
-D-216562,2024-H2,kWh,20,Tesla,89227,label,114887
-D-216562,2024-H2,kWh,20,EVgo,25077,label,114887
-D-216562,2024-H2,kWh,21,ChargePoint,1746,label,121048
-D-216562,2024-H2,kWh,21,Tesla,93114,label,121048
-D-216562,2024-H2,kWh,21,EVgo,26188,label,121048
-D-216562,2024-H2,kWh,22,ChargePoint,1722,label,113046
-D-216562,2024-H2,kWh,22,Tesla,90666,label,113046
-D-216562,2024-H2,kWh,22,EVgo,20658,label,113046
-D-216562,2024-H2,kWh,23,Tesla,83514,label,100570
-D-216562,2024-H2,kWh,23,EVgo,16468,label,100570
-D-216562,2024-H2,kWh,23,Blink,588,label,100570
-D-225812,2025-H1,kWh,0,ChargePoint,587,label,99266
-D-225812,2025-H1,kWh,0,Tesla,88693,label,99266
-D-225812,2025-H1,kWh,0,EVgo,9398,label,99266
-D-225812,2025-H1,kWh,0,Blink,587,label,99266
-D-225812,2025-H1,kWh,1,ChargePoint,1172,label,92552
-D-225812,2025-H1,kWh,1,Tesla,82008,label,92552
-D-225812,2025-H1,kWh,1,EVgo,9372,label,92552
-D-225812,2025-H1,kWh,2,ChargePoint,589,label,73621
-D-225812,2025-H1,kWh,2,Tesla,66553,label,73621
-D-225812,2025-H1,kWh,2,EVgo,6479,label,73621
-D-225812,2025-H1,kWh,3,ChargePoint,589,label,53555
-D-225812,2025-H1,kWh,3,Tesla,46493,label,53555
-D-225812,2025-H1,kWh,3,EVgo,6474,label,53555
-D-225812,2025-H1,kWh,4,ChargePoint,1745,label,38979
-D-225812,2025-H1,kWh,4,Tesla,29671,label,38979
-D-225812,2025-H1,kWh,4,EVgo,6981,label,38979
-D-225812,2025-H1,kWh,4,Blink,582,label,38979
-D-225812,2025-H1,kWh,5,ChargePoint,4562,label,31935
-D-225812,2025-H1,kWh,5,Tesla,18249,label,31935
-D-225812,2025-H1,kWh,5,EVgo,9124,label,31935
-D-225812,2025-H1,kWh,6,ChargePoint,3554,label,23691
-D-225812,2025-H1,kWh,6,Tesla,9476,label,23691
-D-225812,2025-H1,kWh,6,EVgo,10661,label,23691
-D-225812,2025-H1,kWh,7,Tesla,7076,pixel,22997
-D-225812,2025-H1,kWh,7,EVgo,12973,pixel,22997
-D-225812,2025-H1,kWh,7,ChargePoint,2359,pixel,22997
-D-225812,2025-H1,kWh,7,Blink,590,pixel,22997
-D-225812,2025-H1,kWh,8,ChargePoint,7170,label,31667
-D-225812,2025-H1,kWh,8,Tesla,6572,label,31667
-D-225812,2025-H1,kWh,8,EVgo,16730,label,31667
-D-225812,2025-H1,kWh,8,Blink,1195,label,31667
-D-225812,2025-H1,kWh,9,ChargePoint,4128,pixel,29483
-D-225812,2025-H1,kWh,9,Tesla,8255,pixel,29483
-D-225812,2025-H1,kWh,9,EVgo,15921,pixel,29483
-D-225812,2025-H1,kWh,9,Blink,1179,pixel,29483
-D-225812,2025-H1,kWh,10,Tesla,22572,label,40986
-D-225812,2025-H1,kWh,10,EVgo,16038,label,40986
-D-225812,2025-H1,kWh,10,ChargePoint,2376,label,40986
-D-225812,2025-H1,kWh,11,Tesla,35743,label,52736
-D-225812,2025-H1,kWh,11,EVgo,14649,label,52736
-D-225812,2025-H1,kWh,11,ChargePoint,1758,label,52736
-D-225812,2025-H1,kWh,11,Blink,586,label,52736
-D-225812,2025-H1,kWh,12,Tesla,50000,label,65060
-D-225812,2025-H1,kWh,12,EVgo,14458,label,65060
-D-225812,2025-H1,kWh,12,ChargePoint,602,label,65060
-D-225812,2025-H1,kWh,13,Tesla,59801,label,76971
-D-225812,2025-H1,kWh,13,EVgo,15394,label,76971
-D-225812,2025-H1,kWh,13,ChargePoint,1776,label,76971
-D-225812,2025-H1,kWh,14,Tesla,76255,label,92806
-D-225812,2025-H1,kWh,14,EVgo,15960,label,92806
-D-225812,2025-H1,kWh,14,ChargePoint,591,label,92806
-D-225812,2025-H1,kWh,15,ChargePoint,1757,label,103673
-D-225812,2025-H1,kWh,15,Tesla,85516,label,103673
-D-225812,2025-H1,kWh,15,EVgo,15815,label,103673
-D-225812,2025-H1,kWh,15,Blink,586,label,103673
-D-225812,2025-H1,kWh,16,Tesla,96980,label,113537
-D-225812,2025-H1,kWh,16,EVgo,16557,label,113537
-D-225812,2025-H1,kWh,17,ChargePoint,590,pixel,114985
-D-225812,2025-H1,kWh,17,Tesla,97885,pixel,114985
-D-225812,2025-H1,kWh,17,EVgo,16511,pixel,114985
-D-225812,2025-H1,kWh,18,Tesla,101318,label,116723
-D-225812,2025-H1,kWh,18,EVgo,14813,label,116723
-D-225812,2025-H1,kWh,18,ChargePoint,593,label,116723
-D-225812,2025-H1,kWh,19,Tesla,99654,pixel,115575
-D-225812,2025-H1,kWh,19,EVgo,15331,pixel,115575
-D-225812,2025-H1,kWh,19,Blink,590,pixel,115575
-D-225812,2025-H1,kWh,20,Tesla,106959,label,121732
-D-225812,2025-H1,kWh,20,EVgo,14773,label,121732
-D-225812,2025-H1,kWh,21,ChargePoint,1769,pixel,121471
-D-225812,2025-H1,kWh,21,Tesla,106140,pixel,121471
-D-225812,2025-H1,kWh,21,EVgo,13562,pixel,121471
-D-225812,2025-H1,kWh,22,ChargePoint,588,label,118167
-D-225812,2025-H1,kWh,22,Tesla,105821,label,118167
-D-225812,2025-H1,kWh,22,EVgo,11758,label,118167
-D-225812,2025-H1,kWh,23,Tesla,97585,label,107639
-D-225812,2025-H1,kWh,23,EVgo,9463,label,107639
-D-225812,2025-H1,kWh,23,Blink,591,label,107639
+D-216562,2024 (period not stated),kWh,0,ChargePoint,2285,label,89692
+D-216562,2024 (period not stated),kWh,0,Tesla,73125,label,89692
+D-216562,2024 (period not stated),kWh,0,EVgo,13711,label,89692
+D-216562,2024 (period not stated),kWh,0,Blink,571,label,89692
+D-216562,2024 (period not stated),kWh,1,ChargePoint,1164,label,75631
+D-216562,2024 (period not stated),kWh,1,Tesla,61087,label,75631
+D-216562,2024 (period not stated),kWh,1,EVgo,13381,label,75631
+D-216562,2024 (period not stated),kWh,2,ChargePoint,1723,label,58012
+D-216562,2024 (period not stated),kWh,2,Tesla,47673,label,58012
+D-216562,2024 (period not stated),kWh,2,EVgo,8616,label,58012
+D-216562,2024 (period not stated),kWh,3,ChargePoint,2788,label,42942
+D-216562,2024 (period not stated),kWh,3,Tesla,34577,label,42942
+D-216562,2024 (period not stated),kWh,3,EVgo,5577,label,42942
+D-216562,2024 (period not stated),kWh,4,ChargePoint,1153,pixel,39770
+D-216562,2024 (period not stated),kWh,4,Tesla,29972,pixel,39770
+D-216562,2024 (period not stated),kWh,4,EVgo,8069,pixel,39770
+D-216562,2024 (period not stated),kWh,4,Blink,576,pixel,39770
+D-216562,2024 (period not stated),kWh,5,Tesla,16048,label,30908
+D-216562,2024 (period not stated),kWh,5,EVgo,8916,label,30908
+D-216562,2024 (period not stated),kWh,5,ChargePoint,5944,label,30908
+D-216562,2024 (period not stated),kWh,6,ChargePoint,4611,pixel,29972
+D-216562,2024 (period not stated),kWh,6,Tesla,9222,pixel,29972
+D-216562,2024 (period not stated),kWh,6,EVgo,14986,pixel,29972
+D-216562,2024 (period not stated),kWh,6,Blink,1153,pixel,29972
+D-216562,2024 (period not stated),kWh,7,ChargePoint,6464,label,35012
+D-216562,2024 (period not stated),kWh,7,Tesla,7002,label,35012
+D-216562,2024 (period not stated),kWh,7,EVgo,20469,label,35012
+D-216562,2024 (period not stated),kWh,7,Blink,1077,label,35012
+D-216562,2024 (period not stated),kWh,8,ChargePoint,15969,label,46197
+D-216562,2024 (period not stated),kWh,8,Tesla,6274,label,46197
+D-216562,2024 (period not stated),kWh,8,EVgo,23954,label,46197
+D-216562,2024 (period not stated),kWh,9,Tesla,8646,pixel,40923
+D-216562,2024 (period not stated),kWh,9,EVgo,25937,pixel,40923
+D-216562,2024 (period not stated),kWh,9,ChargePoint,6340,pixel,40923
+D-216562,2024 (period not stated),kWh,10,ChargePoint,5234,label,44195
+D-216562,2024 (period not stated),kWh,10,Tesla,13375,label,44195
+D-216562,2024 (period not stated),kWh,10,EVgo,25587,label,44195
+D-216562,2024 (period not stated),kWh,11,ChargePoint,4517,label,54772
+D-216562,2024 (period not stated),kWh,11,Tesla,23716,label,54772
+D-216562,2024 (period not stated),kWh,11,EVgo,25974,label,54772
+D-216562,2024 (period not stated),kWh,11,Blink,565,label,54772
+D-216562,2024 (period not stated),kWh,12,ChargePoint,6640,label,68616
+D-216562,2024 (period not stated),kWh,12,Tesla,35415,label,68616
+D-216562,2024 (period not stated),kWh,12,EVgo,26561,label,68616
+D-216562,2024 (period not stated),kWh,13,ChargePoint,4604,label,84598
+D-216562,2024 (period not stated),kWh,13,Tesla,51795,label,84598
+D-216562,2024 (period not stated),kWh,13,EVgo,28199,label,84598
+D-216562,2024 (period not stated),kWh,14,ChargePoint,2925,label,93030
+D-216562,2024 (period not stated),kWh,14,Tesla,62020,label,93030
+D-216562,2024 (period not stated),kWh,14,EVgo,28085,label,93030
+D-216562,2024 (period not stated),kWh,15,Tesla,67436,pixel,96831
+D-216562,2024 (period not stated),kWh,15,ChargePoint,1729,pixel,96831
+D-216562,2024 (period not stated),kWh,15,EVgo,27090,pixel,96831
+D-216562,2024 (period not stated),kWh,15,Blink,576,pixel,96831
+D-216562,2024 (period not stated),kWh,16,ChargePoint,1166,label,106074
+D-216562,2024 (period not stated),kWh,16,Tesla,75767,label,106074
+D-216562,2024 (period not stated),kWh,16,EVgo,29141,label,106074
+D-216562,2024 (period not stated),kWh,17,ChargePoint,2325,label,111584
+D-216562,2024 (period not stated),kWh,17,Tesla,80201,label,111584
+D-216562,2024 (period not stated),kWh,17,EVgo,29058,label,111584
+D-216562,2024 (period not stated),kWh,18,Tesla,79540,pixel,106053
+D-216562,2024 (period not stated),kWh,18,EVgo,25937,pixel,106053
+D-216562,2024 (period not stated),kWh,18,ChargePoint,576,pixel,106053
+D-216562,2024 (period not stated),kWh,19,ChargePoint,1729,label,109495
+D-216562,2024 (period not stated),kWh,19,Tesla,81833,label,109495
+D-216562,2024 (period not stated),kWh,19,EVgo,25357,label,109495
+D-216562,2024 (period not stated),kWh,19,Blink,576,label,109495
+D-216562,2024 (period not stated),kWh,20,ChargePoint,583,label,114887
+D-216562,2024 (period not stated),kWh,20,Tesla,89227,label,114887
+D-216562,2024 (period not stated),kWh,20,EVgo,25077,label,114887
+D-216562,2024 (period not stated),kWh,21,ChargePoint,1746,label,121048
+D-216562,2024 (period not stated),kWh,21,Tesla,93114,label,121048
+D-216562,2024 (period not stated),kWh,21,EVgo,26188,label,121048
+D-216562,2024 (period not stated),kWh,22,ChargePoint,1722,label,113046
+D-216562,2024 (period not stated),kWh,22,Tesla,90666,label,113046
+D-216562,2024 (period not stated),kWh,22,EVgo,20658,label,113046
+D-216562,2024 (period not stated),kWh,23,Tesla,83514,label,100570
+D-216562,2024 (period not stated),kWh,23,EVgo,16468,label,100570
+D-216562,2024 (period not stated),kWh,23,Blink,588,label,100570
+D-225812,2025-H1 (period not stated),kWh,0,ChargePoint,587,label,99266
+D-225812,2025-H1 (period not stated),kWh,0,Tesla,88693,label,99266
+D-225812,2025-H1 (period not stated),kWh,0,EVgo,9398,label,99266
+D-225812,2025-H1 (period not stated),kWh,0,Blink,587,label,99266
+D-225812,2025-H1 (period not stated),kWh,1,ChargePoint,1172,label,92552
+D-225812,2025-H1 (period not stated),kWh,1,Tesla,82008,label,92552
+D-225812,2025-H1 (period not stated),kWh,1,EVgo,9372,label,92552
+D-225812,2025-H1 (period not stated),kWh,2,ChargePoint,589,label,73621
+D-225812,2025-H1 (period not stated),kWh,2,Tesla,66553,label,73621
+D-225812,2025-H1 (period not stated),kWh,2,EVgo,6479,label,73621
+D-225812,2025-H1 (period not stated),kWh,3,ChargePoint,589,label,53555
+D-225812,2025-H1 (period not stated),kWh,3,Tesla,46493,label,53555
+D-225812,2025-H1 (period not stated),kWh,3,EVgo,6474,label,53555
+D-225812,2025-H1 (period not stated),kWh,4,ChargePoint,1745,label,38979
+D-225812,2025-H1 (period not stated),kWh,4,Tesla,29671,label,38979
+D-225812,2025-H1 (period not stated),kWh,4,EVgo,6981,label,38979
+D-225812,2025-H1 (period not stated),kWh,4,Blink,582,label,38979
+D-225812,2025-H1 (period not stated),kWh,5,ChargePoint,4562,label,31935
+D-225812,2025-H1 (period not stated),kWh,5,Tesla,18249,label,31935
+D-225812,2025-H1 (period not stated),kWh,5,EVgo,9124,label,31935
+D-225812,2025-H1 (period not stated),kWh,6,ChargePoint,3554,label,23691
+D-225812,2025-H1 (period not stated),kWh,6,Tesla,9476,label,23691
+D-225812,2025-H1 (period not stated),kWh,6,EVgo,10661,label,23691
+D-225812,2025-H1 (period not stated),kWh,7,Tesla,7076,pixel,22997
+D-225812,2025-H1 (period not stated),kWh,7,EVgo,12973,pixel,22997
+D-225812,2025-H1 (period not stated),kWh,7,ChargePoint,2359,pixel,22997
+D-225812,2025-H1 (period not stated),kWh,7,Blink,590,pixel,22997
+D-225812,2025-H1 (period not stated),kWh,8,ChargePoint,7170,label,31667
+D-225812,2025-H1 (period not stated),kWh,8,Tesla,6572,label,31667
+D-225812,2025-H1 (period not stated),kWh,8,EVgo,16730,label,31667
+D-225812,2025-H1 (period not stated),kWh,8,Blink,1195,label,31667
+D-225812,2025-H1 (period not stated),kWh,9,ChargePoint,4128,pixel,29483
+D-225812,2025-H1 (period not stated),kWh,9,Tesla,8255,pixel,29483
+D-225812,2025-H1 (period not stated),kWh,9,EVgo,15921,pixel,29483
+D-225812,2025-H1 (period not stated),kWh,9,Blink,1179,pixel,29483
+D-225812,2025-H1 (period not stated),kWh,10,Tesla,22572,label,40986
+D-225812,2025-H1 (period not stated),kWh,10,EVgo,16038,label,40986
+D-225812,2025-H1 (period not stated),kWh,10,ChargePoint,2376,label,40986
+D-225812,2025-H1 (period not stated),kWh,11,Tesla,35743,label,52736
+D-225812,2025-H1 (period not stated),kWh,11,EVgo,14649,label,52736
+D-225812,2025-H1 (period not stated),kWh,11,ChargePoint,1758,label,52736
+D-225812,2025-H1 (period not stated),kWh,11,Blink,586,label,52736
+D-225812,2025-H1 (period not stated),kWh,12,Tesla,50000,label,65060
+D-225812,2025-H1 (period not stated),kWh,12,EVgo,14458,label,65060
+D-225812,2025-H1 (period not stated),kWh,12,ChargePoint,602,label,65060
+D-225812,2025-H1 (period not stated),kWh,13,Tesla,59801,label,76971
+D-225812,2025-H1 (period not stated),kWh,13,EVgo,15394,label,76971
+D-225812,2025-H1 (period not stated),kWh,13,ChargePoint,1776,label,76971
+D-225812,2025-H1 (period not stated),kWh,14,Tesla,76255,label,92806
+D-225812,2025-H1 (period not stated),kWh,14,EVgo,15960,label,92806
+D-225812,2025-H1 (period not stated),kWh,14,ChargePoint,591,label,92806
+D-225812,2025-H1 (period not stated),kWh,15,ChargePoint,1757,label,103673
+D-225812,2025-H1 (period not stated),kWh,15,Tesla,85516,label,103673
+D-225812,2025-H1 (period not stated),kWh,15,EVgo,15815,label,103673
+D-225812,2025-H1 (period not stated),kWh,15,Blink,586,label,103673
+D-225812,2025-H1 (period not stated),kWh,16,Tesla,96980,label,113537
+D-225812,2025-H1 (period not stated),kWh,16,EVgo,16557,label,113537
+D-225812,2025-H1 (period not stated),kWh,17,ChargePoint,590,pixel,114985
+D-225812,2025-H1 (period not stated),kWh,17,Tesla,97885,pixel,114985
+D-225812,2025-H1 (period not stated),kWh,17,EVgo,16511,pixel,114985
+D-225812,2025-H1 (period not stated),kWh,18,Tesla,101318,label,116723
+D-225812,2025-H1 (period not stated),kWh,18,EVgo,14813,label,116723
+D-225812,2025-H1 (period not stated),kWh,18,ChargePoint,593,label,116723
+D-225812,2025-H1 (period not stated),kWh,19,Tesla,99654,pixel,115575
+D-225812,2025-H1 (period not stated),kWh,19,EVgo,15331,pixel,115575
+D-225812,2025-H1 (period not stated),kWh,19,Blink,590,pixel,115575
+D-225812,2025-H1 (period not stated),kWh,20,Tesla,106959,label,121732
+D-225812,2025-H1 (period not stated),kWh,20,EVgo,14773,label,121732
+D-225812,2025-H1 (period not stated),kWh,21,ChargePoint,1769,pixel,121471
+D-225812,2025-H1 (period not stated),kWh,21,Tesla,106140,pixel,121471
+D-225812,2025-H1 (period not stated),kWh,21,EVgo,13562,pixel,121471
+D-225812,2025-H1 (period not stated),kWh,22,ChargePoint,588,label,118167
+D-225812,2025-H1 (period not stated),kWh,22,Tesla,105821,label,118167
+D-225812,2025-H1 (period not stated),kWh,22,EVgo,11758,label,118167
+D-225812,2025-H1 (period not stated),kWh,23,Tesla,97585,label,107639
+D-225812,2025-H1 (period not stated),kWh,23,EVgo,9463,label,107639
+D-225812,2025-H1 (period not stated),kWh,23,Blink,591,label,107639
 D-246244,2026-H1,kWh,0,Tesla,81969,label,94023
 D-246244,2026-H1,kWh,0,Flo,3616,label,94023
 D-246244,2026-H1,kWh,0,EVgo,8438,label,94023

@@ -1,0 +1,10 @@
+source_id,class_as_printed,demand_loss_factor,energy_loss_factor
+D2-8,Residential,1.06867,1.06143
+D2-8,General Service,1.06867,1.06143
+D2-8,General Service Low Voltage,1.06867,1.06143
+D2-8,General Service High Voltage,1.06867,1.06143
+D2-8,Time Metered Low Voltage,1.03933,1.03435
+D2-8,Time Metered High Voltage <69 kV,1.03933,1.03435
+D2-8,Time Metered High Voltage 69 kV,1.03933,1.03435
+D2-8,Rapid Transit,1.05278,1.04244
+D2-8,Street Lighting,1.06867,1.06143
