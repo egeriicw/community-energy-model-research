@@ -133,3 +133,8 @@ Raised by red team 3. The recommendation's own decision table (`synthesis/recomm
 | 2026-12-23 | Six hours maximum; all thirteen questions, the six most consequential first; laptop for testing, cloud ultimately. All agents run on Opus. |
 | 2026-12-23 | Methodology studies M1–M11 approved and run; all checked. |
 | 2026-12-23 | **Measured data has two roles** (principal's direction): large-building annual energy (benchmarking) and measured grid load are used (1) to calibrate the synthetic model, and (2) to replace synthetic data wherever measured data is available. Synthetic profiles fill what is not measured. |
+
+| Date | Decision (continued) |
+|---|---|
+| 2026-12-24 | Pepco DC public data survey (series D) approved: annual reports, all filings of the last 2–3 years, the MEDSIS back files; combine into one account of what is public. |
+| 2026-12-24 | Time limit lifted: work continues without stopping for approvals until at least 6 am Eastern on 2026-12-24, ending in one report to the principal. |
