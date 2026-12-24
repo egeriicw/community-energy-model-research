@@ -344,3 +344,150 @@ Customers, solar, storage, vehicles, chargers, payment plans, load control, outa
 - Manhole events and cable splices in the annual reports; ten further tables listed in the lane files.
 - Joining feeders to the recommendation's tract-based neighborhoods, and a full zip table.
 - Two of EIA's history files must be downloaded again to rebuild table c.
+
+## Independent review
+
+Fresh reviewer, 24 December 2026. Scripts: `analysis/atlas-check/`. The reviewer was not given the author's reasoning and changed nothing above this line.
+
+**Verdict: sound with named corrections.** The tables rebuild exactly and most figures are right. Four things must change before anyone relies on this: the test in answer 4, the error band in answer 8, the claim that three energy sources are independent, and what is safe to publish.
+
+### Problems, most serious first
+
+1. **The 51% is the score of a badly built rival, not of customer counts.** The regression has no constant and gives homes a negative load (−0.6 kVA each).
+
+   | Rule, same 23 substations, each left out in turn | Typical miss |
+   |---|---|
+   | Two customer classes, no constant (atlas) | 51% |
+   | Same average peak for every substation | 36% |
+   | Two customer classes, with a constant | 28% |
+   | Pepco's own 2027 forecast (ACR2026) | 8% |
+   | Last year's measured peak, not a left-out test | 4% |
+
+   A model could "beat 51%" and still be worse than guessing the average. The map's 11% is not a neutral target either: it is Pepco's forecast, made knowing past peaks, and scored on 21 substations after four that failed were removed. **Fix:** withdraw 51% as a finding. Set the gate at better than 28% and 36% for a model that sees no past peaks. Show last year's peak beside it.
+
+2. **The 11–19% band for eight radial groups is assumed, not tested, and one-sided error is ignored.**
+   - It is derived from one spread figure and the assumption that feeder errors are independent. No group was compared with a measurement.
+   - "The truth lies between" does not follow. If Pepco fits feeder forecasts to a substation total, feeder errors offset each other, and a part can be worse than the independent case.
+   - It scores the map's substation figure, but the groups are sums of feeder peaks. At the eight substations, all feeder peaks added run **13.5% above** the measured 2025 peak on average, and above it at seven of eight.
+   - Two groups can be tested directly, because every feeder there is radial. Fort Slocum misses by −1.5%. **Alabama Avenue, with 33 feeders, misses by +23%.** The atlas rule would give a group that size about 9 to 11%.
+   - Pepco's consultant had to merge 299 feeders into 44 groups because load is switched among them often (230552, PDF p. 193). The atlas groups take no account of this.
+
+   **Fix:** replace "defensible" with "an untested planning range". Say it runs high, and quote about −5% to +25% for the two groups that can be checked (reviewer's judgment). The other six have no test. Answer 8 should lead with eight groups and 669 MW, not ten and 744, since two fail the atlas's own check.
+
+3. **Publication: addresses, small counts and map values are still exposed.**
+   - `feeder_table_filings_only.csv` is offered as the safe version and is not in `.gitignore`. Its `street_block_example` column pairs a feeder with a location on 159 rows; **about 60 are single house numbers.** Section 3.7 says addresses in outage reports were left out, but these come from city permits. The DE Check says address and feeder pairs may be private homes.
+   - `md_customers` shows counts under ten on 11 rows of both feeder tables, against the stated rule.
+   - `B2/large_customer_annual_kwh_bands_2016.csv` is not in `.gitignore`. Two of its bands hold one customer each, with that customer's yearly use. A third holds two.
+   - This document prints per-substation and per-ward figures worked out from the map, while the tables holding them are held back. The DC Check says not to redistribute them until terms are settled. Section 3.7 covers only the tables.
+
+   **Fix:** drop the street column, or keep block ranges only. Blank the small counts and merge the small bands. Treat this document as held back too, or remove the map figures.
+
+4. **"Three independent routes agree" is wrong.** All three start in Pepco's billing. The DB and DD Checks both say so. The 10,213 also contains 135 GWh the atlas added by assumption (30 kWh per customer-month); the filing prints 10,078. **Fix:** "Three Pepco-sourced totals agree within 0.3%, which shows consistency, not outside confirmation."
+
+5. **The map's "forecast peak" is never explained.** Pepco does not publish it. It is rating minus spare capacity, which assumes a power factor of 1, and the year 2027 is inferred (DC Check). Answer 3 calls it public. **Fix:** say "public rating; peak worked out by subtraction". Also say the rating is the *normal* rating, not firm capacity.
+
+6. **Dropping the solar request is not justified.** Of the 609 feeders, **388 show zero**, 332 of them network feeders. The mapped total is 226 MW, against 314.5 MW of approved connections (DD Check, section 9). That approved total includes 19 MW of generators that are not solar, and the map field does not separate them either. **Fix:** keep a narrow request: solar capacity by feeder, with other generation split out.
+
+7. **The main data request contradicts itself.** Section 3.5 asks for shapes divided by the group's own peak, "not megawatts". Analysis 6 says hourly totals for these groups will firm up the kW. Shapes cannot do that. The request also leaves out downtown, which carries 61% of mapped peak. **Fix:** ask for MW first, with shapes as the fallback. Add hourly load by substation, which covers network areas and which the consultant received for 41 of 45. Ask for fixed feeder lists and dated switching. The evidence covers 2024 only, so ask separately whether 2025 is held.
+
+8. **Feeder customers are added up when the DD Check says not to.** The 232,069 includes 13,522 customers at substations that had no customers in 2025 (Champlain, Anacostia, Buzzard Point), about 1,600 at substations outside the DC table, and overshoots at Tenth Street (1,930) and Fort Slocum (633). Without them the reach is about **63%, not 68%**. The same sum supports "about 60% of customers are on radial feeders". **Fix:** correct both and mark them C.
+
+9. **The match to 772 is weaker than stated.** At least **26** active feeders, not 14, sit at 13 kV substations with zero 2025 load. Seven more list substation numbers or names outside the DC table, and ten have no substation. **Fix:** carry this caveat into answer 3.
+
+10. **Ward shares change with the method.** Ward 5's network share is 24% by main ward but **41%** when feeders are split by length; the atlas's own `ward_summary.csv` has 40%. Ward 5 is one of the four wards recommended for a first microgrid. **Fix:** use the length split, and move Ward 5 down the list or explain.
+
+11. **A dated explanation is given as current fact.** That the market report omits dual-billed customers is a 2011 statement, and DD2 rates it medium confidence for today. **Fix:** add the date.
+
+12. **Smaller corrections.**
+    - The consultant *received* load for 812 feeders. It dropped some and merged others, so "used" is wrong.
+    - In `feeder_table_filings_only.csv`, 359 feeders are labelled "not on map" although they are on it. Reword the status.
+    - The matrix puts "hours near peak, 2019–2020" in the Feeder column. The DB Check says it covers all feeders together, with no names.
+    - Usage blocks for the whole R class in 2021–2022 (B06) are missing from the matrix and request 2. The DB Check calls them better evidence than the 2012 or 2018 tables.
+    - Alabama Avenue's older filed rating is 127 MVA and 12th & Irving's is 137. State that the table uses the map.
+    - "Use so far" counts events; 2 of 4, 2 of 2 and 2 of 7 were tests.
+
+### Headline numbers
+
+| Figure | Result |
+|---|---|
+| 10,213, 10,234 and 10,238 GWh | Reproduced; not independent (problem 4) |
+| 12th & Irving 100%, Alabama Avenue 97%, Benning 92% | Reproduced: 133.8 of 134, 160.7 of 165, 191.3 of 208 MVA |
+| Alabama Avenue 66% now | Consistent: 108.6 of 165 now and 160.7 of 165 in 2035 |
+| Network feeders 61% | Reproduced. 63% without the substations the DC Check says not to use |
+| Map within ±22%, typical miss 11% | Reproduced on 21 chosen substations |
+| Customer counts miss by 51% | Arithmetic reproduced; **the finding fails** (problem 1) |
+| Eight groups, 669 MW | Reproduced |
+| 11–19% error | Arithmetic reproduced; **the band fails** (problem 2) |
+| 772 active; 99%, 98%, 87%, 36% | Reproduced: 762, 759, 670 and 280. Only 260 show a customer figure (34%); 46 of the 280 are grade C |
+
+All seven table scripts, run in a separate folder, rebuilt all eleven generated tables **byte for byte**. Also reproduced: solar room (1,235 and 205 MW), 135 radial feeders at 3.7 kW, load control (26,362 devices, 22.9 MW), arrears, the hourly shares for flats, the top-tenth share (48%), the peak and revenue shares, and the 600 and 1,200 kWh bills.
+
+### Were the Checks obeyed?
+
+| Instruction | Obeyed? |
+|---|---|
+| Outage-based ward crosswalk not used as a location | Yes |
+| Solar by quadrant includes generators | Partly: not used, but listed in 3.4 without the warning |
+| Control-device rows for early 2025 | Yes: the latest quarter is used |
+| 2020 CAIDI | Yes: not carried |
+| Benchmarked load by substation | Yes: left out |
+| One fixed DC share of the zone | Yes: not used |
+| 2012 quartiles for today's bills | Yes, but 3.5 should repeat the warning |
+| Discount-customer averages; 2009–2016 residential zeros | Yes: replaced by B07 and by subtraction |
+| Feeders 14896 and 14900 | Yes: both at Harrison |
+| Single-feeder peaks at ±25–30% or worse | Yes. The table's flat 30 should read "at least 30, unverified" |
+| 670 feeders are not all of DC | Yes |
+| Do not use Champlain, Harvard, Mt. Vernon, Naval Research Lab or two 4 kV networks | **Partly:** left out of the error test, but 211 MW of them remain in analysis 4 and table 3.3 |
+| Do not add feeder customers to a city total | **No** (problem 8) |
+| Agreement among Pepco files is not independent | **No** (problem 4) |
+| Quote 960 kWh per kW for the whole solar fleet | **No:** only 1,066, for working systems, is given |
+| 2024 loss factors not approved; 2025–26 rates provisional | Yes |
+| Control kW assumed; 2016 forecast not like for like | Yes |
+| Do not redistribute map values | **No**, in this document (problem 3) |
+
+### Feeder table
+
+No duplicates, before or after leading zeros are removed. Thirty random rows were traced on substation, ward, peak, customers and outage index, with no errors. The four conflicts are resolved as the Checks direct, and inferred voltage and customers are labelled.
+
+### Reconciliations
+
+Substation totals match the annual report. Billing and EIA agree on homes. The causes offered for the 4% residential and 7% commercial gaps are honestly marked unknown. "Most of the rest is on network feeders" is plausible but not shown: 73 mapped radial feeders also lack a count.
+
+### Requests
+
+- **Class definitions and losses:** dropping them is premature. The `MGT LV` code, 27% of energy, is still an inference in the DE Check, and approval of the 2026 loss factors was not found. Ask one question on each.
+- **Request 2** lost its commercial half, bills by kW and load factor. Nothing public covers `MGT LV`.
+- **Ratings:** "Yes" should read "visible, reuse not cleared".
+- **Evidence that Pepco holds the data:** the 2024 load and customer counts (230552, PDF p. 193), the security refusal (DR1156-173 p. 50) and the no-constraint statement (207166) were opened and are cited correctly.
+- **Aggregation rule:** correctly shown as unconfirmed.
+
+### Overreach
+
+- "Community programs with grid value belong first in Wards 5, 7 and 8" rests on one-in-ten-year forecasts the atlas calls probably high, with no peak hour. Label it judgment.
+- "Roofs and money limit solar more than wires do" has no evidence here on roofs or money.
+- A Ward 3 feeder "needs fewer households" for a given share of load ignores shops and offices, which are in the figure.
+
+The large-customer filing (DR1150-19) carries no confidential stamp in its text. Other sources were not tested for this.
+
+### Proposed model changes
+
+| Change | View |
+|---|---|
+| Load the feeder and substation tables (3.2, 4) | Supported, internal use only until map terms are read |
+| 51,736 flats as a fixed count; no `AE` (5.1) | Supported |
+| Loss factors (5.2) | Comparison supported; adoption needs approval first |
+| 10.24 TWh; homes 2,488 GWh (5.3) | Supported |
+| Substation peak gate at 51% and 11% (6) | **Not supported as set.** The gate is a good idea; reset the bars (problem 1) |
+| Measured peak as second rival in G8 | Supported |
+| Class shares of peak (G5, G6) | Comparison only, as stated |
+| Yearly headroom by substation (7.1) | Supported if labelled normal rating, forecast and Pepco's own |
+| kW range for groups of eight or more feeders (7.1) | **Not supported.** Test first. It also departs from the "no kW" default in decision 6, so it needs the principal's approval |
+| Load control count and assumed kW (7.2) | Supported |
+| Solar at 1,066 kWh per kW (7.2) | Only for working systems; use about 960 for a fleet |
+| Ask about network feeders first (7.3) | Supported |
+| Dated tariff table (7.4) | Supported once the billing credit and missing riders are added |
+| Replace request 1 | **Not as worded** (problems 6 and 7) |
+
+### Not reached
+
+The two unchecked lanes were not checked at source beyond the pages named above. Also not reached: most dates in table 3.4; vehicle and payment-plan rows at source; the full tariff table; and whether git already tracks the files in problem 3, since git was off limits.

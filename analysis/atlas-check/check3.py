@@ -1,0 +1,25 @@
+"""Error band test, stale feeders, privacy, 30-row trace, Part 2 spot figures. python3 -I check3.py"""
+import pandas as pd, numpy as np, re
+P='/home/user/community-energy-model-research/data/pepco-public/'; r=lambda f,**k:pd.read_csv(P+f,**k); n=lambda s:pd.to_numeric(s,errors='coerce')
+C=pd.read_pickle('/tmp/claude-0/s/105343616819/scratchpad/atlas-check/C.pkl')
+g8=C[C.no.isin(['7','136','190','129','133','10','77','18'])]; x=100*(g8.feedersum/g8.p25-1); print('eight subs: all-feeder sum vs measured 2025: mean',x.mean().round(1),'high in',(x>0).sum(),'; vs 2024 mean',(100*(g8.feedersum/g8.p24-1)).mean().round(1)); print('eight groups MW',g8.radialsum.sum())
+S=r('atlas/substation_table.csv',dtype={'substation_no':str}); F=r('atlas/feeder_table.csv',dtype=str,keep_default_na=False); A=F[F.status.str.startswith('active')]
+z=S[(S.peak_mva_2025==0)|(S.customers_total_2025==0)][['substation_no','voltage_class','substation_name','customers_total_2025','peak_mva_2023','peak_mva_2024','peak_mva_2025','active_feeders','feeders_on_map','feeder_customers_sum']]; print(z.to_string())
+dc=set(S.substation_no); q=A[~A.substation_no.isin(dc)]; print('active, substation not in DC table',q.substation_no.value_counts().to_dict()); print(q[['feeder','substation_no','substation_name','status','customers','crosses_md_border','main_ward']].to_string())
+a=A[A.customers!='']; tot=n(a.customers).sum(); dead=a[a.substation_no.isin(['25','B'])|((a.substation_no=='8'))]; print('feeder customers',tot,'at zero-load subs',n(dead.customers).sum(),'at subs outside DC table',n(a[~a.substation_no.isin(dc)].customers).sum())
+print('unmapped actives by voltage',A[A.map_rating_is_public=='no'].voltage_class.value_counts().to_dict(),'by substation',A[A.map_rating_is_public=='no'].substation_no.value_counts().head(20).to_dict())
+rad=A[A.network_or_radial=='radial']; print('mapped radial no count',(rad.customers=='').sum(), 'network no count',((A.network_or_radial=='network')&(A.customers=='')).sum())
+print('== privacy: filings-only (committed)'); FF=r('atlas/feeder_table_filings_only.csv',dtype=str,keep_default_na=False); b=FF[FF.street_block_example!='']; h=b[b.street_block_example.str.match(r'^\d+ [A-Z0-9]')&~b.street_block_example.str.contains('BLOCK|-|&| AND ')]; print(len(b),'single house numbers',len(h)); 
+print('filings-only: feeders flagged "not on map" that are on it',FF[FF.status.str.contains('not on map')].feeder.isin(F[F.map_rating_is_public=='yes'].feeder).sum())
+for f in('B2/large_customer_annual_kwh_bands_2016.csv',): t=r(f); print(t[(n(t.customers)>0)&(n(t.customers)<5)].to_string())
+t=r('B2/large_customer_demand_at_class_peak_2016.csv'); print(t.columns.tolist())
+t=r('B2/annual_billing_determinants_2018_2025.csv'); print('GT-3B rows (1 customer) committed',t.rate_schedule.str.contains('3B').sum()); t=r('B/monthly_billing_determinants_2009_2023.csv'); print('B07 GT 3B rows',t.rate_schedule.astype(str).str.contains('GS-High Voltage').sum())
+t=r('atlas/class_table_monthly.csv',low_memory=False); print('GT 3B codes in atlas',[c for c in t.code.astype(str).unique() if '3B' in c or 'HV' in c or 'High' in c]); y=r('atlas/class_table_annual.csv'); print([c for c in y.schedule_or_class.unique()])
+q=t[(t.source_id.isin(['B08','B2-07','B10']))&t.code.astype(str).str.contains('GT 3')]; print(q.groupby(['source_id','code','measure']).size())
+print('== 30 rows'); s=F.sample(30,random_state=7)
+cw=r('A/feeder_substation_crosswalk.csv',dtype=str,keep_default_na=False); fm=r('D/feeder_master.csv',dtype=str,keep_default_na=False); m=r('C/map-derived/dc_feeders_2026.csv',dtype=str,keep_default_na=False); w=r('C/map-derived/dc_feeder_ward_shares.csv',dtype=str,keep_default_na=False); ci=r('D/feeder_customers_inferred.csv',dtype=str,keep_default_na=False); ri=r('D/feeder_reliability_indices_2019_2026.csv',dtype=str,keep_default_na=False); xb=r('A/feeder_cross_border_customers.csv',dtype=str,keep_default_na=False); pr=r('A/priority_feeders.csv',dtype=str,keep_default_na=False)
+k=lambda v:v.strip().lstrip('0'); I=lambda t,c:{k(a):b for a,b in zip(t[c],t.to_dict('records'))}
+cw,fm,m,w,ci=[I(t,c) for t,c in((cw,'feeder'),(fm,'feeder'),(m,'feeder_id'),(w,'feeder_id'),(ci,'feeder'))]
+for q in s.to_dict('records'):
+    f=q['feeder']; x=xb[xb.feeder.map(k)==f].sort_values('year_end').tail(1)[['year_end','dc_customers','md_customers']].values.tolist(); p=pr[(pr.feeder.map(k)==f)][['program_year','customers_served']].values.tolist()[-1:]; rr=ri[ri.feeder.map(k)==f].sort_values('twelve_months_ending').tail(1)[['twelve_months_ending','saifi']].values.tolist()
+    print(f,q['status'][:12],'| sub',q['substation_no'],'A',cw.get(f,{}).get('substation_no'),'D',fm.get(f,{}).get('substation_number'),'map',m.get(f,{}).get('substation'),'| cust',q['customers'],q['customers_year'],q['customers_grade'],'src',ci.get(f,{}).get('customers_latest'),ci.get(f,{}).get('latest_year'),ci.get(f,{}).get('confidence','')[:6],x,p,'| pk',q['map_forecast_2027_peak_mw'],m.get(f,{}).get('implied_feeder_peak_mw'),'| ward',q['main_ward'],q['ward_source'][:6],w.get(f,{}).get('main_ward'),'| saifi',q['saifi'],rr)
