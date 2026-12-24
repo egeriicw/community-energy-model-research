@@ -2,7 +2,7 @@
 
 **Lane:** C of the Pepco public data survey (`prompts/_data-common.md`)
 **Date:** 2026-12-24
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer to the hypothesis for this lane
 1. **Largely right for the grid, wrong for load over time.** Pepco publishes a rating, a spare capacity and a substation for all 670 DC feeders on its load map, with the feeder lines. The rows download as CSV.
@@ -273,3 +273,101 @@ All accessed 2026-12-24. Map items are in the catalogue; their base address is i
 | 253213 | 2026-11-17 | Potomac Electric Power Company | Report - Interconnection Standards Technical Conference | PDF, 1.7 MB, 136 pp | https://edocket.dcpsc.org/apis/api/Filing/download?attachId=253213&guidFileName=93e557f9-355e-4735-854c-411ee68ed57d.pdf |
 | 253870 | 2026-12-08 | Energy and Environmental Economics, Inc. | Presentation | PDF, 0.9 MB, 16 pp | https://edocket.dcpsc.org/apis/api/Filing/download?attachId=253870&guidFileName=6ad18888-6e99-4b35-8670-c5e48e828561.pdf |
 | 253998 | 2026-12-16 | Commission | Order | PDF, 0.3 MB, 3 pp | https://edocket.dcpsc.org/apis/api/Filing/download?attachId=253998&guidFileName=429c7908-3799-496b-a1fd-bb73e262e41d.pdf |
+
+## Check
+**Checker:** independent, lane C, 2026-12-24. Scripts are in `analysis/D-C-check/`.
+
+- **Verdict:** passed with corrections. The map is real, its rows are copied without error, and the peak-load inference holds at substation level. It is weaker than stated for single feeders, some rows are stale, "all 670 DC feeders" is not all of DC, and one undelivered item (the Congress Heights battery) was in fact cancelled and written off.
+- **Claims checked:** 21 of the 34 catalogue entries, in whole or part, plus the answer, the extracted tables, the joins, the data duties and the undelivered list. Not checked in detail: C7, C9, C10, C23 to C26, C28 and C30 to C34; the June layer dates in C2; the paragraph numbers for the EV and community solar duties; the 2022 and earlier EV rows; the image tables in `medsis_data_requests_2019`.
+
+### Problems
+| Claim | Source | What is wrong | Severity |
+|---|---|---|---|
+| "all 670 DC feeders" | C1; Annual Consolidated Report (239935 / 241503) | Pepco counts 772 DC feeders at December 2025. The map lacks about 102, mostly 4 kV. Say "all 670 mapped feeders" | Changes the answer |
+| "23 of the 24 substations tested" | 221776, PDF p.257 | The test leaves out two that do not match because their 2027 forecast is zero: Champlain Sub. 25 (map 47.6 MW) and Anacostia Sub. 8, 4 kV (0.6 MW). The result is 23 of 26. The 4 kV Northwest group also fails: 41.6 MW on the map, 12.9 for Subs. 93, 145 and 146 | Changes a figure |
+| 3,993 MVA of rating and 1,492 MW spare | C1 | Totals are copied correctly, but Champlain's 14 feeders look stale. Its measured 2025 peak is zero and its load moved to Harvard and Florida Avenue. About 47 MW is probably counted twice (judgment) | Changes a figure |
+| "Pepco mentions it only in a May 2026 slide (243510)" | 214862, p.2; 217402, Topic 5 | Pepco described the load map in November 2024 and discussed it again in January 2025 | Minor |
+| The battery: "No completion report appears" | FC1176: 243539, 246647, 249344 | Pepco cancelled the Congress Heights battery and wrote off $2.6 million, because load "ha[d] not materialized". It says no other DC battery project is in the case | Changes the answer on that item |
+| Solar yield of 1,066 kWh per kW DC "can calibrate the solar module" | 211563 | The table drops zero and negative readings: 168 of 3,706 in 2022. With them in, the pooled yield is 963 (median 1,056, 288 installations). 1,066 describes systems that were working and metered | Changes a figure |
+| "On five feeders, generation exceeds the implied peak" | C1, C3 | Six: 00059, 14012, 14013, 14681, 14807, 15638. Feeder 00059 has an implied peak of zero | Minor |
+| Hosting capacity jump "points to a changed method" | 214862 | Correct, and Pepco confirms it: a new method raised capacity on 13.8 kV radial feeders by about 6 MW on average | Minor |
+| Portal duty in 20286, "paras 39 and 86" | 100684 | The decision is para 40; para 39 is the recommendation | Minor |
+| Monthly maps "not happen in practice" | 253213, p.59; 214862; 217402 | That is the Interstate Renewable Energy Council's view. Pepco states that it updates monthly. Treat as disputed | Minor |
+| "three of its 19 pages" (240559) | 240559 | It has 18 pages; pages 2 and 13 have almost no text | Minor |
+| Hourly load listed under "Promised by MEDSIS" | 84990 | The 2019 report marked it conditional. Nobody promised it. "Asked for and not supplied" is accurate | Minor |
+| 365 of 502 and 132 of 170 (lane D joins) | lane D | Lane D's list has since grown. Now 527 of 764 feeders match, and main ward agrees for 179 of 221 | Changes a figure |
+
+### What the map fields mean
+- **Pepco's words.** Load maps give "the estimated load, ratings, and normal capacity of a feeder" (214862, p.2). The map labels its fields feeder, transformer and substation capacity. Its companion pages say it shows general areas.
+- **Not documented.** I found no Pepco text that gives the formula or the year. Both are inferred. Rating is in MVA and spare capacity in MW, so the subtraction assumes a power factor of 1.
+- **Year.** The 2027 forecast in the 2025 report. Of 24 substations, 23 match for 2027, 4 for 2025, 1 for 2026, 3 for 2028, and none in the 2026 report.
+- **Kind of number.** A summer forecast for a one-in-ten hot day. Each peak is taken at its own hour, after planned transfers and known new load. It is not a measurement.
+
+### How good the implied peak is
+| Test | Result |
+|---|---|
+| 13 kV substations against measured 2024 peaks | Median error 10%; 22 of 24 within 25%; map total 6.9% higher |
+| Same, 2025 | Median error 11%; 21 of 23 within 25%; map total 7.5% higher |
+| Feeder peaks summed, against the substation (25) | Median ratio 1.00; 17 within 10%; range 0.52 to 1.33 |
+| Brattle, median substation loading in 2024 | 60%; map 61% |
+| Brattle, share of feeders above 75% and 90% (read off the chart) | 6.8% and 1.7%; map 10.9% and 2.8% |
+
+**Error to attach (judgment):** about ±15% for a 13 kV substation, with the map 7 to 10% high. At least ±25 to 30% for one feeder, and that is unverified: only two public feeder peaks were found, both from FC1156 (89721). Feeder 15930 is a tie feeder with 0.0 MVA in both sources. Feeder 14894 was 0.6 MVA in December 2019 against 2.7 MW on the map, which later transfers may explain.
+**Do not use** Naval Research Lab, Champlain, Mt. Vernon, Harvard before its transfers, or the Northwest and Benning East 4 kV networks.
+
+### Feeder counts: 670, 772 and 827
+- Pepco reports 765 DC feeders for December 2024 and 772 for December 2025.
+- Brattle's 827 for 2024 includes 72 Metro traction power feeders and 35 in common voltage groups. No document reconciles 827 with 765.
+- Of 306 feeders with outages since 2025, 259 are on the DC map, 10 are on Maryland rows and 37 on neither. Of those 37, 35 have the short numbers used for 4 kV feeders.
+
+### Wards and buildings
+- **Ward shares are sound as shares of line length.** I rebuilt 60 random feeders; the largest difference was 0.013. They are not shares of customers or load.
+- **Benchmarked load by substation is not sound as substation load.** It reproduces exactly, but it takes the nearest line of any voltage and covers about 46% of forecast sales. Georgetown 4 kV gets 19.5 GWh against a 1.4 MW peak, a load factor of 1.59, which is impossible. Use it only to show that the join runs.
+
+### Tables
+| Table | Result |
+|---|---|
+| Feeders | 5,360 cells, 0 errors; map file identical on a fresh download |
+| Hosting history; section summary | 0 errors in 721 rows; 0 in 106 feeders |
+| Long-Range Plan tariff classes | All 72 rows match |
+| EV registrations and charger kWh | Checked rows match. Older reports give other totals for 2022 and 2023, so Pepco restated them |
+| Waterfront hourly curve | Matches the chart within about 1 MVA |
+| Interconnections | 23,853 of about 23,865 DC lines; 309.2 MW confirmed |
+| Community solar yield | Copied correctly; biased high as above |
+| Benchmarked load by substation | Do not use as load |
+
+### Joins
+- Feeder numbers are unique. Lane A drops leading zeros and lane C keeps them; eight numbers have six characters.
+- Lane A's crosswalk: 456 of 669 feeders are on the DC map, 44 on Maryland rows, 169 on neither. The substation agrees for all 443 that can be compared.
+- The customer join holds: 235 feeders, 216,525 customers, 186 radial.
+
+### Data duties
+The 13 duties in `medsis_data_duties.csv` are supported by the sources, with the corrections above. The list omits the residential time-of-use pilot (20286, para 89) and the call for hosting map comments (Order 22312, para 59). Green Button, the standing portal, and no completed non-wires project all stand as undelivered. I did not find the status of the Mt. Vernon battery.
+
+### Reasoning weaknesses
+1. The substation match shows that the map was built from the forecast. It does not show that each feeder value is right.
+2. "Not found" rests on docket titles. The battery outcome was in a rate case under another number.
+3. The findings file itself prints some map values, such as feeder 14681. Holding back `map-derived/` does not hold back those.
+
+### Terms of use
+| Site | What was found |
+|---|---|
+| pepco.maps.arcgis.com | Licence and credit fields are blank on every map item used. No permission and no ban. Pepco's maps carry only an accuracy disclaimer |
+| Same Exelon map site, PECO's map | "You will not reproduce or use in any other medium, distribute, or otherwise use the tool or its information for any purpose other than analysis of interconnection viability." This covers PECO, not Pepco, but shows a sister company's position |
+| hub.arcgis.com | No licence on the datasets. The terms page returned only a script shell; Esri's own site is blocked here |
+| www.pepco.com | **Terms still unread.** The page text comes from `eudapi.pepco.com`, which the session proxy blocks |
+
+Pepco also opposed being required to make hosting maps downloadable, citing "security and customer information concerns" (214862). It would not support publishing substation names, and says it does not publish transformer ratings (217402, Topic 5). The load map shows substation names all the same, so Pepco may withdraw the layer. **Recommendation:** keep `map-derived/` out of git, read the terms in a browser, and ask Pepco for permission.
+
+### New evidence
+- 214862, Pepco comments on hosting maps, 2024-11-25: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=214862&guidFileName=cfe02296-fd21-4e4b-857c-a50ec531245e.pdf
+- 217402, Pepco conference compendium, 2025-01-22: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=217402&guidFileName=e214f848-f8b2-43e8-9de8-a9620540d791.pdf. Pepco says internal data for an 8,760-hour power flow analysis "is not available", though it does that analysis "at a planning level". It gives hosting capacity as normal thermal rating plus net minimum daytime load.
+- 243539 and 246647, the battery write-off: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=243539&guidFileName=055ee18c-19b8-4f70-806d-65e3b8ab0872.pdf and https://edocket.dcpsc.org/apis/api/Filing/download?attachId=246647&guidFileName=19949f23-fbfa-4455-9fc2-94e706daee9e.pdf
+- 249344, reply to Staff request 22, 2026-08-27: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=249344&guidFileName=0f274dba-9bd7-424c-a0cf-2a4b21b340f3.pdf
+
+### What the synthesis may rely on, and what it must not
+**May rely on:** ratings and spare capacity for the 670 mapped feeders; implied peaks for 13 kV substations as Pepco's 2027 planning forecast, with the error above; feeder-to-substation links; ward shares by line length; tariff-class forecasts; EV counts; solar yield of about 960 for fleet output and 1,066 for working systems. Zero readings may be missing meter data, so 960 could be low.
+
+**Must not:** call implied peaks measured or coincident; add them to get a DC peak; calibrate to a single feeder; say the map covers all DC feeders; use benchmarked load as substation load; redistribute the map tables before the terms are settled.
+
+**Process note.** Early in this check I ran four read-only git commands, which the brief forbids. Nothing was changed by them.

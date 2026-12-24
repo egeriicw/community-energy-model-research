@@ -2,7 +2,7 @@
 
 **Lane:** E of the Pepco public data survey (`prompts/_data-common.md`)
 **Date:** 2026-12-24
-**Check status:** unchecked
+**Check status:** passed with corrections
 
 ## Answer to the hypothesis for this lane
 1. **Right.** Pepco's data is public but scattered, and the pieces join on feeder number, substation number, tariff class and zip code.
@@ -193,3 +193,127 @@ All accessed 2026-12-24. E-docket files: `https://edocket.dcpsc.org/apis/api/Fil
 - PJM: `2026-load-report-tables.xlsx`, `2026-load-report-data.xlsx`, `total-load-adjustments-breakdown.xlsx`, `distributed-solar-battery-nameplate.xlsx`, `weather-normalized-peaks.xlsx`, `pepco-hourly-forecast.zip`, `previous-load-forecast-reports.zip`, in the folder given in the recipe
 - DC GIS and map items: paths and item numbers in the catalogue
 - Data dictionary: `data/pepco-public/E/README.md`. Scripts: `analysis/D-E/`
+
+## Check
+Independent check, 2026-12-24. Scripts: `analysis/D-E-check/`.
+
+**Verdict:** passed with corrections. The extracted numbers are sound. Four statements are out of date or wrong: DC's loss factors, the peak share, the "inference" label on the heating codes, and "None says which buildings a feeder serves".
+
+**Claims checked:** every point named in the check brief, all 22 tables, and the high-value catalogue rows. "Look-up" below means the value was found on the cited page; it does not prove the label beside it, except where I read the page image or the rate table.
+
+### Problems
+| Claim | Source | What is wrong | Severity |
+|---|---|---|---|
+| "DC appears still to use 2011 loss factors. We found no newer DC filing"; "Whether Pepco will file the 2024 loss study in DC" | E-docket ET2026-02, attachId 247047, 10 July 2026, 59 pp. (lane D2 lists it as D2-8) | **Pepco filed it in DC on 10 July 2026**, proposed effective 1 September 2026. Homes and small commercial: 1.06143 energy, 1.06867 peak. All large time-metered: 1.03435 and 1.03933. It covers 2022 load. The docket holds only the proposal, so I found no approval | Changes the answer |
+| Loss studies for DC: "Rare: 2000, 2011" | 86380 PDF p.201; 192317 | A 2015 study is in a file this finding cites for its 2015 split. A 2017 study is in lane B's tables | Changes a figure |
+| DC is "30% to 33%" of the zone peak | `dc_share_of_pepco_zone_by_year.csv` | Uses energy loss factors at the peak hour, and a class series that is missing load. Better range: **32% to 35%** (below) | Changes a figure |
+| "The 2021 share is low and unexplained" | EIA-861 against supplier site | **Explained.** The supplier-site total is only 93% of EIA retail sales in 2021, against 97% to 100% in 2022 to 2025. Scaled to EIA, 2021 is 37.1%, like the other years | Changes a figure |
+| RDSH and RDNS are "still a strong inference" | 15229 (FC945, 2 May 2001, Appendix A); 31976 (FC1087, 25 Oct 2011, PDF p.8) | **Settled.** Pepco prints both codes: residential non-space heating, and residential electric space heating | Changes the answer (strengthens it) |
+| "None says which buildings a feeder serves" | Outage and manhole-event reports, for example 143833, 59862, 21994 | Overstated. Hundreds of report lines print one street address beside one feeder (below). No complete table exists | Changes the answer (softens it) |
+| "hourly metered series" | EIA-930 instructions | Same zone, but not PJM's settled series (below) | Changes how it is used |
+| Rates given with no caveat | `findings/Q10.md`, S11 | The 2025 and 2026 rates are in force but provisional after the March 2026 court ruling. The monthly billing credit ($0.62 on R and MMA, $0.75 on several commercial schedules) is on the tariff sheets but not in the CSV | Changes how it is used |
+| PIV-Green rider, page 90 | Tariff book, 1 October 2026 | The value is on PDF p.89 | Minor |
+
+### DC's share of the zone, re-derived
+I rebuilt the hourly match from the raw files. The finding's yearly shares reproduce to four decimals, and so do its peak hours.
+
+**Loss treatment in the finding:** 2011 energy factors at every hour, 1.0572 for homes and small commercial and 1.0472 for large. These also gross up for Pepco's own use. Pepco's 37.8% does not, a difference of about 0.4% of the share.
+
+| Year | As published | Scaled to EIA sales, 2011 factors | Scaled, 2024 factors | Peak hour: published | Peak hour: scaled, 2011 peak factors | Peak hour: scaled, 2024 peak factors |
+|---|---|---|---|---|---|---|
+| 2021 | 34.6% | 37.1% | 36.8% | 31.0% | 34.5% | 33.3% |
+| 2022 | 36.9% | 36.9% | 36.6% | 32.3% | 33.5% | 32.3% |
+| 2023 | 36.9% | 37.1% | 36.8% | 31.5% | 32.8% | 31.7% |
+| 2024 | 36.4% | 37.3% | 37.1% | 30.9% | 32.7% | 31.6% |
+| 2025 | 36.2% | 37.2% | 36.9% | 32.7% | 34.7% | 33.6% |
+
+- **Use 37% for energy, plus or minus 1 point.** This is close to Pepco's 37.8% (2011) and 38.0% (2015).
+- **Use 33% at the zone peak, plus or minus 2 points.** Scaling the peak hour by the annual sales gap assumes the missing load has the same shape. That is untested.
+- **Newer Pepco peak data exist.** 86380, PDF pp.90-91, gives DC's load at the system peak by class for 2014 to 2018: 2,165 to 2,355 MW at generation level. The file totals leave out SMECO for most years. Only 2014 appears to include it, and there DC is 35.5%.
+- **A second test points higher.** DC peak contributions of 2,091.6 MW are 35% of PJM's 2024 weather-normalized zone peak (6,015 MW). The bases differ, so treat this as an upper check.
+
+**Error to attach if zonal hourly load is scaled to DC** (my test against the supplier-site series, 2021 to 2026):
+
+| Method | Typical hourly error | Worst 5% of hours | At the peak |
+|---|---|---|---|
+| One fixed yearly share | 7% to 9% | above 15% to 20% | Annual DC peak **10% to 18% too high**; 10% to 17% too high in the zone's top 100 hours |
+| Share by month, hour and weekday or weekend, fitted on other years | 4% to 6% | not computed | 0% to 13% too high on average in DC's top 20 hours |
+
+Add about 1 to 2 points for losses and missing load. Do not size grid equipment from a scaled zone load. Where rights allow, use the DC class series directly.
+
+### EIA-930 against PJM
+- **Confirmed:** series `PEP`, named "Potomac Electric Power zone" in EIA's reference tables; hourly from 1 July 2018; 72,259 hours with a value and 2,046 without.
+- **Definition:** PJM reports sub-region demand to EIA within one month of the operating day. I found no statement that later PJM settlement changes flow through.
+- **Not identical to PJM's figures.** At the five 2026 peak hours EIA is 0.6% below to 1.4% above PJM. PJM's five values are "unrestricted" (reduced demand added back), so they are not plain metered load either.
+- **Not tested:** hour-by-hour agreement with PJM's metered zone load, which sits behind an account. Attach about 1.5% until someone does.
+
+### Segment codes
+| Status | Codes |
+|---|---|
+| Printed as the exact code in the 2001 list | DRTM, DSGT, RDNS, RDSH, MMA1, DCND (includes temporary service), DCHV, SL, TS (then covered traffic signals and telecom) |
+| Matched to a class name in the 2013 exhibit, code spelled differently | RAD, DCMMA, DCGT, DCGTHV, TN, MDMGT, MDGT |
+| Printed in the 2011 response | RDNS, RDSH, DRTM, DCND, MRTMNS, MRTMSH, RMNS, RMSH, MDND; "MMAI" is probably MMA1 |
+| Class code printed in 86380 | RADAE, as DCRADAE |
+| Still inference | MMA2, DCNDT, DCGS, MGTLV |
+
+- **Correction to the CSV:** DCHV is high-voltage time-metered service (Schedules GT 3A, GT 3B and GS 3A), printed.
+- **Age:** no document found redefines these codes after 2011. Schedule AE closed in August 2018, so who is in RDSH since then is unconfirmed.
+
+### Feeder locations from city permits
+- **Method holds.** A fresh read of all 57,420 Pepco permit records finds the same 159 feeders. A sample of 25 rows all match the source.
+- **Ward agreement reproduces:** 878 of 901 locations (97.4%). Shuffled wards agree 20% of the time, so the match is real. Counted by feeder it is 94.8%, and 101 of 117 feeders have no miss.
+- **Placed by one permit only: 24 feeders,** of which 14 are on the 2026 map. Treat those as leads.
+- **Coverage is thin:** 117 of the map's 670 feeders (17%). Permits and neighborhood lists together place 166 (25%).
+- A location shows where Pepco worked, not whom the feeder serves.
+
+### Tables
+| Table | Test | Errors |
+|---|---|---|
+| Distribution rates | All 457 looked up on the cited page. All 2025 and 2026 rates for 11 schedules, and the 2021 to 2023 dates for R and MMA, read directly | 0 |
+| Same, against `Q10.md` | All 22 rates in Q10's inventory table, effective 1 January 2026 | 0 |
+| Riders | All 440 | 1 wrong page number |
+| Standard-offer energy and transmission | All 1,649 | 0; 108 rows carry a disagreeing copy, so check those before use |
+| FERC substations | 40 capacity rows read from the page image; totals 33,367 MVA and 438 match | 0 |
+| Loss factors | Component losses and 2011 DC tariff factors read from source | 0, but **the 2024 DC factors are missing** |
+| Zone split | 2011 peak read from the image; all 19 values for 2015 found | 0 |
+| Class kWh, 2016 and 2017 | All 924 | 0 |
+| EIA-861 | All values except meters and net metering for 2021 to 2024 | 0 |
+| EIA-861M sales | 40 | 0 |
+| PJM monthly; annual | All 252; four of the measures | 0 |
+| Neighborhoods | 355 of 356; one row has no neighborhood | 0 |
+| Customers by zip | 8 archived rows queried live | 0 |
+
+**Do not use as is:** `dc_share_of_pepco_zone_by_year.csv` (use the table above) and the `basis_of_meaning` column of `segment_code_dictionary.csv`.
+
+**Not value-checked:** net-metered solar by month, street projects, 1999 substations, and the queue (join only).
+
+### FERC capacities
+The numbers are right, with three limits:
+- The 2019 and 2020 rows are identical, so they are one snapshot, not a trend.
+- DC rows add to 6,491 MVA, but that includes transmission substations. Distribution rows alone are 5,013 MVA.
+- Against lane C's 2026 ratings, 13 kV capacity is typically 0.9 to 1.4 times the rating. Harvard and Harrison are 0.46 and Waterfront 0.78. **Do not use FERC capacity as a firm rating.**
+
+### Joins
+All reproduce: neighborhoods 121 of 182, queue 15 of 21, substations 27 of 33, permits 117 of 159. Keep feeder numbers as text; zeros matter. In lane C's names, "Georgetown Sub. 12-13kV" is substation 12, and a simple number match reads it as 13. The UBID failure was not retested.
+
+### "Not public" claims
+- **Feeder to building: partly public.** A text search of filings already downloaded found about 417 distinct street addresses printed beside one mapped feeder, across 178 feeders. In 14 I read, all were real report lines, but some are the site of a fault or manhole, not a customer served. This could test a feeder assignment; it cannot build one. The count is unvalidated beyond that sample.
+- **DC loss study and code list: public,** as above.
+- **DC apart from Maryland in a PJM file:** nothing found to contradict it.
+
+### Publication care
+- **Address-and-feeder pairs may be private homes.** I stored none. Do not publish them.
+- `dc_share_of_pepco_zone_by_year.csv` derives from the supplier site, whose terms are unread. The yearly shares in this file and above have the same origin.
+- `customers_by_zip_from_outage_map.csv` is listed in `.gitignore`, as intended.
+- Permit and street-project tables hold no emails or phone numbers. Permit rows do hold block addresses.
+
+### What the synthesis may rely on
+- The rate history, with the provisional-rates caveat and the billing credit added.
+- 37% (plus or minus 1 point) of zone energy and 33% (plus or minus 2) at the peak.
+- EIA-930 as zone load, to about 1.5% at the peak hours tested.
+- RDSH and RDNS as homes with and without electric space heating.
+
+### What it must not rely on
+- 2011 loss factors as the latest DC filing, or the 2024 factors as approved.
+- A single share for hourly or peak DC load.
+- Permits as proof of which customers a feeder serves.
