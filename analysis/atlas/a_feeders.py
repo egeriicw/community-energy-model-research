@@ -82,6 +82,11 @@ for r in xb.itertuples(): XB.setdefault(n(r.feeder),{})[int(r.year_end)]=(num(r.
 PR={}
 for r in pr.itertuples():
     if r.customers_served: PR.setdefault(n(r.feeder),{})[int(r.program_year)]=float(r.customers_served)
+def block(t): # privacy: whole hundred-blocks only, never a house number or a part-block; street corners pass unchanged
+    q=re.match(r'^\s*(\d+)(?:\s*-\s*|\s+(?=\d+\s+(?:BLOCK|BLK)))?(\d+)?\s+(?:(?:UNIT\s+)?BL(?:OC)?K\s+(?:OF\s+)?)?(.+)$',t,flags=re.I)
+    if not q: return t
+    a_=int(q[1])//100*100; b_=int(q[2] or q[1])//100*100+99
+    return f'{a_} - {b_} BLOCK OF {q[3].strip()}'
 BAND={'high':5,'medium':10,'low':25}; dropped=[]; older=0
 for k in spell:
     f=F[k]; opts=[]
@@ -129,7 +134,7 @@ for k in sorted(spell,key=lambda x:(len(re.sub(r'\D','',x)),x)):
     if mm is not None: st='active: on 2026 map'
     elif (mdrow and not (k in XB)) or (dn in MDNAMES and k not in A): st='Maryland feeder'
     elif mdrow: st='cross-border: listed under Maryland on the map'
-    elif last and last>=2025: st='active: in 2025-26 filings, not on map'
+    elif last and last>=2025: st='active: in 2025-26 filings; map not consulted' if NOMAP else 'active: in 2025-26 filings, not on map'
     elif last and last>=2023: st='probably active: last seen 2023-24'
     else: st='retired or unconfirmed: last seen before 2023'
     c=f.get('cust'); small=c is not None and c<10
@@ -159,13 +164,13 @@ for k in sorted(spell,key=lambda x:(len(re.sub(r'\D','',x)),x)):
      voltage_class=f['kv'],voltage_source=f['kv_src'],network_or_radial=f['net'],pct_underground=uv,pct_underground_source=us,
      customers='' if c is None else ('' if small else int(round(c))),customers_low='' if c is None or small else int(round(c*(1-f['cband']/100))),customers_high='' if c is None or small else int(round(c*(1+f['cband']/100))),
      customers_note='fewer than 10, not shown' if small else ('conflict: known feeders here add to 133% of the substation total printed for 2025; likely older counts from before load moved' if f['substation_no']=='52' and c is not None else ''),customers_method=f.get('cmeth',''),customers_year=f.get('cyr',''),customers_source=f.get('csrc',''),customers_grade='' if c is None else ('A' if f['cband']==1 and f['cyr']>=2024 else 'B' if f['cband']<=10 and f['cyr']>=2024 else 'C'),
-     crosses_md_border='yes' if (k in XB or (mm is not None and mm.crosses_md_border=='yes')) else '',md_customers='' if 'md_cust' not in f else int(f['md_cust']),
-     map_rating_is_public='yes' if mm is not None else 'no',map_forecast_2027_peak_mw='' if pk is None else round(pk,1),map_peak_error_pct='' if pk is None else 30,map_peak_use='' if pk is None else ('do not use: substation fails the check' if bad else 'forecast, one-in-ten-year heat, own hour'),map_loading_band='' if ld is None else band(ld,(50,75,90),('under 50%','50-75%','75-90%','90% or more')),
+     crosses_md_border='yes' if (k in XB or (mm is not None and mm.crosses_md_border=='yes')) else '',md_customers='' if 'md_cust' not in f else ('fewer than 10, not shown' if 0<f['md_cust']<10 else int(f['md_cust'])),
+     map_rating_is_public='yes' if mm is not None else 'no',map_forecast_2027_peak_mw='' if pk is None else round(pk,1),map_peak_error_pct='' if pk is None else 'at least 30, unverified',map_peak_use='' if pk is None else ('do not use: substation fails the check' if bad else 'forecast, one-in-ten-year heat, own hour'),map_loading_band='' if ld is None else band(ld,(50,75,90),('under 50%','50-75%','75-90%','90% or more')),
      map_solar_hosting_band='' if hc is None else band(hc,(500,2000,5000,10000),('under 0.5 MW','0.5-2 MW','2-5 MW','5-10 MW','10 MW or more')),map_solar_share_of_peak_band='' if act is None or not pk else band(100*act/1000/pk,(10,25,50,100),('under 10%','10-25%','25-50%','50-100%','over 100%')),
      dlc_devices_2026q3='' if k not in q.index else ('' if q[k]<10 else int(q[k])),dlc_note='fewer than 10, not shown' if k in q.index and q[k]<10 else '',dlc_participants_2021='' if k not in p21.index or p21[k]<10 else int(p21[k]),dlc_premises_2018='' if k not in p18.index or p18[k]<10 else int(p18[k]),
      reliability_year='' if r is None else r.y,saifi='' if r is None else r.saifi,saidi_min='' if r is None else r.saidi_min,outage_events_2019_2026=int(nout.get(k,0)) or '',
      main_ward=wmain,ward_source=wsrc,ward_grade=wconf,**{f'map_share_ward_{i}':wsh[i-1] for i in range(1,9)},
-     neighborhood=(NB[k].most_common(1)[0][0] if k in NB else ''),neighborhood_source='E-NBHD' if k in NB else '',street_block_example=PE[k][0] if k in PE else '',street_blocks_known=PE[k][1] if k in PE else '',street_block_source='E-TOPS' if k in PE else '',
+     neighborhood=(NB[k].most_common(1)[0][0] if k in NB else ''),neighborhood_source='E-NBHD' if k in NB else '',street_block_example=block(PE[k][0]) if k in PE else '',street_blocks_known=PE[k][1] if k in PE else '',street_block_source='E-TOPS' if k in PE else '',
      approx_lat=lat,approx_lon=lon,location_points=dv[k].distinct_device_points if k in dv else '',
      source_terms_unread='map_ columns; network_or_radial; '+('row exists only on the map' if (k not in A and k not in D) else 'on-map flag') if mm is not None else ''))
 T=pd.DataFrame(rows)

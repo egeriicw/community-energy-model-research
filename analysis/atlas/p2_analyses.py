@@ -19,6 +19,12 @@ b=np.linalg.lstsq(Xm,Y,rcond=None)[0]; pr=[]
 for i in range(len(Y)):
     k=np.arange(len(Y))!=i; bb=np.linalg.lstsq(Xm[k],Y[k],rcond=None)[0]; pr.append(Xm[i]@bb)
 r=100*(np.array(pr)/Y-1); print(len(Y),'coef kVA',b*1000,'median abs',np.median(abs(r)),'p90',np.quantile(abs(r),.9),r.round(0))
+print('--rivals, same substations, each left out in turn'); Xc=np.c_[np.ones(len(Y)),Xm]
+def loo(fit): p_=np.array([fit(np.arange(len(Y))!=i,i) for i in range(len(Y))]); return np.median(abs(100*(p_/Y-1)))
+print('two classes, no constant',loo(lambda k,i:Xm[i]@np.linalg.lstsq(Xm[k],Y[k],rcond=None)[0]),'with constant',loo(lambda k,i:Xc[i]@np.linalg.lstsq(Xc[k],Y[k],rcond=None)[0]),'average peak',loo(lambda k,i:Y[k].mean()),'ACR2026 2027 forecast (not left out)',np.median(abs(100*(y.forecast_mva_2027/Y-1))),'last year (not left out)',np.median(abs(100*(y.peak_mva_2024/Y-1))))
+print('--feeder peaks added against measured 2025, the eight substations')
+for no in('7','136','190','129','133','10','77','18'):
+    v=f[(f.substation_no==no)&(f.voltage_class=='13 kV')&f.mw.notna()]; q=y[y.substation_no==no].peak_mva_2025.iloc[0]; print(no,len(v),'all radial' if (v.network_or_radial=='radial').all() else 'mixed',round(v.mw.sum(),1),q,round(100*(v.mw.sum()/q-1),1))
 print('--radial groups'); f['no']=f.substation_no; R=f[(f.network_or_radial=='radial')&(f.voltage_class=='13 kV')&f.mw.notna()&(f.mw>0)]
 hc=m.set_index(m.columns[0])
 G=R.groupby(['no','substation_name']).agg(radial_feeders=('mw','size'),mw=('mw','sum'),known=('customers','count'),cust=('customers','sum'),wards=('main_ward',lambda v:'/'.join(v.value_counts().index[:3]))).reset_index().sort_values('mw',ascending=False); print(G.to_string()); print((G.radial_feeders>=8).sum(),G[G.radial_feeders>=8].mw.sum(),G.mw.sum(),G[G.radial_feeders>=8].cust.sum())

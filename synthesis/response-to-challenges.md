@@ -167,3 +167,20 @@ Verdict: ready with named corrections. All 24 are in. The reviewer's own figures
 | 24 | Applied as wording. Nothing has been taken down: that is your decision | Decisions 9, 10; Microgrid; Spec 7.3(5) |
 
 The reviewer's problem list also suggests smaller fixes (rows 25–32) outside the closed list. **They are not applied.** The main one: the comparison of library peaks with Exhibit E-12 (Spec 5.2; G6) did not reproduce. The reviewer got +12% in winter and −5% in summer (unchecked), not +16% and −2%.
+
+## Changes for the data atlas
+
+Made on 2026-12-24 from `synthesis/pepco-data-atlas.md`, after its independent review. **These edits have not been independently reviewed.** They are marked **[Atlas]** in both documents.
+
+- **Control total:** 2025 billed sales, about 10.2 TWh, with the reason the market report shows 9.1 (Rec, Recommendation; Spec 5.3(1)).
+- **Losses:** feeder head and transmission boundary kept apart (Spec 5.2(4)).
+- **DC share of the zone:** 37% ±1 of energy, 33% ±2 of peak, never one share for hours (Rec 5; Spec 5.2(7)).
+- **Substation layer:** published peaks 2009–2025, forecasts, map-derived peaks as grade C, and gate G10 (Rec 4, supports table; Spec 3.2, 6, 7.1(4)).
+- **Feeder groups:** no kW released. G11 is a future gate (Rec 4, Decision 6; Spec 6).
+- **Bill spread:** 2021–22 whole-class use blocks in; 2012 and 2018 tables out (Rec 6; Spec 7.4).
+- **Homes:** separate hourly profiles for electric heating; master-metered flats fixed at 51,736; Schedule AE not used (Spec 3.2, 5.1).
+- **VPP, solar and microgrid:** device counts only; fleet solar yield about 960 kWh per kW; ask about network feeders first (Rec, VPP and Microgrid; Spec 5.6, 7.2, 7.3).
+- **Data requests:** table replaced. Solar by feeder is kept, and hourly load is asked for in MW (Rec).
+- **Cut to make room:** the Excel precedent and SynCity detail (Rec), the superseded E-12 figures, and error figures printed twice (Spec 5.2, 2.2).
+
+**Not adopted, because the review did not support them:** a kW range for feeder groups, the 51% and 11% gate bars, 1,066 kWh per kW for whole fleets, and the 2026 loss factors before approval.
