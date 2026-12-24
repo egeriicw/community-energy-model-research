@@ -13,3 +13,4 @@ data/pepco-public/atlas/reconciliation_2025.csv
 __pycache__/
 # Prints single-customer maxima
 data/pepco-public/B2/large_customer_demand_at_class_peak_2016.csv
+data/pepco-public/B2/large_customer_annual_kwh_bands_2016.csv

@@ -1,6 +1,6 @@
 # DB2. Rate-case follow-up: what lane B did not reach
 
-**Check status: unchecked.** Lane B2. Access date 2026-12-24 for every source. Page numbers are PDF pages. B-numbers (B07, B16) are lane B's catalogue rows in `findings/DB-pepco-rate-cases.md`.
+**Check status: passed with corrections.** Lane B2. Access date 2026-12-24 for every source. Page numbers are PDF pages. B-numbers (B07, B16) are lane B's catalogue rows in `findings/DB-pepco-rate-cases.md`.
 
 ## Answer
 
@@ -222,3 +222,99 @@ All accessed 2026-12-24.
 - FC1176-371, filed 2024-08-12, PDF, 2,591 pp, 79,704 KB: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=209148&guidFileName=939e7234-8f91-4a31-b3e5-b4c6441df75d.pdf
 - DR1150-24, filed 2018-03-08, PDF, 809 pp, 7,910 KB: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=77952&guidFileName=1adec7fb-d1ef-4fc3-8705-15e6aad97c54.pdf
 - DR1150-36, filed 2018-03-13, PDF, 684 pp, 9,628 KB: https://edocket.dcpsc.org/apis/api/Filing/download?attachId=78003&guidFileName=9cb1b7a8-039c-4047-a518-2049cf0690a1.pdf
+
+## Check
+
+**Verdict: passed with corrections.** Fresh reviewer, 2026-12-24. Scripts: `analysis/D-B2-check/`. The extraction is accurate. The corrections concern what two tables cover, and privacy.
+
+### Tables re-read against the source
+
+| Table | Values compared | Errors |
+|---|---|---|
+| `annual_billing_determinants_2018_2025` | 200 of 200 | 0 |
+| `transmission_peak_contribution_by_class_2019_2025` | 88 of 120 by script; the other 32 differ only in trailing zeros (2019 page read by eye) | 0 |
+| `monthly_forecast_determinants_2025_2026` | 840 of 840 | 0 |
+| `customers_by_substation_and_ward_2019_2025` | 219 of 219 rows, both filings; sums equal the printed DC totals in all seven years | 0 |
+| `residential_and_mma_kwh_by_hour_2014_2016` | 432 of 432 | 0 |
+| `large_customer_monthly_kwh_2016` | 3,041 GT-LV rows, January–November | 0 |
+| `large_customer_demand_at_class_peak_2016` | 25 July re-derived: 839,936 kW over 2,812 points; 427,577 kW over 139 | 1 point: the table has 2,811 |
+| `master_metered_accounts_units_and_usage` | 883 of 883 | 0 |
+| `master_metered_units_by_usage_band_2014_2016` | 579 of 579 | 0 |
+| `low_income_customers_and_credits`, `annual_totals`, `annual_kwh_per_customer` | all | 0 |
+| `residential_contracts_by_schedule` | 60 of 60, by eye from the scan | 0 |
+| `residential_survey_2015_dc` | floor area and income by ward, by eye | 0 |
+| `residential_survey_2000_dc` | 256 of 646 matched the scan's text; the rest are unconfirmed because the text layer is poor. Several on p. 112 were read by eye and match | 0 found |
+| `average_load_factor_by_rate_category` | 191 of 216 matched; the rest not resolved | 0 found |
+
+Not re-read: `residential_and_low_income_accounts_monthly` (November 2026 only partly seen), `appliance_monthly_kwh_2015_model`, `dwelling_type_surveys`, `class_share_of_dc_peak_1988`.
+
+### Problems
+
+| Claim | What is wrong | Severity |
+|---|---|---|
+| Customers by substation: "Ward and city totals all match" | They match the printed totals, **not the class totals**. See below | Changes how it may be used |
+| Hourly table: "two classes together run 3–5% above billed... losses may explain it" | Adding the classes hides opposite errors. See below | Changes a figure |
+| "About 4,900 kWh per apartment in 2014" | Divides a partial class total by all apartments. Billed use is 318.6 GWh over 56,213 units (B05), **about 5,670 kWh** | Changes a figure |
+| "About 8,700 per residential customer" | Mixes 2014 kWh with a later customer count. It happens to equal billed use (8,686) | Minor |
+| "Account-like numbers... were not copied" | They are account numbers, and row order links them to the extracted rows. See Privacy | Privacy |
+
+### Customers by substation and ward
+
+- **What it is:** Pepco's count of customers behind each substation in the Annual Consolidated Report. Ward means the station's ward.
+- **It does not sum to the classes.** Residential is 4–7% short every year.
+
+| Year | Substation table | Schedule R average | EIA-861 | Table ÷ Schedule R |
+|---|---|---|---|---|
+| 2019 | 267,697 | 281,297 | – | 95% |
+| 2020 | 274,545 | 289,501 | 290,466 | 95% |
+| 2021 | 278,747 | 299,569 | 298,337 | 93% |
+| 2022 | 284,182 | 305,510 | 306,464 | 93% |
+| 2023 | 299,396 | 312,090 | 312,982 | 96% |
+| 2024 | 305,584 | 318,410 | 318,780 | 96% |
+| 2025 | 310,487 | 324,391 | 324,763 | 96% |
+
+- Commercial runs the other way in 2025: 29,139 against 27,605 in EIA-861. We found no stated reason.
+- **Use it for shares by substation, scaled to the class total.** Do not read ward growth from it: whole stations were moved, for example Station 25 (13,455 residential customers in 2023, none in 2024).
+
+### Residential and master-metered kWh by clock hour
+
+- **What it is:** a year of class kWh added up by clock hour. Not a sample and not an average day. Pepco says it was "extracted from hourly data for each customer obtained through the Company's Balancing and Settlement data base" (DR1150-12 p. 2837).
+- **Residential runs 6.2, 6.6 and 6.8% above billed** (2014, 2015, 2016). That is close to the 6.1% energy loss factor in `../D2/loss_factors_by_class_2026.csv`, so the data probably include losses (our inference).
+- **Master-metered runs 14.7, 8.1 and 5.9% below billed.** The table is probably missing accounts: the companion list has 883, against about 1,018 contracts in B2-12.
+- **Can it serve as a load shape?** Yes, for the average daily shape by season. Divide by the total and scale to billed kWh. No for peaks, weekdays against weekends, or months. Which months are summer is not stated. Do not use the master-metered level.
+- The peak in hour 21 and the ratios 1.75 and 1.29 are confirmed.
+
+### Billing determinants against lane B and EIA-861
+
+- GT-3A and GT-LV with MGT-LV equal B07 for 2019–2021. The 2022 gaps are 2% and 4%, as stated. For 2018 they are about 1%.
+- All schedules, rebuilt with the first 30 kWh, add to 10,213 GWh for 2025 against 10,238 in EIA-861 (0.2%), and 10,127 against 10,227 for 2022 (1%).
+- GT-3B had **one customer** in 2015–16 (B2-12). Its rows are probably one customer's use, though printed publicly.
+
+### Usage bands and class peak
+
+- GT-LV April equals July on 3,381 of 3,381 rows: confirmed. The eleven-month bands are the right repair.
+- "Percentage of Units" is a share of accounts: confirmed. Differences from the 2014 column add to 5 points counting accounts and 44 counting units.
+- 640 kWh or less: 90.2, 83.8 and 89.9%: confirmed.
+
+### Confidential material
+
+The three filings behind the hourly, large-customer and master-metered tables show no confidential stamp on the pages used. DR1150-19 has the word nowhere in its text. DR1150-12's cover letter says confidential portions were filed separately. The word appears elsewhere in the two DR1176 filings, not on the pages used.
+
+### Privacy: can the account-level files identify a customer?
+
+**Yes, both could. Keep both out of git and out of the product.** Neither holds a name, address or account number.
+
+- **`large_customer_monthly_kwh_2016.csv`:** the source prints 3,622 ten-digit account numbers (pp. 19–22 and 334–436), one per customer, in the same order as the kWh rows. For GT-LV, December zeros line up on all 135 zero rows, and on only 80 if the list is shifted by one. **So `customer_number_in_source` is a working key to a real account number.** GT-3A has 157 of each; its order was not tested. The largest customers (148, 115 and 90 million kWh) could also be recognised by size.
+- **`master_metered_accounts_units_and_usage.csv`:** 88 accounts have a unit count no other account has, 47 of them above 200 units. Matching unit counts to public property records could name the building.
+- **Two files already meant for git also need a change:**
+  - `large_customer_annual_kwh_bands_2016.csv` has bands with one, one and two customers, showing their exact kWh. Merge bands to at least five.
+  - `large_customer_demand_at_class_peak_2016.csv` has `max_kw`, one service point's demand. Drop the column.
+
+### What the synthesis may rely on
+
+- **May:** class billing determinants, transmission peak shares, the usage bands once merged, class peak kW, hourly shapes (not levels), and substation counts as shares.
+- **Must not:** `average_load_factor_by_rate_category_2014_2019.csv`; GT-LV April; the master-metered hourly level; substation counts as class totals; 79% as the share of flats.
+
+### Not reached
+
+DR1139-115 and DR1139-50 were not retried. The "not public" claims were not tested by new searches. The 59% statement (p. 1138), the forecast-miss percentages and the no-responsible-party counts were not re-opened.

@@ -1,6 +1,6 @@
 # DD2. Pepco's other DC dockets: second pass
 
-**Status: draft, unchecked.** Follow-up to lane D. Access date 2026-12-24 for every source. No fresh reviewer has read it.
+**Check status: passed with corrections.** Follow-up to lane D. Access date 2026-12-24 for every source.
 
 ## Answer in five lines
 
@@ -205,3 +205,62 @@ Accessed 2026-12-24. Use the download form above.
 | DR1176-35 | 193197 | 7fe992b1-5e3b-4dda-bc21-159fee4b2389.pdf |
 
 Also used: the annual market totals and billed sales in lanes B and D (`customers_sales_demand_monthly_2020_2026.csv`, `monthly_sales_actual_weather_corrected_2018_2023.csv`), and D-248787 as catalogued by lane D. 15 DCMR § 308: https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=15-3
+
+## Check
+
+**Verdict: passed with corrections.** Fresh reviewer, 2026-12-24. Scripts: `analysis/D-D2-check/`. The missing statute text was found, including its exception.
+
+### The aggregation rule: official text
+
+**Source:** D.C. Act 20-385, Sustainable DC Omnibus Amendment Act of 2014, section 102(b), enrolled original p. 4. D.C. Register Vol. 61, No. 33, 8 August 2014, notice N0049157: https://dcregs.dc.gov/Common/NoticeDetail.aspx?NoticeId=N0049157. It adds paragraph (3) to D.C. Official Code § 34-1507(a). Read from the scanned page:
+
+> "(3) Aggregated consumption data may be provided under the following circumstances:
+> "(A) When at least 5 customer accounts are being aggregated;
+> "(B) When no single customer account represents more than 80% of the total aggregated energy consumption; and
+> "(C) When no individual customer-identifying information is included, unless:
+> "(i) The customer-identifying information is supplied by the person requesting the consumption data; and
+> "(ii) The person requesting the consumption data owns the building for which the consumption data is requested."
+
+- **The exception is narrow.** It relaxes only (C), and only for a building owner who supplies the identifying information. It does not relax the 5-account or 80% tests.
+- **The tests count customer accounts.** Pepco's recital says "customer" in (B) and leaves out the exception. Quote the Act, not the recital.
+- **Paragraph (2), same Act (p. 3):** the restriction does not apply to "(A) Lawful disclosures for bill collection or credit rating reporting purposes; or (B) Lawful disclosures to a building owner about the energy consumption of a non-residential tenant of the building."
+- **A building owner has a separate route.** Section 101(b), adding § 8-1774.07(f), requires monthly whole-building totals on the owner's authorisation, with at least 5 accounts and none above 80% "other than an account registered to the building owner making the request".
+- **Limit:** this is the text as enacted in 2014. Later amendments were not checked, because the Code site is blocked. Commission Order 22734 (November 2025) still cites § 34-1507(a)(3) as the aggregation provision. Counsel should confirm the current text.
+- 15 DCMR § 308 sets no threshold: confirmed from the rule text.
+
+### Tables re-read against the source
+
+| Table | Values compared | Errors |
+|---|---|---|
+| `dlc_events_2013_2022` | 20 of 20 events, all columns; total 436.94 MW | 0 |
+| `dlc_by_feeder_2021` | 350 of 350; 25,142 participants, 24,912.19 kW | 0 |
+| `dlc_premises_by_feeder_2018` | 344 of 346 in the scan's text; total 25,374 | 0 (the 2 are the "so" readings or similar) |
+| `energy_by_building_type_2021` | all non-residential values, homes and kWh per home | 0. The six residential GWh are not in the text in that form; not resolved |
+| Loss factors, 2022 monthly MWh, on-peak share, efficiency forecast, retrofit tables | all values searched | 0 |
+| `ev_charging_by_start_hour` | 2026 H1 energy labels read against the chart | 0 on labels |
+
+Not re-read: `dlc_by_substation_2016_2018` beyond its totals, `dlc_participants_and_capacity_annual`, `ev_whole_house_rate_enrolment`, `interconnected_solar_by_quadrant` (its sums match the findings). The electrification study, the feeder join and the 0.97 correlation were not re-tested.
+
+### Inferences
+
+| Claim | Holds? |
+|---|---|
+| Dual billing explains 9.1 against 10.1 TWh | **Partly.** The 2011 answer is quoted correctly (DR1087-81 p. 60). It says "primary difference" and gives no quantity. No current source found confirms it. Medium confidence is right |
+| The billed figure is the complete one | **Yes.** EIA-861, bundled plus delivery, gives 9,771, 10,069, 10,227 and 10,238 GWh for 2020, 2021, 2022 and 2025, against billed 9,860, 10,159, 10,186 and about 10,213 |
+| Load control kW is assumed, not measured | **Yes.** Pepco's words, p. 367 of the PDF; table on p. 368. Test events are excluded |
+| Charging data are not hourly load | **Yes.** The charts are headed "by start hour" |
+
+### Problems
+
+| Item | What is wrong | Severity |
+|---|---|---|
+| "There is an exception we have not seen" | Now found, above | Closes a gap |
+| Volta in 2026 H1 (29,245 kWh in the table) | The chart shows Volta, but the report says no Volta data could be collected for either quarter (p. 9). The source contradicts itself; label the split unreliable | Minor |
+| Charging as evidence for DC in general | The report lists only about 13 fast chargers, and Tesla is about 70% of 2026 H1 energy. This is a small programme sample, not DC charging | Limits use |
+| `dlc_by_feeder_2021` kW per participant | Ranges from 0.008 to 142 kW. Tenth Street 15207W shows 142.26 kW for one participant. The source prints it so | Do not use kW by feeder |
+| 72 and 68 feeder rows below five participants | Counts, not energy, so the statute's test is not directly met or failed. Suppress in the product | Care |
+
+### What the synthesis may rely on
+
+- **May:** the statute text above, device counts by feeder, the event list, loss factors, building-type energy (as a consultant's split), and total public charging by start hour.
+- **Must not:** load control kW as performance or by feeder; the charging network split; bus charging kWh; the two charging periods the source does not date, as dated series.
