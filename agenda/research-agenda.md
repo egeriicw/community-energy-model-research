@@ -138,3 +138,4 @@ Raised by red team 3. The recommendation's own decision table (`synthesis/recomm
 |---|---|
 | 2026-12-24 | Pepco DC public data survey (series D) approved: annual reports, all filings of the last 2–3 years, the MEDSIS back files; combine into one account of what is public. |
 | 2026-12-24 | Time limit lifted: work continues without stopping for approvals until at least 6 am Eastern on 2026-12-24, ending in one report to the principal. |
+| 2026-12-24 | Repository history left as it is: earlier commits that hold map-derived atlas tables and single permit addresses are not erased. Pepco map reuse terms remain unread. |
