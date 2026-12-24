@@ -1,0 +1,12 @@
+period,class,kwh_per_customer_sample_meters,kwh_per_customer_all_smart_meters,average_customers,pdf_page,source_id
+Jul 2015-Jun 2016,GS Non Demand,16127,17880,15797,212,B2-23
+Jul 2015-Jun 2016,"GT under 500 kW, not space heating",595530,607732,571,212,B2-23
+Jul 2015-Jun 2016,"GT under 500 kW, space heating",591957,593764,508,212,B2-23
+Jul 2015-Jun 2016,Residential time-metered,40429,41841,346,212,B2-23
+Jul 2015-Jun 2016,GS Demand,117523,119067,4673,212,B2-23
+Jul 2015-Jun 2016,MMA (buildings),266190,231091,858,212,B2-23
+Jul 2015-Jun 2016,MMA all-electric (buildings),455975,231091,11,212,B2-23
+Jul 2015-Jun 2016,RAD,7881,7909,13758,212,B2-23
+Jul 2015-Jun 2016,RAD all-electric,10438,7955,5942,212,B2-23
+Jul 2015-Jun 2016,Residential,7858,7909,165562,212,B2-23
+Jul 2015-Jun 2016,Residential all-electric,7663,7955,59065,212,B2-23

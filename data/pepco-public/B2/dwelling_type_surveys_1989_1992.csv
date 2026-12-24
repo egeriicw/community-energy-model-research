@@ -1,0 +1,13 @@
+year,type_of_home,weighted_homes,total_homes,respondents,source_id
+1989,detached house,43998,188002,2132,B2-09
+1989,townhouse or duplex,73226,188002,2132,B2-09
+1989,apartment or condominium,68753,188002,2132,B2-09
+1989,other,2025,188002,2132,B2-09
+1990,detached house,45391,190944,2149,B2-09
+1990,townhouse or duplex,71696,190944,2149,B2-09
+1990,apartment or condominium,73329,190944,2149,B2-09
+1990,other,528,190944,2149,B2-09
+1992,detached house,45663,192629,1863,B2-09
+1992,townhouse or duplex,68646,192629,1863,B2-09
+1992,apartment or condominium,76584,192629,1863,B2-09
+1992,other,1736,192629,1863,B2-09

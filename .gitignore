@@ -1,3 +1,6 @@
 # Raw extracts of Pepco map services: reuse terms unread; regenerate with analysis/D-C scripts
 data/pepco-public/C/map-derived/
 data/pepco-public/E/customers_by_zip_from_outage_map.csv
+# Customer-level rows (one row per account), even though from public filings: repo rule is no customer-level utility data
+data/pepco-public/B2/large_customer_monthly_kwh_2016.csv
+data/pepco-public/B2/master_metered_accounts_units_and_usage.csv

@@ -1,0 +1,61 @@
+year,month,rate_schedule,contracts,pdf_page,source_id
+2015,4,Residential R incl RAD,186157,39,B2-12
+2015,5,Residential R incl RAD,186595,39,B2-12
+2015,6,Residential R incl RAD,186946,39,B2-12
+2015,7,Residential R incl RAD,187169,39,B2-12
+2015,8,Residential R incl RAD,187368,39,B2-12
+2015,9,Residential R incl RAD,187704,39,B2-12
+2015,10,Residential R incl RAD,188137,39,B2-12
+2015,11,Residential R incl RAD,188356,39,B2-12
+2015,12,Residential R incl RAD,188176,39,B2-12
+2016,1,Residential R incl RAD,188625,39,B2-12
+2016,2,Residential R incl RAD,189252,39,B2-12
+2016,3,Residential R incl RAD,189200,39,B2-12
+2015,4,Residential all-electric AE incl RAD-AE,65346,39,B2-12
+2015,5,Residential all-electric AE incl RAD-AE,65706,39,B2-12
+2015,6,Residential all-electric AE incl RAD-AE,66114,39,B2-12
+2015,7,Residential all-electric AE incl RAD-AE,66400,39,B2-12
+2015,8,Residential all-electric AE incl RAD-AE,66800,39,B2-12
+2015,9,Residential all-electric AE incl RAD-AE,66894,39,B2-12
+2015,10,Residential all-electric AE incl RAD-AE,66988,39,B2-12
+2015,11,Residential all-electric AE incl RAD-AE,67007,39,B2-12
+2015,12,Residential all-electric AE incl RAD-AE,67098,39,B2-12
+2016,1,Residential all-electric AE incl RAD-AE,67320,39,B2-12
+2016,2,Residential all-electric AE incl RAD-AE,67422,39,B2-12
+2016,3,Residential all-electric AE incl RAD-AE,67349,39,B2-12
+2015,4,Master-metered apartments MMA-R,1005,39,B2-12
+2015,5,Master-metered apartments MMA-R,1007,39,B2-12
+2015,6,Master-metered apartments MMA-R,1005,39,B2-12
+2015,7,Master-metered apartments MMA-R,1006,39,B2-12
+2015,8,Master-metered apartments MMA-R,1008,39,B2-12
+2015,9,Master-metered apartments MMA-R,1005,39,B2-12
+2015,10,Master-metered apartments MMA-R,1007,39,B2-12
+2015,11,Master-metered apartments MMA-R,1006,39,B2-12
+2015,12,Master-metered apartments MMA-R,1006,39,B2-12
+2016,1,Master-metered apartments MMA-R,1006,39,B2-12
+2016,2,Master-metered apartments MMA-R,1005,39,B2-12
+2016,3,Master-metered apartments MMA-R,1006,39,B2-12
+2015,4,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,5,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,6,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,7,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,8,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,9,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,10,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,11,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,12,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2016,1,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2016,2,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2016,3,Master-metered apartments all-electric MMA-AE,12,39,B2-12
+2015,4,Residential time-metered RTM,405,39,B2-12
+2015,5,Residential time-metered RTM,407,39,B2-12
+2015,6,Residential time-metered RTM,406,39,B2-12
+2015,7,Residential time-metered RTM,407,39,B2-12
+2015,8,Residential time-metered RTM,408,39,B2-12
+2015,9,Residential time-metered RTM,409,39,B2-12
+2015,10,Residential time-metered RTM,409,39,B2-12
+2015,11,Residential time-metered RTM,408,39,B2-12
+2015,12,Residential time-metered RTM,408,39,B2-12
+2016,1,Residential time-metered RTM,408,39,B2-12
+2016,2,Residential time-metered RTM,409,39,B2-12
+2016,3,Residential time-metered RTM,408,39,B2-12

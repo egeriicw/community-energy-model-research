@@ -1,0 +1,332 @@
+year,topic,group,answer,percent,respondents_to_question,pdf_page,source_id
+2015,type of home,Total,apartment,79,2005,1743,B2-08
+2015,type of home,Total,townhouse,12,2005,1743,B2-08
+2015,type of home,Total,single-family,6,2005,1743,B2-08
+2015,type of home,Total,semi-detached,2,2005,1743,B2-08
+2015,type of home,Total,other,1,2005,1743,B2-08
+2015,type of home,Age 18-34,apartment,88,2005,1743,B2-08
+2015,type of home,Age 18-34,townhouse,8,2005,1743,B2-08
+2015,type of home,Age 18-34,single-family,3,2005,1743,B2-08
+2015,type of home,Age 18-34,semi-detached,0,2005,1743,B2-08
+2015,type of home,Age 18-34,other,1,2005,1743,B2-08
+2015,type of home,Age 35-54,apartment,79,2005,1743,B2-08
+2015,type of home,Age 35-54,townhouse,12,2005,1743,B2-08
+2015,type of home,Age 35-54,single-family,5,2005,1743,B2-08
+2015,type of home,Age 35-54,semi-detached,3,2005,1743,B2-08
+2015,type of home,Age 35-54,other,1,2005,1743,B2-08
+2015,type of home,Age 55+,apartment,70,2005,1743,B2-08
+2015,type of home,Age 55+,townhouse,15,2005,1743,B2-08
+2015,type of home,Age 55+,single-family,10,2005,1743,B2-08
+2015,type of home,Age 55+,semi-detached,2,2005,1743,B2-08
+2015,type of home,Age 55+,other,2,2005,1743,B2-08
+2015,type of home,Income under $50K,apartment,86,2005,1743,B2-08
+2015,type of home,Income under $50K,townhouse,5,2005,1743,B2-08
+2015,type of home,Income under $50K,single-family,5,2005,1743,B2-08
+2015,type of home,Income under $50K,semi-detached,2,2005,1743,B2-08
+2015,type of home,Income under $50K,other,2,2005,1743,B2-08
+2015,type of home,Income $50-100K,apartment,77,2005,1743,B2-08
+2015,type of home,Income $50-100K,townhouse,16,2005,1743,B2-08
+2015,type of home,Income $50-100K,single-family,4,2005,1743,B2-08
+2015,type of home,Income $50-100K,semi-detached,2,2005,1743,B2-08
+2015,type of home,Income $50-100K,other,1,2005,1743,B2-08
+2015,type of home,Income $100-150K,apartment,83,2005,1743,B2-08
+2015,type of home,Income $100-150K,townhouse,11,2005,1743,B2-08
+2015,type of home,Income $100-150K,single-family,3,2005,1743,B2-08
+2015,type of home,Income $100-150K,semi-detached,2,2005,1743,B2-08
+2015,type of home,Income $100-150K,other,1,2005,1743,B2-08
+2015,type of home,Income $150K+,apartment,64,2005,1743,B2-08
+2015,type of home,Income $150K+,townhouse,20,2005,1743,B2-08
+2015,type of home,Income $150K+,single-family,13,2005,1743,B2-08
+2015,type of home,Income $150K+,semi-detached,3,2005,1743,B2-08
+2015,type of home,Income $150K+,other,0,2005,1743,B2-08
+2015,own or rent,Total,own,44,1995,1744,B2-08
+2015,own or rent,Total,rent,55,1995,1744,B2-08
+2015,own or rent,Total,other,1,1995,1744,B2-08
+2015,own or rent,Income under $50K,own,17,1995,1744,B2-08
+2015,own or rent,Income under $50K,rent,81,1995,1744,B2-08
+2015,own or rent,Income under $50K,other,1,1995,1744,B2-08
+2015,own or rent,Income $50-100K,own,51,1995,1744,B2-08
+2015,own or rent,Income $50-100K,rent,48,1995,1744,B2-08
+2015,own or rent,Income $50-100K,other,-,1995,1744,B2-08
+2015,own or rent,Income $100-150K,own,59,1995,1744,B2-08
+2015,own or rent,Income $100-150K,rent,41,1995,1744,B2-08
+2015,own or rent,Income $100-150K,other,-,1995,1744,B2-08
+2015,own or rent,Income $150K+,own,76,1995,1744,B2-08
+2015,own or rent,Income $150K+,rent,24,1995,1744,B2-08
+2015,own or rent,Income $150K+,other,-,1995,1744,B2-08
+2015,own or rent,Age 18-34,own,26,1995,1744,B2-08
+2015,own or rent,Age 18-34,rent,73,1995,1744,B2-08
+2015,own or rent,Age 18-34,other,-,1995,1744,B2-08
+2015,own or rent,Age 35-54,own,53,1995,1744,B2-08
+2015,own or rent,Age 35-54,rent,46,1995,1744,B2-08
+2015,own or rent,Age 35-54,other,1,1995,1744,B2-08
+2015,own or rent,Age 55+,own,52,1995,1744,B2-08
+2015,own or rent,Age 55+,rent,47,1995,1744,B2-08
+2015,own or rent,Age 55+,other,1,1995,1744,B2-08
+2015,floor area,Total,"under 1,000 sq ft",46,1946,1745,B2-08
+2015,floor area,Total,"1,000-1,499",18,1946,1745,B2-08
+2015,floor area,Total,"1,500-1,999",6,1946,1745,B2-08
+2015,floor area,Total,"2,000-2,499",3,1946,1745,B2-08
+2015,floor area,Total,"2,500-2,999",3,1946,1745,B2-08
+2015,floor area,Total,"3,000+",4,1946,1745,B2-08
+2015,floor area,Total,not sure,20,1946,1745,B2-08
+2015,floor area,Ward 1,"under 1,000 sq ft",53,1946,1745,B2-08
+2015,floor area,Ward 1,"1,000-1,499",18,1946,1745,B2-08
+2015,floor area,Ward 1,"1,500-1,999",5,1946,1745,B2-08
+2015,floor area,Ward 1,"2,000-2,499",2,1946,1745,B2-08
+2015,floor area,Ward 1,"2,500-2,999",3,1946,1745,B2-08
+2015,floor area,Ward 1,"3,000+",3,1946,1745,B2-08
+2015,floor area,Ward 1,not sure,16,1946,1745,B2-08
+2015,floor area,Ward 2,"under 1,000 sq ft",54,1946,1745,B2-08
+2015,floor area,Ward 2,"1,000-1,499",19,1946,1745,B2-08
+2015,floor area,Ward 2,"1,500-1,999",6,1946,1745,B2-08
+2015,floor area,Ward 2,"2,000-2,499",2,1946,1745,B2-08
+2015,floor area,Ward 2,"2,500-2,999",1,1946,1745,B2-08
+2015,floor area,Ward 2,"3,000+",4,1946,1745,B2-08
+2015,floor area,Ward 2,not sure,13,1946,1745,B2-08
+2015,floor area,Ward 3,"under 1,000 sq ft",41,1946,1745,B2-08
+2015,floor area,Ward 3,"1,000-1,499",21,1946,1745,B2-08
+2015,floor area,Ward 3,"1,500-1,999",8,1946,1745,B2-08
+2015,floor area,Ward 3,"2,000-2,499",4,1946,1745,B2-08
+2015,floor area,Ward 3,"2,500-2,999",5,1946,1745,B2-08
+2015,floor area,Ward 3,"3,000+",6,1946,1745,B2-08
+2015,floor area,Ward 3,not sure,14,1946,1745,B2-08
+2015,floor area,Ward 4,"under 1,000 sq ft",34,1946,1745,B2-08
+2015,floor area,Ward 4,"1,000-1,499",17,1946,1745,B2-08
+2015,floor area,Ward 4,"1,500-1,999",13,1946,1745,B2-08
+2015,floor area,Ward 4,"2,000-2,499",2,1946,1745,B2-08
+2015,floor area,Ward 4,"2,500-2,999",2,1946,1745,B2-08
+2015,floor area,Ward 4,"3,000+",7,1946,1745,B2-08
+2015,floor area,Ward 4,not sure,26,1946,1745,B2-08
+2015,floor area,Ward 5,"under 1,000 sq ft",49,1946,1745,B2-08
+2015,floor area,Ward 5,"1,000-1,499",15,1946,1745,B2-08
+2015,floor area,Ward 5,"1,500-1,999",3,1946,1745,B2-08
+2015,floor area,Ward 5,"2,000-2,499",3,1946,1745,B2-08
+2015,floor area,Ward 5,"2,500-2,999",2,1946,1745,B2-08
+2015,floor area,Ward 5,"3,000+",3,1946,1745,B2-08
+2015,floor area,Ward 5,not sure,25,1946,1745,B2-08
+2015,floor area,Ward 6,"under 1,000 sq ft",35,1946,1745,B2-08
+2015,floor area,Ward 6,"1,000-1,499",27,1946,1745,B2-08
+2015,floor area,Ward 6,"1,500-1,999",5,1946,1745,B2-08
+2015,floor area,Ward 6,"2,000-2,499",5,1946,1745,B2-08
+2015,floor area,Ward 6,"2,500-2,999",6,1946,1745,B2-08
+2015,floor area,Ward 6,"3,000+",2,1946,1745,B2-08
+2015,floor area,Ward 6,not sure,21,1946,1745,B2-08
+2015,floor area,Ward 7,"under 1,000 sq ft",38,1946,1745,B2-08
+2015,floor area,Ward 7,"1,000-1,499",16,1946,1745,B2-08
+2015,floor area,Ward 7,"1,500-1,999",3,1946,1745,B2-08
+2015,floor area,Ward 7,"2,000-2,499",5,1946,1745,B2-08
+2015,floor area,Ward 7,"2,500-2,999",1,1946,1745,B2-08
+2015,floor area,Ward 7,"3,000+",4,1946,1745,B2-08
+2015,floor area,Ward 7,not sure,33,1946,1745,B2-08
+2015,floor area,Ward 8,"under 1,000 sq ft",37,1946,1745,B2-08
+2015,floor area,Ward 8,"1,000-1,499",14,1946,1745,B2-08
+2015,floor area,Ward 8,"1,500-1,999",7,1946,1745,B2-08
+2015,floor area,Ward 8,"2,000-2,499",4,1946,1745,B2-08
+2015,floor area,Ward 8,"2,500-2,999",3,1946,1745,B2-08
+2015,floor area,Ward 8,"3,000+",2,1946,1745,B2-08
+2015,floor area,Ward 8,not sure,34,1946,1745,B2-08
+2015,year built,Total,before 1930,24,2005,1746,B2-08
+2015,year built,Total,1930-59,11,2005,1746,B2-08
+2015,year built,Total,1960-69,5,2005,1746,B2-08
+2015,year built,Total,1970-79,6,2005,1746,B2-08
+2015,year built,Total,1980-89,13,2005,1746,B2-08
+2015,year built,Total,1990-99,8,2005,1746,B2-08
+2015,year built,Total,2000-09,6,2005,1746,B2-08
+2015,year built,Total,2010+,0,2005,1746,B2-08
+2015,year built,Total,not sure,27,2005,1746,B2-08
+2015,year built,Own,before 1930,36,2005,1746,B2-08
+2015,year built,Own,1930-59,11,2005,1746,B2-08
+2015,year built,Own,1960-69,3,2005,1746,B2-08
+2015,year built,Own,1970-79,5,2005,1746,B2-08
+2015,year built,Own,1980-89,21,2005,1746,B2-08
+2015,year built,Own,1990-99,12,2005,1746,B2-08
+2015,year built,Own,2000-09,9,2005,1746,B2-08
+2015,year built,Own,2010+,0,2005,1746,B2-08
+2015,year built,Own,not sure,4,2005,1746,B2-08
+2015,year built,Rent,before 1930,14,2005,1746,B2-08
+2015,year built,Rent,1930-59,12,2005,1746,B2-08
+2015,year built,Rent,1960-69,6,2005,1746,B2-08
+2015,year built,Rent,1970-79,7,2005,1746,B2-08
+2015,year built,Rent,1980-89,6,2005,1746,B2-08
+2015,year built,Rent,1990-99,5,2005,1746,B2-08
+2015,year built,Rent,2000-09,4,2005,1746,B2-08
+2015,year built,Rent,2010+,0,2005,1746,B2-08
+2015,year built,Rent,not sure,46,2005,1746,B2-08
+2015,year built,Income under $50K,before 1930,8,2005,1746,B2-08
+2015,year built,Income under $50K,1930-59,13,2005,1746,B2-08
+2015,year built,Income under $50K,1960-69,6,2005,1746,B2-08
+2015,year built,Income under $50K,1970-79,9,2005,1746,B2-08
+2015,year built,Income under $50K,1980-89,6,2005,1746,B2-08
+2015,year built,Income under $50K,1990-99,5,2005,1746,B2-08
+2015,year built,Income under $50K,2000-09,5,2005,1746,B2-08
+2015,year built,Income under $50K,2010+,0,2005,1746,B2-08
+2015,year built,Income under $50K,not sure,49,2005,1746,B2-08
+2015,year built,Income $50-100K,before 1930,30,2005,1746,B2-08
+2015,year built,Income $50-100K,1930-59,13,2005,1746,B2-08
+2015,year built,Income $50-100K,1960-69,7,2005,1746,B2-08
+2015,year built,Income $50-100K,1970-79,3,2005,1746,B2-08
+2015,year built,Income $50-100K,1980-89,13,2005,1746,B2-08
+2015,year built,Income $50-100K,1990-99,10,2005,1746,B2-08
+2015,year built,Income $50-100K,2000-09,6,2005,1746,B2-08
+2015,year built,Income $50-100K,2010+,-,2005,1746,B2-08
+2015,year built,Income $50-100K,not sure,18,2005,1746,B2-08
+2015,year built,Income $100-150K,before 1930,39,2005,1746,B2-08
+2015,year built,Income $100-150K,1930-59,8,2005,1746,B2-08
+2015,year built,Income $100-150K,1960-69,3,2005,1746,B2-08
+2015,year built,Income $100-150K,1970-79,4,2005,1746,B2-08
+2015,year built,Income $100-150K,1980-89,21,2005,1746,B2-08
+2015,year built,Income $100-150K,1990-99,6,2005,1746,B2-08
+2015,year built,Income $100-150K,2000-09,4,2005,1746,B2-08
+2015,year built,Income $100-150K,2010+,1,2005,1746,B2-08
+2015,year built,Income $100-150K,not sure,13,2005,1746,B2-08
+2015,year built,Income $150K+,before 1930,38,2005,1746,B2-08
+2015,year built,Income $150K+,1930-59,9,2005,1746,B2-08
+2015,year built,Income $150K+,1960-69,1,2005,1746,B2-08
+2015,year built,Income $150K+,1970-79,4,2005,1746,B2-08
+2015,year built,Income $150K+,1980-89,20,2005,1746,B2-08
+2015,year built,Income $150K+,1990-99,11,2005,1746,B2-08
+2015,year built,Income $150K+,2000-09,10,2005,1746,B2-08
+2015,year built,Income $150K+,2010+,0,2005,1746,B2-08
+2015,year built,Income $150K+,not sure,8,2005,1746,B2-08
+2015,air conditioning (more than one answer possible),Total,central air conditioning,29,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Total,heat pump,47,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Total,room unit,19,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Total,none,3,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Total,no response,2,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Service,central air conditioning,30,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Service,heat pump,51,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Service,room unit,20,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Service,none,3,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Service,no response,2,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Aid Discount,central air conditioning,39,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Aid Discount,heat pump,40,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Aid Discount,room unit,23,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Aid Discount,none,4,2034,1749,B2-08
+2015,air conditioning (more than one answer possible),Residential Aid Discount,no response,3,2034,1749,B2-08
+2015,main heating,Total,heat pump,28,1965,1753,B2-08
+2015,main heating,Total,natural gas furnace,20,1965,1753,B2-08
+2015,main heating,Total,electric wall or baseboard,14,1965,1753,B2-08
+2015,main heating,Total,electric furnace,14,1965,1753,B2-08
+2015,main heating,Total,portable heater,1,1965,1753,B2-08
+2015,main heating,Total,oil,1,1965,1753,B2-08
+2015,main heating,Total,geothermal,1,1965,1753,B2-08
+2015,main heating,Total,kerosene or gas space heater,<1,1965,1753,B2-08
+2015,main heating,Total,not sure,21,1965,1753,B2-08
+2015,main heating,Income under $50K,heat pump,14,1965,1753,B2-08
+2015,main heating,Income under $50K,natural gas furnace,16,1965,1753,B2-08
+2015,main heating,Income under $50K,electric wall or baseboard,24,1965,1753,B2-08
+2015,main heating,Income under $50K,electric furnace,16,1965,1753,B2-08
+2015,main heating,Income under $50K,portable heater,1,1965,1753,B2-08
+2015,main heating,Income under $50K,oil,1,1965,1753,B2-08
+2015,main heating,Income under $50K,geothermal,1,1965,1753,B2-08
+2015,main heating,Income under $50K,kerosene or gas space heater,0,1965,1753,B2-08
+2015,main heating,Income under $50K,not sure,28,1965,1753,B2-08
+2015,main heating,Income $50-100K,heat pump,31,1965,1753,B2-08
+2015,main heating,Income $50-100K,natural gas furnace,21,1965,1753,B2-08
+2015,main heating,Income $50-100K,electric wall or baseboard,11,1965,1753,B2-08
+2015,main heating,Income $50-100K,electric furnace,14,1965,1753,B2-08
+2015,main heating,Income $50-100K,portable heater,1,1965,1753,B2-08
+2015,main heating,Income $50-100K,oil,1,1965,1753,B2-08
+2015,main heating,Income $50-100K,geothermal,1,1965,1753,B2-08
+2015,main heating,Income $50-100K,kerosene or gas space heater,0,1965,1753,B2-08
+2015,main heating,Income $50-100K,not sure,21,1965,1753,B2-08
+2015,main heating,Income $100-150K,heat pump,44,1965,1753,B2-08
+2015,main heating,Income $100-150K,natural gas furnace,15,1965,1753,B2-08
+2015,main heating,Income $100-150K,electric wall or baseboard,6,1965,1753,B2-08
+2015,main heating,Income $100-150K,electric furnace,14,1965,1753,B2-08
+2015,main heating,Income $100-150K,portable heater,1,1965,1753,B2-08
+2015,main heating,Income $100-150K,oil,1,1965,1753,B2-08
+2015,main heating,Income $100-150K,geothermal,0,1965,1753,B2-08
+2015,main heating,Income $100-150K,kerosene or gas space heater,-,1965,1753,B2-08
+2015,main heating,Income $100-150K,not sure,19,1965,1753,B2-08
+2015,main heating,Income $150K+,heat pump,37,1965,1753,B2-08
+2015,main heating,Income $150K+,natural gas furnace,33,1965,1753,B2-08
+2015,main heating,Income $150K+,electric wall or baseboard,5,1965,1753,B2-08
+2015,main heating,Income $150K+,electric furnace,12,1965,1753,B2-08
+2015,main heating,Income $150K+,portable heater,0,1965,1753,B2-08
+2015,main heating,Income $150K+,oil,1,1965,1753,B2-08
+2015,main heating,Income $150K+,geothermal,-,1965,1753,B2-08
+2015,main heating,Income $150K+,kerosene or gas space heater,-,1965,1753,B2-08
+2015,main heating,Income $150K+,not sure,11,1965,1753,B2-08
+2015,household income,Total,under $20K,19,2034,1787,B2-08
+2015,household income,Total,$20-35K,8,2034,1787,B2-08
+2015,household income,Total,$35-50K,9,2034,1787,B2-08
+2015,household income,Total,$50-75K,13,2034,1787,B2-08
+2015,household income,Total,$75-100K,10,2034,1787,B2-08
+2015,household income,Total,$100-150K,13,2034,1787,B2-08
+2015,household income,Total,$150-200K,7,2034,1787,B2-08
+2015,household income,Total,$200K+,11,2034,1787,B2-08
+2015,household income,Total,no response,10,2034,1787,B2-08
+2015,household income,Ward 1,under $20K,15,2034,1787,B2-08
+2015,household income,Ward 1,$20-35K,4,2034,1787,B2-08
+2015,household income,Ward 1,$35-50K,6,2034,1787,B2-08
+2015,household income,Ward 1,$50-75K,16,2034,1787,B2-08
+2015,household income,Ward 1,$75-100K,12,2034,1787,B2-08
+2015,household income,Ward 1,$100-150K,18,2034,1787,B2-08
+2015,household income,Ward 1,$150-200K,8,2034,1787,B2-08
+2015,household income,Ward 1,$200K+,11,2034,1787,B2-08
+2015,household income,Ward 1,no response,8,2034,1787,B2-08
+2015,household income,Ward 2,under $20K,13,2034,1787,B2-08
+2015,household income,Ward 2,$20-35K,9,2034,1787,B2-08
+2015,household income,Ward 2,$35-50K,9,2034,1787,B2-08
+2015,household income,Ward 2,$50-75K,15,2034,1787,B2-08
+2015,household income,Ward 2,$75-100K,9,2034,1787,B2-08
+2015,household income,Ward 2,$100-150K,17,2034,1787,B2-08
+2015,household income,Ward 2,$150-200K,8,2034,1787,B2-08
+2015,household income,Ward 2,$200K+,10,2034,1787,B2-08
+2015,household income,Ward 2,no response,11,2034,1787,B2-08
+2015,household income,Ward 3,under $20K,14,2034,1787,B2-08
+2015,household income,Ward 3,$20-35K,4,2034,1787,B2-08
+2015,household income,Ward 3,$35-50K,11,2034,1787,B2-08
+2015,household income,Ward 3,$50-75K,9,2034,1787,B2-08
+2015,household income,Ward 3,$75-100K,9,2034,1787,B2-08
+2015,household income,Ward 3,$100-150K,13,2034,1787,B2-08
+2015,household income,Ward 3,$150-200K,11,2034,1787,B2-08
+2015,household income,Ward 3,$200K+,15,2034,1787,B2-08
+2015,household income,Ward 3,no response,14,2034,1787,B2-08
+2015,household income,Ward 4,under $20K,22,2034,1787,B2-08
+2015,household income,Ward 4,$20-35K,12,2034,1787,B2-08
+2015,household income,Ward 4,$35-50K,11,2034,1787,B2-08
+2015,household income,Ward 4,$50-75K,15,2034,1787,B2-08
+2015,household income,Ward 4,$75-100K,3,2034,1787,B2-08
+2015,household income,Ward 4,$100-150K,9,2034,1787,B2-08
+2015,household income,Ward 4,$150-200K,8,2034,1787,B2-08
+2015,household income,Ward 4,$200K+,9,2034,1787,B2-08
+2015,household income,Ward 4,no response,11,2034,1787,B2-08
+2015,household income,Ward 5,under $20K,25,2034,1787,B2-08
+2015,household income,Ward 5,$20-35K,7,2034,1787,B2-08
+2015,household income,Ward 5,$35-50K,11,2034,1787,B2-08
+2015,household income,Ward 5,$50-75K,12,2034,1787,B2-08
+2015,household income,Ward 5,$75-100K,10,2034,1787,B2-08
+2015,household income,Ward 5,$100-150K,12,2034,1787,B2-08
+2015,household income,Ward 5,$150-200K,7,2034,1787,B2-08
+2015,household income,Ward 5,$200K+,9,2034,1787,B2-08
+2015,household income,Ward 5,no response,7,2034,1787,B2-08
+2015,household income,Ward 6,under $20K,7,2034,1787,B2-08
+2015,household income,Ward 6,$20-35K,6,2034,1787,B2-08
+2015,household income,Ward 6,$35-50K,5,2034,1787,B2-08
+2015,household income,Ward 6,$50-75K,19,2034,1787,B2-08
+2015,household income,Ward 6,$75-100K,10,2034,1787,B2-08
+2015,household income,Ward 6,$100-150K,16,2034,1787,B2-08
+2015,household income,Ward 6,$150-200K,10,2034,1787,B2-08
+2015,household income,Ward 6,$200K+,19,2034,1787,B2-08
+2015,household income,Ward 6,no response,8,2034,1787,B2-08
+2015,household income,Ward 7,under $20K,35,2034,1787,B2-08
+2015,household income,Ward 7,$20-35K,10,2034,1787,B2-08
+2015,household income,Ward 7,$35-50K,13,2034,1787,B2-08
+2015,household income,Ward 7,$50-75K,9,2034,1787,B2-08
+2015,household income,Ward 7,$75-100K,10,2034,1787,B2-08
+2015,household income,Ward 7,$100-150K,3,2034,1787,B2-08
+2015,household income,Ward 7,$150-200K,1,2034,1787,B2-08
+2015,household income,Ward 7,$200K+,7,2034,1787,B2-08
+2015,household income,Ward 7,no response,12,2034,1787,B2-08
+2015,household income,Ward 8,under $20K,30,2034,1787,B2-08
+2015,household income,Ward 8,$20-35K,14,2034,1787,B2-08
+2015,household income,Ward 8,$35-50K,11,2034,1787,B2-08
+2015,household income,Ward 8,$50-75K,12,2034,1787,B2-08
+2015,household income,Ward 8,$75-100K,10,2034,1787,B2-08
+2015,household income,Ward 8,$100-150K,7,2034,1787,B2-08
+2015,household income,Ward 8,$150-200K,2,2034,1787,B2-08
+2015,household income,Ward 8,$200K+,6,2034,1787,B2-08
+2015,household income,Ward 8,no response,8,2034,1787,B2-08

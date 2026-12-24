@@ -1,0 +1,17 @@
+field,all_rows,dc_active_or_probable,active,on_map,pct_of_772,pct_of_827
+substation_no,884,770,762,670,99.7,93.1
+voltage_class,907,782,772,670,101.3,94.6
+network_or_radial,670,670,670,670,86.8,81.0
+pct_underground,191,166,166,148,21.5,20.1
+customers_method,309,284,280,237,36.8,34.3
+customers,285,263,260,217,34.1,31.8
+map_forecast_2027_peak_mw,670,670,670,670,86.8,81.0
+map_solar_hosting_band,174,174,174,174,22.5,21.0
+map_solar_share_of_peak_band,602,602,602,602,78.0,72.8
+dlc_devices_2026q3,232,232,232,174,30.1,28.1
+saifi,386,374,369,314,48.4,45.2
+main_ward,809,767,759,670,99.4,92.7
+map_share_ward_1,670,670,670,670,86.8,81.0
+neighborhood,182,172,168,121,22.3,20.8
+street_block_example,159,147,146,117,19.0,17.8
+approx_lat,318,298,296,212,38.6,36.0

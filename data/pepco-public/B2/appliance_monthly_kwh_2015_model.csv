@@ -1,0 +1,169 @@
+year,month,end_use,kwh_per_household,pdf_page,source_id
+2015,1,space heating,563.7,1797,B2-08
+2015,2,space heating,602.1,1797,B2-08
+2015,3,space heating,389.3,1797,B2-08
+2015,4,space heating,108.8,1797,B2-08
+2015,5,space heating,10.8,1797,B2-08
+2015,6,space heating,4.2,1797,B2-08
+2015,7,space heating,0.0,1797,B2-08
+2015,8,space heating,0.0,1797,B2-08
+2015,9,space heating,0.0,1797,B2-08
+2015,10,space heating,125.8,1797,B2-08
+2015,11,space heating,218.8,1797,B2-08
+2015,12,space heating,275.5,1797,B2-08
+2015,1,air conditioning,0.0,1797,B2-08
+2015,2,air conditioning,0.0,1797,B2-08
+2015,3,air conditioning,0.0,1797,B2-08
+2015,4,air conditioning,14.6,1797,B2-08
+2015,5,air conditioning,228.8,1797,B2-08
+2015,6,air conditioning,349.3,1797,B2-08
+2015,7,air conditioning,454.9,1797,B2-08
+2015,8,air conditioning,390.6,1797,B2-08
+2015,9,air conditioning,257.0,1797,B2-08
+2015,10,air conditioning,7.3,1797,B2-08
+2015,11,air conditioning,4.6,1797,B2-08
+2015,12,air conditioning,0.9,1797,B2-08
+2015,1,electric water heating,115.9,1797,B2-08
+2015,2,electric water heating,116.0,1797,B2-08
+2015,3,electric water heating,94.6,1797,B2-08
+2015,4,electric water heating,60.9,1797,B2-08
+2015,5,electric water heating,50.7,1797,B2-08
+2015,6,electric water heating,48.0,1797,B2-08
+2015,7,electric water heating,49.4,1797,B2-08
+2015,8,electric water heating,49.6,1797,B2-08
+2015,9,electric water heating,48.0,1797,B2-08
+2015,10,electric water heating,64.6,1797,B2-08
+2015,11,electric water heating,74.1,1797,B2-08
+2015,12,electric water heating,80.9,1797,B2-08
+2015,1,refrigerator,55.2,1797,B2-08
+2015,2,refrigerator,49.9,1797,B2-08
+2015,3,refrigerator,54.8,1797,B2-08
+2015,4,refrigerator,53.4,1797,B2-08
+2015,5,refrigerator,55.2,1797,B2-08
+2015,6,refrigerator,53.1,1797,B2-08
+2015,7,refrigerator,55.3,1797,B2-08
+2015,8,refrigerator,55.4,1797,B2-08
+2015,9,refrigerator,53.6,1797,B2-08
+2015,10,refrigerator,55.3,1797,B2-08
+2015,11,refrigerator,53.3,1797,B2-08
+2015,12,refrigerator,55.1,1797,B2-08
+2015,1,separate freezer,11.1,1797,B2-08
+2015,2,separate freezer,9.9,1797,B2-08
+2015,3,separate freezer,10.9,1797,B2-08
+2015,4,separate freezer,10.7,1797,B2-08
+2015,5,separate freezer,11.1,1797,B2-08
+2015,6,separate freezer,10.8,1797,B2-08
+2015,7,separate freezer,11.1,1797,B2-08
+2015,8,separate freezer,11.1,1797,B2-08
+2015,9,separate freezer,10.8,1797,B2-08
+2015,10,separate freezer,11.0,1797,B2-08
+2015,11,separate freezer,10.7,1797,B2-08
+2015,12,separate freezer,11.0,1797,B2-08
+2015,1,toaster,39.4,1797,B2-08
+2015,2,toaster,35.6,1797,B2-08
+2015,3,toaster,39.1,1797,B2-08
+2015,4,toaster,38.1,1797,B2-08
+2015,5,toaster,39.5,1797,B2-08
+2015,6,toaster,38.1,1797,B2-08
+2015,7,toaster,39.5,1797,B2-08
+2015,8,toaster,39.5,1797,B2-08
+2015,9,toaster,38.2,1797,B2-08
+2015,10,toaster,39.4,1797,B2-08
+2015,11,toaster,37.9,1797,B2-08
+2015,12,toaster,39.3,1797,B2-08
+2015,1,microwave,3.8,1797,B2-08
+2015,2,microwave,3.5,1797,B2-08
+2015,3,microwave,3.8,1797,B2-08
+2015,4,microwave,3.7,1797,B2-08
+2015,5,microwave,3.8,1797,B2-08
+2015,6,microwave,3.7,1797,B2-08
+2015,7,microwave,3.8,1797,B2-08
+2015,8,microwave,3.9,1797,B2-08
+2015,9,microwave,3.7,1797,B2-08
+2015,10,microwave,3.8,1797,B2-08
+2015,11,microwave,3.7,1797,B2-08
+2015,12,microwave,3.8,1797,B2-08
+2015,1,vacuum cleaner,36.1,1797,B2-08
+2015,2,vacuum cleaner,32.7,1797,B2-08
+2015,3,vacuum cleaner,35.9,1797,B2-08
+2015,4,vacuum cleaner,35.0,1797,B2-08
+2015,5,vacuum cleaner,36.1,1797,B2-08
+2015,6,vacuum cleaner,34.6,1797,B2-08
+2015,7,vacuum cleaner,35.9,1797,B2-08
+2015,8,vacuum cleaner,36.2,1797,B2-08
+2015,9,vacuum cleaner,35.0,1797,B2-08
+2015,10,vacuum cleaner,36.1,1797,B2-08
+2015,11,vacuum cleaner,34.7,1797,B2-08
+2015,12,vacuum cleaner,36.0,1797,B2-08
+2015,1,washer and dryer,22.0,1797,B2-08
+2015,2,washer and dryer,19.9,1797,B2-08
+2015,3,washer and dryer,21.8,1797,B2-08
+2015,4,washer and dryer,21.3,1797,B2-08
+2015,5,washer and dryer,21.9,1797,B2-08
+2015,6,washer and dryer,21.2,1797,B2-08
+2015,7,washer and dryer,21.9,1797,B2-08
+2015,8,washer and dryer,22.0,1797,B2-08
+2015,9,washer and dryer,21.3,1797,B2-08
+2015,10,washer and dryer,22.0,1797,B2-08
+2015,11,washer and dryer,21.2,1797,B2-08
+2015,12,washer and dryer,21.9,1797,B2-08
+2015,1,cooking,3.8,1797,B2-08
+2015,2,cooking,3.4,1797,B2-08
+2015,3,cooking,3.7,1797,B2-08
+2015,4,cooking,3.7,1797,B2-08
+2015,5,cooking,3.8,1797,B2-08
+2015,6,cooking,3.6,1797,B2-08
+2015,7,cooking,3.8,1797,B2-08
+2015,8,cooking,3.8,1797,B2-08
+2015,9,cooking,3.7,1797,B2-08
+2015,10,cooking,3.8,1797,B2-08
+2015,11,cooking,3.7,1797,B2-08
+2015,12,cooking,3.8,1797,B2-08
+2015,1,television,25.4,1797,B2-08
+2015,2,television,23.0,1797,B2-08
+2015,3,television,25.2,1797,B2-08
+2015,4,television,24.5,1797,B2-08
+2015,5,television,25.3,1797,B2-08
+2015,6,television,24.4,1797,B2-08
+2015,7,television,25.4,1797,B2-08
+2015,8,television,25.4,1797,B2-08
+2015,9,television,24.6,1797,B2-08
+2015,10,television,25.4,1797,B2-08
+2015,11,television,24.5,1797,B2-08
+2015,12,television,25.3,1797,B2-08
+2015,1,incandescent lamps,43.5,1797,B2-08
+2015,2,incandescent lamps,39.3,1797,B2-08
+2015,3,incandescent lamps,43.2,1797,B2-08
+2015,4,incandescent lamps,42.1,1797,B2-08
+2015,5,incandescent lamps,43.5,1797,B2-08
+2015,6,incandescent lamps,42.0,1797,B2-08
+2015,7,incandescent lamps,43.7,1797,B2-08
+2015,8,incandescent lamps,43.7,1797,B2-08
+2015,9,incandescent lamps,42.4,1797,B2-08
+2015,10,incandescent lamps,43.6,1797,B2-08
+2015,11,incandescent lamps,42.1,1797,B2-08
+2015,12,incandescent lamps,43.4,1797,B2-08
+2015,1,other lamps,4.0,1797,B2-08
+2015,2,other lamps,3.7,1797,B2-08
+2015,3,other lamps,4.0,1797,B2-08
+2015,4,other lamps,3.9,1797,B2-08
+2015,5,other lamps,4.0,1797,B2-08
+2015,6,other lamps,3.9,1797,B2-08
+2015,7,other lamps,4.1,1797,B2-08
+2015,8,other lamps,4.1,1797,B2-08
+2015,9,other lamps,3.9,1797,B2-08
+2015,10,other lamps,4.0,1797,B2-08
+2015,11,other lamps,3.9,1797,B2-08
+2015,12,other lamps,4.0,1797,B2-08
+2015,1,household total,923.9,1797,B2-08
+2015,2,household total,938.8,1797,B2-08
+2015,3,household total,726.3,1797,B2-08
+2015,4,household total,420.7,1797,B2-08
+2015,5,household total,534.6,1797,B2-08
+2015,6,household total,636.7,1797,B2-08
+2015,7,household total,748.7,1797,B2-08
+2015,8,household total,685.2,1797,B2-08
+2015,9,household total,542.4,1797,B2-08
+2015,10,household total,442.1,1797,B2-08
+2015,11,household total,533.0,1797,B2-08
+2015,12,household total,600.7,1797,B2-08

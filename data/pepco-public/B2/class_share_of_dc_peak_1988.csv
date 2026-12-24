@@ -1,0 +1,10 @@
+peak_day,hour,class,percent_of_dc_peak,pdf_page,source_id
+1988-08-15,16:00,Residential,19.84,8,B2-17
+1988-08-15,16:00,Master-metered apartments,4.29,8,B2-17
+1988-08-15,16:00,Heat service,0.75,8,B2-17
+1988-08-15,16:00,GS non-demand,2.68,8,B2-17
+1988-08-15,16:00,General Service,9.7,8,B2-17
+1988-08-15,16:00,Medium GS time-of-use,16.19,8,B2-17
+1988-08-15,16:00,GS time-of-use,44.76,8,B2-17
+1988-08-15,16:00,Metro,1.7,8,B2-17
+1988-08-15,16:00,Street lights,0.09,8,B2-17
