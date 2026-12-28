@@ -1,0 +1,2493 @@
+{
+ "screen": {
+  "2018": {
+   "records": 1953,
+   "usable": 1644,
+   "usable_gwh": 4724.9787865,
+   "No data expected or filed (exempt, or no report received)": 123,
+   "Report incomplete (status)": 5,
+   "No floor area reported": 11,
+   "Any month of electricity missing or zero": 156,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 5,
+   "Gas intensity over 300 kBtu/sq ft": 2,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 4,
+   "Duplicate of another record": 0
+  },
+  "2019": {
+   "records": 2085,
+   "usable": 1803,
+   "usable_gwh": 4957.300955199999,
+   "No data expected or filed (exempt, or no report received)": 161,
+   "Report incomplete (status)": 5,
+   "No floor area reported": 45,
+   "Any month of electricity missing or zero": 63,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 4,
+   "Gas intensity over 300 kBtu/sq ft": 0,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 1,
+   "Duplicate of another record": 0
+  },
+  "2020": {
+   "records": 2105,
+   "usable": 1862,
+   "usable_gwh": 4370.932567100001,
+   "No data expected or filed (exempt, or no report received)": 138,
+   "Report incomplete (status)": 13,
+   "No floor area reported": 49,
+   "Any month of electricity missing or zero": 35,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 2,
+   "Gas intensity over 300 kBtu/sq ft": 0,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 3,
+   "Duplicate of another record": 0
+  },
+  "2021": {
+   "records": 3171,
+   "usable": 1863,
+   "usable_gwh": 4478.404830699999,
+   "No data expected or filed (exempt, or no report received)": 1156,
+   "Report incomplete (status)": 50,
+   "No floor area reported": 59,
+   "Any month of electricity missing or zero": 34,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 1,
+   "Gas intensity over 300 kBtu/sq ft": 0,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 5,
+   "Duplicate of another record": 0
+  },
+  "2022": {
+   "records": 3195,
+   "usable": 2594,
+   "usable_gwh": 4938.4383044,
+   "No data expected or filed (exempt, or no report received)": 360,
+   "Report incomplete (status)": 98,
+   "No floor area reported": 60,
+   "Any month of electricity missing or zero": 72,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 2,
+   "Gas intensity over 300 kBtu/sq ft": 2,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 4,
+   "Duplicate of another record": 0
+  },
+  "2023": {
+   "records": 3313,
+   "usable": 2515,
+   "usable_gwh": 4444.2857216,
+   "No data expected or filed (exempt, or no report received)": 398,
+   "Report incomplete (status)": 237,
+   "No floor area reported": 77,
+   "Any month of electricity missing or zero": 80,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 2,
+   "Gas intensity over 300 kBtu/sq ft": 0,
+   "Water, wastewater or utility plant, not a building": 3,
+   "Child of a parent record that is counted": 1,
+   "Duplicate of another record": 0
+  },
+  "2024": {
+   "records": 3207,
+   "usable": 2476,
+   "usable_gwh": 4470.2900069,
+   "No data expected or filed (exempt, or no report received)": 276,
+   "Report incomplete (status)": 336,
+   "No floor area reported": 70,
+   "Any month of electricity missing or zero": 39,
+   "Electricity intensity outside 1-400 kBtu/sq ft": 3,
+   "Gas intensity over 300 kBtu/sq ft": 1,
+   "Water, wastewater or utility plant, not a building": 2,
+   "Child of a parent record that is counted": 4,
+   "Duplicate of another record": 0
+  }
+ },
+ "screen_labels": [
+  "No data expected or filed (exempt, or no report received)",
+  "Report incomplete (status)",
+  "No floor area reported",
+  "Any month of electricity missing or zero",
+  "Electricity intensity outside 1-400 kBtu/sq ft",
+  "Gas intensity over 300 kBtu/sq ft",
+  "Water, wastewater or utility plant, not a building",
+  "Child of a parent record that is counted",
+  "Duplicate of another record"
+ ],
+ "usable_by_band": {
+  "2018": {
+   "50,000 and over": 1513,
+   "10,000-25,000": 70,
+   "25,000-50,000": 61
+  },
+  "2019": {
+   "50,000 and over": 1640,
+   "10,000-25,000": 90,
+   "25,000-50,000": 73
+  },
+  "2020": {
+   "50,000 and over": 1704,
+   "10,000-25,000": 87,
+   "25,000-50,000": 71
+  },
+  "2021": {
+   "50,000 and over": 1675,
+   "25,000-50,000": 100,
+   "10,000-25,000": 88
+  },
+  "2022": {
+   "50,000 and over": 1815,
+   "25,000-50,000": 678,
+   "10,000-25,000": 101
+  },
+  "2023": {
+   "50,000 and over": 1734,
+   "25,000-50,000": 685,
+   "10,000-25,000": 95,
+   "Under 10,000": 1
+  },
+  "2024": {
+   "50,000 and over": 1719,
+   "25,000-50,000": 668,
+   "10,000-25,000": 89
+  }
+ },
+ "status2025": {
+  "Exempt from this year's disclosure": 2632,
+  "In Compliance": 2332,
+  "Incomplete Report": 385,
+  "No Report Received": 233,
+  "Data Under Review by DOEE": 5
+ },
+ "skipped": {
+  "001": [
+   83,
+   304869.0
+  ],
+  "011": [
+   4,
+   15900.0
+  ],
+  "012": [
+   4,
+   11014.0
+  ],
+  "013": [
+   4,
+   29878.0
+  ],
+  "017": [
+   2,
+   20329.0
+  ],
+  "023": [
+   2,
+   20971.0
+  ],
+  "024": [
+   1,
+   20574.0
+  ],
+  "025": [
+   11,
+   81561.0
+  ],
+  "063": [
+   119,
+   2929654.0
+  ],
+  "064": [
+   3,
+   48218.0
+  ],
+  "091": [
+   12,
+   1768994.0
+  ],
+  "092": [
+   19,
+   1063239.0
+  ],
+  "191": [
+   4,
+   334551.0
+  ],
+  "192": [
+   12,
+   383637.0
+  ],
+  "193": [
+   1,
+   3002.0
+  ],
+  "194": [
+   5,
+   0.0
+  ],
+  "216": [
+   1343,
+   1374575.0
+  ],
+  "217": [
+   4852,
+   7478157.0
+  ]
+ },
+ "stadiums_removed": [
+  2
+ ],
+ "codemap": {
+  "051": "Office",
+  "052": "Office",
+  "053": "Office",
+  "056": "Office",
+  "057": "Office",
+  "058": "Office",
+  "059": "Office",
+  "061": "Office",
+  "021": "Multifamily",
+  "022": "Multifamily",
+  "026": "Multifamily",
+  "027": "Multifamily",
+  "028": "Multifamily",
+  "029": "Multifamily",
+  "126": "Multifamily",
+  "127": "Multifamily",
+  "031": "Hotel",
+  "032": "Hotel",
+  "033": "Hotel",
+  "035": "Hotel",
+  "037": "Hotel",
+  "039": "Hotel",
+  "036": "College/university",
+  "038": "College/university",
+  "041": "Retail",
+  "042": "Retail",
+  "043": "Retail",
+  "044": "Retail",
+  "046": "Retail",
+  "047": "Retail",
+  "048": "Retail",
+  "049": "Retail",
+  "045": "Food service",
+  "067": "Food service",
+  "068": "Food service",
+  "071": "Warehouse",
+  "073": "Warehouse",
+  "074": "Warehouse",
+  "075": "Warehouse",
+  "076": "Warehouse",
+  "078": "Warehouse",
+  "079": "Warehouse",
+  "081": "Worship",
+  "082": "Hospital and health",
+  "088": "Hospital and health",
+  "083": "K-12 school"
+ },
+ "condo_repeat": [
+  31,
+  3861163.0
+ ],
+ "comm_condo_units": 956,
+ "zero_area_lots": 527,
+ "area_source": {
+  "assessor": [
+   11820,
+   582271848.0
+  ],
+  "benchmark list": [
+   26,
+   8374965.0
+  ],
+  "improvement value": [
+   287,
+   22905975.262300786
+  ]
+ },
+ "zero_left": 214,
+ "condo_small": [
+  2492,
+  6942,
+  10757663.0
+ ],
+ "condo_all": [
+  1888,
+  60290,
+  53435570.0
+ ],
+ "campus_lots": [
+  45,
+  2571006.9409795436
+ ],
+ "match": {
+  "lot": 2333,
+  "condo": 347,
+  "none": 87,
+  "square and area": 74
+ },
+ "unmatched": [
+  87,
+  15816193.5,
+  213523165.79999998
+ ],
+ "net_to_gross": [
+  0.7508717680222039,
+  347
+ ],
+ "cov_assessor": [
+  2850,
+  417221395.76018155
+ ],
+ "assessor_total": [
+  14021,
+  684717496.106823
+ ],
+ "assessor_by_use": {
+  "College/university": [
+   162,
+   23072775.94097954
+  ],
+  "District government": [
+   299,
+   21810732.832112636
+  ],
+  "Federal": [
+   373,
+   94945601.67645793
+  ],
+  "Food service": [
+   538,
+   2086813.0
+  ],
+  "Hospital and health": [
+   60,
+   7424205.289435915
+  ],
+  "Hotel": [
+   227,
+   27478229.316608515
+  ],
+  "K-12 school": [
+   315,
+   22834884.4942095
+  ],
+  "Multifamily": [
+   5706,
+   256861716.30222517
+  ],
+  "Office": [
+   1167,
+   166185628.26003194
+  ],
+  "Other and mixed use": [
+   786,
+   16199063.371198364
+  ],
+  "Retail": [
+   3347,
+   25014767.47790303
+  ],
+  "Warehouse": [
+   375,
+   9721973.705215223
+  ],
+  "Worship": [
+   666,
+   11081104.440445233
+  ]
+ },
+ "federal_assessor": [
+  373,
+  94945601.67645793
+ ],
+ "gsa": {
+  "F": [
+   132,
+   36473276.349999994
+  ],
+  "L": [
+   104,
+   17056179.87
+  ]
+ },
+ "fit_n": {
+  "Multifamily": 1219,
+  "Office": 547,
+  "K-12 school": 155,
+  "District government": 136,
+  "Hotel": 110,
+  "Other and mixed use": 91,
+  "Worship": 64,
+  "Warehouse": 46,
+  "College/university": 44,
+  "Retail": 34,
+  "Hospital and health": 27,
+  "Food service": 3
+ },
+ "fit_uses": [
+  "Office",
+  "Multifamily",
+  "K-12 school",
+  "College/university",
+  "Hospital and health",
+  "Hotel",
+  "Retail",
+  "Worship",
+  "Warehouse",
+  "District government",
+  "Other and mixed use"
+ ],
+ "stat_e": {
+  "n": 2476,
+  "alpha": 1.873817422860383,
+  "r2_log": 0.41089322999736966,
+  "r2_log_cv": 0.37210362486485005,
+  "median_abs_err_cv": 0.22508098569025164,
+  "total_bias_cv": 0.005843007968026281,
+  "size_25-50k": {
+   "n": 668,
+   "reg_bias": -0.019351303153423483,
+   "type_bias": 0.17042226256454196
+  },
+  "size_10-25k": {
+   "n": 89,
+   "reg_bias": -0.16293320640293718,
+   "type_bias": -0.04499696596782998
+  }
+ },
+ "coef_e": {
+  "intercept": 2.4320415711983254,
+  "lnA": 0.03079572816841969,
+  "vintage": 0.11879531545602329,
+  "gasheat": -0.1552126080322855,
+  "College/university": {
+   "use": -0.10253578393687664,
+   "slope": 0.09382384258078319,
+   "smear": 1.0608937715891724
+  },
+  "District government": {
+   "use": 0.34886658367365075,
+   "slope": -0.060104039164975975,
+   "smear": 1.1449766807855548
+  },
+  "Hospital and health": {
+   "use": 0.3920718203893575,
+   "slope": 0.16684329217070137,
+   "smear": 0.8906601400589942
+  },
+  "Hotel": {
+   "use": 0.23132187121271336,
+   "slope": -0.0014973466857142737,
+   "smear": 1.0321068420088595
+  },
+  "K-12 school": {
+   "use": 0.08828298579224131,
+   "slope": 0.0217307051134788,
+   "smear": 1.0531949668625815
+  },
+  "Multifamily": {
+   "use": -0.41600069503914494,
+   "slope": 0.059374999452443455,
+   "smear": 1.0520468706135524
+  },
+  "Office": {
+   "use": 0.10275184913151741,
+   "slope": -0.08401570560133759,
+   "smear": 1.051649689772045
+  },
+  "Other and mixed use": {
+   "use": 0.20863597029545605,
+   "slope": 0.05674803341588164,
+   "smear": 1.0847877061525304
+  },
+  "Pooled": {
+   "use": 0.474678349515721,
+   "slope": -0.2831566978402984,
+   "smear": 1.274092046500699
+  },
+  "Retail": {
+   "use": 0.1755931979692899,
+   "slope": -0.03616969763939726,
+   "smear": 1.2836410101648894
+  },
+  "Warehouse": {
+   "use": -1.006031961572372,
+   "slope": -0.17049944043550186,
+   "smear": 1.3026579163774417
+  },
+  "Worship": {
+   "use": -0.4976341874324229,
+   "slope": 0.26771778280202785,
+   "smear": 1.1956951727385625
+  }
+ },
+ "stat_g": {
+  "n": 1628,
+  "alpha": 5.336699231206307,
+  "r2_log": 0.22050860146267526,
+  "r2_log_cv": 0.08755815238432063,
+  "median_abs_err_cv": 0.3934757352810005,
+  "total_bias_cv": 0.010580366703368593,
+  "size_25-50k": {
+   "n": 474,
+   "reg_bias": 0.03243805013175338,
+   "type_bias": -0.1191295457862156
+  },
+  "size_10-25k": {
+   "n": 69,
+   "reg_bias": -0.05381293955476962,
+   "type_bias": 0.11519222186939637
+  }
+ },
+ "coef_g": {
+  "intercept": -1.4202795258629264,
+  "lnA": 0.03054344589509818,
+  "vintage": -0.2303318720323649,
+  "gasheat": 0.0,
+  "College/university": {
+   "use": -0.05025974434725698,
+   "slope": 0.15828820376384323,
+   "smear": 1.2809991669527965
+  },
+  "District government": {
+   "use": 0.23421646579612174,
+   "slope": -0.05242660374855118,
+   "smear": 1.82028863379399
+  },
+  "Hospital and health": {
+   "use": -0.05486918933315149,
+   "slope": 0.49190116726988026,
+   "smear": 1.3909415720458436
+  },
+  "Hotel": {
+   "use": 0.34250948064945186,
+   "slope": 0.008268781870155742,
+   "smear": 1.083116850018203
+  },
+  "K-12 school": {
+   "use": -0.22364967699711136,
+   "slope": -0.08366924104762176,
+   "smear": 1.130007436310438
+  },
+  "Multifamily": {
+   "use": 0.061704018591045934,
+   "slope": -0.12468048913206664,
+   "smear": 1.2312695677896854
+  },
+  "Office": {
+   "use": -0.49485289987255443,
+   "slope": -0.21746817803539456,
+   "smear": 1.2173617226151754
+  },
+  "Other and mixed use": {
+   "use": 0.12006152239962915,
+   "slope": 0.08954085118020441,
+   "smear": 1.1808223811252434
+  },
+  "Pooled": {
+   "use": 0.376525606541316,
+   "slope": -0.16148533168433976,
+   "smear": 2.319658591693815
+  },
+  "Retail": {
+   "use": 0.16382674824075374,
+   "slope": -0.07186497266871915,
+   "smear": 1.3124287448891456
+  },
+  "Warehouse": {
+   "use": -0.44281365572302933,
+   "slope": -0.03697135606097296,
+   "smear": 1.2704164285139226
+  },
+  "Worship": {
+   "use": -0.032398675946019015,
+   "slope": 0.0311106141886206,
+   "smear": 1.1356615255067577
+  }
+ },
+ "pooled_uses": [
+  "Food service",
+  "Federal"
+ ],
+ "gas_nonheat": 0.021301450664011363,
+ "district": {
+  "n": 12,
+  "area": 5749368.6,
+  "kbtu": 348669766.3,
+  "n_chilled": 3,
+  "n_oil": 73,
+  "oil": 39886891.0,
+  "pv": 35813086.5,
+  "n_pv": 270
+ },
+ "library": {
+  "Office": {
+   "kwh_all": 12.280390244557296,
+   "n": 8451,
+   "kwh_G": 12.480518403606784,
+   "kwh_N": 12.196309084478253,
+   "th_G": 0.1280521583114073
+  },
+  "K-12 school": {
+   "kwh_all": 14.039977887107913,
+   "n": 703,
+   "kwh_G": 12.431897206428589,
+   "kwh_N": 17.57536850161241,
+   "th_G": 0.38437137700742413
+  },
+  "Hospital and health": {
+   "kwh_all": 22.52273793076445,
+   "n": 173,
+   "kwh_G": 23.26004895261864,
+   "kwh_N": 21.15616362764405,
+   "th_G": 0.49080613353350855
+  },
+  "Hotel": {
+   "kwh_all": 14.177827719271543,
+   "n": 1057,
+   "kwh_G": 14.010279409463184,
+   "kwh_N": 14.52759025690488,
+   "th_G": 0.49727638973767524
+  },
+  "Retail": {
+   "kwh_all": 26.524249282661977,
+   "n": 5999,
+   "kwh_G": 24.964270545753283,
+   "kwh_N": 30.78292490942046,
+   "th_G": 0.3821189097437325
+  },
+  "Food service": {
+   "kwh_all": 55.64584379974034,
+   "n": 1887,
+   "kwh_G": 47.912006312192126,
+   "kwh_N": 71.72449610703731,
+   "th_G": 1.7955629759607807
+  },
+  "Warehouse": {
+   "kwh_all": 7.032798983207175,
+   "n": 946,
+   "kwh_G": 6.955781786131069,
+   "kwh_N": 7.439989709463915,
+   "th_G": 0.07970645958959087
+  },
+  "Multifamily": {
+   "kwh_all": 7.535235789283489,
+   "kwh_G": 5.529934150381849,
+   "kwh_N": 8.576131760303648,
+   "th_G": 0.2518152229806832,
+   "n": 675
+  }
+ },
+ "comstock_district": {
+  "share": 0.20405160286394164,
+  "kbtu_sf": 12.538335119301006,
+  "cols": [
+   "out.district_heating.total.energy_consumption..kwh",
+   "out.district_heating.total.energy_savings..kwh",
+   "out.district_heating.total.energy_consumption_intensity..kwh_per_ft2"
+  ]
+ },
+ "small_measured": {
+  "records": 15,
+  "kwh": 7067966.199999999,
+  "area": 439829.0,
+  "cells": 7
+ },
+ "small_unmeasured": {
+  "properties": 15,
+  "area": 1147398.9457296124,
+  "cells": 7
+ },
+ "seg": [
+  {
+   "use": "Office",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Office",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Office",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 38,
+   "A": 1392424.0,
+   "kwh": 17198533.1,
+   "th": 297168.2,
+   "q1": 41.49192865329913,
+   "q2": 54.02305204048429,
+   "q3": 72.18075510094314,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Office",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 47,
+   "A": 1847040.0,
+   "kwh": 26480627.8,
+   "th": 26721.1,
+   "q1": 29.63384794648765,
+   "q2": 40.46646354289639,
+   "q3": 59.936380367142206,
+   "other_kbtu": 281425.03599999996
+  },
+  {
+   "use": "Office",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 140,
+   "A": 27836303.4,
+   "kwh": 318605893.70000005,
+   "th": 3648505.2,
+   "q1": 40.9631381195369,
+   "q2": 50.18640450504887,
+   "q3": 60.18438434514541,
+   "other_kbtu": 17050096.955199998
+  },
+  {
+   "use": "Office",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 373,
+   "A": 100581402.0,
+   "kwh": 1304652903.0,
+   "th": 657500.2000000001,
+   "q1": 37.94132545155428,
+   "q2": 43.809783037107636,
+   "q3": 53.372117769093336,
+   "other_kbtu": 19885238.5416
+  },
+  {
+   "use": "Multifamily",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Multifamily",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 13,
+   "A": 259069.0,
+   "kwh": 2290775.8,
+   "th": 74236.5,
+   "q1": 42.50364648940851,
+   "q2": 66.26775620506999,
+   "q3": 74.77190189888786,
+   "other_kbtu": 110750.108
+  },
+  {
+   "use": "Multifamily",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 324,
+   "A": 11760825.0,
+   "kwh": 68326388.0,
+   "th": 3917513.9,
+   "q1": 42.79885843170141,
+   "q2": 52.640869728408354,
+   "q3": 63.867850166147704,
+   "other_kbtu": 6390386.3136
+  },
+  {
+   "use": "Multifamily",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 125,
+   "A": 4631799.0,
+   "kwh": 38940945.699999996,
+   "th": 94954.1,
+   "q1": 25.844805766741203,
+   "q2": 31.447695213398163,
+   "q3": 36.82614706894735,
+   "other_kbtu": 715584.7707999999
+  },
+  {
+   "use": "Multifamily",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 674,
+   "A": 125045008.0,
+   "kwh": 1017348136.0,
+   "th": 33059179.8,
+   "q1": 43.35725136326637,
+   "q2": 52.02760865260602,
+   "q3": 63.45231657001396,
+   "other_kbtu": 33262827.140799996
+  },
+  {
+   "use": "Multifamily",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 234,
+   "A": 33159057.0,
+   "kwh": 321371570.70000005,
+   "th": 759774.4000000001,
+   "q1": 29.43003095998945,
+   "q2": 33.731304508698614,
+   "q3": 39.64462345608308,
+   "other_kbtu": 7023528.928
+  },
+  {
+   "use": "K-12 school",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "K-12 school",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "K-12 school",
+   "band": "25,000-50,000",
+   "fuel": "A",
+   "n": 38,
+   "A": 1409433.3,
+   "kwh": 15403219.3,
+   "th": 284978.2,
+   "q1": 48.2215912171842,
+   "q2": 56.96797400417031,
+   "q3": 66.96662766139494,
+   "other_kbtu": 2899989.3992
+  },
+  {
+   "use": "K-12 school",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 135,
+   "A": 16480390.0,
+   "kwh": 182835519.39999998,
+   "th": 3723484.5,
+   "q1": 51.19351955792281,
+   "q2": 63.73297040183585,
+   "q3": 76.6554807983425,
+   "other_kbtu": 26791182.316800002
+  },
+  {
+   "use": "K-12 school",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 22,
+   "A": 2270027.2,
+   "kwh": 23076227.399999995,
+   "th": 24521.800000000003,
+   "q1": 36.09024075518875,
+   "q2": 41.497394440314785,
+   "q3": 50.873580677080916,
+   "other_kbtu": 9353849.96
+  },
+  {
+   "use": "College/university",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "College/university",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "College/university",
+   "band": "25,000-50,000",
+   "fuel": "A",
+   "n": 17,
+   "A": 625297.0,
+   "kwh": 6166523.600000001,
+   "th": 188575.40000000002,
+   "q1": 43.118051486135336,
+   "q2": 63.75522079775011,
+   "q3": 73.63856232366821,
+   "other_kbtu": 306148.524
+  },
+  {
+   "use": "College/university",
+   "band": "50,000 and over",
+   "fuel": "A",
+   "n": 31,
+   "A": 30347380.0,
+   "kwh": 460839969.2999999,
+   "th": 17635759.8,
+   "q1": 51.13408750391348,
+   "q2": 61.359056851036236,
+   "q3": 91.9111823990932,
+   "other_kbtu": 19300020.8296
+  },
+  {
+   "use": "Hospital and health",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hospital and health",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hospital and health",
+   "band": "25,000-50,000",
+   "fuel": "A",
+   "n": 9,
+   "A": 341889.0,
+   "kwh": 4801045.699999999,
+   "th": 39867.90000000001,
+   "q1": 55.871189139515465,
+   "q2": 59.80082877110993,
+   "q3": 63.81595283623694,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hospital and health",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 15,
+   "A": 5841800.0,
+   "kwh": 160718752.99999997,
+   "th": 6890367.299999999,
+   "q1": 76.35405966822614,
+   "q2": 112.91521433814823,
+   "q3": 173.682439943467,
+   "other_kbtu": 434396.4
+  },
+  {
+   "use": "Hospital and health",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 8,
+   "A": 4150563.0,
+   "kwh": 99290104.2,
+   "th": 370731.2,
+   "q1": 66.24779833727645,
+   "q2": 84.4248779997701,
+   "q3": 129.00938744771668,
+   "other_kbtu": 430188098.3
+  },
+  {
+   "use": "Hotel",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hotel",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hotel",
+   "band": "25,000-50,000",
+   "fuel": "A",
+   "n": 5,
+   "A": 218983.0,
+   "kwh": 2626913.1,
+   "th": 53426.5,
+   "q1": 49.67156303646636,
+   "q2": 64.45109057839805,
+   "q3": 78.64730415592996,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Hotel",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 98,
+   "A": 19852797.0,
+   "kwh": 279550413.09999996,
+   "th": 7323750.699999999,
+   "q1": 68.50476663639985,
+   "q2": 79.29086305822067,
+   "q3": 93.5581432990261,
+   "other_kbtu": 1494645.196
+  },
+  {
+   "use": "Hotel",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 19,
+   "A": 3785513.0,
+   "kwh": 57366489.6,
+   "th": 645341.7999999999,
+   "q1": 53.44813572980297,
+   "q2": 62.4574249548501,
+   "q3": 76.93011295198428,
+   "other_kbtu": 20568935.560000002
+  },
+  {
+   "use": "Retail",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Retail",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Retail",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 10,
+   "A": 375782.0,
+   "kwh": 4300257.600000001,
+   "th": 188332.6,
+   "q1": 41.04826971207922,
+   "q2": 78.51046786143299,
+   "q3": 116.11491070015134,
+   "other_kbtu": 2012561.376
+  },
+  {
+   "use": "Retail",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 11,
+   "A": 410598.0,
+   "kwh": 8085082.899999999,
+   "th": 2204.2,
+   "q1": 22.461400027287112,
+   "q2": 31.504708240195082,
+   "q3": 106.45062322667604,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Retail",
+   "band": "50,000 and over",
+   "fuel": "A",
+   "n": 20,
+   "A": 2722263.0,
+   "kwh": 48960174.199999996,
+   "th": 583903.9,
+   "q1": 53.10865687038458,
+   "q2": 93.0925532954661,
+   "q3": 146.18008415459616,
+   "other_kbtu": 3958433.1647999994
+  },
+  {
+   "use": "Food service",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Food service",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Worship",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Worship",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Worship",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 42,
+   "A": 1487329.0,
+   "kwh": 8157459.100000001,
+   "th": 440950.5,
+   "q1": 36.435642456179686,
+   "q2": 48.52918091900971,
+   "q3": 58.086990135906284,
+   "other_kbtu": 2333264.8096000003
+  },
+  {
+   "use": "Worship",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 7,
+   "A": 239375.0,
+   "kwh": 1059998.3,
+   "th": 2110.8999999999996,
+   "q1": 12.448909508974328,
+   "q2": 18.483637912223593,
+   "q3": 20.760420392499753,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Worship",
+   "band": "50,000 and over",
+   "fuel": "A",
+   "n": 20,
+   "A": 1632971.0,
+   "kwh": 13133806.2,
+   "th": 471603.6000000001,
+   "q1": 46.705473315364124,
+   "q2": 53.21803233926221,
+   "q3": 61.665403732559604,
+   "other_kbtu": 4473285.8812
+  },
+  {
+   "use": "Warehouse",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 13,
+   "A": 521325.0,
+   "kwh": 2280149.0,
+   "th": 74229.2,
+   "q1": 30.104208887791074,
+   "q2": 32.95255598231687,
+   "q3": 38.70568778835979,
+   "other_kbtu": 444291.874
+  },
+  {
+   "use": "Warehouse",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 6,
+   "A": 218473.0,
+   "kwh": 1197662.0,
+   "th": 1.0,
+   "q1": 13.788333125947823,
+   "q2": 17.76255733047899,
+   "q3": 23.002295985152514,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 21,
+   "A": 2623549.0,
+   "kwh": 14745442.000000002,
+   "th": 501676.39999999997,
+   "q1": 27.71291522166262,
+   "q2": 36.62195850212152,
+   "q3": 48.946655235570816,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 18,
+   "A": 1629069.0,
+   "kwh": 3619581.3,
+   "th": 8339.6,
+   "q1": 5.52579417469281,
+   "q2": 8.990074690949282,
+   "q3": 10.499305191055619,
+   "other_kbtu": 1153395.892
+  },
+  {
+   "use": "District government",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "District government",
+   "band": "10,000-25,000",
+   "fuel": "G",
+   "n": 58,
+   "A": 964029.0,
+   "kwh": 16895600.5,
+   "th": 403226.1000000001,
+   "q1": 73.03278419838392,
+   "q2": 88.44339008938687,
+   "q3": 113.44993691408803,
+   "other_kbtu": 276291.1356
+  },
+  {
+   "use": "District government",
+   "band": "10,000-25,000",
+   "fuel": "N",
+   "n": 18,
+   "A": 297977.0,
+   "kwh": 5821596.699999999,
+   "th": 1416.0,
+   "q1": 46.939646856282216,
+   "q2": 56.53024875897171,
+   "q3": 84.18888824632396,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "District government",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 35,
+   "A": 1257604.0,
+   "kwh": 20408655.900000002,
+   "th": 476829.1000000001,
+   "q1": 66.1785693336011,
+   "q2": 82.52063721533386,
+   "q3": 112.25676605170263,
+   "other_kbtu": 2106895.3284
+  },
+  {
+   "use": "District government",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 8,
+   "A": 263385.0,
+   "kwh": 3492916.5,
+   "th": 4317.5,
+   "q1": 35.152529565095456,
+   "q2": 43.37349134397772,
+   "q3": 51.35388411679926,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "District government",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 31,
+   "A": 7833677.0,
+   "kwh": 147578264.2,
+   "th": 3909054.5,
+   "q1": 62.34078105768293,
+   "q2": 89.97415175415557,
+   "q3": 134.92569915715268,
+   "other_kbtu": 9239332.9632
+  },
+  {
+   "use": "District government",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 20,
+   "A": 7161194.6,
+   "kwh": 116203951.80000001,
+   "th": 26165.999999999996,
+   "q1": 43.462740650800626,
+   "q2": 59.26225067866741,
+   "q3": 76.87070328655275,
+   "other_kbtu": 90207368.5
+  },
+  {
+   "use": "Federal",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Federal",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Federal",
+   "band": "25,000-50,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Federal",
+   "band": "50,000 and over",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "Under 10,000",
+   "fuel": "A",
+   "n": 0,
+   "A": 0.0,
+   "kwh": 0.0,
+   "th": 0.0,
+   "q1": null,
+   "q2": null,
+   "q3": null,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "10,000-25,000",
+   "fuel": "A",
+   "n": 11,
+   "A": 191310.0,
+   "kwh": 3428869.9000000004,
+   "th": 32053.300000000007,
+   "q1": 63.38974211666667,
+   "q2": 79.81915266985985,
+   "q3": 97.71477832466667,
+   "other_kbtu": 288653.83520000003
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "25,000-50,000",
+   "fuel": "G",
+   "n": 37,
+   "A": 1345057.0,
+   "kwh": 21246681.700000003,
+   "th": 566176.5,
+   "q1": 44.80687548043819,
+   "q2": 56.24582957192778,
+   "q3": 107.31476559551363,
+   "other_kbtu": 245261.384
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "25,000-50,000",
+   "fuel": "N",
+   "n": 9,
+   "A": 319529.0,
+   "kwh": 3561269.4999999995,
+   "th": 1160.8,
+   "q1": 11.25280340562249,
+   "q2": 26.259237614227086,
+   "q3": 69.89380559385819,
+   "other_kbtu": 0.0
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "50,000 and over",
+   "fuel": "G",
+   "n": 37,
+   "A": 8075877.0,
+   "kwh": 132674361.5,
+   "th": 2801295.4000000004,
+   "q1": 63.94416326804235,
+   "q2": 89.03208569398828,
+   "q3": 111.97803579969995,
+   "other_kbtu": 1240979.756
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "50,000 and over",
+   "fuel": "N",
+   "n": 29,
+   "A": 6292083.3,
+   "kwh": 106904822.4,
+   "th": 825022.2000000001,
+   "q1": 42.59378071676153,
+   "q2": 56.70089560902947,
+   "q3": 66.28381154082946,
+   "other_kbtu": 6697894.2584
+  }
+ ],
+ "unm": [
+  {
+   "use": "College/university",
+   "band": "10,000-25,000",
+   "n": 8,
+   "bldg": 8,
+   "A": 121933.0,
+   "lA": -1.3425234667718056,
+   "yb": -0.40538779493656346,
+   "A_imp": 0.0
+  },
+  {
+   "use": "College/university",
+   "band": "Under 10,000",
+   "n": 10,
+   "bldg": 10,
+   "A": 67254.0,
+   "lA": -2.1612101541739266,
+   "yb": -0.8891690457073185,
+   "A_imp": 0.0
+  },
+  {
+   "use": "District government",
+   "band": "10,000-25,000",
+   "n": 26,
+   "bldg": 26,
+   "A": 434059.7401245904,
+   "lA": -1.2422378487869572,
+   "yb": -0.13874136154533093,
+   "A_imp": 126995.74012459042
+  },
+  {
+   "use": "District government",
+   "band": "25,000-50,000",
+   "n": 11,
+   "bldg": 11,
+   "A": 390451.5005581362,
+   "lA": -0.4998912200092161,
+   "yb": -0.2468437392295167,
+   "A_imp": 55667.50055813619
+  },
+  {
+   "use": "District government",
+   "band": "50,000 and over",
+   "n": 20,
+   "bldg": 24,
+   "A": 5795027.544560873,
+   "lA": 2.208433684132473,
+   "yb": 0.8597527184701401,
+   "A_imp": 757468.544560873
+  },
+  {
+   "use": "District government",
+   "band": "Under 10,000",
+   "n": 65,
+   "bldg": 68,
+   "A": 302883.0458247813,
+   "lA": -2.329026581510411,
+   "yb": -0.25424777197296106,
+   "A_imp": 57873.04582478125
+  },
+  {
+   "use": "Federal",
+   "band": "10,000-25,000",
+   "n": 61,
+   "bldg": 66,
+   "A": 948527.4423229655,
+   "lA": -1.3107198816555174,
+   "yb": -0.12204479643711055,
+   "A_imp": 131223.44232296548
+  },
+  {
+   "use": "Federal",
+   "band": "25,000-50,000",
+   "n": 28,
+   "bldg": 30,
+   "A": 1028995.4184985901,
+   "lA": -0.4686991993339604,
+   "yb": 0.058818957910095754,
+   "A_imp": 197450.41849859015
+  },
+  {
+   "use": "Federal",
+   "band": "50,000 and over",
+   "n": 141,
+   "bldg": 490,
+   "A": 91507291.46625587,
+   "lA": 2.8685351603182276,
+   "yb": -0.15852282628456413,
+   "A_imp": 10735413.46625585
+  },
+  {
+   "use": "Federal",
+   "band": "Under 10,000",
+   "n": 124,
+   "bldg": 127,
+   "A": 582996.3493805245,
+   "lA": -2.3233787009462645,
+   "yb": -0.4755177880432135,
+   "A_imp": 41127.34938052448
+  },
+  {
+   "use": "Food service",
+   "band": "10,000-25,000",
+   "n": 19,
+   "bldg": 20,
+   "A": 251530.0,
+   "lA": -1.481313804011959,
+   "yb": -0.5502903232218821,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Food service",
+   "band": "Under 10,000",
+   "n": 519,
+   "bldg": 544,
+   "A": 1835283.0,
+   "lA": -2.689601975335455,
+   "yb": -0.8815110326309348,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Hospital and health",
+   "band": "10,000-25,000",
+   "n": 10,
+   "bldg": 10,
+   "A": 190739.16962731112,
+   "lA": -1.1120106336132243,
+   "yb": -0.5405312015206623,
+   "A_imp": 114589.16962731113
+  },
+  {
+   "use": "Hospital and health",
+   "band": "Under 10,000",
+   "n": 19,
+   "bldg": 19,
+   "A": 83951.1740789912,
+   "lA": -2.514370907309086,
+   "yb": -0.2477086105238526,
+   "A_imp": 12878.174078991196
+  },
+  {
+   "use": "Hotel",
+   "band": "10,000-25,000",
+   "n": 23,
+   "bldg": 24,
+   "A": 419087.69265552814,
+   "lA": -1.1513694434003896,
+   "yb": -0.3638225060546272,
+   "A_imp": 62372.69265552816
+  },
+  {
+   "use": "Hotel",
+   "band": "25,000-50,000",
+   "n": 9,
+   "bldg": 9,
+   "A": 288211.69448801485,
+   "lA": -0.6089181540316025,
+   "yb": 0.19438788663157092,
+   "A_imp": 96434.69448801485
+  },
+  {
+   "use": "Hotel",
+   "band": "50,000 and over",
+   "n": 19,
+   "bldg": 19,
+   "A": 2894310.387805664,
+   "lA": 1.0305795160199522,
+   "yb": 0.8684546348285765,
+   "A_imp": 778290.3878056639
+  },
+  {
+   "use": "Hotel",
+   "band": "Under 10,000",
+   "n": 55,
+   "bldg": 56,
+   "A": 224516.54165931186,
+   "lA": -2.485076424478273,
+   "yb": -0.7619037512768628,
+   "A_imp": 22520.541659311875
+  },
+  {
+   "use": "K-12 school",
+   "band": "10,000-25,000",
+   "n": 37,
+   "bldg": 39,
+   "A": 630798.7515878553,
+   "lA": -1.225078478295238,
+   "yb": -0.09268250200077038,
+   "A_imp": 33410.75158785525
+  },
+  {
+   "use": "K-12 school",
+   "band": "25,000-50,000",
+   "n": 17,
+   "bldg": 22,
+   "A": 625927.0,
+   "lA": -0.4660915934588676,
+   "yb": -0.4147958747585581,
+   "A_imp": 0.0
+  },
+  {
+   "use": "K-12 school",
+   "band": "50,000 and over",
+   "n": 35,
+   "bldg": 41,
+   "A": 3755211.7426216425,
+   "lA": 0.7290102040751696,
+   "yb": -0.06270071129488104,
+   "A_imp": 167801.74262164236
+  },
+  {
+   "use": "K-12 school",
+   "band": "Under 10,000",
+   "n": 34,
+   "bldg": 34,
+   "A": 191091.0,
+   "lA": -2.252966668577431,
+   "yb": -0.8683955549973572,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Multifamily",
+   "band": "10,000-25,000",
+   "n": 1647,
+   "bldg": 1686,
+   "A": 25286938.440618064,
+   "lA": -1.3251750993182265,
+   "yb": -0.2224678970205654,
+   "A_imp": 93183.13371712269
+  },
+  {
+   "use": "Multifamily",
+   "band": "25,000-50,000",
+   "n": 289,
+   "bldg": 314,
+   "A": 9343307.752784254,
+   "lA": -0.5977543961360896,
+   "yb": 0.09726255239809281,
+   "A_imp": 182659.76613078872
+  },
+  {
+   "use": "Multifamily",
+   "band": "50,000 and over",
+   "n": 224,
+   "bldg": 296,
+   "A": 45770990.958977245,
+   "lA": 1.5637576253523617,
+   "yb": 0.9047388021573688,
+   "A_imp": 2647181.8188261176
+  },
+  {
+   "use": "Multifamily",
+   "band": "Under 10,000",
+   "n": 1982,
+   "bldg": 2016,
+   "A": 13059988.149845613,
+   "lA": -2.1556426711216825,
+   "yb": -0.32636737277718225,
+   "A_imp": 21420.739028930428
+  },
+  {
+   "use": "Office",
+   "band": "10,000-25,000",
+   "n": 148,
+   "bldg": 247,
+   "A": 2371016.2312056767,
+   "lA": -1.2864493804234565,
+   "yb": -0.29265456191677364,
+   "A_imp": 246331.23120567665
+  },
+  {
+   "use": "Office",
+   "band": "25,000-50,000",
+   "n": 25,
+   "bldg": 122,
+   "A": 899599.9260137746,
+   "lA": -0.4940078241745819,
+   "yb": 0.47281633490806463,
+   "A_imp": 163139.92601377453
+  },
+  {
+   "use": "Office",
+   "band": "50,000 and over",
+   "n": 65,
+   "bldg": 173,
+   "A": 17470493.914387252,
+   "lA": 1.9556462301753073,
+   "yb": 0.5816886188970141,
+   "A_imp": 2421022.9143872494
+  },
+  {
+   "use": "Office",
+   "band": "Under 10,000",
+   "n": 337,
+   "bldg": 469,
+   "A": 1515674.2244648056,
+   "lA": -2.4462768535004407,
+   "yb": -0.7449961031781233,
+   "A_imp": 85413.22446480562
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "10,000-25,000",
+   "n": 163,
+   "bldg": 176,
+   "A": 2535374.893327281,
+   "lA": -1.3145348852890677,
+   "yb": -0.6448327752807448,
+   "A_imp": 18894.89332728098
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "25,000-50,000",
+   "n": 57,
+   "bldg": 64,
+   "A": 1934833.2775015756,
+   "lA": -0.5483379070147182,
+   "yb": -0.20444428853045424,
+   "A_imp": 133759.27750157568
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "50,000 and over",
+   "n": 59,
+   "bldg": 73,
+   "A": 6593340.811328354,
+   "lA": 0.8092757917576595,
+   "yb": 0.43293943732830226,
+   "A_imp": 1679981.8113283545
+  },
+  {
+   "use": "Other and mixed use",
+   "band": "Under 10,000",
+   "n": 470,
+   "bldg": 490,
+   "A": 1780550.3347707673,
+   "lA": -2.5157478518860255,
+   "yb": -0.6338834524807222,
+   "A_imp": 18335.334770767135
+  },
+  {
+   "use": "Retail",
+   "band": "10,000-25,000",
+   "n": 255,
+   "bldg": 369,
+   "A": 3787307.007665728,
+   "lA": -1.3615845469524916,
+   "yb": -0.1594255927735387,
+   "A_imp": 94652.0076657282
+  },
+  {
+   "use": "Retail",
+   "band": "25,000-50,000",
+   "n": 29,
+   "bldg": 69,
+   "A": 962298.8504459152,
+   "lA": -0.5749512290542222,
+   "yb": 0.7634657826720571,
+   "A_imp": 137640.85044591516
+  },
+  {
+   "use": "Retail",
+   "band": "50,000 and over",
+   "n": 14,
+   "bldg": 32,
+   "A": 2353913.11813473,
+   "lA": 1.7234835851268122,
+   "yb": 0.9341803701798944,
+   "A_imp": 346868.11813473
+  },
+  {
+   "use": "Retail",
+   "band": "Under 10,000",
+   "n": 2911,
+   "bldg": 3129,
+   "A": 9980005.647459293,
+   "lA": -2.684515781752455,
+   "yb": -0.7786213473061337,
+   "A_imp": 87920.64745929284
+  },
+  {
+   "use": "Warehouse",
+   "band": "10,000-25,000",
+   "n": 90,
+   "bldg": 95,
+   "A": 1453788.0,
+   "lA": -1.277267775807925,
+   "yb": -0.2762546791554201,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "25,000-50,000",
+   "n": 20,
+   "bldg": 25,
+   "A": 716410.0,
+   "lA": -0.4954600737864624,
+   "yb": -0.44272050920562245,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "50,000 and over",
+   "n": 7,
+   "bldg": 7,
+   "A": 755653.0,
+   "lA": 0.8056087497806714,
+   "yb": -0.12612449100314563,
+   "A_imp": 0.0
+  },
+  {
+   "use": "Warehouse",
+   "band": "Under 10,000",
+   "n": 171,
+   "bldg": 178,
+   "A": 841972.7052152228,
+   "lA": -2.357843460374914,
+   "yb": -0.3334733462968756,
+   "A_imp": 11290.705215222813
+  },
+  {
+   "use": "Worship",
+   "band": "10,000-25,000",
+   "n": 205,
+   "bldg": 240,
+   "A": 3362952.5729424874,
+   "lA": -1.257449805826178,
+   "yb": -0.5041561912356868,
+   "A_imp": 39312.57294248734
+  },
+  {
+   "use": "Worship",
+   "band": "25,000-50,000",
+   "n": 27,
+   "bldg": 46,
+   "A": 890218.9851950763,
+   "lA": -0.5867478569813422,
+   "yb": -0.3092098272164985,
+   "A_imp": 45188.98519507639
+  },
+  {
+   "use": "Worship",
+   "band": "Under 10,000",
+   "n": 354,
+   "bldg": 374,
+   "A": 1699222.8823076698,
+   "lA": -2.39018353117449,
+   "yb": -0.5439700162717087,
+   "A_imp": 24729.882307669825
+  }
+ ],
+ "mf_units": {
+  "known_records": 1236,
+  "known_units": 149448.0,
+  "known_area": 151546921.0,
+  "area": 174855758.0,
+  "records": 1370
+ },
+ "mf_units_unm": {
+  "known_n": 3948,
+  "known_units": 86075.0,
+  "known_area": 85692707.51852894,
+  "area": 93461225.30222517,
+  "n": 4142
+ },
+ "use_heat": {
+  "College/university": {
+   "n": 48,
+   "nG": 41,
+   "A": 30972677.0,
+   "AG": 29864023.0,
+   "thG": 17765765.6
+  },
+  "District government": {
+   "n": 170,
+   "nG": 124,
+   "A": 17777866.6,
+   "AG": 10055310.0,
+   "thG": 4789109.700000001
+  },
+  "Hospital and health": {
+   "n": 32,
+   "nG": 20,
+   "A": 10334252.0,
+   "AG": 6036974.0,
+   "thG": 6928168.699999999
+  },
+  "Hotel": {
+   "n": 122,
+   "nG": 100,
+   "A": 23857293.0,
+   "AG": 19930750.0,
+   "thG": 7357677.1
+  },
+  "K-12 school": {
+   "n": 195,
+   "nG": 169,
+   "A": 20159850.5,
+   "AG": 17749014.3,
+   "thG": 4007385.8
+  },
+  "Multifamily": {
+   "n": 1370,
+   "nG": 1007,
+   "A": 174855758.0,
+   "AG": 136990003.0,
+   "thG": 37049929.599999994
+  },
+  "Office": {
+   "n": 598,
+   "nG": 178,
+   "A": 131657169.4,
+   "AG": 29228727.4,
+   "thG": 3945673.4000000004
+  },
+  "Other and mixed use": {
+   "n": 123,
+   "nG": 81,
+   "A": 16223856.3,
+   "AG": 9555432.0,
+   "thG": 3399008.2999999993
+  },
+  "Retail": {
+   "n": 41,
+   "nG": 27,
+   "A": 3508643.0,
+   "AG": 2353883.0,
+   "thG": 709551.6
+  },
+  "Warehouse": {
+   "n": 58,
+   "nG": 34,
+   "A": 4992416.0,
+   "AG": 3144874.0,
+   "thG": 575905.6000000001
+  },
+  "Worship": {
+   "n": 69,
+   "nG": 61,
+   "A": 3359675.0,
+   "AG": 3069332.0,
+   "thG": 912047.2
+  }
+ },
+ "bldg_pred": {
+  "College/university|10,000-25,000": 927833.8601124197,
+  "College/university|Under 10,000": 435869.8941066052,
+  "District government|10,000-25,000": 7609069.261820927,
+  "District government|25,000-50,000": 6570757.372095111,
+  "District government|50,000 and over": 102480906.86260922,
+  "District government|Under 10,000": 5386135.034928453,
+  "Federal|10,000-25,000": 28343948.529541943,
+  "Federal|25,000-50,000": 25561911.153876454,
+  "Federal|50,000 and over": 971685134.0192171,
+  "Federal|Under 10,000": 21809714.200209014,
+  "Food service|10,000-25,000": 7514248.722509592,
+  "Food service|Under 10,000": 71342757.60025069,
+  "Hospital and health|10,000-25,000": 1979623.324573236,
+  "Hospital and health|Under 10,000": 693491.5333617971,
+  "Hotel|10,000-25,000": 5099632.636459454,
+  "Hotel|25,000-50,000": 3799562.0700856526,
+  "Hotel|50,000 and over": 43361374.20497072,
+  "Hotel|Under 10,000": 2509168.1470916504,
+  "K-12 school|10,000-25,000": 6741201.359059389,
+  "K-12 school|25,000-50,000": 6705671.181660547,
+  "K-12 school|50,000 and over": 44459510.75439879,
+  "K-12 school|Under 10,000": 1764603.5741012685,
+  "Multifamily|10,000-25,000": 154087365.0043954,
+  "Multifamily|25,000-50,000": 63269522.29456413,
+  "Multifamily|50,000 and over": 414341716.16870356,
+  "Multifamily|Under 10,000": 72980498.15662745,
+  "Office|10,000-25,000": 31786679.272816237,
+  "Office|25,000-50,000": 12597265.87405937,
+  "Office|50,000 and over": 217980659.3502053,
+  "Office|Under 10,000": 20459283.990874935,
+  "Other and mixed use|10,000-25,000": 29340387.96302591,
+  "Other and mixed use|25,000-50,000": 25284647.361020196,
+  "Other and mixed use|50,000 and over": 104607987.87723908,
+  "Other and mixed use|Under 10,000": 18527697.597434435,
+  "Retail|10,000-25,000": 59417124.77089183,
+  "Retail|25,000-50,000": 16744815.74733593,
+  "Retail|50,000 and over": 41190869.560273826,
+  "Retail|Under 10,000": 146054014.62007222,
+  "Warehouse|10,000-25,000": 8319147.820053965,
+  "Warehouse|25,000-50,000": 3609918.6858848864,
+  "Warehouse|50,000 and over": 3312639.4196840497,
+  "Warehouse|Under 10,000": 5568964.125688138,
+  "Worship|10,000-25,000": 15780659.82642351,
+  "Worship|25,000-50,000": 5212434.051541859,
+  "Worship|Under 10,000": 5701672.777634857
+ },
+ "measured_total": {
+  "n": 2826,
+  "A": 437699456.8,
+  "kwh": 5091647554.7,
+  "th": 91036427.80000001
+ },
+ "vintage_note": "(year-1960)/40",
+ "codes": [
+  {
+   "code": "021",
+   "name": "Residential-Apartment (Walkup)",
+   "use": "Multifamily"
+  },
+  {
+   "code": "022",
+   "name": "Residential-Apartment (Elevato",
+   "use": "Multifamily"
+  },
+  {
+   "code": "026",
+   "name": "Residential-Cooperative (Horiz",
+   "use": "Multifamily"
+  },
+  {
+   "code": "027",
+   "name": "Residential-Cooperative (Verti",
+   "use": "Multifamily"
+  },
+  {
+   "code": "028",
+   "name": "Residential-Conversion (More T",
+   "use": "Multifamily"
+  },
+  {
+   "code": "029",
+   "name": "Residential-Multifamily (Misce",
+   "use": "Multifamily"
+  },
+  {
+   "code": "031",
+   "name": "Hotel (Small)",
+   "use": "Hotel"
+  },
+  {
+   "code": "032",
+   "name": "Hotel (Large)",
+   "use": "Hotel"
+  },
+  {
+   "code": "033",
+   "name": "Motel",
+   "use": "Hotel"
+  },
+  {
+   "code": "035",
+   "name": "Tourist Homes",
+   "use": "Hotel"
+  },
+  {
+   "code": "036",
+   "name": "Dormitory",
+   "use": "College/university"
+  },
+  {
+   "code": "037",
+   "name": "Inn",
+   "use": "Hotel"
+  },
+  {
+   "code": "038",
+   "name": "Fraternity/Sorority House",
+   "use": "College/university"
+  },
+  {
+   "code": "039",
+   "name": "Residential-Transient (Miscel",
+   "use": "Hotel"
+  },
+  {
+   "code": "041",
+   "name": "Store-Small (1 Story)",
+   "use": "Retail"
+  },
+  {
+   "code": "042",
+   "name": "Store-Miscellaneous",
+   "use": "Retail"
+  },
+  {
+   "code": "043",
+   "name": "Store-Department",
+   "use": "Retail"
+  },
+  {
+   "code": "044",
+   "name": "Store-Shopping Center-Mall",
+   "use": "Retail"
+  },
+  {
+   "code": "045",
+   "name": "Store-Restaurant",
+   "use": "Food service"
+  },
+  {
+   "code": "046",
+   "name": "Store-Barber-Beauty Shop",
+   "use": "Retail"
+  },
+  {
+   "code": "047",
+   "name": "Store-Super Market",
+   "use": "Retail"
+  },
+  {
+   "code": "048",
+   "name": "Commercial-Retail (Condominium",
+   "use": "Retail"
+  },
+  {
+   "code": "049",
+   "name": "Commercial-Retail (Miscellaneo",
+   "use": "Retail"
+  },
+  {
+   "code": "051",
+   "name": "Commercial-Office (Small)",
+   "use": "Office"
+  },
+  {
+   "code": "052",
+   "name": "Commercial-Office (Large)",
+   "use": "Office"
+  },
+  {
+   "code": "053",
+   "name": "Commercial-Planned Development",
+   "use": "Office"
+  },
+  {
+   "code": "056",
+   "name": "Office-Condominium (Horizontal",
+   "use": "Office"
+  },
+  {
+   "code": "057",
+   "name": "Office-Condominium (Vertical)",
+   "use": "Office"
+  },
+  {
+   "code": "058",
+   "name": "Commercial-Office (Condominium",
+   "use": "Office"
+  },
+  {
+   "code": "059",
+   "name": "Commercial-Office (Miscellaneo",
+   "use": "Office"
+  },
+  {
+   "code": "061",
+   "name": "Commercial-Banks-Financial",
+   "use": "Office"
+  },
+  {
+   "code": "067",
+   "name": "Restaurants",
+   "use": "Food service"
+  },
+  {
+   "code": "068",
+   "name": "Fast Food Restaurant",
+   "use": "Food service"
+  },
+  {
+   "code": "071",
+   "name": "Industrial-Raw Material Handli",
+   "use": "Warehouse"
+  },
+  {
+   "code": "073",
+   "name": "Industrial-Light",
+   "use": "Warehouse"
+  },
+  {
+   "code": "074",
+   "name": "Industrial-Warehouse (1 Story)",
+   "use": "Warehouse"
+  },
+  {
+   "code": "075",
+   "name": "Industrial-Warehouse (Multi-St",
+   "use": "Warehouse"
+  },
+  {
+   "code": "076",
+   "name": "Industrial-Truck Terminal",
+   "use": "Warehouse"
+  },
+  {
+   "code": "078",
+   "name": "Industrial-Warehouse (Condomin",
+   "use": "Warehouse"
+  },
+  {
+   "code": "079",
+   "name": "Commercial-Industrial (Miscell",
+   "use": "Warehouse"
+  },
+  {
+   "code": "081",
+   "name": "Religious",
+   "use": "Worship"
+  },
+  {
+   "code": "082",
+   "name": "Medical",
+   "use": "Hospital and health"
+  },
+  {
+   "code": "083",
+   "name": "Educational",
+   "use": "K-12 school"
+  },
+  {
+   "code": "088",
+   "name": "Health Care Facility",
+   "use": "Hospital and health"
+  },
+  {
+   "code": "126",
+   "name": "Cooperative-Mixed Use (Horizon",
+   "use": "Multifamily"
+  },
+  {
+   "code": "127",
+   "name": "Cooperative-Mixed Use (Vertica",
+   "use": "Multifamily"
+  },
+  {
+   "code": "034",
+   "name": "Club-Private",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "062",
+   "name": "Commercial-Garage-Vehicle Sale",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "065",
+   "name": "Vehicle Service Station (Vinta",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "066",
+   "name": "Theaters and Entertainment",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "069",
+   "name": "Commercial-Specific Purpose (M",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "084",
+   "name": "Public Service",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "085",
+   "name": "Embassy-Chancery-Etc.",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "086",
+   "name": "Museums-Library-Gallery",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "087",
+   "name": "Recreational",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "089",
+   "name": "Special Purpose (Miscellaneous",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "165",
+   "name": "Vehicle Service Station (Kiosk",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "265",
+   "name": "Vehicle Service Station (Kiosk",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "365",
+   "name": "Vehicle Service Station (Marke",
+   "use": "Other and mixed use"
+  },
+  {
+   "code": "465",
+   "name": "Vehicle Service Station (Marke",
+   "use": "Other and mixed use"
+  }
+ ],
+ "skip_names": {
+  "001": "Residential-Single Family (NC)",
+  "011": "Residential-Single Family (Row",
+  "012": "Residential-Single Family (Det",
+  "013": "Residential-Single Family (Sem",
+  "014": "Residential-Garage",
+  "015": "Residential-Mixed Use",
+  "018": "Residential-Condominium (Garag",
+  "019": "Residential-Single Family (Mis",
+  "023": "Residential-Flats (2 Units)",
+  "024": "Residential-Conversion (2 Unit",
+  "025": "Residential-Multi-Family (3 to",
+  "063": "Commercial-Parking Garage",
+  "214": "Garage-Multifamily",
+  "216": "Condominium-Investment (Horizo",
+  "217": "Condominium-Investment (Vertic",
+  "016": "Residential-Condominium (Horiz",
+  "017": "Residential-Condominium (Verti",
+  "064": "Parking Lot-Special Purpose",
+  "091": "Vacant-True",
+  "092": "Vacant-Permit",
+  "093": "Vacant-Zoning Limits",
+  "094": "Vacant-False-Abutting",
+  "095": "Vacant-Residential Use",
+  "096": "Vacant-Unimproved Parking",
+  "191": "Vacant-True",
+  "192": "Vacant-Permit",
+  "193": "Vacant-Zoning Limits",
+  "194": "Vacant-False-Abutting",
+  "195": "Vacant-Residential Use",
+  "196": "Vacant-Unimproved Parking",
+  "117": "Condominium-Combined (Vertical"
+ },
+ "n_old": 362,
+ "kwh_old": 627885612.6
+}
