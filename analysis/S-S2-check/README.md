@@ -1,0 +1,1 @@
+Scripts behind `models/S2-commercial-institutional-stock-check.md`. Run with `python3 -I` in number order; usage is at the top of each. Building rows stay in scratch. No 2025 benchmarking record is requested.
