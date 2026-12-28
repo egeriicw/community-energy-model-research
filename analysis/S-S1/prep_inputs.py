@@ -1,9 +1,12 @@
 """S1 step 1: reduce public source files to the aggregates the workbook needs -> inputs.json
-Usage: python3 -I prep_inputs.py <resstock r25_18.csv.gz> <eia861m.xlsx> <solar_dir> <N3010DC2.xls> <noaa.csv.gz> <repo> <DC benchmarking json> <dir of acsdt1y2025-*.dat> <CO-EST2025-HU-11.xlsx> <out.json>
-Aggregates only. ResStock samples are simulated models, not real buildings. URLs are in the workbook's Sources sheet."""
+Usage: python3 -I prep_inputs.py <resstock r25_18.csv.gz> <eia861m.xlsx> <solar_dir> <N3010DC2.xls> <noaa.csv.gz> <repo> <DC benchmarking json> <dir of acsdt1y2025-*.dat> <CO-EST2025-HU-11.xlsx> <NG_CONS_HEAT_DCU_SDC_A.xls> <out.json>
+Aggregates only. ResStock samples are simulated models, not real buildings. URLs are in the workbook's Sources sheet.
+DC filters written into this script (change them for another place): the ResStock file is the DC extract; 'State'=='DC' (EIA-861M); z[2]=='DC'
+(EIA solar); the state gas and heat-content series files; the weather station file; schedules 'R' and 'MMA' and the list NB below (Pepco class table);
+'Pepco DC Residential All Electric Svc'; '0400000US11|' (Census state record); 'District of Columbia' (housing estimates); eight wards."""
 import sys,json,numpy as np,pandas as pd,warnings
 warnings.filterwarnings('ignore')
-RS,EIA,SOL,GAS,NOAA,REPO,BENCH,ACS,HU,OUT=sys.argv[1:11]; o={}
+RS,EIA,SOL,GAS,NOAA,REPO,BENCH,ACS,HU,HEAT,OUT=sys.argv[1:12]; o={}
 r=pd.read_csv(RS,low_memory=False).dropna(subset=['weight']).copy()
 TY={'Single-Family Detached':'SFD','Single-Family Attached':'SFA','2 Unit':'MF2-4','3 or 4 Unit':'MF2-4','50 or more Unit':'MF50+'}
 VT={'<1940':'pre-1940','1940s':'1940-79','1950s':'1940-79','1960s':'1940-79','1970s':'1940-79','1980s':'1980-99','1990s':'1980-99','2000s':'2000 on','2010s':'2000 on'}
@@ -74,4 +77,9 @@ for a in pd.read_excel(HU,header=None).itertuples(index=False):
 m=pd.DataFrame(json.load(open(BENCH)));m=m[(m.REPORTINGYEAR==2024)&(m.PRIMARYPROPERTYTYPE_EPACALC.astype(str).str.contains('Multifamily')|m.PRIMARYPROPERTYTYPE_SELFSELECT.astype(str).str.contains('Multifamily'))].drop_duplicates('PID').copy() # 2024 only: 2025 records are locked (Spec 2.4)
 for c in('ELECTRICITYUSE_GRID_KWH','NATURALGASUSE_THERMS','REPORTEDBUILDINGGROSSFLOORAREA'):m[c]=pd.to_numeric(m[c],errors='coerce')
 k=m.ELECTRICITYUSE_GRID_KWH/m.REPORTEDBUILDINGGROSSFLOORAREA;m=m[(k>.5)&(k<40)];o['bench']=[len(m),float(m.ELECTRICITYUSE_GRID_KWH.sum()),float(m.NATURALGASUSE_THERMS.sum()),float(m.REPORTEDBUILDINGGROSSFLOORAREA.sum())]
+z=pd.read_excel(HEAT,sheet_name='Data 1',header=None)[3:];o['heat']={pd.Timestamp(a).year:float(v) for a,v in zip(z[0],z[1]) if pd.Timestamp(a).year>=2018}
+# all schedules, kWh (homes, commercial and non-building); same list as workbook S2
+NB=['R','MMA','GS ND','GS LV','GS 3A','MGT LV','GT LV','GT 3A+3B','TEMP','RT','SL','TS','TN']
+c=pd.read_csv(REPO+'/data/pepco-public/atlas/class_table_annual.csv');q=c[c.schedule_or_class.isin(NB)&(c.measure=='kwh')];o['allkwh']={int(y):float(g.value.sum()) for y,g in q.groupby('year') if y>=2022}
+b=pd.read_csv(REPO+'/data/pepco-public/B/monthly_customers_and_billed_revenue_2025_2026.csv');b=b[(b.year==2025)&b.metric.str.contains('customer')&(b.rate_schedule=='R')];assert len(b)==12;o['b08_R_2025']=float(b.value.mean())
 json.dump(o,open(OUT,'w'),indent=0)

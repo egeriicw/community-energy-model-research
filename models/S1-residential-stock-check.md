@@ -106,3 +106,27 @@ Otherwise it can be used cold: the README is short, yellow cells are clear, and 
 - Benchmarking totals on Inputs block N were not downloaded again. S2's figures were read, not checked, so 135,000 flats and 274 therms are indicative.
 - How Washington Gas reports to EIA, and whether Pepco's sales are fully net of solar exports. Both need the utilities.
 - Behaviour in Excel itself; only LibreOffice was run.
+
+## Response
+
+Workbook version 1.1, 28 December 2026. Cell references above are to version 1.0. Three of 13 tests still show a gap: the strict home count, the all-homes gas factor, and apartment gas that cannot be placed in counted flats.
+
+| No. | Applied | Note |
+|---|---|---|
+| 1 | With change | The director set a different rule from the check's "simplest" one: the billing class decides. S1 keeps individually metered flats; S2 shows them (875 GWh in 2024; 892 in 2025, as the check found) and leaves them out of its class total. Pepco files the master-metered schedule as residential, so the rule names it as an exception and S2 counts it. `Combine` puts both on 2024 |
+| 2 | As written | Shown as a separate block of 17.9 million therms. Indicative factor 1.5 (1.0 to 2.0), flagged U. The ratio is now 2.76, because correction 3 moves gas into larger buildings; it is labelled "not use per flat" |
+| 3 | As written | Default 7.5%, range 1 to 15%. Houses' factor 1.07, against the check's 1.08, because gas heat content is now EIA's 2025 value (1,030, not 1,037). Printed range 0.99 to 1.15 |
+| 4 | As written | 100%, 98% and 74% by year. Factors 0.83, 0.83, 0.86. The regression misses by 65 GWh and passes |
+| 5 | As written | Input on `Assumptions`; four cases recalculated live on the new sheet `Heat_Cases` and printed on `Results`, part I. 41% added |
+| 6 | As written | Calendar degree days on both sides, with a check |
+| 7 | As written | Split flagged C; master-metered factor 0.86 to 0.91 |
+| 8 | As written | Ranges on the headline and on gas per dwelling. The segment ranges are sampling error of the library only |
+| 9 | Not applied as worded | The principal's standing decision is to publish these figures. Values and ratios stay; the cells are labelled "source reuse terms unread" |
+| 10 | As written | Tests counted apart from identities and fitted totals. Tolerances are formulas |
+| 11 | As written | 323,828 customers; gap 3,958; "within the error of both sources" |
+| 12 | As written | |
+| 13 | As written | |
+| 14 | As written | 0.5 to 2.0 cited to the specification; 0.80 to 1.25 kept as this workbook's own, tighter, limit |
+| 15 | As written | Two vacancy inputs and one for solar on flats added. The age and fuel mix of vacant homes is listed as J but has no input |
+| 16 | As written | README figures are live. A few notes on Calibration still quote the earlier check, and say so |
+| 17 | As written | |

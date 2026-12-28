@@ -193,6 +193,16 @@ for k,v in CT.items():
 dq=c[hf].astype(str).str.contains('District');R['comstock_district']=dict(share=float(sf[dq].sum()/sf.sum()),kbtu_sf=float((c[[x for x in c if x.startswith('out.district_heating.total.energy_consumption..kwh')][0]]*w)[dq].sum()/sf[dq].sum()*KB) if [x for x in c if x.startswith('out.district_heating.total.energy_consumption..kwh')] else None,cols=[x for x in c if 'district_heating.total' in x][:3])
 r=pd.read_csv(RES,low_memory=False);r=r[r['in.geometry_building_type_recs'].str.contains(r'5\+')];ec=[q for q in r if q.startswith('out.electricity.total.energy_consumption') and 'intensity' not in q][0];gx=[q for q in r if q.startswith('out.natural_gas.total.energy_consumption') and 'intensity' not in q][0];sq=pd.to_numeric(r[[q for q in r if q.startswith('in.sqft')][0]],errors='coerce');isg=r['in.heating_fuel'].eq('Natural Gas')
 f=lambda x,s,k=1:float((x*r.weight)[s].sum()/(sq*r.weight)[s].sum()*k);al=isg|True;R['library']['Multifamily']=dict(kwh_all=f(r[ec],al),kwh_G=f(r[ec],isg),kwh_N=f(r[ec],~isg),th_G=f(r[gx],isg,KB/100),n=int(len(r)))
+# ---------- test of the rule actually used under 25,000 sq ft: middle of regression, type average and library (correction 5)
+SURV={'College/university':9.4,'Worship':4.9,'District government':13.9,'Other and mixed use':12.1} # CBECS 2018 table C14 means, as on the workbook's Inputs, for uses the library does not model
+def mid3(tr,te):
+    m,s0=fitm(tr,np.log(tr.kwh/tr.A),tr.A.values,False);ta=tr.kwh.groupby(tr.fu).sum()/tr.A.groupby(tr.fu).sum()
+    p=pd.DataFrame(dict(r=pr(m,s0,te,False),t=te.fu.map(ta).values,l=te.use.map(lambda k:R['library'][k]['kwh_all'] if k in R['library'] else SURV.get(k)).values.astype(float)))
+    act=te.kwh.sum();return [float((v*te.A.values).sum()/act-1) for v in(p.r,p.t,p.l,p.median(axis=1))]
+bg=F[F.A>=5e4];R['mid3']={}
+for nmz,te in(('10-25k',F[F.A<2.5e4]),('10-25k District-owned',F[(F.A<2.5e4)&(F.use=='District government')]),('10-25k other owners',F[(F.A<2.5e4)&(F.use!='District government')])):
+    rs=np.random.RandomState(1);bt=np.array([mid3(bg.sample(frac=1,replace=True,random_state=rs),te.sample(frac=1,replace=True,random_state=rs)) for _ in range(200)])
+    R['mid3'][nmz]=dict(n=int(len(te)),bias=dict(zip(('regression','type average','library','middle'),mid3(bg,te))),low=[float(x) for x in np.percentile(bt,2.5,axis=0)],high=[float(x) for x in np.percentile(bt,97.5,axis=0)])
 # ---------- small-cell rules
 n=u.groupby(['use','band']).size();bad=[k for k in n.index if n[k]<5];mk=[(a,z) in bad for a,z in zip(u.use,u.band)];d=u[mk]
 R['small_measured']=dict(records=int(len(d)),kwh=float(d.kwh.sum()),area=float(d.A.sum()),cells=len(bad))
@@ -220,7 +230,7 @@ R['measured_total']=dict(n=int(len(u)),A=float(u.A.sum()),kwh=float(u.kwh.sum())
 R['codes']=[dict(code=k,name=PT.get(k,''),use=v) for k,v in sorted(CODE.items())];ot=sorted(set(L.uc)-set(CODE));R['codes']+=[dict(code=k,name=PT.get(k,''),use='Other and mixed use') for k in ot]
 R['skip_names']={k:PT.get(k,'') for k in SKIP}
 # saved file: no counts under five inside a segment (other fuels merged to one kBtu figure; sub-counts dropped)
-R['n_old']=int(sum(x['n_old'] for x in SEG));R['kwh_old']=float(sum(x['kwh_old'] for x in SEG));SV=dict(R);SV['seg']=[{**{k:v for k,v in x.items() if k not in('nG','AG','n_old','kwh_old','dh','dc','oil','pv')},'other_kbtu':x['dh']+x['dc']+x['oil']+x['pv']*KB} for x in SEG]
+R['carried']={str(y):dict(n=int((u.src==y).sum()),A=float(u.A[u.src==y].sum()),kwh=float(u.kwh[u.src==y].sum()),th=float(u.th[u.src==y].sum())) for y in(2023,2022)};R['n_old']=int(sum(x['n_old'] for x in SEG));R['kwh_old']=float(sum(x['kwh_old'] for x in SEG));SV=dict(R);SV['seg']=[{**{k:v for k,v in x.items() if k not in('nG','AG','n_old','kwh_old','dh','dc','oil','pv')},'other_kbtu':x['dh']+x['dc']+x['oil']+x['pv']*KB} for x in SEG]
 json.dump(SV,open(OUT,'w'),indent=1)
 for k in R:
     if k not in('seg','unm','codes','codemap','coef_e','coef_g','bldg_pred','skip_names','skipped'):print(k,R[k])

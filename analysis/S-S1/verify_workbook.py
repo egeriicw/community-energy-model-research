@@ -34,12 +34,16 @@ for s in D['seg']:
   u=np.array(s['mean'][:7])*wx*(o+(n-o)*vr)/n;R.append((n,mm,*u));K.append(s['types'][0] in('MF5-49','MF50+'))
 R=np.array(R);K=np.array(K);c=D['class'];ek=R[:,2:6].sum(1);gk=R[:,6:9].sum(1);sol=.74*D['solar']['2025']*1e6
 kR=(c['R|2025|kwh']+sol)/((R[:,0]-R[:,1])*ek).sum();kM=c['MMA|2025|kwh']/(R[:,1]*ek).sum()
-wr=84793166+677620+1703534;wa=999179+29674103+3929848;gc=D['gas']['2025']*10370;ws=wa/(wa+wr);g5=gc*(ws+(1-ws)*.01);ga=R[:,0]*gk;k5=g5/ga[K].sum();k1=(gc-g5)/ga[~K].sum()
-E=((R[:,0]-R[:,1])*kR+R[:,1]*kM)*ek/1000;Q=ga*np.where(K,k5,k1)
-print('independent factors: R %.4f MMA %.4f gas 1-4 %.4f gas 5+ %.4f'%(kR,kM,k1,k5))
-r=W['Results'];a=[i for i in range(1,80) if r.cell(i,1).value=='S01'][0];w_=np.array([[r.cell(a+i,j).value for j in(5,6,7,8)] for i in range(len(R))],float)
+wr=84793166+677620+1703534;wa=999179+29674103+3929848;gc=D['gas']['2025']*D['heat']['2025']*10;ws=wa/(wa+wr);g5=gc*(ws+(1-ws)*.075);ga=R[:,0]*gk;k5=min(1.5,g5/ga[K].sum());k1=(gc-g5)/ga[~K].sum()
+E=(R[:,0]-R[:,1])*kR*ek/1000;Q=ga*np.where(K,k5,k1)
+print('independent factors: R %.4f MMA %.4f gas 1-4 %.4f; gas 5+ all over library %.4f, on flats %.2f, block %.3f million therms'%(kR,kM,k1,g5/ga[K].sum(),k5,(g5-k5*ga[K].sum())/1e6))
+r=W['Results'];b_=[r.cell(i,8).value for i in range(1,120) if r.cell(i,1).value=='Block'][0];print('workbook block %.3f million therms'%(b_/1e6));a=[i for i in range(1,120) if r.cell(i,1).value=='S01'][0];w_=np.array([[r.cell(a+i,j).value for j in(5,6,7,8)] for i in range(len(R))],float)
 d=np.abs(w_-np.c_[R[:,0],R[:,1],E,Q]);print('largest difference from workbook, 41 segments: dwellings %.3f, master-metered %.3f, MWh %.3f, therms %.3f'%tuple(d.max(0)))
 k=W['Checks']
 for i in range(5,60):
   if str(k.cell(i,6).value).startswith('GAP'):print('GAP:',k.cell(i,1).value,'|',k.cell(i,6).value)
-print('PASS count',sum(k.cell(i,6).value=='PASS' for i in range(5,60)))
+from collections import Counter;print(Counter((k.cell(i,7).value,str(k.cell(i,6).value)[:5]) for i in range(5,56) if k.cell(i,7).value in('Test','Fitted','Identity')))
+# overlap line for 2024, independently: 5+ share of Schedule R use at 2024 degree days x billed plus solar, less solar in proportion
+h4=D['dd_bill']['2024'][1]/D['dd_cal']['2018'][1];c4=D['dd_bill']['2024'][4]/D['dd_cal']['2018'][4];e4=R[:,2:6]*np.array([h4/hd,c4/cd,1,1]);u4=(R[:,0]-R[:,1])*e4.sum(1);sh=u4[K].sum()/u4.sum()
+cb=W['Combine'];v=[cb.cell(i,2).value for i in range(1,60) if str(cb.cell(i,1).value).startswith('Individually metered flats')][0]
+print('overlap line 2024 GWh: independent %.3f workbook %.3f'%(sh*c['R|2024|kwh']/1e6,v))

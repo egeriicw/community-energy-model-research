@@ -1,49 +1,64 @@
 # S1 method note: DC residential building stock
 
-**Status:** version 1.0, 2026-12-28. Not independently checked. Workbook: `models/S1-residential-stock.xlsx`. Scripts: `analysis/S-S1/`.
+**Status:** version 1.1, 28 December 2026. Revised after an independent check (17 corrections, see `S1-residential-stock-check.md`). The revision has not been checked. Workbook: `models/S1-residential-stock.xlsx`. Scripts: `analysis/S-S1/` and `analysis/S-combine/`.
 
 ## Answer
-In 2025 DC had 371,606 homes. They used about 2,695 GWh of electricity (2,484 billed by Pepco, plus an estimated 211 of rooftop solar) and 117 million therms of gas. **The totals match the bills because they are fitted.** The library needs a cut of about 14% in electricity per home and an increase of about 36% in gas. The gas gap sits mostly in buildings of five or more units.
+In 2025 DC had 371,606 homes. Residential accounts bought 2,243 GWh of electricity from Pepco, used an estimated 211 GWh of rooftop solar, and burned 116 million therms of gas. **The totals match the bills because they are fitted.** The 51,736 homes behind master meters are listed as a memo; their 241 GWh is counted in S2.
+
+Library electricity per home is cut by about 14%. The electricity factor is 0.86, and it moves to 1.00 if fewer homes heat with electricity than the survey says.
 
 ## Method
-1. **Count.** Census housing estimate for July 2025. Library samples are scaled to 2025 Census survey totals for building type, size by age, and heating fuel. Pepco's 51,736 master-metered homes are then allocated by account size.
+1. **Count.** Census housing estimate for July 2025. Library samples are scaled to 2025 Census survey totals for building type, size by age, and heating fuel. Master-metered homes are then allocated by account size.
 2. **Use per home.** ResStock averages for 41 segments, with vacant homes at library vacancy ratios. Unvalidated.
 3. **Weather.** Heating and cooling move in proportion to degree days, from 2018 to 2025, and then to a normal year (1991-2020).
-4. **Calibration.** Electricity is scaled separately to Schedule R (with on-site solar added back) and Schedule MMA. Gas is scaled to EIA residential sales, split by Washington Gas class shares between 1-4 unit and 5+ unit buildings.
+4. **Calibration.** Electricity is scaled to Schedule R, with on-site solar added back. Gas is scaled to EIA residential sales, split by Washington Gas class shares between 1-4 unit and larger buildings.
 
 ## Factors
 | | 2025 | 2024 | 2023 |
 |---|---|---|---|
-| Electricity, all homes | 0.86 | 0.81 | 0.82 |
-| Gas, all homes | 1.36 (at limit) | 1.43 | 1.45 |
-| Gas, 1-4 units | 1.16 | 1.23 | 1.25 |
-| Gas, 5+ units | 2.39 (at limit) | 2.34 | 2.36 |
+| Electricity, all homes | 0.86 | 0.83 | 0.83 |
+| Gas, all homes | 1.35 (at limit) | 1.42 | 1.44 |
+| Gas, 1-4 unit buildings | 1.07 (0.99 to 1.15) | 1.14 | 1.16 |
+| Gas, flats in 5+ unit buildings | about 1.5, indicative only | | |
 
-The electricity steps reproduce the earlier check: 0.90 on the library's own count, 0.77 after raising the count (earlier 0.76), 0.84 after adding solar (earlier 0.80-0.83). Re-mixing homes to the 2025 survey gives 0.86.
-The earlier gas factor of about 1.15 assumed gas-heated homes grew like all homes. The same step here gives 1.12. The 2025 survey puts gas heat at 45% of homes, against 54% in the library, which raises it to 1.36.
+| Homes heated by electricity | Electricity factor | Gas factor, all | Gas factor, 1-4 units |
+|---|---|---|---|
+| 51.5% (Census, used) | 0.86 | 1.35 | 1.07 |
+| 44% (library) | 0.90 | 1.23 | 0.99 |
+| 41% (Brattle) | 0.92 | 1.18 | 0.96 |
+| 28% (all-electric schedule, a floor) | 1.00 | 1.05 | 0.88 |
+
+## Apartment gas
+Buildings of five or more units burn about 39 million therms on this method. The flats that report gas heat explain about 21 million at a believable use per flat. The other 18 million is real gas, shown as a separate block, because we do not know how many flats it serves. Version 1.0 divided all of it by the flats that report gas heat and printed 2.39 as a factor on use per home. That is withdrawn. **Do not size heat pumps from the per-flat figure.**
 
 ## What moves the answer (2025)
 | Change | Result |
 |---|---|
 | No solar added back | Electricity factor 0.79, at limit |
-| All EIA solar counted as on site | Electricity factor 0.88 |
-| Separate heating, cooling and base factors | Total unchanged; heating 497 to 529 GWh, cooling 578 to 548 |
-| Heat pump share of electric heat 30% or 55% | Electric heating 517 or 472 GWh |
-| 10% of residential-class gas in 5+ unit buildings (default 1%) | Gas factors 1.05 and 2.92 |
-| Normal weather | 2,733 GWh and 123 million therms |
+| Separate heating, cooling and base factors | Total unchanged; electric heating 475 to 497 GWh, cooling 533 to 502 |
+| Heat pump share of electric heat 30% or 55% | Electric heating 494 or 451 GWh |
+| Residential-class gas in 5+ unit buildings 1% or 15% (default 7.5%) | Gas factor for 1-4 units 1.15 or 0.99 |
+| Normal weather | 2,477 GWh and 120 million therms |
 
-## What does not hold (4 of 39 checks)
-- **Home count.** Pepco billed 376,127 homes, 4,521 more than the Census counts, even if every vacant home held an account. The gap is 1.2%, inside the specification's 5% test. The strict test passes for 2020-2024.
-- **Bill regression.** Three years of monthly bills predict 89 GWh (3.3%) less than the 2025 total, just over the 3% allowed. EIA's solar estimate, up 71% in 2025, may be part of the cause.
-- **Gas factors**, all homes and 5+ units: at limit.
+## What does not hold (3 of 13 tests; 33 further rows are identities or fitted)
+- **Home count.** Pepco billed 375,564 homes, 3,958 (1.1%) more than the Census estimate. That is within the error of both sources. It passes for 2023 and 2024.
+- **Gas factor, all homes:** at this workbook's own limit of 1.25. The specification allows up to 2.0. Fewer homes report gas heat (45%) than the library holds (54%).
+- **Apartment gas** cannot all be placed in counted flats (above).
+
+The bill regression now passes (65 GWh short, 81 allowed). It failed in version 1.0 because 2023 and 2024 solar was cut by 26% that EIA's series never held; community solar enters it in January 2025.
 
 ## Judgments to challenge first
-- EIA residential gas includes group-metered apartments. Inferred: EIA's figure exceeds Washington Gas's residential classes alone. Benchmarked apartment buildings report 34.2 million therms, close to the 34.6 million in the group-metered class.
+- The share of homes heated by electricity. No DC meter data settles it.
 - Which homes are master-metered, by age and heating fuel. No DC table was found.
-- Electric heat. The model puts electric-heated homes 24% above others; Pepco's supplier-site averages put them 13% above.
+- How Washington Gas files mixed-use apartment buildings with EIA. The federal definitions class apartments as residential.
 
 ## Overlap with S2
-S2 owns master-metered electricity (241 GWh) and group-metered gas (33 million therms): remove both from S1 before adding. S1 owns in-unit use of individually metered apartments: up to 976 GWh in buildings of 5+ units, which S2 must take out of its benchmarked buildings.
+Rule: `analysis/S-combine/rule.txt`, printed in both workbooks. **The billing class decides.** For 2024, S2's whole-building figures contain 875 GWh (690 to 1,356) billed to individually metered flats, and 56.8 million therms (35.7 to 56.8). Both are counted here, not in S2.
+
+The `Combine` sheet adds both workbooks on 2024: 10,110 GWh counted against 10,110 billed, closed by construction; 216 million therms against 253 billed, 36 short. Without S2's fitted factor, electricity is 1.0% high.
 
 ## Access
-`api.census.gov` now requires a key and QuickFacts did not answer. The same tables came from `www2.census.gov`. 2025 benchmarking records were not used, because they are locked for testing.
+`api.census.gov` now requires a key and QuickFacts did not answer. The same tables came from `www2.census.gov`. 2025 benchmarking energy records were not used, because they are locked for testing. Two supplier-site averages on `Inputs` are labelled "source reuse terms unread".
+
+## Rebuild
+`sh analysis/S-combine/rebuild.sh EIA_DIR WORK`, then `analysis/S-S1/verify_workbook.py`. `inputs.json` holds the prepared inputs. The delivered file is the LibreOffice-recalculated copy; it has not been opened in Excel.

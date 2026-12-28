@@ -1,16 +1,17 @@
 """Build models/S2 workbook with live formulas from agg.json (2_aggregate.py) and public tables.
-Usage: python3 -I 3_build_workbook.py agg.json EIA_DIR REPO OUT.xlsx"""
+Usage: python3 -I 3_build_workbook.py agg.json from_S1.json EIA_DIR REPO OUT.xlsx
+from_S1.json holds workbook S1's class totals (analysis/S-combine/)."""
 import sys,json,csv,datetime
 import openpyxl,pandas as pd
 from openpyxl.styles import Font,PatternFill,Alignment,Border,Side
 from openpyxl.utils import get_column_letter as CL
 from openpyxl.chart import BarChart,Reference
-AGG,EIA,REPO,OUT=sys.argv[1:5];R=json.load(open(AGG))
+AGG,FS1,EIA,REPO,OUT=sys.argv[1:6];R=json.load(open(AGG));X1=json.load(open(FS1));RULE=open(REPO+'/analysis/S-combine/rule.txt').read().strip()
 USES=['Office','Multifamily','K-12 school','College/university','Hospital and health','Hotel','Retail','Food service','Worship','Warehouse','District government','Federal','Other and mixed use']
 BANDS=['Under 10,000','10,000-25,000','25,000-50,000','50,000 and over'];FU={'G':'Gas or oil heat seen','N':'No gas or oil heat seen','A':'All (not split)'}
 wb=openpyxl.Workbook();wb.remove(wb.active)
-S={n:wb.create_sheet(n) for n in['README','Inputs','Assumptions','1_Measured','2_Whole_stock','3_Unmeasured','4_Stock_energy','Calibration','Checks','Results','Sources']}
-H=Font(bold=True,color='FFFFFF');HF=PatternFill('solid',fgColor='1F3A5F');T=Font(bold=True,size=14,color='1F3A5F');B=Font(bold=True);SEC=PatternFill('solid',fgColor='DCE6F1');INP=PatternFill('solid',fgColor='FFF2CC');PH=PatternFill('solid',fgColor='F8CBAD');G=Font(italic=True,color='666666');TOP=Border(top=Side(style='thin'))
+S={n:wb.create_sheet(n) for n in['README','Inputs','Assumptions','Step1_Measured','Step2_Whole_stock','Step3_Unmeasured','Step4_Stock_energy','Calibration','Checks','Results','Combine','Sources']}
+H=Font(bold=True,color='FFFFFF');HF=PatternFill('solid',fgColor='1F3A5F');T=Font(bold=True,size=14,color='1F3A5F');B=Font(bold=True);SEC=PatternFill('solid',fgColor='DCE6F1');INP=PatternFill('solid',fgColor='FFF2CC');PH=PatternFill('solid',fgColor='F8CBAD');OTH=PatternFill('solid',fgColor='D9D9D9');G=Font(italic=True,color='666666');TOP=Border(top=Side(style='thin'))
 W=Alignment(wrap_text=True,vertical='top')
 def put(ws,r,c,v,fmt=None,font=None,fill=None,wrap=False):
     x=ws.cell(r,c,v)
@@ -33,7 +34,7 @@ def widths(ws,w):
     for i,x in enumerate(w,1):ws.column_dimensions[CL(i)].width=x
 I0='#,##0';D1='#,##0.0';D2='0.00';D3='0.000';P='0.0%';D4='0.0000'
 # ======================= INPUTS
-ws=S['Inputs'];title(ws,'Inputs: source data','Aggregates only. No individual buildings, accounts or addresses. Source IDs are listed on Sources.');widths(ws,[36,26,26,16,16,16,16,16,16,16,18,18,16])
+ws=S['Inputs'];title(ws,'Inputs: source data','Aggregates only. No individual buildings, accounts or addresses, except three federal plants in block O taken from public EPA reports. Source IDs are listed on Sources.');widths(ws,[36,26,26,16,16,16,16,16,16,16,18,18,16])
 A={}   # named addresses
 def name(k,r,c):A[k]=f"Inputs!${CL(c)}${r}"
 r=4;sec(ws,r,'A. Community block: change this to move the model to another place',12);r+=1
@@ -44,7 +45,7 @@ cl={}
 for q in csv.DictReader(open(f'{REPO}/data/pepco-public/atlas/class_table_annual.csv')):
     if q['measure']=='kwh' and q['year'] in('2022','2023','2024','2025'):cl[(q['schedule_or_class'],int(q['year']))]=float(q['value'])
 head(ws,r,['Rate schedule','What it covers','Group used here',2022,2023,2024,2025]);YR=r;r+=1;r0=r
-for s,d,g in[('R','Homes, individually metered','Residential'),('MMA','Apartments behind a master meter','Residential'),('GS ND','Small commercial, no demand charge','Commercial'),('GS LV','Commercial, low voltage','Commercial'),('GS 3A','Commercial, primary voltage','Commercial'),('MGT LV','Medium commercial, low voltage','Commercial'),('GT LV','Large commercial, low voltage','Commercial'),('GT 3A+3B','Largest customers, primary and high voltage','Commercial'),('TEMP','Temporary (construction) service','Not a building'),('RT','Metro (rapid transit) traction','Not a building'),('SL','Street lighting','Not a building'),('TS','Traffic signals','Not a building'),('TN','Telecommunications network','Not a building')]:
+for s,d,g in[('R','Homes, individually metered','Residential'),('MMA','Apartments behind a master meter (Pepco files it as residential; the shared rule counts it here)','Master-metered apartments'),('GS ND','Small commercial, no demand charge','Commercial'),('GS LV','Commercial, low voltage','Commercial'),('GS 3A','Commercial, primary voltage','Commercial'),('MGT LV','Medium commercial, low voltage','Commercial'),('GT LV','Large commercial, low voltage','Commercial'),('GT 3A+3B','Largest customers, primary and high voltage','Commercial'),('TEMP','Temporary (construction) service','Not a building'),('RT','Metro (rapid transit) traction','Not a building'),('SL','Street lighting','Not a building'),('TS','Traffic signals','Not a building'),('TN','Telecommunications network','Not a building')]:
     put(ws,r,1,s);put(ws,r,2,d);put(ws,r,3,g)
     for j,y in enumerate((2022,2023,2024,2025)):put(ws,r,4+j,cl[(s,y)],I0)
     A['sch_'+s]=r;r+=1
@@ -119,7 +120,7 @@ def cb(t):
         if x[0] and str(x[0]).strip() not in o:o[str(x[0]).strip()]=x
     return o
 c4,c14,c24=cb('c4'),cb('c14'),cb('c24')
-CB={'Office':'Office','Multifamily':None,'K-12 school':'Education','College/university':'Education','Hospital and health':'Health care','Hotel':'Lodging','Retail':'Mercantile','Food service':'Food service','Worship':'Religious worship','Warehouse':'Warehouse and storage','District government':'Public order and safety','Federal':'Office','Other and mixed use':'Public assembly'}
+CB={'Office':'Office','Multifamily':None,'K-12 school':'Education','College/university':'Education','Hospital and health':'Health care','Hotel':'Lodging','Retail':'Mercantile','Food service':'Food service','Worship':'Religious worship','Warehouse':'Warehouse and storage','District government':'Public order and safety','Federal':'Federal','Other and mixed use':'Public assembly'}
 LT={'Office':'Office (3 sizes)','Multifamily':'ResStock, 5+ units','K-12 school':'Primary and secondary school','Hospital and health':'Hospital, outpatient','Hotel':'Small and large hotel','Retail':'Retail, strip mall, grocery','Food service':'Full and quick service','Warehouse':'Warehouse','Federal':'Office (3 sizes)'}
 for k in USES:
     q=R['library'].get('Office' if k=='Federal' else k);a=CB[k];put(ws,r,1,k);put(ws,r,2,a or 'Not covered (homes)');put(ws,r,3,LT.get(k,'Not modelled'))
@@ -127,7 +128,11 @@ for k in USES:
     if a:
         for c,v in zip(range(6,13),[c14[a][2],c14[a][4],c14[a][6],c24[a][2],c4[a][2],c4[a][4],c4[a][6]]):put(ws,r,c,v,D1)
     r+=1
-LB=(r0,r-1);r+=1
+LB=(r0,r-1)
+q=[c14['Federal'][i] for i in(2,4,5,6)]+[c4['Federal'][i] for i in(2,4,6)]+[c24['Federal'][2]];put(ws,r,1,'CBECS row "Federal" (all federal buildings, US)',font=B);put(ws,r,2,'Federal')
+for c,v in zip((6,7,8,9,10,11,12),(q[0],q[1],q[3],q[7],q[4],q[5],q[6])):put(ws,r,c,v,D1)
+A['fedrow']=r;put(ws,r+1,1,f'Median of the Federal row: {q[2]} kWh/sq ft. Survey-wide figure, not DC.',font=G);r+=2
+r+=1
 sec(ws,r,'M. Federal buildings: what is known. Sources S2, S3, S8',12);r+=1
 for l,v,n in[('Federal-owned floor area in assessor records (sq ft)',R['federal_assessor'][1],f"{R['federal_assessor'][0]} properties, by owner name (US government, Postal Service, Smithsonian)"),('GSA-owned buildings, rentable area (sq ft)',R['gsa']['F'][1],f"{R['gsa']['F'][0]} buildings with an area"),('GSA-leased space, rentable area (sq ft)',R['gsa']['L'][1],'Sits in private buildings, so it is counted under Office, not Federal'),('Federal-owned buildings with benchmarked energy',0,'Federal agencies do not report. Records on US-owned land are District schools, courts and recreation centers')]:
     put(ws,r,1,l);put(ws,r,4,v,I0);put(ws,r,5,n,font=G);r+=1
@@ -140,6 +145,39 @@ for k,v in R['skip_names'].items():
     if k in('216','217','016','017'):continue
     put(ws,r,1,k);put(ws,r,2,(v or '').strip());put(ws,r,3,'Left out (house, garage, land)');r+=1
 put(ws,r,1,'016, 017, 216, 217');put(ws,r,2,'Residential condominium units');put(ws,r,3,'Multifamily, grouped into complexes')
+r+=1;sec(ws,r,'O. Gas burned at three federal sites that no benchmarking record covers. Source S10 (EPA greenhouse gas reporting, 2023). Provenance M for the emissions; therms worked out here. Not second-checked',12);r+=1
+head(ws,r,['Site','EPA facility ID','','Methane from natural gas (t CO2e, 2023)','Gas burned (million therms)']);r+=1;r0=r
+for l,i,v in(('GSA Central Heating and Refrigeration Plant',1000088,53.75),('Capitol Power Plant',1006733,28.25),('Naval Research Laboratory',1005679,10.75)):
+    put(ws,r,1,l);put(ws,r,2,i);put(ws,r,4,v,D2);put(ws,r,5,f'=D{r}/$D${r0+4}/$D${r0+5}*1000*10/1E6',D1);r+=1
+put(ws,r,1,'Total',font=B);put(ws,r,5,f'=SUM(E{r0}:E{r-1})',D1,B);name('plG',r,5);r+=1
+put(ws,r,1,'Warming factor of methane used by EPA');put(ws,r,4,25);r+=1;put(ws,r,1,'Methane factor (kg per million Btu of gas)');put(ws,r,4,0.001,D3);r+=1
+put(ws,r,1,'Power generated at the GSA and Capitol plants, 2024 (GWh, EIA-923, S11). Never billed by Pepco');put(ws,r,4,99,I0);name('cogE',r,4);r+=1
+put(ws,r,1,'Both facilities also report cogeneration gas to EIA (GSA 7.6, Capitol 7.4 million therms, 2024). That is inside the EPA figures: do not add it.',font=G);r+=2
+sec(ws,r,'P. Records carried forward because the 2024 record failed the screen. Source S1. Provenance M, older year, not weather-adjusted',12);r+=1
+head(ws,r,['Record year','','','Records','Floor area (sq ft)','Grid electricity (kWh)','Gas (therms)']);r+=1;r0=r
+for y in('2023','2022'):
+    q=R['carried'][y];put(ws,r,1,int(y))
+    for c,k in((4,'n'),(5,'A'),(6,'kwh'),(7,'th')):put(ws,r,c,q[k],I0)
+    r+=1
+put(ws,r,1,'Total',font=B)
+for c in range(4,8):put(ws,r,c,f'=SUM({CL(c)}{r0}:{CL(c)}{r-1})',I0,B)
+A['car']=r;r+=2
+sec(ws,r,'Q. Trial of the rule used under 25,000 sq ft: middle of regression, type average and library. Trained on 50,000+ sq ft, tested on 10,000-25,000 sq ft, 2024 records. Bias in total electricity',12);r+=1
+head(ws,r,['Records tested','','','Records','Regression alone','Type average alone','Library alone','Middle of three: the rule used','Its 95% range, low','Its 95% range, high']);r+=1
+for k,l in(('10-25k','All'),('10-25k District-owned','District-owned'),('10-25k other owners','Other owners')):
+    q=R['mid3'][k];put(ws,r,1,l);put(ws,r,4,q['n'],I0)
+    for c,v in zip(range(5,11),(*[q['bias'][z] for z in('regression','type average','library','middle')],q['low'][3],q['high'][3])):put(ws,r,c,v,'+0%;-0%')
+    if k=='10-25k':name('mid',r,8);name('midlo',r,9);name('midhi',r,10)
+    r+=1
+put(ws,r,1,'Range from 200 redraws of the 2024 records. The independent check found -15%, range -24% to +3%, with its own fit. No tested building is under 10,000 sq ft and few are shops or walk-ups.',font=G);r+=2
+sec(ws,r,'R. Other figures used on Checks',12);r+=1
+bp=sum(v for k,v in R['bldg_pred'].items() if k.split('|')[0] not in('Food service','Federal') and k.split('|')[1] in BANDS[2:])
+for k,l,v,n in(('eia25','EIA total billed sales, DC, 2025 (kWh)',10237.9e6,'EIA-861M (data/pepco-public/atlas/reconciliation_2025.csv)'),('bpred','Building-by-building prediction, C rows (kWh)',bp,'Computed in 2_aggregate.py with the same coefficients'),('lots','Apartment lots of 50,000+ sq ft on no 2022-2024 benchmarking list (lots)',94,'Found by the independent check; 21 million sq ft'),('lotA','Of these, floor area next to a listed record of similar size (sq ft)',9.7e6,'Automated look only, not reviewed by hand: 39 lots. Up to this much may be counted twice. No adjustment made')):
+    put(ws,r,1,l);put(ws,r,4,v,I0);put(ws,r,5,n,font=G);name(k,r,4);r+=1
+r+=1;sec(ws,r,'S. Version 1.0 of this workbook, kept so the change can be followed (GWh, 2024). Not used in any calculation',12);r+=1
+head(ws,r,['Item','','','Before factor','After factor']);r+=1;A['v10']=r
+for l,a,b in(('Benchmarked (M)',5091.6476,5091.6476),('Modelled (C and U)',2963.4540,3252.2841),('In-flat use billed as homes, with master-metered',-1241.5474,-1241.5474),('Water and utility plants',0,200),('Commercial schedules billed, without MMA',7302.3843,7302.3843)):
+    put(ws,r,1,l);put(ws,r,4,a,D1);put(ws,r,5,b,D1);r+=1
 ws.freeze_panes='A4'
 INR=lambda c,rg:f"Inputs!${c}${rg[0]}:${c}${rg[1]}"
 # ======================= ASSUMPTIONS
@@ -151,20 +189,27 @@ def asm(k,l,v,lo,hi,lab,basis,fmt=None,ph=False):
 asm('yr','Control year for billed sales (2022-2025)',2024,2022,2025,'J','Same year as the measured layer. Set to 2025 to compare with the 10.2 TWh control total; measured energy stays 2024')
 asm('on','Apply the calibration factor to modelled energy (1 = yes, 0 = no)',1,0,1,'J','Measured buildings are never scaled (specification 2.3)')
 asm('fmin','Lowest calibration factor allowed',0.5,None,None,'J','Specification 5.3(3)',D2);asm('fmax','Highest calibration factor allowed',2.0,None,None,'J','Specification 5.3(3)',D2)
-asm('flat','Electricity inside a flat billed on residential schedules (kWh per unit per year)',4662,3500,6000,'J','Billed use per master-metered flat in 2024 (S4: 242.1 GWh over 51,932 flats). Applied to all flats because no split of individually metered flats is public. Includes some common areas',I0)
+put(ws,r,1,'Taken from workbook S1 (grey): change both together, or the factor breaks',font=B);r+=1
+asm('nfl','Individually metered flats in buildings of 5+ units (count, 2024)',X1['n5'],None,None,'S1','Census survey share x housing estimate, less master-metered flats. This workbook\'s own count from floor area is higher (Calibration) and is not used for the total',I0);ws.cell(r-1,2).fill=OTH
+asm('flat','Electricity billed to each of them (kWh per flat per year, 2024)',X1['k5'],None,None,'S1','Schedule R billed sales split between houses and flats by S1',I0);ws.cell(r-1,2).fill=OTH
+asm('cen5','All flats in buildings of 5+ units, Census (count, 2024)',X1['c5'],None,None,'S1','For the check on flat counts',I0);ws.cell(r-1,2).fill=OTH
+asm('flatown','Cross-check only: use per flat on this workbook\'s own flat count (kWh per flat per year)',4662,3500,6000,'J','Billed use per master-metered flat in 2024 (S4: 242.1 GWh over 51,932 flats). Low and high set the range of the overlap line. Counting too many flats at too little use nearly cancels, so never change one alone',I0)
+asm('fed','Federal buildings, electricity (kWh/sq ft)',f"=Inputs!$F${A['fedrow']}",f"=Inputs!$G${A['fedrow']}",f"=Inputs!$H${A['fedrow']}",'U','National survey, "Federal" row (CBECS 2018, C14): mean, lower and upper quartile. No federal building in DC reports energy. Version 1.0 used the office regression, 12.2 after its factor',D1)
+asm('sbias','Small buildings (under 25,000 sq ft and other untested): bias of the rule used',f"={A['mid']}",f"={A['midlo']}",f"={A['midhi']}",'E','Trial on Inputs, block Q. Used only for the low and high on Results; the estimate itself is not corrected, because 61 of the 89 test buildings are District-owned','+0%;-0%')
+asm('plants','Gas burned at three federal plants (therms, 2023)',f"={A['plG']}*1E6",None,None,'M','Inputs, block O. Not billed to any building in the stock',I0)
 asm('infra','Water, wastewater and utility plants on commercial schedules (kWh)',200e6,180e6,220e6,'E','Benchmarking records of fewer than five plants, 2018-2023 (197-212 GWh), rounded and shown as one figure. The largest plant has no 2024 record, so 2023 is carried forward',I0)
 asm('metro','Metro stations, offices and yards on commercial schedules, beyond the assessor floor area (kWh)',0,0,100e6,'J','NEEDS DATA. Metro traction has its own schedule and is excluded; station use on commercial schedules is not public. The high value is a placeholder, not an estimate',I0,True)
-asm('gascom','Share of apartment-building gas billed as commercial',0,0,1,'J','NEEDS CONFIRMATION from Washington Gas. Set to 0 to agree with workbook S1 (Calibration, part E), which infers that EIA counts group-metered apartment gas as residential. An inference, not a published rule',P,True)
+asm('gascom','Share of apartment-building gas billed as commercial',0,0,1,'J','EIA-176 instructions (S12) list master-metered apartments and individually metered multi-family dwellings as Residential, so 0. NEEDS CONFIRMATION from Washington Gas: how it files mixed-use buildings. Set the matching switch in S1 as well',P,True)
 asm('fdh','Federal floor area on district steam',0.6,0.3,0.8,'J',"NEEDS DATA from GSA and the Architect of the Capitol. Set so that steam-heated area is near ComStock's 20% of DC commercial floor area (see Calibration)",P,True)
-asm('fdk','District heat per steam-heated federal sq ft (kBtu/sq ft)',round(R['comstock_district']['kbtu_sf'],1),round(R['comstock_district']['kbtu_sf'],1),60.6,'J','NEEDS DATA. Low and value: ComStock. High: the 12 benchmarked steam buildings, mostly hospitals',D1,True)
+asm('fdk','District heat per steam-heated federal sq ft (kBtu/sq ft)',35,round(R['comstock_district']['kbtu_sf'],1),60.6,'J','NEEDS DATA. Value: the GSA and Capitol plants burned about 3.3 trillion Btu in 2023; at 80% efficiency, less the power they made and steam already measured, about 2 trillion is left for 56 million sq ft. Low: ComStock. High: the 12 benchmarked steam buildings, mostly hospitals',D1,True)
 asm('gc','Scale modelled gas to billed gas (1 = yes, 0 = no)',0,0,1,'J','Specification 5.3(6): do not scale commercial gas; report the rest as unexplained')
 r+=1;sec(ws,r,'Which intensity each use takes',6);r+=1
 head(ws,r,['Building use','Regression line used','Fitted? (Y/N)','Measured type for the average','','Basis']);r+=1;PX0=r
 for k in USES:
     fit='N' if k in('Food service',) else 'Y';px='Office' if k=='Federal' else ('Pooled' if k=='Food service' else k)
-    put(ws,r,1,k);put(ws,r,2,px,fill=INP);put(ws,r,3,fit,fill=INP);put(ws,r,4,px if k!='Food service' else 'None');put(ws,r,6,{'Federal':'No federal building reports. Office line borrowed; all federal energy is U','Food service':'Only 3 usable records. Mean of library and national survey used instead'}.get(k,f"{R['fit_n'].get(k,0)} usable 2024 records of 10,000+ sq ft"));r+=1
+    put(ws,r,1,k);put(ws,r,2,px,fill=INP);put(ws,r,3,fit,fill=INP);put(ws,r,4,px if k!='Food service' else 'None');put(ws,r,6,{'Federal':'No federal building reports. Electricity comes from the national survey (above), not from this line. Gas still borrows the office line; all federal energy is U','Food service':'Only 3 usable records. Mean of library and national survey used instead'}.get(k,f"{R['fit_n'].get(k,0)} usable 2024 records of 10,000+ sq ft"));r+=1
 PX=(PX0,r-1)
-put(ws,r,1,'Rule (specification 2.2): at 25,000 sq ft and over use the regression; below 25,000 use the middle value of regression, measured type average, and library (or national survey where the library has no such type).',font=G);r+=2
+put(ws,r,1,'Rule (specification 2.2): at 25,000 sq ft and over use the regression; below 25,000 use the middle value of regression, measured type average, and library (or national survey where the library has no such type). Federal electricity: national survey at every size.',font=G);r+=2
 for key,co,st,lab in(('e',R['coef_e'],R['stat_e'],'Electricity: ln(kWh/sq ft)'),('g',R['coef_g'],R['stat_g'],'Gas in buildings with gas heat: ln(therms/sq ft)')):
     sec(ws,r,f'Size regression, {lab} = intercept + use + (size + use x size)(ln area - 11) + vintage (year - 1960)/40'+(' + gas heat' if key=='e' else ''),6);r+=1
     for k,l in(('intercept','Intercept'),('lnA','Size, all uses'),('vintage','Vintage'))+((('gasheat','Gas or oil heat seen'),) if key=='e' else ()):
@@ -178,12 +223,12 @@ for key,co,st,lab in(('e',R['coef_e'],R['stat_e'],'Electricity: ln(kWh/sq ft)'),
     a,c=st['size_25-50k'],st['size_10-25k'];put(ws,r,1,f"Size trial, trained on 50,000+ sq ft: 25,000-50,000 bias {a['reg_bias']:+.0%} (type average {a['type_bias']:+.0%}, {a['n']} records); 10,000-25,000 bias {c['reg_bias']:+.0%} (type average {c['type_bias']:+.0%}, {c['n']} records, mostly District-owned).",font=G);A[key+'_b1']=a['reg_bias'];A[key+'_b2']=c['reg_bias'];r+=2
 put(ws,r,1,'This is a trial on 2024 records already seen, not a pass of gate G2. The gate is scored once on 2025 records, which this workbook did not open.',font=B);r+=2
 sec(ws,r,'Trial results used on Checks',6);r+=1
-for k,l,v in(('g2e','Electricity bias, 25,000-50,000 sq ft',R['stat_e']['size_25-50k']['reg_bias']),('g2g','Gas bias, 25,000-50,000 sq ft',R['stat_g']['size_25-50k']['reg_bias']),('g2s','Electricity bias, 10,000-25,000 sq ft (89 records; band stays U)',R['stat_e']['size_10-25k']['reg_bias'])):
+for k,l,v in(('g2e','Electricity bias, 25,000-50,000 sq ft',R['stat_e']['size_25-50k']['reg_bias']),('g2g','Gas bias, 25,000-50,000 sq ft',R['stat_g']['size_25-50k']['reg_bias']),('g2s','Electricity bias of the regression alone, 10,000-25,000 sq ft (not the rule used; see Inputs, block Q)',R['stat_e']['size_10-25k']['reg_bias'])):
     put(ws,r,1,l);put(ws,r,2,v,P);A[k]=f'Assumptions!$B${r}';r+=1
 ws.freeze_panes='A5'
 AR=lambda c,rg:f"Assumptions!${c}${rg[0]}:${c}${rg[1]}"
 # ======================= 1_MEASURED
-ws=S['1_Measured'];title(ws,'Step 1. Measured layer: benchmarked buildings','Provenance M throughout. Year 2024, with 2023 or 2022 records where 2024 failed the screen. Site energy.');widths(ws,[24,18,24,10,16,17,15,17,12,12,12,12,12,12,12])
+ws=S['Step1_Measured'];title(ws,'Step 1. Measured layer: benchmarked buildings','Provenance M throughout. Year 2024, with 2023 or 2022 records where 2024 failed the screen. Site energy.');widths(ws,[24,18,24,10,16,17,15,17,12,12,12,12,12,12,12])
 r=4;head(ws,r,['Building use','Size band (sq ft)','Main heating fuel','Records','Floor area (sq ft)','Grid electricity (kWh)','Gas (therms)','Other energy (kBtu)','Electricity (kWh/sq ft)','Gas (therms/sq ft)','Site intensity, area-weighted (kBtu/sq ft)','Lower quartile (kBtu/sq ft)','Median (kBtu/sq ft)','Upper quartile (kBtu/sq ft)','Flag']);r+=1;m0=r
 for i in range(MS[0],MS[1]+1):
     for c in range(1,9):put(ws,r,c,f'=Inputs!{CL(c)}{i}',I0 if c>3 else None)
@@ -193,7 +238,7 @@ for i in range(MS[0],MS[1]+1):
 M1=(m0,r-1);put(ws,r,1,'Total',font=B)
 for c in range(4,9):put(ws,r,c,f'=SUM({CL(c)}{m0}:{CL(c)}{r-1})',I0,B)
 put(ws,r,9,f'=F{r}/E{r}',D1,B);put(ws,r,10,f'=G{r}/E{r}',D3,B);put(ws,r,11,f'=(F{r}*{A["kb"]}+G{r}*{A["kt"]}+H{r})/E{r}',D1,B);A['m1t']=r;r+=2
-MR=lambda c:f"'1_Measured'!${c}${M1[0]}:${c}${M1[1]}"
+MR=lambda c:f"'Step1_Measured'!${c}${M1[0]}:${c}${M1[1]}"
 sec(ws,r,'By use (feeds the type averages in step 3)',15);r+=1
 head(ws,r,['Building use','','','Records','Floor area (sq ft)','Grid electricity (kWh)','Gas (therms)','Other energy (kBtu)','Electricity (kWh/sq ft)','Gas (therms/sq ft)','Site intensity, area-weighted (kBtu/sq ft)','Share of floor area with gas or oil heat','Gas where heat seen (therms/sq ft)','Share on large-building average only','']);ws.cell(r,14).value='Share of electricity in 50,000+ sq ft';r+=1;b0=r
 for k in USES:
@@ -204,10 +249,10 @@ for k in USES:
     ix=lambda c:f"INDEX({INR(c,UH)},MATCH($A{r},{INR('A',UH)},0))"
     put(ws,r,12,f'={ix("E")}/{ix("D")}',P);put(ws,r,13,f'={ix("F")}/{ix("E")}',D3);put(ws,r,14,f'=SUMIFS(F${M1[0]}:F${M1[1]},$A${M1[0]}:$A${M1[1]},$A{r},$B${M1[0]}:$B${M1[1]},"{BANDS[3]}")/F{r}',P);r+=1
 BU=(b0,r-1);ws.freeze_panes='D5'
-BUI=lambda c,k:f"INDEX('1_Measured'!${c}${BU[0]}:${c}${BU[1]},MATCH({k},'1_Measured'!$A${BU[0]}:$A${BU[1]},0))"
+BUI=lambda c,k:f"INDEX('Step1_Measured'!${c}${BU[0]}:${c}${BU[1]},MATCH({k},'Step1_Measured'!$A${BU[0]}:$A${BU[1]},0))"
 r+=1;put(ws,r,1,'District heat',font=B);put(ws,r,4,f'={A["dh_dn"]}',I0);put(ws,r,5,f'={A["dh_da"]}',I0);put(ws,r,8,f'={A["dh_dk"]}',I0);put(ws,r,11,f'=H{r}/E{r}',D1);put(ws,r,12,'kBtu of district heat per sq ft, 12 buildings, mostly hospital area. Too few to split by use.',font=G);A['dhr']=r
 # ======================= 2_WHOLE_STOCK
-ws=S['2_Whole_stock'];title(ws,'Step 2. Whole stock: floor area and how much of it is measured','Measured area is as reported to DOEE; unmeasured area is the assessor'+chr(39)+'s. Year: 2024 reports; assessor records downloaded 28 December 2026.');widths(ws,[24,18,12,14,17,17,17,12,17,12])
+ws=S['Step2_Whole_stock'];title(ws,'Step 2. Whole stock: floor area and how much of it is measured','Measured area is as reported to DOEE; unmeasured area is the assessor'+chr(39)+'s. Year: 2024 reports; assessor records downloaded 28 December 2026.');widths(ws,[24,18,12,14,17,17,17,12,17,12])
 r=4;head(ws,r,['Building use','Size band (sq ft)','Benchmarked records','Unmeasured properties','Benchmarked floor area (sq ft)','Unmeasured floor area (sq ft)','Total floor area (sq ft)','Coverage (benchmarked share)','Of unmeasured: area imputed from assessed value (sq ft)','Flag, unmeasured area']);r+=1;w0=r
 keys=[(u,b) for u in USES for b in BANDS if any(s['use']==u and s['band']==b and s['n']>0 for s in R['seg']) or any(q['use']==u and q['band']==b for q in R['unm'])]
 for u,b in keys:
@@ -226,12 +271,13 @@ for lab,items,col in(('By use',USES,'A'),('By size band',BANDS,'B')):
     r+=1
 sec(ws,r,'Bridge from the assessor to the unmeasured layer',10);r+=1
 for l,f in(('All assessor floor area in scope',f"={A['br_at']}"),('Less: covered by a benchmarked record',f"=-{A['br_ac']}"),('Plus: small measured cells moved here',f"={A['br_sm']}")):put(ws,r,1,l);put(ws,r,6,f,I0);r+=1
-put(ws,r,1,'Unmeasured floor area by the bridge',font=B);put(ws,r,6,f'=SUM(F{r-3}:F{r-1})',I0,B);A['brt']=f"'2_Whole_stock'!$F${r}";r+=1
+put(ws,r,1,'Unmeasured floor area by the bridge',font=B);put(ws,r,6,f'=SUM(F{r-3}:F{r-1})',I0,B);A['brt']=f"'Step2_Whole_stock'!$F${r}";r+=1
 put(ws,r,1,'Benchmarked area as reported, against the assessor area of the same properties');put(ws,r,6,f"=E{A['w2t']}/{A['br_ac']}",D2);r+=2
 put(ws,r,1,'Federal buildings: assessor records cover the floor area. No federal-owned building reports energy, so all federal energy is modelled and flagged U. GSA-leased space is inside private offices.',font=G);r+=1
 put(ws,r,1,'Two open stadiums, wastewater and water plants, garages and houses are outside this floor area.',font=G);ws.freeze_panes='C5'
 # ======================= 3_UNMEASURED
-ws=S['3_Unmeasured'];title(ws,'Step 3. Unmeasured buildings: regression, with the type average beside it','C = regression in a tested size band (25,000 sq ft and over, a use that reports). U = untested: under 25,000 sq ft, federal, or food service. Before calibration.');widths(ws,[24,18,11,16,11,11,13]+[13]*22)
+def alt(k,c):return f"Assumptions!${c}${A[k].split('$')[-1]}"
+ws=S['Step3_Unmeasured'];title(ws,'Step 3. Unmeasured buildings: regression, with the type average beside it','C = regression in a tested size band (25,000 sq ft and over, a use that reports). U = untested: under 25,000 sq ft, federal, or food service. Federal electricity is the national survey figure. Before calibration.');widths(ws,[24,18,11,16,11,11,13]+[13]*22)
 r=4;hd=['Building use','Size band (sq ft)','Properties','Floor area (sq ft)','Mean ln(area) - 11','Vintage term','Regression line','Share on district steam','Share with gas or oil heat','Regression, gas-heated (kWh/sq ft)','Regression, not gas-heated (kWh/sq ft)','Regression, blended (kWh/sq ft)','Measured type average (kWh/sq ft)','Library or survey (kWh/sq ft)','Electricity used (kWh/sq ft)','How chosen','Flag','Electricity (kWh)','Low (kWh)','High (kWh)','Of which gas-heated part (kWh)','Gas regression (therms/heated sq ft)','Gas type average (therms/heated sq ft)','Gas library or survey (therms/heated sq ft)','Gas used (therms/heated sq ft)','Gas (therms)','District heat (kBtu)','Alternative: type average only (kWh)','Regression minus type average'];head(ws,r,hd);ws.row_dimensions[r].height=64;r+=1;u0=r
 eL=lambda c,k:f"INDEX({AR(c,A['e_rg'])},MATCH({k},{AR('A',A['e_rg'])},0))";gL=lambda c,k:f"INDEX({AR(c,A['g_rg'])},MATCH({k},{AR('A',A['g_rg'])},0))"
 px=lambda c:f"INDEX({AR(c,PX)},MATCH($A{r},{AR('A',PX)},0))";lb=lambda c:f"INDEX({INR(c,LB)},MATCH($A{r},{INR('A',LB)},0))"
@@ -246,17 +292,17 @@ for i in range(UM[0],UM[1]+1):
     put(ws,r,13,f'=IF({px("C")}="N","",{BUI("I",f"$G{r}")})',D1)
     put(ws,r,14,f'=IF({lb("D")}>0,{lb("D")},{lb("F")})',D1)
     big=f'OR(B{r}="{BANDS[2]}",B{r}="{BANDS[3]}")'
-    put(ws,r,15,f'=IF({px("C")}="N",AVERAGE(N{r},{lb("F")}),IF({big},L{r},MEDIAN(L{r},M{r},N{r})))',D1)
-    put(ws,r,16,f'=IF({px("C")}="N","library and survey mean",IF({big},"regression","middle of three"))')
+    put(ws,r,15,f'=IF(A{r}="Federal",{A["fed"]},IF({px("C")}="N",AVERAGE(N{r},{lb("F")}),IF({big},L{r},MEDIAN(L{r},M{r},N{r}))))',D1)
+    put(ws,r,16,f'=IF(A{r}="Federal","national survey",IF({px("C")}="N","library and survey mean",IF({big},"regression","middle of three")))')
     put(ws,r,17,f'=IF(AND({big},{px("C")}="Y",A{r}<>"Federal"),"C","U")')
-    put(ws,r,18,f'=D{r}*O{r}',I0);put(ws,r,19,f'=D{r}*IF({px("C")}="N",MIN(N{r},{lb("F")}),MIN(L{r},M{r},N{r}))',I0);put(ws,r,20,f'=D{r}*IF({px("C")}="N",MAX(N{r},{lb("F")}),MAX(L{r},M{r},N{r}))',I0)
+    put(ws,r,18,f'=D{r}*O{r}',I0);put(ws,r,19,f'=D{r}*IF(A{r}="Federal",{alt("fed","C")},IF({px("C")}="N",MIN(N{r},{lb("F")}),MIN(L{r},M{r},N{r})))',I0);put(ws,r,20,f'=D{r}*IF(A{r}="Federal",{alt("fed","D")},IF({px("C")}="N",MAX(N{r},{lb("F")}),MAX(L{r},M{r},N{r})))',I0)
     put(ws,r,21,f'=IF({px("C")}="N",R{r},R{r}*I{r}*J{r}/L{r})',I0)
     put(ws,r,22,f'=IF({px("C")}="N","",EXP({A["g_intercept"]}+{gL("B",f"$G{r}")}+({A["g_lnA"]}+{gL("C",f"$G{r}")})*E{r}+{A["g_vintage"]}*F{r})*{gL("D",f"$G{r}")})',D3)
     put(ws,r,23,f'=IF({px("C")}="N","",{BUI("M",f"$G{r}")})',D3)
     put(ws,r,24,f'=IF({lb("E")}>0,{lb("E")},{lb("I")}*{A["hc"]}/100000)',D3)
     put(ws,r,25,f'=IF({px("C")}="N",AVERAGE(X{r},{lb("I")}*{A["hc"]}/100000),IF({big},V{r},MEDIAN(V{r},W{r},X{r})))',D3)
     put(ws,r,26,f'=D{r}*(I{r}*Y{r}+(1-I{r})*{A["gnh"]})',I0);put(ws,r,27,f'=D{r}*H{r}*{A["fdk"]}',I0)
-    put(ws,r,28,f'=IF({px("C")}="N",R{r},D{r}*M{r})',I0);put(ws,r,29,f'=IF({px("C")}="N","",L{r}/M{r}-1)',P);r+=1
+    put(ws,r,28,f'=IF(OR(A{r}="Federal",{px("C")}="N"),R{r},D{r}*M{r})',I0);put(ws,r,29,f'=IF({px("C")}="N","",L{r}/M{r}-1)',P);r+=1
 U3=(u0,r-1);put(ws,r,1,'Total',font=B)
 for c in(3,4,18,19,20,21,26,27,28):put(ws,r,c,f'=SUM({CL(c)}{u0}:{CL(c)}{r-1})',I0,B)
 A['u3t']=r;r+=1
@@ -264,9 +310,9 @@ for f in'CU':
     put(ws,r,1,f'Flag {f}')
     for c in(3,4,18,19,20,26,27,28):put(ws,r,c,f'=SUMIFS({CL(c)}{u0}:{CL(c)}{U3[1]},Q{u0}:Q{U3[1]},"{f}")',I0)
     A['u3'+f]=r;r+=1
-put(ws,r,1,'Low and high take the lowest and highest of the three methods in every row at once. They bracket the choice of method, not the true error, and floor-area error is not included.',font=G);r+=1
+put(ws,r,1,'Low and high take the lowest and highest of the three methods in every row at once. For federal buildings they are the survey quartiles. They bracket the choice of method, not the true error, and floor-area error is not included. Results gives the wider range to quote.',font=G);r+=1
 put(ws,r,1,'Library intensities use 2018 weather and national survey intensities are US averages; measured and regression values are 2024 DC.',font=G);ws.freeze_panes='C5'
-UR=lambda c:f"'3_Unmeasured'!${c}${U3[0]}:${c}${U3[1]}"
+UR=lambda c:f"'Step3_Unmeasured'!${c}${U3[0]}:${c}${U3[1]}"
 # ======================= CALIBRATION
 ws=S['Calibration'];title(ws,'Step 5. Calibration to billed sales','Measured buildings are fixed. Only the C and U layers are scaled.');widths(ws,[74,20,20,20,60])
 def line(l,f,fmt=I0,note=None,bold=False,key=None):
@@ -279,29 +325,34 @@ Y=f"MATCH({A['yr']},Inputs!$D${YR}:$G${YR},0)"
 sg=lambda g:f"SUMPRODUCT((Inputs!$C${SCH[0]}:$C${SCH[1]}=\"{g}\")*INDEX(Inputs!$D${SCH[0]}:$G${SCH[1]},0,{Y}))"
 r=4;sec(ws,r,'Electricity: control total (kWh)',5);r+=1
 line('Control year',f"={A['yr']}",'0')
-line('All billed sales, Pepco DC','='+'+'.join(sg(g) for g in('Residential','Commercial','Not a building')),key='c_all',note='10.2 TWh in 2025')
-line('Less: residential schedules (R and MMA)','='+sg('Residential'),key='c_res',note='Homes and flats billed as homes: workbook S1')
+line('All billed sales, Pepco DC','='+'+'.join(sg(g) for g in('Residential','Master-metered apartments','Commercial','Not a building')),key='c_all',note='10.2 TWh in 2025')
+line('Less: Schedule R, homes and individually metered flats','='+sg('Residential'),key='c_res',note='S1 owns this class total')
 line('Less: Metro traction, street lights, signals, telecoms, temporary service','='+sg('Not a building'),key='c_nb',note='Separate schedules, so excluded from both sides')
-line('Commercial schedules: control total for this workbook',f"={A['c_all']}-{A['c_res']}-{A['c_nb']}",bold=True,key='c_com')
-r+=1;sec(ws,r,'Apartments: the part of their electricity that is billed as homes (kWh)',5);r+=1
+line('Class total for this workbook: commercial schedules plus master-metered apartments',f"={A['c_all']}-{A['c_res']}-{A['c_nb']}",bold=True,key='c_com')
+line('Of which commercial schedules','='+sg('Commercial'),key='c_co0');line('Of which master-metered apartments (Schedule MMA)','='+sg('Master-metered apartments'),key='c_mma',note='Pepco files it as residential. The shared rule counts it here because the meter serves the whole building')
+r+=1;sec(ws,r,'Overlap: apartment energy inside this workbook that is billed to residential accounts (counted in S1)',5);r+=1
 line('Floor area per flat, benchmarked buildings (sq ft)',f"={A['mf_ua']}/{A['mf_uk']}",I0,key='sfM');line('Floor area per flat, unmeasured buildings (sq ft)',f"={A['mf_na']}/{A['mf_nk']}",I0,key='sfU')
 sU=lambda c,k:f"SUMIFS({UR(c)},{UR('A')},\"{k}\")";sM=lambda c,k:f"SUMIFS({MR(c)},{MR('A')},\"{k}\")"
-line('Flats, benchmarked buildings (estimate)',f"={sM('E','Multifamily')}/{A['sfM']}",key='flM');line('Flats, unmeasured buildings (estimate)',f"={sU('D','Multifamily')}/{A['sfU']}",key='flU',note='About 376,500 billed homes of all kinds in 2025 (specification 5.1)')
-line('In-unit electricity billed as homes, benchmarked buildings',f"={A['flM']}*{A['flat']}",key='iuM');line('In-unit electricity billed as homes, unmeasured buildings',f"={A['flU']}*{A['flat']}",key='iuU',note='Owned by workbook S1; removed here to avoid double counting')
-r+=1;sec(ws,r,'Electricity: before calibration (kWh, on commercial schedules)',5);r+=1
-line('Measured, all buildings except apartments (M)',f"='1_Measured'!F{A['m1t']}-{sM('F','Multifamily')}",key='mN');line('Measured apartments, common-area and central-plant part (M)',f"={sM('F','Multifamily')}-{A['iuM']}",key='mA')
+line('Flats, benchmarked buildings (estimate)',f"={sM('E','Multifamily')}/{A['sfM']}",key='flM');line('Flats, unmeasured buildings (estimate)',f"={sU('D','Multifamily')}/{A['sfU']}",key='flU',note='Together well above the Census count, so not used for the total')
+line('Electricity billed to residential accounts, all apartment buildings (kWh)',f"={A['nfl']}*{A['flat']}",bold=True,key='iuT',note='S1: individually metered flats x billed use per flat. The one figure used in both workbooks')
+line('Low (kWh)',f"=({A['flM']}+{A['flU']})*{alt('flatown','C')}-{A['c_mma']}",key='iuLo',note='This workbook\'s own flats at 3,500 kWh, less master-metered sales');line('High (kWh)',f"=({A['flM']}+{A['flU']})*{alt('flatown','D')}-{A['c_mma']}",key='iuHi',note='The same at 6,000 kWh')
+line('Cross-check: this workbook\'s own estimate (kWh)',f"=({A['flM']}+{A['flU']})*{A['flatown']}-{A['c_mma']}",key='iuOwn',note='Own flats x 4,662 kWh, less master-metered sales. Feeds test B on Combine')
+line('Of the line used: benchmarked buildings',f"={A['iuT']}*{A['flM']}/({A['flM']}+{A['flU']})",key='iuM',note='Split by floor-area count of flats. The measured whole-building figure is not changed');line('Of the line used: unmeasured buildings',f"={A['iuT']}-{A['iuM']}",key='iuU')
+r+=1;sec(ws,r,'Electricity: before calibration (kWh, billed to this workbook\'s class)',5);r+=1
+line('Measured, all buildings except apartments (M)',f"='Step1_Measured'!F{A['m1t']}-{sM('F','Multifamily')}",key='mN');line('Measured apartments: master-metered, common-area and central-plant part (M)',f"={sM('F','Multifamily')}-{A['iuM']}",key='mA')
 line('Modelled, tested band (C), all buildings except apartments',f"=SUMIFS({UR('R')},{UR('Q')},\"C\")-SUMIFS({UR('R')},{UR('Q')},\"C\",{UR('A')},\"Multifamily\")",key='uC')
 line('Modelled, untested (U), federal',f"={sU('R','Federal')}",key='uF')
 line('Modelled, untested (U), other',f"=SUMIFS({UR('R')},{UR('Q')},\"U\")-SUMIFS({UR('R')},{UR('Q')},\"U\",{UR('A')},\"Multifamily\")-{A['uF']}",key='uO')
 line('Modelled apartments (C and U), whole building',f"={sU('R','Multifamily')}",key='uA')
-line('Modelled apartments, common-area and central-plant part',f"={A['uA']}-{A['iuU']}",key='uAc')
-line('Sum on commercial schedules, before calibration',f"={A['mN']}+{A['mA']}+{A['uC']}+{A['uF']}+{A['uO']}+{A['uAc']}",bold=True,key='pre')
+line('Modelled apartments: master-metered, common-area and central-plant part',f"={A['uA']}-{A['iuU']}",key='uAc')
+line('Sum billed to this class, before calibration',f"={A['mN']}+{A['mA']}+{A['uC']}+{A['uF']}+{A['uO']}+{A['uAc']}",bold=True,key='pre')
 line('Billed minus modelled, before calibration',f"={A['c_com']}-{A['pre']}",bold=True,key='res0');line('Same, as a share of the control total',f"={A['res0']}/{A['c_com']}",P,key='res0p')
 r+=1;sec(ws,r,'Electricity: where the residual goes (kWh)',5);r+=1
 line('Water, wastewater and utility plants (not buildings)',f"={A['infra']}",key='rI',note='Assigned from Assumptions');line('Metro stations and yards on commercial schedules',f"={A['metro']}",key='rM',note='Placeholder: needs data')
 line('Left for unbenchmarked small buildings, federal and other modelled buildings to absorb',f"={A['res0']}-{A['rI']}-{A['rM']}",key='rL',note='Losses are not an item: billed sales are at the meter')
 line('Factor that would close it exactly',f"=({A['c_com']}-{A['mN']}-{A['mA']}-{A['rI']}-{A['rM']}+{A['iuU']})/({A['uC']}+{A['uF']}+{A['uO']}+{A['uA']})",D3,key='fr')
-line('Factor applied to C and U electricity',f"=IF({A['on']}=1,MAX({A['fmin']},MIN({A['fmax']},{A['fr']})),1)",D3,bold=True,key='f',note='Limits from Assumptions. In-unit use of flats is held fixed')
+line('Factor applied to C and U electricity',f"=IF({A['on']}=1,MAX({A['fmin']},MIN({A['fmax']},{A['fr']})),1)",D3,bold=True,key='f',note='Limits from Assumptions. It scales whole apartment buildings while the residential-billed part is held fixed, so common areas move by more: see the next line')
+line('What the factor does to the common part of modelled apartments',f"=({A['uA']}*{A['f']}-{A['iuU']})/{A['uAc']}",D3,key='fca')
 r+=1;sec(ws,r,'Electricity: after calibration (kWh)',5);r+=1
 head(ws,r,['Layer','Before','After','Change','']);r+=1;c0=r
 def ba(l,a,f,k):
@@ -310,28 +361,31 @@ def ba(l,a,f,k):
 ba('Measured (M): never scaled',f"{A['mN']}+{A['mA']}",f"={A['mN']}+{A['mA']}",'aM');ba('Modelled, tested band (C), not apartments',A['uC'],f"={A['uC']}*{A['f']}",'aC');ba('Modelled, federal (U)',A['uF'],f"={A['uF']}*{A['f']}",'aF');ba('Modelled, other untested (U)',A['uO'],f"={A['uO']}*{A['f']}",'aO');ba('Modelled apartments, common part',A['uAc'],f"={A['uA']}*{A['f']}-{A['iuU']}",'aA');ba('Water, wastewater and utility plants',A['rI'],f"={A['rI']}",'aI');ba('Metro stations and yards',A['rM'],f"={A['rM']}",'aS')
 put(ws,r,1,'Sum',font=B);put(ws,r,2,f'=SUM(B{c0}:B{r-1})',I0,B);put(ws,r,3,f'=SUM(C{c0}:C{r-1})',I0,B);A['aT']=f'Calibration!$C${r}';r+=1
 put(ws,r,1,'Unexplained residual (billed minus sum)',font=B);put(ws,r,2,f"={A['c_com']}-B{r-1}",I0,B);put(ws,r,3,f"={A['c_com']}-C{r-1}",I0,B);A['aR']=f'Calibration!$C${r}';r+=1
-put(ws,r,1,'The match is bookkeeping, not proof: the factor is solved from the control total. It is only informative because it is close to or far from 1.',font=G);r+=2
+put(ws,r,1,'The match is bookkeeping, not proof: the factor is solved from the control total. Only its distance from 1 says anything.',font=G);r+=2
 sec(ws,r,'How the factor moves with the assumptions (each changed alone)',5);r+=1;head(ws,r,['Case','Factor','','','']);r+=1
-ff=lambda com=A['c_com'],inf=A['rI'],met=A['rM'],fl=A['flat'],den=None:f"=({com}-{A['mN']}-({sM('F','Multifamily')}-{A['flM']}*{fl})-{inf}-{met}+{A['flU']}*{fl})/({den or A['uC']+'+'+A['uF']+'+'+A['uO']+'+'+A['uA']})"
-def alt(k,c):return f"Assumptions!${c}${A[k].split('$')[-1]}"
-Y25=f"SUMPRODUCT((Inputs!$C${SCH[0]}:$C${SCH[1]}=\"Commercial\")*Inputs!$G${SCH[0]}:$G${SCH[1]})"
-for l,f in(('In-flat use at the low value',ff(fl=alt('flat','C'))),('In-flat use at the high value',ff(fl=alt('flat','D'))),('Metro stations at the high placeholder',ff(met=alt('metro','D'))),('All modelled rows at the lowest of the three methods',ff(den=f"'3_Unmeasured'!S{A['u3t']}")),('All modelled rows at the highest of the three methods',ff(den=f"'3_Unmeasured'!T{A['u3t']}")),('Type averages in place of the regression',ff(den=f"'3_Unmeasured'!AB{A['u3t']}")),('2025 sales against 2024 measured energy',ff(com=Y25))):
+ff=lambda com=A['c_com'],inf=A['rI'],met=A['rM'],iu=A['iuT'],den=None:f"=({com}-'Step1_Measured'!$F${A['m1t']}-{inf}-{met}+{iu})/({den or A['uC']+'+'+A['uF']+'+'+A['uO']+'+'+A['uA']})"
+nf_=f"{A['uC']}+{A['uO']}+{A['uA']}"
+Y25=f"SUMPRODUCT((Inputs!$C${SCH[0]}:$C${SCH[1]}=\"Commercial\")*Inputs!$G${SCH[0]}:$G${SCH[1]})+Inputs!$G${A['sch_MMA']}"
+A['alt0']=r
+for l,f in(('Residential-billed flats at the low value',ff(iu=A['iuLo'])),('Residential-billed flats at the high value',ff(iu=A['iuHi'])),('Residential-billed flats at this workbook\'s own estimate',ff(iu=A['iuOwn'])),('Federal buildings at the survey\'s lower quartile',ff(den=f"{nf_}+{sU('D','Federal')}*{alt('fed','C')}")),('Federal buildings at the survey\'s upper quartile',ff(den=f"{nf_}+{sU('D','Federal')}*{alt('fed','D')}")),('Metro stations at the high placeholder',ff(met=alt('metro','D'))),('All modelled rows at the lowest of the three methods',ff(den=f"'Step3_Unmeasured'!S{A['u3t']}")),('All modelled rows at the highest of the three methods',ff(den=f"'Step3_Unmeasured'!T{A['u3t']}")),('Type averages in place of the regression',ff(den=f"'Step3_Unmeasured'!AB{A['u3t']}")),('2025 sales against 2024 measured energy',ff(com=Y25))):
     put(ws,r,1,l);put(ws,r,2,f,D2);r+=1
-A['alt25']=f'Calibration!$B${r-1}'
+A['alt25']=f'Calibration!$B${r-1}';A['alt1']=r-1
+put(ws,r,1,'Version 1.0 ran from 0.99 to 1.22 on the in-flat judgment alone. The federal range now matters more.',font=G);r+=1
 r+=1;sec(ws,r,'Gas (therms)',5);r+=1
 GY=f"MATCH({A['yr']},Inputs!$D${GYR}:$G${GYR},0)"
 line('Commercial gas sales, EIA',f"=INDEX(Inputs!$D${A['gas_Commercial']}:$G${A['gas_Commercial']},{GY})*{A['hc']}*10",key='gC',note='Million cubic feet x Btu per cubic foot x 10 = therms. Heat content is the 2024 value')
-line('Measured gas, all buildings except apartments (M)',f"='1_Measured'!G{A['m1t']}-{sM('G','Multifamily')}",key='gmN');line('Measured apartment gas billed as commercial (M x assumed share)',f"={sM('G','Multifamily')}*{A['gascom']}",key='gmA')
-line('Modelled gas, all buildings except apartments (C and U)',f"='3_Unmeasured'!Z{A['u3t']}-{sU('Z','Multifamily')}",key='guN');line('Modelled apartment gas billed as commercial (x assumed share)',f"={sU('Z','Multifamily')}*{A['gascom']}",key='guA')
-line('Unexplained gas, before any scaling (billed minus the sum)',f"={A['gC']}-{A['gmN']}-{A['gmA']}-{A['guN']}-{A['guA']}",bold=True,key='gR',note='Likely holds the steam plants that heat federal buildings, campus plants not benchmarked, cogeneration, and restaurant tenants. Not split: no source')
+line('Measured gas, all buildings except apartments (M)',f"='Step1_Measured'!G{A['m1t']}-{sM('G','Multifamily')}",key='gmN');line('Apartment gas in this workbook, measured and modelled',f"={sM('G','Multifamily')}+{sU('Z','Multifamily')}",key='gA',note='37.9 million of it is measured: more than Washington Gas\'s whole group-metered class, 34.6 in a normal year');line('Of which billed to residential accounts (counted in S1)',f"={A['gA']}*(1-{A['gascom']})",bold=True,key='gRes',note='EIA-176 classes apartment gas as Residential. S1 can place only the low figure in apartments')
+line('Measured apartment gas billed as commercial (M x assumed share)',f"={sM('G','Multifamily')}*{A['gascom']}",key='gmA')
+line('Modelled gas, all buildings except apartments (C and U)',f"='Step3_Unmeasured'!Z{A['u3t']}-{sU('Z','Multifamily')}",key='guN');line('Modelled apartment gas billed as commercial (x assumed share)',f"={sU('Z','Multifamily')}*{A['gascom']}",key='guA')
+line('Three federal plants (M, 2023)',f"={A['plants']}",key='gP',note='EPA greenhouse gas data. GSA heating plant, Capitol Power Plant, Naval Research Laboratory');line('Unexplained gas, before any scaling (billed minus the sum)',f"={A['gC']}-{A['gmN']}-{A['gmA']}-{A['guN']}-{A['guA']}-{A['gP']}",bold=True,key='gR',note='Unresolved: apartments and mixed-use buildings on commercial accounts, military sites and restaurants are candidates. Do not spread it over the building types')
 line('Unexplained share of commercial gas sales',f"={A['gR']}/{A['gC']}",P,key='gRp')
-line('Factor applied to C and U gas',f"=IF({A['gc']}=1,MAX({A['fmin']},MIN({A['fmax']},({A['gC']}-{A['gmN']}-{A['gmA']})/({A['guN']}+{A['guA']}))),1)",D3,key='gf',note='1.0 by default: the specification does not scale commercial gas')
+line('Factor applied to C and U gas',f"=IF({A['gc']}=1,MAX({A['fmin']},MIN({A['fmax']},({A['gC']}-{A['gmN']}-{A['gmA']}-{A['gP']})/({A['guN']}+{A['guA']}))),1)",D3,key='gf',note='1.0 by default: the specification does not scale commercial gas')
 r+=1;sec(ws,r,'District heat (kBtu)',5);r+=1
-line('Control total: steam sold by the federal and Capitol plants','needs data',None,note='No public figure found in the research. Ask GSA (heating operations) and the Architect of the Capitol')
-line('Measured district heat (M)',f"={A['dh_dk']}",key='dM');line('Modelled federal steam (U, placeholder)',f"='3_Unmeasured'!AA{A['u3t']}",key='dU')
-line('Steam-heated floor area, measured plus assumed (sq ft)',f"={A['dh_da']}+{sU('D','Federal')}*{A['fdh']}",key='dA');line('Its share of floor area outside apartments',f"={A['dA']}/('2_Whole_stock'!G{A['w2t']}-SUMIFS('2_Whole_stock'!$G${W2[0]}:$G${W2[1]},'2_Whole_stock'!$A${W2[0]}:$A${W2[1]},\"Multifamily\"))",P,key='dS',note='ComStock: about 20% of DC commercial floor area')
+line('Control total: steam sold by the federal and Capitol plants','needs data',None,note='No public figure found. Ask GSA (heating operations) and the Architect of the Capitol');line('Steam the two plants could have made in 2023 (kBtu, estimate)',f"=(Inputs!$E${int(A['plG'].split('$')[-1])-3}+Inputs!$E${int(A['plG'].split('$')[-1])-2})*1E6*{A['kt']}*0.8-{A['cogE']}*1E6*{A['kb']}",key='dC',note='Their gas at 80% efficiency, less the power they made. Judgment of the independent check')
+line('Measured district heat (M)',f"={A['dh_dk']}",key='dM');line('Modelled federal steam (U, placeholder)',f"='Step3_Unmeasured'!AA{A['u3t']}",key='dU')
+line('Steam-heated floor area, measured plus assumed (sq ft)',f"={A['dh_da']}+{sU('D','Federal')}*{A['fdh']}",key='dA');line('Its share of floor area outside apartments',f"={A['dA']}/('Step2_Whole_stock'!G{A['w2t']}-SUMIFS('Step2_Whole_stock'!$G${W2[0]}:$G${W2[1]},'Step2_Whole_stock'!$A${W2[0]}:$A${W2[1]},\"Multifamily\"))",P,key='dS',note='ComStock: about 20% of DC commercial floor area')
 # ======================= 4_STOCK_ENERGY
-ws=S['4_Stock_energy'];title(ws,'Step 4. Stock energy by segment, after calibration','Measured (M) plus modelled (C or U). Site energy, 2024. Set the calibration switch on Assumptions to 0 to see the uncalibrated stock.');widths(ws,[24,18,24,11,16,16,16,17,17,17,15,15,15,16,16,18,12,12,12,10])
+ws=S['Step4_Stock_energy'];title(ws,'Step 4. Stock energy by segment, after calibration','Measured (M) plus modelled (C or U). Site energy, 2024. Set the calibration switch on Assumptions to 0 to see the uncalibrated stock.');widths(ws,[24,18,24,11,16,16,16,17,17,17,15,15,15,16,16,18,12,12,12,10])
 r=4;head(ws,r,['Building use','Size band (sq ft)','Main heating fuel','Benchmarked records','Benchmarked floor area (sq ft)','Modelled floor area (sq ft)','Total floor area (sq ft)','Electricity, measured M (kWh)','Electricity, modelled (kWh)','Electricity, total (kWh)','Gas, measured M (therms)','Gas, modelled (therms)','Gas, total (therms)','Other energy, measured (kBtu)','District heat, modelled U (kBtu)','Site energy, total (kBtu)','Electricity (kWh/sq ft)','Gas (therms/sq ft)','Site energy (kBtu/sq ft)','Flag, modelled part']);r+=1;s0=r
 rows=[]
 for u,b in keys:
@@ -352,19 +406,42 @@ for c in range(4,17):put(ws,r,c,f'=SUM({CL(c)}{s0}:{CL(c)}{r-1})',I0,B)
 for c,n in((17,'J'),(18,'M'),(19,'P')):put(ws,r,c,f'={n}{r}/G{r}',D1 if c!=18 else D3,B)
 A['s4t']=r;ws.freeze_panes='D5'
 r+=2;put(ws,r,1,'"No gas or oil heat seen" can be electric heat, district steam, or a tenant-paid gas meter. It never means "electric" by itself (specification 5.3).',font=G)
-SR=lambda c:f"'4_Stock_energy'!${c}${S4[0]}:${c}${S4[1]}";ST=lambda c:f"'4_Stock_energy'!${c}${A['s4t']}"
+SR=lambda c:f"'Step4_Stock_energy'!${c}${S4[0]}:${c}${S4[1]}";ST=lambda c:f"'Step4_Stock_energy'!${c}${A['s4t']}"
 # ======================= RESULTS
-ws=S['Results'];title(ws,'Results: DC commercial, institutional and multifamily stock, 2024','After calibration. M measured, C calibrated from a tested size band, U untested. Apartments are whole-building energy.');widths(ws,[30,20,24,17,17,17,17,17,14,14,14,14])
+ws=S['Results'];title(ws,'Results: DC commercial, institutional and multifamily stock, 2024','After calibration. M measured, C calibrated from a tested size band, U untested. Apartments are whole-building energy. Electricity is grid only (S1 includes rooftop solar).');widths(ws,[34,20,24,17,17,17,17,17,14,14,14,14])
 r=4;sec(ws,r,'Headlines',12);r+=1
-def hl(l,f,fmt,flag,key=None):
+def hl(l,f,fmt,flag,key=None,lo=None,hi=None,note=None):
     global r
-    put(ws,r,1,l);put(ws,r,4,f,fmt,B);put(ws,r,5,flag,font=G)
+    put(ws,r,1,l);put(ws,r,4,f,fmt,B);put(ws,r,5,lo,fmt);put(ws,r,6,hi,fmt);put(ws,r,7,flag,font=G);put(ws,r,8,note,font=G)
     if key:A[key]=f'Results!$D${r}'
     r+=1
+put(ws,r,1,'The electricity total closes by construction: modelled buildings are multiplied by whatever factor makes the sum equal billed sales. A match is not evidence that any segment is right.',font=B);r+=1
+head(ws,r,['Headline','','','Value','Low','High','Flag','Note']);r+=1
+fr_=f"Calibration!$B${A['alt0']}:$B${A['alt0']+4}";FA=A['f']
 hl('Floor area (million sq ft)',f"={ST('G')}/1E6",D1,'M and assessor');hl('Share of floor area benchmarked',f"={ST('E')}/{ST('G')}",P,'')
-hl('Electricity (GWh)',f"={ST('J')}/1E6",I0,'M+C+U');hl('Gas (million therms)',f"={ST('M')}/1E6",D1,'M+C+U; excludes unexplained gas')
-hl('District heat (billion kBtu)',f"=({A['dM']}+{A['dU']})/1E9",D2,'Measured part M; federal part is a placeholder, U');hl('Factor applied to modelled electricity',f"={A['f']}",D2,'1.0 = the model already matched billed sales')
-hl('Unexplained commercial gas (million therms)',f"={A['gR']}/1E6",D1,'Not assigned to any building')
+hl('Electricity, whole buildings (GWh)',f"={ST('J')}/1E6",I0,'M+C+U','stockE',f"=({ST('J')}-{A['iuT']}+{A['iuLo']})/1E6",f"=({ST('J')}-{A['iuT']}+{A['iuHi']})/1E6",'Not itself tied to bills. It moves one for one with the next line')
+hl('Of which billed to residential accounts, counted in S1 (GWh)',f"={A['iuT']}/1E6",I0,'U','resE',f"={A['iuLo']}/1E6",f"={A['iuHi']}/1E6",'S1: individually metered flats in 5+ unit buildings, Census count x Schedule R use. Range: 3,500 to 6,000 kWh a flat on S2\'s own count of flats, less MMA')
+hl('Billed to this workbook\'s class, with 200 GWh of plants (GWh)',f"=({ST('J')}-{A['iuT']}+{A['rI']}+{A['rM']})/1E6",I0,'C','clsE',note='Equals commercial schedules plus master-metered apartments, by construction')
+hl('Factor applied to modelled electricity',f"={A['f']}",D2,'C','facR',f"=MIN({fr_})",f"=MAX({fr_})",'Range: residential-billed flats and federal intensity, each changed alone (Calibration)')
+hl('Federal buildings, electricity before the factor (GWh)',f"={A['uF']}/1E6",I0,'U','fedE',f"={sU('D','Federal')}*{alt('fed','C')}/1E6",f"={sU('D','Federal')}*{alt('fed','D')}/1E6",'National survey, federal buildings: mean and quartiles. No DC federal building is measured')
+hl('Gas, whole buildings (million therms)',f"={ST('M')}/1E6",D1,'M+C+U','stockG',note='Excludes federal plants and unexplained gas')
+hl('Of which billed to residential accounts, counted in S1 (million therms)',f"={A['gRes']}/1E6",D1,'U','resG',X1['G5'],f"={A['gA']}/1E6",'All apartment gas, by the EIA-176 definitions. Low: what S1 can place in apartments')
+ws.cell(r-1,5).fill=OTH
+hl('Three federal plants, gas (million therms, 2023)',f"={A['gP']}/1E6",D1,'M','pltG',note='About half of what version 1.0 called unexplained. Burned to heat other buildings, so not added to the stock')
+hl('Unexplained commercial gas (million therms)',f"={A['gR']}/1E6",D1,'','unxG',f"=({A['gR']}-{A['gRes']})/1E6+E{r-2}",f"={A['gR']}/1E6",'Unresolved. Low: if the apartment gas that S1 cannot place is on commercial accounts')
+hl('District heat (billion kBtu)',f"=({A['dM']}+{A['dU']})/1E9",D2,'M, and U for federal','dhR',f"=({A['dM']}+{A['dU']}*{alt('fdk','C')}/{A['fdk']})/1E9",f"=({A['dM']}+{A['dU']}*{alt('fdk','D')}/{A['fdk']})/1E9",'Federal part is a placeholder. The gas that makes it is in the plants line: do not add both')
+r+=1;sec(ws,r,'How 8,344 GWh and "6.7% below 7,302" fit together (GWh, 2024)',12);r+=1
+head(ws,r,['Step','','','Version 1.0, before factor','Version 1.0, after factor','This version, before factor','This version, after factor','What changed']);r+=1;a=r;v=A['v10']
+mt=f"'Step1_Measured'!$F${A['m1t']}/1E6";md=f"'Step3_Unmeasured'!$R${A['u3t']}/1E6"
+for l,b,c_,d_,e_,n in(('Benchmarked (M)',f'=Inputs!D{v}',f'=Inputs!E{v}','='+mt,'='+mt,''),('Modelled (C and U, federal included)',f'=Inputs!D{v+1}',f'=Inputs!E{v+1}','='+md,f"={md}*{FA}",'Federal intensity from the national survey, 13.9 in place of about 11 kWh/sq ft before the factor'),
+  ('Stock, whole buildings',*[f'=SUM({x}{a}:{x}{a+1})' for x in'DEFG'],'8,344 is this line: it includes flats that pay their own bills'),('Less: billed to residential accounts',f'=Inputs!D{v+2}',f'=Inputs!E{v+2}',f"=-{A['iuT']}/1E6",f"=-{A['iuT']}/1E6",'S1\'s figure. Version 1.0 also took out master-metered flats (242)'),
+  ('Buildings billed to this class',*[f'={x}{a+2}+{x}{a+3}' for x in'DEFG'],''),('Water and utility plants',f'=Inputs!D{v+3}',f'=Inputs!E{v+3}',0,f"=({A['rI']}+{A['rM']})/1E6",'Not in the "before" figure'),
+  ('Billed sales compared',f'=Inputs!D{v+4}',f'=Inputs!E{v+4}',f"={A['c_com']}/1E6",f"={A['c_com']}/1E6",'Version 1.0: commercial schedules (7,302). Now with master-metered apartments')):
+    put(ws,r,1,l,font=B if l.startswith('Stock') or l.startswith('Buildings') else None)
+    for c,f in zip((4,5,6,7),(b,c_,d_,e_)):put(ws,r,c,f,I0)
+    put(ws,r,8,n,font=G);r+=1
+put(ws,r,1,'Gap: model minus billed',font=B);[put(ws,r,c,f'={CL(c)}{r-3}+{CL(c)}{r-2}-{CL(c)}{r-1}',I0,B) for c in(4,5,6,7)];r+=1
+put(ws,r,1,'Gap as a share of billed',font=B);[put(ws,r,c,f'={CL(c)}{r-1}/{CL(c)}{r-2}','+0.0%;-0.0%;0.0%',B) for c in(4,5,6,7)];put(ws,r,8,'6.7% is this line before the factor. After it, zero by construction',font=G);r+=1
 r+=1;sec(ws,r,'How much is measured (site energy excludes unexplained gas)',12);r+=1
 head(ws,r,['Layer','','','Floor area (million sq ft)','Electricity (GWh)','Share of electricity','Gas (million therms)','Share of gas','Site energy (TBtu = billion kBtu)','Share of site energy']);r+=1;l0=r
 for f,l in(('M','M: benchmarked'),('C','C: regression, tested size band'),('U','U: untested band, federal, food service')):
@@ -375,7 +452,8 @@ for f,l in(('M','M: benchmarked'),('C','C: regression, tested size band'),('U','
     put(ws,r,4,v[0],D1);put(ws,r,5,v[1],I0);put(ws,r,7,v[2],D1);put(ws,r,9,v[3],D2);r+=1
 put(ws,r,1,'Total',font=B);[put(ws,r,c,f'=SUM({CL(c)}{l0}:{CL(c)}{r-1})',f,B) for c,f in((4,D1),(5,I0),(7,D1),(9,D2))]
 for i in range(l0,r+1):put(ws,i,6,f'=E{i}/E${r}',P);put(ws,i,8,f'=G{i}/G${r}',P);put(ws,i,10,f'=I{i}/I${r}',P)
-A['lay']=(l0,r);r+=2
+A['lay']=(l0,r);r+=1
+put(ws,r,1,'Of M: 2022 or 2023 records carried forward');put(ws,r,4,f"=Inputs!E{A['car']}/1E6",D1);put(ws,r,5,f"=Inputs!F{A['car']}/1E6",I0);put(ws,r,6,f'=E{r}/E{l0}',P);put(ws,r,7,f"=Inputs!G{A['car']}/1E6",D1);put(ws,r,8,f'=G{r}/G{l0}',P);put(ws,r,11,'Shares are of M. Sound for electricity; gas from 2022 is probably about 9% high (independent check)',font=G);r+=2
 A['tab']={}
 for lab,items,col,k in(('By building use',USES,'A','use'),('By size band (chart data)',BANDS,'B','band'),('By main heating fuel (cells too small to split are shown as "not split")',list(FU.values()),'C','fuel')):
     sec(ws,r,lab,12);r+=1;head(ws,r,[lab.split('(')[0].replace('By ','').strip().capitalize(),'','','Floor area (million sq ft)','Share of floor area benchmarked','Electricity (GWh)','Gas (million therms)','Site energy (TBtu = billion kBtu)','Electricity (kWh/sq ft)','Gas (therms/sq ft)','Site energy (kBtu/sq ft)','Share of electricity measured']);r+=1;t0=r
@@ -395,87 +473,134 @@ for lab,col,un,d,ff_,note in(('Ten largest segments by site energy','P','Site en
         put(ws,r,4,f"={ix(col)}/{d:.0f}",ff_);put(ws,r,5,f"={ix(col)}/{ST(col)}",P);put(ws,r,6,f"={ix('G')}/1E6",D1);put(ws,r,7,f"={ix('S')}",D1);put(ws,r,8,f"={ix('R')}",D3);put(ws,r,9,f"={ix('E')}/{ix('G')}",P);put(ws,r,10,f"={ix('T')}");put(ws,r,11,i);r+=1
     if note:put(ws,r,1,note,font=G);r+=1
     r+=1
-sec(ws,r,'Low and high for modelled electricity, before calibration (GWh)',12);r+=1;head(ws,r,['Layer','','','Low','Used','High','After calibration']);r+=1
-for f in'CU':
-    n=A['u3'+f];put(ws,r,1,f'Modelled, flag {f}');put(ws,r,4,f"='3_Unmeasured'!S{n}/1E6",I0);put(ws,r,5,f"='3_Unmeasured'!R{n}/1E6",I0);put(ws,r,6,f"='3_Unmeasured'!T{n}/1E6",I0);put(ws,r,7,f"=SUMIFS({SR('I')},{SR('T')},\"{f}\")/1E6",I0);r+=1
-put(ws,r,1,'Low and high are the lowest and highest of regression, type average and library in every row. Not a confidence interval.',font=G);r+=2
+sec(ws,r,'Low and high for modelled electricity (GWh)',12);r+=1;head(ws,r,['Layer','','','Low','Used, after calibration','High','Before calibration','Basis of the range']);r+=1;a=r
+n=A['u3C'];put(ws,r,1,'C: tested band');put(ws,r,4,f"='Step3_Unmeasured'!S{n}*{A['f']}/1E6",I0);put(ws,r,5,f"=SUMIFS({SR('I')},{SR('T')},\"C\")/1E6",I0);put(ws,r,6,f"='Step3_Unmeasured'!T{n}*{A['f']}/1E6",I0);put(ws,r,7,f"='Step3_Unmeasured'!R{n}/1E6",I0);put(ws,r,8,'Lowest and highest of the three methods',font=G);r+=1
+put(ws,r,1,'U: federal');put(ws,r,4,f"={sU('S','Federal')}/1E6",I0);put(ws,r,5,f"={sU('R','Federal')}*{A['f']}/1E6",I0);put(ws,r,6,f"={sU('T','Federal')}/1E6",I0);put(ws,r,7,f"={sU('R','Federal')}/1E6",I0);put(ws,r,8,'National survey quartiles, not scaled',font=G);r+=1
+put(ws,r,1,'U: small buildings and food service');put(ws,r,5,f"=SUMIFS({SR('I')},{SR('T')},\"U\")/1E6-E{r-1}",I0);put(ws,r,4,f"=E{r}/(1+{alt('sbias','D')})",I0);put(ws,r,6,f"=E{r}/(1+{alt('sbias','C')})",I0);put(ws,r,7,f"='Step3_Unmeasured'!R{A['u3U']}/1E6-G{r-1}",I0);put(ws,r,8,'95% range of the trial of the rule used. The independent check suggests 865 to 1,175 on version 1.0',font=G);A['smallE']=f'Results!$E${r}';r+=1
+put(ws,r,1,'All U',font=B);[put(ws,r,c,f'={CL(c)}{r-2}+{CL(c)}{r-1}',I0,B) for c in(4,5,6,7)];put(ws,r,8,'Both at their low or high together: the widest case',font=G);A['allU']=r;r+=1
+put(ws,r,1,f"=\"The rule used under 25,000 sq ft came out \"&TEXT({A['sbias']},\"+0%;-0%\")&\" on 89 test buildings (10,000 to 25,000 sq ft), so small buildings may be low. None tested is under 10,000 sq ft.\"",font=G);r+=2
 sec(ws,r,'Stock table',12);r+=1;head(ws,r,['Building use','Size band (sq ft)','Main heating fuel','Total floor area (sq ft)','Share benchmarked','Electricity (kWh)','Gas (therms)','Site energy (kBtu)','Electricity (kWh/sq ft)','Gas (therms/sq ft)','Site energy (kBtu/sq ft)','Provenance']);r+=1;a0=r
 for i in range(S4[0],S4[1]+1):
-    q=lambda c:f"='4_Stock_energy'!{c}{i}"
+    q=lambda c:f"='Step4_Stock_energy'!{c}{i}"
     for c,s,m in((1,'A',None),(2,'B',None),(3,'C',None),(4,'G',I0),(6,'J',I0),(7,'M',I0),(8,'P',I0),(9,'Q',D1),(10,'R',D3),(11,'S',D1)):put(ws,r,c,q(s),m)
-    put(ws,r,5,f"='4_Stock_energy'!E{i}/'4_Stock_energy'!G{i}",P);put(ws,r,12,f"=IF('4_Stock_energy'!E{i}=0,'4_Stock_energy'!T{i},IF('4_Stock_energy'!F{i}=0,\"M\",\"M + \"&'4_Stock_energy'!T{i}))");r+=1
+    put(ws,r,5,f"='Step4_Stock_energy'!E{i}/'Step4_Stock_energy'!G{i}",P);put(ws,r,12,f"=IF('Step4_Stock_energy'!E{i}=0,'Step4_Stock_energy'!T{i},IF('Step4_Stock_energy'!F{i}=0,\"M\",\"M + \"&'Step4_Stock_energy'!T{i}))");r+=1
 A['st']=(a0,r-1);put(ws,r,1,'Total',font=B);[put(ws,r,c,f'=SUM({CL(c)}{a0}:{CL(c)}{r-1})',I0,B) for c in(4,6,7,8)];ws.freeze_panes='A4'
 # ======================= CHECKS
-ws=S['Checks'];title(ws,'Checks: reconciliations that must hold');widths(ws,[78,20,20,18,12,60])
+ws=S['Checks'];title(ws,'Checks. Identity and Fitted rows hold by design and are not evidence. Only PASS and FLAG rows test anything');widths(ws,[78,20,20,18,12,60])
 r=3;head(ws,r,['Check','This','Should equal, or limit','Gap','Result','Note']);r+=1;k0=r
-def ck(l,a,b,tol,note='',fmt=I0,mode='rel'):
+def ck(l,a,b,tol,note='',fmt=I0,mode='rel',ok='PASS'):
     global r
     put(ws,r,1,l,wrap=True);put(ws,r,2,a,fmt);put(ws,r,3,b,fmt)
-    if mode=='rel':put(ws,r,4,f'=IF(C{r}=0,B{r}-C{r},B{r}/C{r}-1)','0.000%');t=f'=IF(ABS(D{r})<={tol},"PASS","FAIL")'
-    elif mode=='max':put(ws,r,4,f'=B{r}-C{r}',fmt);t=f'=IF(B{r}<=C{r},"PASS","FLAG")'
+    if mode=='rel':put(ws,r,4,f'=IF(C{r}=0,B{r}-C{r},B{r}/C{r}-1)','0.000%');t=f'=IF(ABS(D{r})<={tol},"{ok}","FAIL")'
+    elif mode=='max':put(ws,r,4,f'=B{r}-C{r}',fmt);t=f'=IF(B{r}<=C{r},"{ok}","FLAG")'
     elif mode=='min':put(ws,r,4,f'=B{r}-C{r}',fmt);t=f'=IF(B{r}>=C{r},"PASS","FAIL")'
     put(ws,r,5,t,font=B);put(ws,r,6,note,font=G,wrap=True);r+=1
-ck('Floor area: benchmarked + unmeasured = total',f"='1_Measured'!E{A['m1t']}+'3_Unmeasured'!D{A['u3t']}",f"={ST('G')}",1e-6)
-ck('Floor area: unmeasured layer = assessor total less covered lots plus moved cells',f"='3_Unmeasured'!D{A['u3t']}",f"={A['brt']}",1e-4,'Independent of the segment table')
-ck('Properties: benchmarked + unmeasured = step 2 total',f"='1_Measured'!D{A['m1t']}+'3_Unmeasured'!C{A['u3t']}",f"='2_Whole_stock'!C{A['w2t']}+'2_Whole_stock'!D{A['w2t']}",1e-9)
+ck('Floor area: benchmarked + unmeasured = total',f"='Step1_Measured'!E{A['m1t']}+'Step3_Unmeasured'!D{A['u3t']}",f"={ST('G')}",1e-6,ok='Identity')
+ck('Floor area: unmeasured layer = assessor total less covered lots plus moved cells',f"='Step3_Unmeasured'!D{A['u3t']}",f"={A['brt']}",1e-4,'Independent of the segment table')
+ck('Properties: benchmarked + unmeasured = step 2 total',f"='Step1_Measured'!D{A['m1t']}+'Step3_Unmeasured'!C{A['u3t']}",f"='Step2_Whole_stock'!C{A['w2t']}+'Step2_Whole_stock'!D{A['w2t']}",1e-9,ok='Identity')
 l0,lt=A['lay']
-ck('Electricity: M + C + U = stock total (GWh)',f'=SUM(Results!E{l0}:E{lt-1})',f"={ST('J')}/1E6",1e-6)
-ck('Gas: M + C + U = stock total (million therms)',f'=SUM(Results!G{l0}:G{lt-1})',f"={ST('M')}/1E6",1e-6,fmt=D1)
-ck('Site energy: M + C + U = stock total (billion kBtu)',f'=SUM(Results!I{l0}:I{lt-1})',f"={ST('P')}/1E9",1e-6,fmt=D2)
-ck('Measured electricity in the stock table = measured layer (nothing scaled)',f"={ST('H')}",f"='1_Measured'!F{A['m1t']}",1e-9)
-ck('Calibrated electricity + stated residual items + unexplained = control total',f"={A['aT']}+{A['aR']}",f"={A['c_com']}",1e-9)
-ck('Unexplained electricity after calibration, share of control total (limit 2%)',f"=ABS({A['aR']}/{A['c_com']})",'=0.02',0,'Fails if the factor hits its limits, or if the switch is off',P,'max')
-ck('Calibrated stock less in-flat use + plants + Metro + unexplained = control total',f"={ST('J')}-{A['iuM']}-{A['iuU']}+{A['rI']}+{A['rM']}+{A['aR']}",f"={A['c_com']}",1e-6,'Ties the stock table to the Calibration sheet')
-ck('Billed sales by schedule = EIA total for DC, 2025 (kWh)',f"=Inputs!G{A['sch_total']}",'=10237900000',0.01,'EIA-861M, 10,237.9 GWh (data/pepco-public/atlas/reconciliation_2025.csv)')
-ck('Gas: measured + modelled + unexplained = commercial sales (therms)',f"={A['gmN']}+{A['gmA']}+{A['guN']}+{A['guA']}+{A['gR']}",f"={A['gC']}",1e-9)
-ck('Unexplained share of commercial gas (flag above 25%, a judgment)',f"=ABS({A['gRp']})",'=0.25',0,'Not forced to fit',P,'max')
-ck('Smallest benchmarked count in any segment shown',f"=MIN('1_Measured'!D{M1[0]}:D{M1[1]})",'=5',0,'No segment under five buildings',I0,'min')
-ck('Smallest unmeasured property count in any segment shown',f"=MIN('3_Unmeasured'!C{U3[0]}:C{U3[1]})",'=5',0,f"{R['small_unmeasured']['properties']} properties ({R['small_unmeasured']['area']/1e6:.1f} million sq ft) in cells under five were moved to Other and mixed use",I0,'min')
-ck('Screened out + usable = records, 2018-2024',f"=SUM(Inputs!D{A['scr'][0]}:J{A['scr'][1]})+SUM(Inputs!D{A['scr_use']}:J{A['scr_use']})",f"=SUM(Inputs!D{A['scr_rec']}:J{A['scr_rec']})",1e-9)
+ck('Electricity: M + C + U = stock total (GWh)',f'=SUM(Results!E{l0}:E{lt-1})',f"={ST('J')}/1E6",1e-6,ok='Identity')
+ck('Gas: M + C + U = stock total (million therms)',f'=SUM(Results!G{l0}:G{lt-1})',f"={ST('M')}/1E6",1e-6,fmt=D1,ok='Identity')
+ck('Site energy: M + C + U = stock total (billion kBtu)',f'=SUM(Results!I{l0}:I{lt-1})',f"={ST('P')}/1E9",1e-6,fmt=D2,ok='Identity')
+ck('Measured electricity in the stock table = measured layer (nothing scaled)',f"={ST('H')}",f"='Step1_Measured'!F{A['m1t']}",1e-9,ok='Identity')
+ck('Calibrated electricity + stated residual items + unexplained = control total',f"={A['aT']}+{A['aR']}",f"={A['c_com']}",1e-9,ok='Identity')
+ck('Unexplained electricity after calibration, share of control total (limit 2%)',f"=ABS({A['aR']}/{A['c_com']})",'=0.02',0,'Zero by construction while the factor is on. Flags if the factor hits its limits or the switch is off',P,'max',ok='Fitted')
+ck('Stock less residential-billed line + plants + Metro + unexplained = class total',f"={ST('J')}-{A['iuM']}-{A['iuU']}+{A['rI']}+{A['rM']}+{A['aR']}",f"={A['c_com']}",1e-6,'Ties the stock table to the Calibration sheet',ok='Fitted')
+ck('Billed sales by schedule = EIA total for DC, 2025 (kWh)',f"=Inputs!G{A['sch_total']}",f"={A['eia25']}",0.01,'EIA-861M, 10,237.9 GWh (data/pepco-public/atlas/reconciliation_2025.csv)')
+ck('Gas: measured + modelled + federal plants + unexplained = commercial sales (therms)',f"={A['gmN']}+{A['gmA']}+{A['guN']}+{A['guA']}+{A['gP']}+{A['gR']}",f"={A['gC']}",1e-9,ok='Identity')
+ck('Unexplained share of commercial gas (flag above 25%, a judgment)',f"=ABS({A['gRp']})",'=0.25',0,'Not forced to fit. Just under the limit since the three federal plants were added (50% before); still a quarter of sales with no owner',P,'max')
+ck('Smallest benchmarked count in any segment shown',f"=MIN('Step1_Measured'!D{M1[0]}:D{M1[1]})",'=5',0,'No segment under five buildings',I0,'min')
+ck('Smallest unmeasured property count in any segment shown',f"=MIN('Step3_Unmeasured'!C{U3[0]}:C{U3[1]})",'=5',0,f"{R['small_unmeasured']['properties']} properties ({R['small_unmeasured']['area']/1e6:.1f} million sq ft) in cells under five were moved to Other and mixed use",I0,'min')
+ck('Screened out + usable = records, 2018-2024',f"=SUM(Inputs!D{A['scr'][0]}:J{A['scr'][1]})+SUM(Inputs!D{A['scr_use']}:J{A['scr_use']})",f"=SUM(Inputs!D{A['scr_rec']}:J{A['scr_rec']})",1e-9,ok='Identity')
 ck('Size trial, electricity bias at 25,000-50,000 sq ft within 10%',f"=ABS({A['g2e']})",'=0.1',0,'Trial on 2024 records, trained on 50,000+. Not the gate itself, which needs the 2025 records',P,'max')
 ck('Size trial, gas bias at 25,000-50,000 sq ft within 10%',f"=ABS({A['g2g']})",'=0.1',0,'As above',P,'max')
-ck('Size trial, electricity bias at 10,000-25,000 sq ft within 10%',f"=ABS({A['g2s']})",'=0.1',0,'Fails, so everything under 25,000 sq ft stays U',P,'max')
-bp=sum(v for k,v in R['bldg_pred'].items() if k.split('|')[0] not in('Food service','Federal') and k.split('|')[1] in BANDS[2:])
-ck('Segment-average formula against building-by-building prediction, C rows (kWh)',f"='3_Unmeasured'!R{A['u3C']}",bp,0.05,'Second figure computed in Python with the same coefficients; tests the shortcut of using one mean size per segment')
+ck('Size trial, 10,000-25,000 sq ft: the rule used (middle of three) within 10%',f"=ABS({A['mid']})",'=0.1',0,'Runs low, range -29% to +2%, so everything under 25,000 sq ft stays U with a wide range',P,'max')
+ck('Size trial, 10,000-25,000 sq ft: the regression alone within 10%',f"=ABS({A['g2s']})",'=0.1',0,'Not the rule used; shown for comparison',P,'max')
+ck('Segment-average formula against building-by-building prediction, C rows (kWh)',f"='Step3_Unmeasured'!R{A['u3C']}",f"={A['bpred']}",0.05,'Second figure computed in Python with the same coefficients; tests the shortcut of using one mean size per segment')
 ck('Benchmarked floor area not matched to an assessor property, share of total (limit 3%)',f"={A['br_mm']}/{ST('G')}",'=0.03',0,'If all of it were counted twice, floor area would be overstated by this share',P,'max')
-ck('Flats estimated here against all billed homes, 2025',f"={A['flM']}+{A['flU']}",'=376497',0,'Must be below the city total (specification 5.1), which includes houses',I0,'max')
-ck('In-flat electricity against all residential billed sales',f"={A['iuM']}+{A['iuU']}",f"={A['c_res']}",0,'Must be below residential sales, which include houses',I0,'max')
+ck('Flats counted from floor area against Census flats in 5+ unit buildings',f"={A['flM']}+{A['flU']}",f"={A['cen5']}",0,'About a fifth too many. Floor area per flat or apartment floor area is off; 94 large apartment lots are on no benchmarking list (Inputs, block R). The overlap line uses the Census count instead',I0,'max')
+ck('Overlap line against all Schedule R sales',f"={A['iuT']}",f"={A['c_res']}",0,'Must be below Schedule R sales, which include houses',I0,'max')
+ck('Overlap line: S1\'s figure against S2\'s own estimate, within 20%',f"={A['iuT']}",f"={A['iuOwn']}",0.2,'Two routes: Census flats x Schedule R use, and floor area x master-metered use')
+ck('Overlap line = the figure S1 reports (GWh)',f"={A['iuT']}/1E6",X1['fl'],1e-6,'Fails if either workbook changes since they were last exchanged',D1)
+ck('Residential class total = the figure S1 reports (GWh)',f"={A['c_res']}/1E6",X1['R'],1e-6,'Same filing, read twice. Fails if the control year is not 2024',D1)
+ck('Steam assumed for federal and measured buildings against what the two plants could make (kBtu)',f"={A['dM']}+{A['dU']}",f"={A['dC']}",0.15,'The placeholder was set to fit this, so it is a weak test')
 KE=r-1;r+=1
-sec(ws,r,'Intensity against the national survey (CBECS 2018, all US). FLAG means outside half to double the survey mean, or outside its quartiles where noted. It does not mean wrong',6);r+=1
+sec(ws,r,'Intensity against the national survey (CBECS 2018, all US). FLAG means outside half to double the survey mean, or outside its quartiles. It does not mean wrong. Federal electricity is taken from the survey, so its row is not a test',6);r+=1
 head(ws,r,['Building use','Measured or used, site energy (kBtu/sq ft)','CBECS mean (kBtu/sq ft)','Ratio','Result','CBECS quartiles (kBtu/sq ft)']);r+=1;z0=r
 for i,k in enumerate(USES):
     if k=='Multifamily':continue
-    li=LB[0]+i;put(ws,r,1,k);put(ws,r,2,f"=SUMIFS({SR('P')},{SR('A')},$A{r})/SUMIFS({SR('G')},{SR('A')},$A{r})",D1);put(ws,r,3,f'=Inputs!J{li}',D1);put(ws,r,4,f'=B{r}/C{r}',D2);put(ws,r,5,f'=IF(AND(D{r}>=0.5,D{r}<=2),"PASS","FLAG")',font=B);put(ws,r,6,f'=TEXT(Inputs!K{li},"0")&" to "&TEXT(Inputs!L{li},"0")');r+=1
+    li=LB[0]+i;put(ws,r,1,k);put(ws,r,2,f"=SUMIFS({SR('P')},{SR('A')},$A{r})/SUMIFS({SR('G')},{SR('A')},$A{r})",D1);put(ws,r,3,f'=Inputs!J{li}',D1);put(ws,r,4,f'=B{r}/C{r}',D2);put(ws,r,5,f'=IF(OR(D{r}<0.5,D{r}>2),"FLAG",IF(OR(B{r}<Inputs!K{li},B{r}>Inputs!L{li}),"FLAG: outside quartiles","PASS"))',font=B);put(ws,r,6,f'=TEXT(Inputs!K{li},"0")&" to "&TEXT(Inputs!L{li},"0")');r+=1
 put(ws,r,1,'Apartments are not in CBECS. ResStock electricity for DC 5+ unit buildings is in-unit only, so it is not a like-for-like test.',font=G);Z=(z0,r-1);r+=2
-sec(ws,r,'Overlap with workbook S1 (homes)',6);r+=1
-put(ws,r,1,'Rule: S2 owns the whole-building energy of benchmarked and master-metered apartment buildings. S1 owns the in-unit energy of individually metered apartments. Do not add the two totals without removing the lines below.',wrap=True,font=B);ws.row_dimensions[r].height=48;r+=1
-for l,f,n in(('At stake: in-flat electricity of benchmarked apartment buildings (kWh)',f"={A['iuM']}",'S2 owns it. S1 must drop these flats. Includes master-metered flats'),('At stake: in-flat electricity of unmeasured apartment buildings (kWh)',f"={A['iuU']}",'S1 owns it, except flats behind master meters. S2 shows it inside whole-building energy; subtract before adding'),('Of both: billed on the master-metered schedule MMA (kWh)',f"=INDEX(Inputs!$D${A['sch_MMA']}:$G${A['sch_MMA']},{Y})",'S2 owns it in full'),('Gas of all apartments in this workbook (therms)',f"=SUMIFS({SR('M')},{SR('A')},\"Multifamily\")",'S1 also counts apartment gas, fitted to EIA residential sales: take one or the other'),('Whole-building electricity of all apartments in this workbook (kWh)',f"=SUMIFS({SR('J')},{SR('A')},\"Multifamily\")",'Includes the first two lines above')):
-    put(ws,r,1,l,wrap=True);put(ws,r,2,f,I0);put(ws,r,6,n,font=G,wrap=True);r+=1
+sec(ws,r,'Overlap with workbook S1 (rule and figures identical in both workbooks)',6);r+=1
+put(ws,r,1,RULE,wrap=True);ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=6);ws.row_dimensions[r].height=92;r+=1
+head(ws,r,['Overlap line, 2024','Value','Low','High','Unit','Basis']);r+=1
+for l,f,lo,hi,u,n,m in(('S2, of which billed to residential accounts (counted in S1): electricity',A['resE'],None,None,'GWh','S1: individually metered flats in 5+ unit buildings, Census count x Schedule R use. Range: 3,500 to 6,000 kWh a flat on S2\'s own count of flats, less MMA',D1),('S2, of which billed to residential accounts (counted in S1): gas',A['resG'],None,None,'million therms','S2: all apartment gas, by the EIA-176 definitions. Low: what S1 can place in apartments',D1),('Master-metered apartments, Schedule MMA: counted in S2',A['c_mma']+'/1E6',0,0,'GWh','Zero in S1; memo count of flats only',D1)):
+    put(ws,r,1,l,wrap=True);put(ws,r,2,'='+f,m,B);put(ws,r,5,u);put(ws,r,6,n,font=G,wrap=True)
+    if lo is None:put(ws,r,3,'='+f.replace('$D$','$E$'),m);put(ws,r,4,'='+f.replace('$D$','$F$'),m)
+    r+=1
 r+=1;put(ws,r,1,'Checks not passed (of the reconciliations above)',font=B);put(ws,r,2,f'=COUNTIF(E{k0}:E{KE},"FAIL")+COUNTIF(E{k0}:E{KE},"FLAG")',I0,B);A['nf']=f'Checks!$B${r}';ws.freeze_panes='A4'
+# ======================= COMBINE
+ws=S['Combine'];title(ws,'Combine: S1 and S2 added once, against all billed sales','Both workbooks on 2024. Grey cells come from workbook S1: paste its new values if S1 changes.');widths(ws,[78,18,18,18,14,80])
+r=4;sec(ws,r,'The rule (identical in both workbooks)',6);r+=1
+put(ws,r,1,RULE,wrap=True);ws.merge_cells(start_row=r,start_column=1,end_row=r,end_column=6);ws.row_dimensions[r].height=92;r+=2
+sec(ws,r,f"Inputs from workbook S1 (version {X1['version']}, on year {X1['year']})",6);r+=1;head(ws,r,['Item','Value','','','Unit','What it is']);r+=1
+for k,l,u,n,m in(('R','S1\'s electricity class total: Schedule R billed','GWh','S1 fits its stock to this each year',D1),('S','On-site solar in S1, not billed and so left out','GWh','S2 is grid electricity only',D1),('fl','Individually metered flats in buildings of 5+ units: billed','GWh','The overlap line. U: rests on S1\'s split between houses and flats',D1),('h14','Homes in 1-4 unit buildings: billed','GWh','U',D1),('G','S1\'s gas class total: EIA residential','million therms','Includes group-metered apartments',D1),('G5','Of which in buildings of 5+ units, by S1','million therms','Group-metered share of Washington Gas classes, plus 7.5% of the rest',D1),('Rhead','S1\'s headline year, 2025: Schedule R billed','GWh','For the year difference below',D1),('Ghead','S1\'s headline year, 2025: residential gas','million therms','',D1)):
+    put(ws,r,1,l);put(ws,r,2,X1[k],m,fill=OTH);put(ws,r,5,u);put(ws,r,6,n,wrap=True);A['x_'+k]=f'Combine!$B${r}';r+=1
+r+=1;sec(ws,r,'S2 lines (live)',6);r+=1
+for k,l,f,u,n in(('preE','S2 stock before its factor: electricity',f"=('Step1_Measured'!F{A['m1t']}+'Step3_Unmeasured'!R{A['u3t']})/1E6",'GWh','Measured plus unscaled model'),('ownE','S2\'s own estimate of the residential-billed line: electricity',f"={A['iuOwn']}/1E6",'GWh','Floor area per flat x 4,662 kWh, less Schedule MMA. Not used in the total; it feeds test B'),('nonbE','Metro traction, street lights, signals, telecoms, temporary service',f"={A['c_nb']}/1E6",'GWh','Separate Pepco schedules'),('plantsE','Water, wastewater and utility plants: electricity',f"=({A['rI']}+{A['rM']})/1E6",'GWh','Not buildings'),('comG','Commercial gas sales, EIA',f"={A['gC']}/1E6",'million therms','2024'),('cogEx','Electricity generated at the GSA and Capitol plants','='+A['cogE'],'GWh','EIA-923, 2024. Never billed by Pepco, so outside every total here'),('MMAe','Schedule MMA sales, counted in S2',f"={A['c_mma']}/1E6",'GWh','')):
+    put(ws,r,1,l);put(ws,r,2,f,D1);put(ws,r,5,u);put(ws,r,6,n,wrap=True);A['y_'+k]=f'Combine!$B${r}';r+=1
+r+=1;sec(ws,r,'Citywide total, counted once',6);r+=1;head(ws,r,['Line','Electricity (GWh)','Gas (million therms)','','Flag','Note']);r+=1
+def cb2(l,e,g,fl,n,k,b=False,m=D1):
+    global r
+    put(ws,r,1,l,font=B if b else None,wrap=True);put(ws,r,2,e,m,B if b else None);put(ws,r,3,g,m,B if b else None);put(ws,r,5,fl);put(ws,r,6,n,wrap=True);A[k+'e']=f'Combine!$B${r}';A[k+'g']=f'Combine!$C${r}';r+=1
+cb2('S1: residential accounts','='+A['x_R'],'='+A['x_G'],'C; M','Rooftop solar left out','w1')
+cb2('S2: whole buildings','='+A['stockE'],'='+A['stockG'],'M + C + U','','w2');cb2('Less: S2 energy billed to residential accounts (counted in S1)','=-'+A['resE'],'=-'+A['resG'],'U','The overlap line','w3')
+cb2('Water and utility plants; three federal gas plants','='+A['y_plantsE'],'='+A['pltG'],'M','Gas is 2023; sales are 2024','w4');cb2('Schedules that are not buildings','='+A['y_nonbE'],0,'M','','w5')
+cb2('Total, counted once',f'=SUM(B{r-5}:B{r-1})',f'=SUM(C{r-5}:C{r-1})','','','w6',True)
+cb2('Billed sales, all sectors',f"={A['c_all']}/1E6",f"={A['x_G']}+{A['y_comG']}",'M','Pepco, all schedules; EIA residential plus commercial gas','w7',True)
+cb2('Gap: counted minus billed',f"={A['w6e']}-{A['w7e']}",f"={A['w6g']}-{A['w7g']}",'','Electricity closes BY CONSTRUCTION: both workbooks are fitted to their own class, so zero proves only the bookkeeping. Gas is not fitted here: the gap is unexplained commercial gas','w8',True)
+cb2('Gap as a share of billed sales',f"={A['w8e']}/{A['w7e']}",f"={A['w8g']}/{A['w7g']}",'','','w9',True,P)
+r+=1;sec(ws,r,'Less circular tests',6);r+=1;head(ws,r,['Test','Counted','Billed','Gap','Gap share','What it tests']);r+=1
+def tst(l,a,b_,n,k):
+    global r
+    put(ws,r,1,l,wrap=True);put(ws,r,2,a,D1);put(ws,r,3,b_,D1);put(ws,r,4,f'=B{r}-C{r}',D1);put(ws,r,5,f'=D{r}/C{r}','+0.0%;-0.0%;0.0%',B);put(ws,r,6,n,wrap=True);A[k]=f'Combine!$E${r}';r+=1
+tst('A. Electricity: S2 whole buildings before any factor + S1 homes in 1-4 unit buildings + plants + other schedules (GWh)',f"={A['y_preE']}+{A['x_h14']}+{A['y_plantsE']}+{A['y_nonbE']}",'='+A['w7e'],'S2 is unscaled. Still relies on S1\'s split between houses and flats, which is fitted to Schedule R','ta')
+tst('B. Electricity: S2 whole buildings, solved with S2\'s own estimate of in-flat use, + the same other lines (GWh)',f"={A['stockE']}-{A['resE']}+{A['y_ownE']}+{A['x_h14']}+{A['y_plantsE']}+{A['y_nonbE']}",'='+A['w7e'],'The independent check\'s test (+1.3%). It equals the difference between the two workbooks\' estimates of in-flat use','tb')
+tst('C. Gas: if the apartment gas S1 cannot hold is on commercial accounts (million therms)',f"={A['w6g']}+{A['resG']}-{A['x_G5']}",'='+A['w7g'],'S2 has more apartment gas than S1 finds in the residential class. If the excess is billed as commercial, the gap shrinks to this. A hypothesis, not a finding','tc')
+r+=1;sec(ws,r,'Year difference',6);r+=1
+for l,a,b_ in(('S1\'s headline year (2025) against 2024: Schedule R billed (GWh)','x_Rhead','x_R'),('S1\'s headline year (2025) against 2024: residential gas (million therms)','x_Ghead','x_G')):put(ws,r,1,l);put(ws,r,2,f'={A[a]}-{A[b_]}',D1);put(ws,r,6,'Adding the headline S1 to this workbook would be off by this much. Use the lines above instead',wrap=True);r+=1
+ws.freeze_panes='A4'
 # ======================= README
 ws=S['README'];widths(ws,[28,120]);title(ws,'S2. DC commercial, institutional and large multifamily building stock: energy use')
 r=3
 def rd(a,b,bold=False):
     global r
     put(ws,r,1,a,font=B);x=put(ws,r,2,b,font=B if bold else None,wrap=True);r+=1
+tx=lambda a,f:f'TEXT({a},"{f}")'
 rd('Question','How much floor area of each building use does DC have, how much energy does each use per square foot, how much is measured, and does it add up to what the utilities bill?')
-rd('Version and date','1.0, 28 December 2026. Built by analysis/S-S2/ (1_download.py, 2_aggregate.py, 3_build_workbook.py). Not yet read by a second reviewer.')
-rd('Year','Measured energy: reporting year 2024. Billed sales: 2024 by default, 2022 to 2025 selectable. Floor area: assessor records downloaded 28 December 2026.')
-rd('How to use','Change yellow cells on Assumptions; everything recalculates. Read Checks after each change. Results has the tables; the numbered sheets show the working.')
+rd('Version and date','1.1, 28 December 2026. Revised after an independent check (models/S2-commercial-institutional-stock-check.md). The revision itself has not been checked. Built by analysis/S-S2/.')
+lo_=A['facR'].replace('$D$','$E$');hi_=A['facR'].replace('$D$','$F$')
+rd('The electricity total',f"=\"The electricity total closes by construction. Modelled buildings are multiplied by \"&{tx(A['f'],'0.00')}&\" so that the sum equals billed sales; a match proves nothing. The factor runs from \"&{tx(lo_,'0.00')}&\" to \"&{tx(hi_,'0.00')}&\" as the two weakest inputs move: use in flats billed as homes, and federal buildings (on flats alone, \"&{tx('Calibration!$B$'+str(A['alt0']),'0.00')}&\" to \"&{tx('Calibration!$B$'+str(A['alt0']+1),'0.00')}&\"; 0.99 to 1.22 in version 1.0). Results shows how the whole-building total, the billed class and the gap before the factor fit together.\"")
+rd('Year','Measured energy: reporting year 2024, with 362 records from 2023 or 2022 (shown on Results). Billed sales: 2024 by default, 2022 to 2025 selectable. Floor area: assessor records downloaded 28 December 2026.')
+rd('How to use','Change yellow cells on Assumptions; everything recalculates. Grey cells come from S1: change them only with S1. Read Checks after each change. Results has the tables; the Step sheets show the working.')
+rd('Size bands','The size bands are fixed. Areas arrive already grouped and the 25,000 sq ft threshold sits inside formulas. New bands need 2_aggregate.py rerun; editing a label breaks the workbook.')
 rd('Provenance flags','M measured (benchmarked, not scaled). C calibrated: size regression in a tested size band, scaled to billed sales. U untested: under 25,000 sq ft, all federal, food service.')
 rd('What it can claim','City totals by building use and size; how much of each is measured; which segments hold the most energy and gas.')
-rd('What it cannot claim','Nothing by neighborhood, hour or kW. No single building. No savings. Federal energy has no measured evidence. Under 25,000 sq ft has no accuracy evidence. Matching billed sales is bookkeeping, because the factor is solved from them.')
+rd('What it cannot claim','Nothing by neighborhood, hour or kW. No single building. No savings. Federal energy has no measured evidence: quote it only with its range. Under 25,000 sq ft the rule used ran 15% low on 89 test buildings, none under 10,000 sq ft. Electricity is grid only; S1 includes rooftop solar.')
+rd('Gas',f"=\"Of \"&{tx(A['gC']+'/1E6','0')}&\" million therms of commercial gas, \"&{tx(A['gP']+'/1E6','0')}&\" is burned in two federal heating plants and a naval laboratory, which heat or serve buildings outside the measured data. Another \"&{tx(A['gR']+'/1E6','0')}&\" (\"&{tx(A['gRp'],'0%')}&\") is unresolved: apartments and mixed-use buildings on commercial accounts, military sites and restaurants are candidates. Do not spread it over the building types.\"")
 rd('2025 records','The specification locks 2025 benchmarking energy for one scoring of gates G1 to G3 (2.4). This workbook therefore uses 2024 and counts 2025 records only by status. The size test shown is a trial, not a pass of G2.')
-rd('Overlap with S1 (homes)','S2 owns the whole-building energy of benchmarked and master-metered apartment buildings. S1 owns the in-unit energy of individually metered apartments. S2 also owns gas billed to apartment buildings as a group; S1 removes it. The amounts at stake are at the foot of Checks. Do not add S1 and S2 without removing them.')
-rd('Overlap now (kWh)',None);ws.cell(r-1,2).value=f'="In-flat use inside S2: benchmarked "&TEXT({A["iuM"]}/1E6,"#,##0")&" GWh; unmeasured "&TEXT({A["iuU"]}/1E6,"#,##0")&" GWh. Estimates from a judgment on use per flat."'
-rd('Checks now',None);ws.cell(r-1,2).value=f'="Reconciliations not passed: "&{A["nf"]}&". See Checks."'
-rd('Needs data','1. Steam sold by the GSA and Capitol plants, and which buildings take it. 2. How Washington Gas and EIA class apartment gas (set here, as in S1, as residential). 3. Metro station use on commercial schedules. 4. Commercial and residential split of apartment electricity (Pepco). 5. Any energy for federal buildings. Placeholders are orange on Assumptions.')
-rd('Moving to another community','Community block and control totals: utility sales by class from EIA-861 and state filings; gas from EIA-176 or the utility. Measured layer: the city benchmarking disclosure (many US cities and some states publish one; check the threshold and the units). Whole stock: the county assessor file. Library: ComStock and ResStock by county. Survey: CBECS. Federal: GSA inventory (FRPP). With no benchmarking law, leave block F empty and everything becomes U.')
+rd('Overlap with S1: the rule',RULE)
+rd('The overlap lines',f"=\"In 2024, S2 whole-building energy billed to residential accounts and counted in S1: \"&{tx(A['resE'],'#,##0')}&\" GWh (\"&{tx(A['resE'].replace('$D$','$E$'),'#,##0')}&\" to \"&{tx(A['resE'].replace('$D$','$F$'),'#,##0')}&\") and \"&{tx(A['resG'],'0.0')}&\" million therms (\"&{tx(A['resG'].replace('$D$','$E$'),'0.0')}&\" to \"&{tx(A['resG'].replace('$D$','$F$'),'0.0')}&\"). Master-metered sales counted in S2: \"&{tx(A['c_mma']+'/1E6','#,##0')}&\" GWh.\"")
+rd('Adding S1 and S2',f"=\"Use the Combine sheet, which puts both on 2024. Electricity closes by construction. Without S2's factor the gap is \"&{tx(A['ta'],'+0.0%;-0.0%')}&\"; with S2's own estimate of in-flat use it is \"&{tx(A['tb'],'+0.0%;-0.0%')}&\". Gas is \"&{tx('-'+A['w8g'],'0')}&\" million therms (\"&{tx('-'+A['w9g'],'0%')}&\") short of billed sales.\"")
+rd('Checks now',f"=\"Tests flagged or failed: \"&{A['nf']}&\". Rows marked Identity or Fitted hold by design. See Checks.\"")
+rd('Needs data','1. Any energy for federal buildings. 2. Steam sold by the GSA and Capitol plants, and which buildings take it. 3. How Washington Gas files mixed-use apartment buildings with EIA. 4. Commercial and residential split of apartment electricity (Pepco). 5. Metro station use on commercial schedules. Placeholders are orange on Assumptions.')
+rd('Moving to another community','Community block and control totals: utility sales by class from EIA-861 and state filings; gas from EIA-176 or the utility. Measured layer: the city benchmarking disclosure (many US cities and some states publish one; check the threshold and the units). Whole stock: the county assessor file. Library: ComStock and ResStock by county. Survey: CBECS. Federal: GSA inventory (FRPP). Large plants: EPA greenhouse gas data. With no benchmarking law, leave block F empty and everything becomes U.')
+rd('Rebuild','analysis/S-combine/rebuild.sh builds both workbooks in order and exchanges their class totals.')
 rd('Method note','models/S2-commercial-institutional-stock.md')
 # ======================= SOURCES
 ws=S['Sources'];title(ws,'Sources');widths(ws,[8,60,30,16,80,40]);head(ws,3,['ID','Source','Publisher','Year or date','URL or repository path','Status']);r=4
 BU_='https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/'
-for x in[('S1','Building Energy Benchmarks layer (energy fields 2018-2024; non-energy fields 2025)','DC DOEE via DC GIS','Downloaded 2026-12-28',BU_+'Environment_Energy_WebMercator/MapServer/45','Source checked in findings/Q3 and M5 Checks; aggregation here is new and unreviewed'),('S2','CAMA commercial and condominium tables','DC Office of Tax and Revenue via DC GIS','Downloaded 2026-12-28',BU_+'Property_and_Land_WebMercator/MapServer/23 and /24','Completeness checked in findings/Q3 Check'),('S3','Tax system public extract (use code, owner, assessed improvement value)','DC Office of Tax and Revenue via DC GIS','Downloaded 2026-12-28',BU_+'Property_and_Land_WebMercator/MapServer/53','As S2. Owner names used only to sort federal, District and university property'),('S4','Pepco DC sales by rate schedule','Pepco filings, extracted by this programme','2022-2025','data/pepco-public/atlas/class_table_annual.csv (B07, B2-01)','Checked: findings/DB and DB2 Checks'),('S5','DC gas deliveries, commercial N3020DC2, residential N3010DC2; heat content','US EIA','2022-2025','https://www.eia.gov/dnav/ng/hist_xls/N3020DC2a.xls ; https://www.eia.gov/dnav/ng/hist_xls/N3010DC2a.xls ; https://www.eia.gov/dnav/ng/xls/NG_CONS_HEAT_DCU_SDC_A.xls','Fetched for this workbook; unchecked'),('S6','ComStock 2025 release 3 and ResStock 2025 release 1, DC baseline metadata','NREL (OEDI)','2018 weather','https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/','Files used in synthesis checks; intensities here are new and unchecked'),('S7','CBECS 2018 tables C4, C14, C24','US EIA','2018','https://www.eia.gov/consumption/commercial/data/2018/ce/xls/c4.xlsx ; c14.xlsx ; c24.xlsx','Fetched for this workbook; unchecked. The research cites CBECS but gives no intensity figures'),('S8','GSA Federal Locations','GSA via DC GIS','2024-09-30',BU_+'Facility_and_Structure_WebMercator/MapServer/12','Area total matches findings/Q3 Check (53.8 million sq ft)'),('S9','Model specification 2.1-2.4, 5.1-5.4, 6 (G2); recommendation; findings Q3, Q5, DB, DB2; methods M3, M4, M5','This programme','2026-12','synthesis/ ; findings/ ; methods/','Method and screens')]:
+for x in[('S1','Building Energy Benchmarks layer (energy fields 2018-2024; non-energy fields 2025)','DC DOEE via DC GIS','Downloaded 2026-12-28',BU_+'Environment_Energy_WebMercator/MapServer/45','Source checked in findings/Q3 and M5 Checks; aggregation here is new and unreviewed'),('S2','CAMA commercial and condominium tables','DC Office of Tax and Revenue via DC GIS','Downloaded 2026-12-28',BU_+'Property_and_Land_WebMercator/MapServer/23 and /24','Completeness checked in findings/Q3 Check'),('S3','Tax system public extract (use code, owner, assessed improvement value)','DC Office of Tax and Revenue via DC GIS','Downloaded 2026-12-28',BU_+'Property_and_Land_WebMercator/MapServer/53','As S2. Owner names used only to sort federal, District and university property'),('S4','Pepco DC sales by rate schedule','Pepco filings, extracted by this programme','2022-2025','data/pepco-public/atlas/class_table_annual.csv (B07, B2-01)','Checked: findings/DB and DB2 Checks'),('S5','DC gas deliveries, commercial N3020DC2, residential N3010DC2; heat content','US EIA','2022-2025','https://www.eia.gov/dnav/ng/hist_xls/N3020DC2a.xls ; https://www.eia.gov/dnav/ng/hist_xls/N3010DC2a.xls ; https://www.eia.gov/dnav/ng/xls/NG_CONS_HEAT_DCU_SDC_A.xls','Fetched for this workbook; unchecked'),('S6','ComStock 2025 release 3 and ResStock 2025 release 1, DC baseline metadata','NREL (OEDI)','2018 weather','https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/','Files used in synthesis checks; intensities here are new and unchecked'),('S7','CBECS 2018 tables C4, C14, C24','US EIA','2018','https://www.eia.gov/consumption/commercial/data/2018/ce/xls/c4.xlsx ; c14.xlsx ; c24.xlsx','Fetched for this workbook; unchecked. The research cites CBECS but gives no intensity figures'),('S8','GSA Federal Locations','GSA via DC GIS','2024-09-30',BU_+'Facility_and_Structure_WebMercator/MapServer/12','Area total matches findings/Q3 Check (53.8 million sq ft)'),('S10','Greenhouse Gas Reporting Program, 2023: facilities 1000088, 1006733, 1005679','US EPA','2023','https://www.epa.gov/system/files/other-files/2024-10/2023_data_summary_spreadsheets.zip ; https://www.epa.gov/system/files/other-files/2024-10/emissions_by_unit_and_fuel_type_c_d_aa.zip','Found by the independent check and read again for this revision; therms are worked out here'),('S11','Form EIA-923, 2024: plants 57788 and 63347','US EIA','2024','https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2024.zip','Read by the independent check only'),('S12','EIA-176 instructions, "How to Report Type of Consumer"','US EIA','Form in force','https://www.eia.gov/survey/form/eia_176/instructions.pdf','Read by the independent check only'),('S13','Workbook S1, residential stock','This programme','2024 view','models/S1-residential-stock.xlsx, sheet Combine; analysis/S-combine/from_S1.json','Checked, then revised'),('S9','Model specification 2.1-2.4, 5.1-5.4, 6 (G2); recommendation; findings Q3, Q5, DB, DB2; methods M3, M4, M5','This programme','2026-12','synthesis/ ; findings/ ; methods/','Method and screens')]:
     for c,v in enumerate(x,1):put(ws,r,c,v,wrap=True)
     r+=1
 for w in wb.worksheets:

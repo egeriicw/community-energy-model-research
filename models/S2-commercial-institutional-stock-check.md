@@ -151,3 +151,25 @@ From FC1180-2025-G-258, 12 months to March 2024, normal weather, million therms.
 - EIA Form 923, 2024: https://www.eia.gov/electricity/data/eia923/archive/xls/f923_2024.zip. Plants 57788 and 63347.
 - EIA-176 instructions: https://www.eia.gov/survey/form/eia_176/instructions.pdf, "How to Report Type of Consumer".
 - Washington Gas FC1180-2025-G-258: link in S1, Sources, G1.
+
+## Response
+
+Workbook version 1.1, 28 December 2026. Cell references above are to version 1.0; the four numbered sheets are renamed `Step1_Measured` to `Step4_Stock_energy`, because names starting with a digit were saved without quotes and might not open cleanly in Excel. Three of the reconciliations flag (both small-building size trials, and the flat count), as do college and hospital intensity.
+
+| No. | Applied | Note |
+|---|---|---|
+| 1 | With change | The director set a different rule from the check's "simplest" one: the billing class decides. S2 keeps whole-building figures and shows 875 GWh (690 to 1,356) as billed to residential accounts and counted in S1. Its class total is commercial schedules plus master-metered apartments, 7,545 GWh |
+| 2 | As written | 37.1 million therms, from EPA emissions, read again. Unexplained gas falls from 73.6 to 36.5 million (24.8%). The cogeneration gas is noted, not added |
+| 3 | As written | All apartment gas goes to S1's class by the EIA-176 definitions: 56.8 million in S2's estimate, against 35.7 that S1 can place in 2024. If the 21 million between them is on commercial accounts, the unexplained part falls to 15 |
+| 4 | As written | 13.9 kWh/sq ft (7.6 to 21.4): 1,308 GWh before the factor, 715 to 2,013. Flagged U. Federal gas still uses the office line |
+| 5 | With change | Middle-of-three rule: -15%, as the check found. My range is -29% to +2% (200 redraws), against -24% to +3%, and is the one used. Small buildings: 787 GWh, 772 to 1,116. All U: 1,487 to 3,129, wider than the check's 1,650 to 2,650, because both parts are taken at their low or high together |
+| 6 | With change | Flat count and use per flat changed together, both from S1 (167,432 flats at 5,229 kWh in 2024). The flat check now compares with the Census and flags. The 94 lots had an automated look only: 39 (9.7 million sq ft) sit beside a listed record of similar size. No adjustment made |
+| 7 | As written | |
+| 8 | As written | 35 kBtu/sq ft, range 12.5 to 60.6 |
+| 9 | As written | |
+| 10 | As written | |
+| 11 | As written | Said on `Results` and `README`. Common areas now move by 0.95 against a factor of 0.97 |
+| 12 | As written | |
+| 13 | As written | Heat content follows the EIA series in both files: 1,029 for 2024 |
+
+The 8,344 and 6.7% table is on `Results`, beside the same steps for this version.
