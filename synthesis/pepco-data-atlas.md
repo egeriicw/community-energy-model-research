@@ -2,7 +2,7 @@
 
 What is public about Pepco's DC system, how the pieces fit, and what they let a community energy model do without asking Pepco. Built 24 December 2026; body corrected the same day after the independent review at the end. **The corrected text has not been reviewed again.**
 
-**Hold back from publication.** This document prints figures worked out from Pepco's public map, whose reuse terms are unread.
+**Public by the principal's decision (2026-12-28: push as is; history left alone).** This document prints figures worked out from Pepco's public map, whose reuse terms are unread. The map-derived tables themselves are held out of the repository.
 
 **How to read it.** Source IDs (ACR2026, B07, C1 and so on) are those of the survey files `findings/DA` to `DE`, `DB2`, `DD2` and `Q5a`. "Atlas calculation" means worked out here from those sources. Grades: **A** measured or printed, and checked; **B** derived or taken from one filing, and checked; **C** inferred or forecast. Lanes DB2 and DD2 had no second reader when this was written: treat every B2 and D2 figure as unchecked.
 

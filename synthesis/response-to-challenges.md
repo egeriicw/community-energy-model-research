@@ -184,3 +184,75 @@ Made on 2026-12-24 from `synthesis/pepco-data-atlas.md`, after its independent r
 - **Cut to make room:** the Excel precedent and SynCity detail (Rec), the superseded E-12 figures, and error figures printed twice (Spec 5.2, 2.2).
 
 **Not adopted, because the review did not support them:** a kW range for feeder groups, the 51% and 11% gate bars, 1,066 kWh per kW for whole fleets, and the 2026 loss factors before approval.
+
+## Response to review 5
+
+Made on 2026-12-28 (`synthesis/review-5.md`; verdict: ready with 18 named corrections). 12 applied as written, 6 with a change, none refused. **The corrected text has not been re-reviewed.** G11 no longer exists: it is part of G8. Earlier tables that cite Spec Appendix A or B now mean the trial record below; Appendix C is now "Appendix".
+
+| # | Response | What and why | Where |
+|---|---|---|---|
+| 1 | With change | Bars are recomputed on the scored year and list, because the rule for leaving out substations changes them: without Harvard and Naval Research Lab the average rule misses by 24%, not 36%, and customers by 23%, not 28%. Both sets are printed. Transformer capacity is 19% on all 23 (the reviewer's 18% is on 22; Takoma's capacity is in the FERC file but blank in the atlas table) | Spec 2.4, 6; Rec 4 |
+| 2 | With change | Method written as Spec 7.1(5). It uses the scored year's class curve, which removes the 2018 weather mismatch. The building join is public-data only and has no truth set, so its error is unknown; six all-network substations get no building detail. Untested | Spec 7.1(5) |
+| 3 | With change | Substation layer is in v1A; G10's trial is reported, not an exit. "Internal" is replaced by what is actually held back (see 7). v1A days not re-estimated. The add-on's exit is G8 alone, after the merge | Spec 9, 7.1(4); Rec, two ways |
+| 4 | As written | 1.057 and 1.062 are gone. The gap sentence was rerun: the 2017 peak factor closes 29–32% of it | Spec 5.2(4) |
+| 5 | As written | – | Spec 3.2, 7.4; Rec 6 |
+| 6 | As written | – | Spec 5.3(1); Rec, Recommendation |
+| 7 | With change | Your decision to push as is overrides the "hold back" and "take down" wording, so nothing was added to `.gitignore`. Both documents now list what is held back and what is public. Terms remain unread | Rec Decisions 9 and 10; Spec 3.2 |
+| 8 | As written | G11 merged into G8; held-back months kept from the old G8 | Spec 6; Rec 4, Decision 6 |
+| 9 | As written | – | Spec 5.3(5) |
+| 10 | As written | – | Rec, Data requests |
+| 11 | With change | The agenda is outside this edit, so Rec says its table replaces agenda requests 1–5. **The agenda itself still needs the pointer** | Rec, Data requests |
+| 12 | As written | – | Spec 3.2, 7.1(5) |
+| 13 | As written | – | Spec 3.2 |
+| 14 | As written | – | Spec 5.3(3) |
+| 15 | With change | Put at the start of step 4, so later step numbers hold | Spec 5.2(4) |
+| 16 | As written | – | Spec 5.6 |
+| 17 | As written | – | Spec 7.2; Rec, VPP |
+| 18 | As written | The tax credit is named, but the filed $32.16 was not rebuilt here | Spec 3.2, 5.2(7), 6, 7.4; Rec 5, Basis, Decisions 6 and 9 |
+
+**Rerun with separate code** (`analysis/edit-5/verify_review5.py`), all reproduced: G10's rivals and last year's 4%; the interval of customers over the average (−10 to +14 points; the reviewer had +15); the 61, 66 and 70% shares; use per flat; home-factor totals; 7% enrollment and device counts; the 2017 all-electric share; the 2014 winter peaks; the tariff-table bills; the missing supply periods. Reproduced only by running the reviewer's own script: the map error on 21 substations.
+
+**Length.** Spec was 9,147 words and is now 9,167 (`wc -w`). Moved here: Appendices A and B. Cut: the duplicates the review names in 5.1, 5.4, 6, 8, 9, 11 and 12, and the later-version tables in 4. **Not done:** moving 5.5, 5.7, 7.2, 7.3 and the Appendix (about 1,070 words) to a "1B and v2" file, because this edit could not create one.
+
+**Raised in the review outside the 18, still open:** a one-page input list for v0; the heat pump curves from M11, not yet in Spec 5.6. The atlas and review 5 still carry "Hold back from publication" headers, which contradict your decision.
+
+## Trial record
+
+Moved from Spec on 2026-12-28, unchanged except for a G10 row.
+
+### Trial results and reports that are not gates
+
+Trials used data already seen (Spec 2.4), so none is a pass. N unless noted.
+
+| Gate | Trial |
+|---|---|
+| **G1 Place and time** | Electricity, 2023→2024, 22 zips. Rivals: 16%, 9%, 10%. Size regression 6.1%: passes. Gas untried |
+| **G2 Size** | Both bands summed: type average +17%, library +12%, regression −6%. Split (RT3): regression −3% in the larger band, −35% to −37% in the smaller |
+| **G3 Next year** | Electricity: pooled fit 9.3% against 11.6% passes; one-year fit, 11.6%, fails. Gas: 24.3% against 26.7% ([M5]; pooled fit is C). The two trial figures use different sets of buildings; pooled gas is untried |
+| **G4 Matched apartments** | Rivals: 14% (average), 12% (library average). Regression 8.8%. Matching untried |
+| **G5 Class-curve weather** | Fit 2022–2023. Homes, winter: −8% against −20% (2025), −3% against −6% (early 2026). Both beat copying, but **−8% fails the new limit of 5% low**; only early 2026 passes. Homes in summer, and non-residential in 2025: **no gain over copying**. Every equal-energy trial peak was too low (−3% to −10%, RT3). On cold days left out of the fit, homes ranged from −19% to +15% (RT3) |
+| **G6 City home shape** | Untried. The comparison with E-12 is advisory (Spec 5.2) |
+| **G7 Heat pump** | Untried |
+| **G7c Commercial heat pump** | Untried |
+| **G8 Feeder groups** | Needs Pepco data |
+| **G10 Substation peaks** | Model untried. Rivals on 2025 peaks: Spec 6 |
+| **G9 Arithmetic** | Bills pass (E) |
+
+**City annual sales is not a gate.** Repeating last year misses 2025 by 1.8% (homes) and 0.6% (other), so the earlier 5% mark proved nothing (RT2). Over 2013–2025 without 2020–2021, weather-adjusted repetition had an average monthly error, in the median year, of 7.5% (homes) and 4.9% (other); degree-day regression, 6.8% and 5.2% (N). Use the better by class as the control total.
+
+**The 2018 back-cast is a report, not a gate.** Today's use at 2018 weather is 10.4% below actual 2018 non-residential sales and 11.4% below per home (RT2). Use per building changed, so a correct model would fail. Report it as "change since 2018".
+
+### Commercial peak shape (Spec 8)
+
+**Commercial peak shape, 2021 ComStock against Pepco meters, equal energy [Q5].** In-sample, by type. *Size* errors differ: hospitals were 47% and 45% too low.
+
+| Type | Summer | Winter | Type | Summer | Winter |
+|---|---|---|---|---|---|
+| Small office | +30% | −11% | Primary school | +56% | +48% |
+| Medium office | +34% | −6% | Hospital* | +44% | +50% |
+| Large office | +11% | −24% | Outpatient* | +45% | +12% |
+| Retail | +33% | +14% | Large hotel | +26% | +5% |
+| Strip mall | +27% | +7% | Full-service restaurant | +6% | +23% |
+| Warehouse | +19% | +34% | Quick-service restaurant* | +21% | +28% |
+
+*Few samples.
