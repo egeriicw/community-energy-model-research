@@ -68,4 +68,20 @@ u=pd.read_csv(f'{REPO}/data/pepco-public/B2/master_metered_accounts_units_and_us
 k=pd.read_csv(f'{REPO}/data/pepco-public/B2/master_metered_units_by_usage_band_2014_2016.csv');o['mmaband']={}
 for y,a in k.groupby('year'):
   a=a.sort_values('avg_monthly_kwh_per_unit_from');cs=a.percent_of_accounts.cumsum()/a.percent_of_accounts.sum();i=int((cs<.5).sum());lo,hi=a.iloc[i].avg_monthly_kwh_per_unit_from,a.iloc[i].avg_monthly_kwh_per_unit_below;p0=cs.iloc[i-1];o['mmaband'][int(y)]=float(lo+(hi-lo)*(.5-p0)/(cs.iloc[i]-p0))
+# test (d): use in the first 400 kWh of each billed month of 2022, by segment, on a grid of yearly factors. Billed month = 47% this month, 53% last
+ev=lambda n:r[f'out.electricity.{n}.energy_consumption..kwh'].fillna(0) if f'out.electricity.{n}.energy_consumption..kwh' in r else 0.
+r['eh_']=sum(ev(k) for k in('heating','heating_fans_pumps','heating_hp_bkup','heating_hp_bkup_fa'));r['ec_']=ev('cooling')+ev('cooling_fans_pumps');DAY=[31,31,28,31,30,31,30,31,31,30,31,30,31];GR=[.6,.7,.8,.85,.9,.95,1.,1.1,1.2,1.4];cal=D['dd_cal']['2018']
+def b400(H_,C_,O_,md,ch,cc,k):  # arrays of yearly use; md = 13 months of degree days; ch, cc = the degree days the yearly use belongs to
+  m=[(H_*md[i][0]/ch+C_*md[i][1]/cc+O_*DAY[i]/365)*k for i in range(13)];return sum(np.minimum(.47*m[i]+.53*m[i-1],400) for i in range(1,13))
+q['tt4']=q.tt;q['eh4']=q.eh.astype(int);o['b400']={'grid':GR,'adj':[],'raw':[],'SA':[],'DC':[]};tq={'MF5-49':'MF5+','MF50+':'MF5+'};d22,d18=o['mdd'][2022],o['mdd'][2018];s22=[sum(a[j] for a in d22[1:]) for j in(0,1)]
+for s in D['seg']:
+  a=r[r.t.isin(s['types'])&r.v.isin(s['vs'])&(r.f==s['fuel'])];O=a.e-a.eh_-a.ec_
+  for nm_,md in(('adj',d22),('raw',d18)):o['b400'][nm_].append([float(b400(a.eh_,a.ec_,O,md,cal[1],cal[4],k).mean()) for k in GR])
+  for n,z in(('SA',q[q.DIVISION=='South Atlantic']),('DC',q[q.state_postal=='DC'])):
+    c_=[]
+    for t in s['types']:
+      zt=z[z.tt==tq.get(t,t)];x=zt[zt.eh==(s['fuel'] in('Resistance','Heat pump'))];x=x if len(x)>=5 else zt
+      c_.append([float(np.average(b400(x.KWHSPH,x.KWHCOL,x.KWH-x.KWHSPH-x.KWHCOL,d22,s22[0],s22[1],k),weights=x.NWEIGHT)) for k in GR])
+    o['b400'][n].append(np.mean(c_,0).tolist())
+z=pd.read_csv(f'{REPO}/data/pepco-public/B/billing_determinants_blocks_rad_2021_2022.csv');z=z[(z.rate_schedule=='R')&(z.year==2022)].pivot_table(index='month',columns='determinant',values='value');o['blk']=[[float(z.loc[m,k]) for k in('Customers','1st 400 kWh','Excess kWh')] for m in range(1,13)]
 json.dump(o,open(OUT,'w'),indent=0);print(json.dumps({k:o[k] for k in('fact','wfile','tmin18','solar','gascust','pep','mma','mmaband','dist')},indent=0)[:3500]);print(o['recs']['SA']['cells'],o['recs']['SA']['gas'],o['recs']['DC']['gas'],o['pct'],o['mdd'])

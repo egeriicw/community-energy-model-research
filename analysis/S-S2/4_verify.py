@@ -9,7 +9,7 @@ def calc(edits,tag):
     p=f'{W}/{tag}.xlsx';w.save(p);os.makedirs(f'{W}/c',exist_ok=True);subprocess.run(['soffice','--headless','--convert-to','xlsx','--outdir',f'{W}/c',p],capture_output=True);w=openpyxl.load_workbook(f'{W}/c/{tag}.xlsx',data_only=True)
     e=sum(1 for s in w for r in s.iter_rows() for c in r if isinstance(c.value,str) and c.value.startswith(('#','Err:')))
     g=lambda k:w[A[k].replace('$','').split('!')[0]][A[k].replace('$','').split('!')[1]].value
-    ch=[(r[0].value[:70],r[4].value) for r in w['Checks'].iter_rows(min_row=4,max_row=48) if str(r[4].value).startswith(('FAIL','FLAG'))]
+    ch=[(r[0].value[:70],r[4].value) for r in w['Checks'].iter_rows(min_row=4,max_row=60) if str(r[4].value).startswith(('FAIL','FLAG'))]
     print(tag,'errors',e,'| factor',round(g('f'),4),'| control',round(g('c_com')/1e6,1),'| residual',round(g('aR')/1e6,2),'| stock GWh',round(g('stockE'),1),'| gap test B',round(g('tb'),4),'| gas unexplained Mth',round(g('gR')/1e6,2),'gas factor',round(g('gf'),3),'|',ch);return w,g
 w,g=calc({},'base')
 L=R['library'];ce,cg=R['coef_e'],R['coef_g'];um={(q['use'],q['band']):q for q in R['unm']}
@@ -38,10 +38,12 @@ CB={'College/university':'Education','Worship':'Religious worship','District gov
 sv={}
 for r in w['Inputs'].iter_rows():
     if r[0].value in CB and r[1].value==CB[r[0].value] and isinstance(r[5].value,(int,float)):sv[r[0].value]=(r[5].value,r[8].value*1029/1e5)
-gs=P['sample']['gas'];lib=lambda u,b,c:sum(s[c] for s in P['lib'] if s['use']==u and (b is None or s['band']==b))
+gs=P['sample']['gas'];SF=S1('sfM');lib=lambda u,b,c:sum(s[c] for s in P['lib'] if s['use']==u and (b is None or s['band']==b))
 def inten(u,b,path='B'):
     if u in('College/university','Worship','District government','Other and mixed use') or (path=='C' and u!='Multifamily'):return sv[u][0],sv[u][1]*gs
-    k='Office' if u=='Federal' else u;b=b if lib(k,b,'models') else None;return lib(k,b,'kwh')/lib(k,b,'A'),lib(k,b,'th')/lib(k,b,'A')
+    k='Office' if u=='Federal' else u;b=b if lib(k,b,'models') else None;
+    if u=='Retail' and b=='Under 10,000':q=P['small_retail'][0];return q['kwh']/q['A'],q['th']/q['A']   # stand-alone shops
+    e,t=lib(k,b,'kwh')/lib(k,b,'A'),lib(k,b,'th')/lib(k,b,'A');return (e*.75+600/SF,t*.75) if u=='Multifamily' else (e,t)   # in-home to gross area, common areas
 ctl=P['eia861m']['2024'][1]+S1('c_mma')+S1('iuT');gct=S1('gC')-S1('gP')
 def factors(path):
     e=sum(q['A']*inten(q['use'],q['band'],path)[0] for q in P['assessor']);g_=sum(q['A']*inten(q['use'],q['band'],path)[1] for q in P['assessor'] if q['use']!='Multifamily');return ctl/e,gct/g_
@@ -64,7 +66,33 @@ for ks,x in((core,''),(list(M),'_t')):
     m=lambda k,z:1 if k[0]=='Multifamily' else z
     for n,f in(('B',lambda k:inten(*k)[1]),('Bcal',lambda k:inten(*k)[1]*m(k,fBg)),('C',lambda k:inten(*k,'C')[1]),('Ccal',lambda k:inten(*k,'C')[1]*m(k,fCg))):
         a,b=sc(ks,f,2);eq('gas '+n+x+' total',a,S1('bg_'+n+x));eq('gas '+n+x+' segment',b,S1('wg_'+n+x))
+# the 2018 to 2024 comparison, three weightings, and the bands
+Y={(q['use'],q['year']):q for q in P['years']};US={q['use'] for q in P['years']};CO=[u for u in('Office','K-12 school','Hospital and health','Hotel','Retail','Food service','Warehouse') if u in US];big='50,000 and over'
+for y in(2018,2024):
+    p_={u:inten(u,big)[0]*Y[u,y]['A'] for u in CO};t=sum(Y[u,y]['kwh'] for u in CO);print('   library against',y,'types ComStock models, 50,000+ sq ft: %+.4f'%(sum(p_.values())/t-1),{u:round(p_[u]/Y[u,y]['kwh']-1,3) for u in CO})
+    e=[abs(p_[u]/Y[u,y]['kwh']-1) for u in CO];tag={2018:'18',2024:'24'}[y]
+    eq(f'{y} total',sum(p_.values())/t-1,S1(f'v_B_{tag}t'));eq(f'{y} energy-weighted',sum(a*Y[u,y]['kwh'] for a,u in zip(e,CO))/t,S1(f'v_B_{tag}e'));eq(f'{y} floor-area-weighted',sum(a*Y[u,y]['A'] for a,u in zip(e,CO))/sum(Y[u,y]['A'] for u in CO),S1(f'v_B_{tag}a'));eq(f'{y} equal',sum(e)/len(e),S1(f'v_B_{tag}q'))
+    c_={u:inten(u,big,'C')[0]/(Y[u,y]['kwh']/Y[u,y]['A'])-1 for u in CO};eq(f'{y} survey, equal',sum(map(abs,c_.values()))/len(CO),S1(f'v_C_{tag}q'))
+for path in('B','C'):
+    e={k:abs(inten(*k,path)[0]*M[k][0]/M[k][1]-1) for k in core};eq(f'2024 segments {path}, equal',sum(e.values())/len(e),S1(f'v_{path}_sq'));eq(f'2024 segments {path}, floor-area-weighted',sum(e[k]*M[k][0] for k in core)/sum(M[k][0] for k in core),S1(f'v_{path}_sa'))
+up=lambda x:max(1.15,math.ceil(x**1.5/.05-1e-6)*.05);sal={y:P['eia861m'][str(y)][1] for y in(2018,2022,2023,2024)};B0=ctl/fB;ov=S1('c_mma')+S1('iuT')
+def fcl(y):return (sal[y]+ov)/B0
+eq('band, city',up(max(max(fcl(y),1/fcl(y)) for y in sal)),S1('bnd_all'))
+sh=w['PathB_Bands'];rowsB={}
+for r in sh.iter_rows():
+    if isinstance(r[0].value,str):rowsB.setdefault(r[0].value,r)   # first block is electricity
+for u in sorted(US):
+    z=[]
+    for y in range(2018,2025):
+        q=Y.get((u,y))
+        if q:
+            e=inten(u,big)[0]*q['A']/q['kwh'];z.append(e)
+            if y in sal:z.append(e*fcl(y))
+    ks=[k for k in M if k[0]==u];e=sum(inten(*k)[0]*M[k][0] for k in ks)/sum(M[k][1] for k in ks);z+=[e,e*fB]
+    eq('band, '+u,up(max(max(e,1/e) for e in z)),rowsB[u][6].value)
+g_=sum(q['A']*inten(q['use'],q['band'])[0] for q in P['assessor'])-S1('iuT');eq('electricity not placed',P['eia861m']['2024'][1]+S1('c_mma')-g_,calc({'path':'B'},'pathB_np')[1]('npE')*1e6)
 print('Path B recomputation:',bad,'differences')
 def showB(ed,tag):
     w,g=calc(ed,tag);print('   active stock GWh',round(g('stockE'),1),'gas',round(g('stockG'),2),'factor',round(g('facR'),3),'class GWh',round(g('clsE'),1),'unexplained gas',round(g('unxG'),1),'combine gap',round(g('w8e'),1),round(g('w8g'),1),'needed',round(g('bfn'),3),round(g('bfgn'),3),'ComStock types error',round(g('b_B'),3),round(g('w_B'),3))
-showB({'path':'B'},'pathB');showB({'path':'B','bvar':2},'pathB_library_area');showB({'path':'B','bon':0},'pathB_uncalibrated');showB({'path':'B','bgas':1},'pathB_gas_scaled');showB({'path':'B','bwx':1},'pathB_weather');showB({'path':'B','bpl':0},'pathB_plants_in');showB({'path':'B','bsc':0},'pathB_unscored')
+showB({'path':'B'},'pathB');showB({'path':'B','bvar':2},'pathB_library_area');showB({'path':'B','bon':1},'pathB_scaled');showB({'path':'B','bgas':1},'pathB_gas_scaled');showB({'path':'B','bwx':1},'pathB_weather');showB({'path':'B','bpl':0},'pathB_plants_in');showB({'path':'B','bsc':0},'pathB_unscored');showB({'path':'B','bstr':0.84},'pathB_strip_malls');showB({'path':'B','bn2g':0.85},'pathB_net_to_gross')
+sys.exit(1 if bad else 0)

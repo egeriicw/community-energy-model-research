@@ -1,6 +1,6 @@
 # S2 method note: DC commercial, institutional and multifamily stock
 
-**Status:** version 1.2, 30 December 2026. Adds Path B, a version built from national sources only, and scores it. Path A (local measured data) is unchanged from version 1.1, which was revised after an independent check (13 corrections, see `S2-commercial-institutional-stock-check.md`). Neither that revision nor Path B has been checked. **Workbook:** `models/S2-commercial-institutional-stock.xlsx`. **Scripts:** `analysis/S-S2/` and `analysis/S-combine/`.
+**Status:** version 1.3, 30 December 2026. Path B is corrected after an independent check (13 corrections, see `pathB-check.md`; the response is at its end). These corrections have not themselves been checked. Path A (local measured data) is unchanged from versions 1.1 and 1.2. **Workbook:** `models/S2-commercial-institutional-stock.xlsx`. **Scripts:** `analysis/S-S2/` and `analysis/S-combine/`.
 
 ## Answer, Path A (2024, site energy, grid electricity)
 
@@ -47,46 +47,83 @@ Two things changed. Federal intensity rose from 11.1 to 13.9 kWh/sq ft. Master-m
 
 ## Path B: national library, for places without benchmarking
 
-The first cell on `Assumptions` switches `Results` between Path A and Path B. Path B multiplies local floor area by ComStock and ResStock intensity, then scales electricity to utility sales.
+The first cell on `Assumptions` switches `Results` and `Combine` between Path A and Path B. Path B multiplies local floor area by ComStock and ResStock intensity. Building types are not scaled. The gap to utility sales is one line, "not placed" (1,270 GWh in 2024).
 
-**Inputs.** ComStock 2025 release 3: 1,662 DC models, stock as of 2018, 2018 weather. Half the floor area ran on DC's own weather file; for annual totals the others average out. Apartments: ResStock 2025 release 1, 675 homes in buildings of 5+ units. ComStock has no colleges, worship, city buildings or assembly, so these take the national survey (CBECS 2018). Federal buildings are treated as offices. Direct matches cover 76% of floor area; `Assumptions` lists the rest.
+**Answer.** Unscaled ComStock came within 3% of the 2024 electricity of DC's benchmarked offices, schools, hospitals, hotels, shops and warehouses together, but it is a 2018 library and read 24% low against the same kinds of building in 2018. It is close on 2024 totals only because measured use fell. It beats one citywide average, does not clearly beat the free national survey, and should not be relied on for shops, warehouses, small buildings or gas.
 
-**Calibration.** Electricity factor 1.11 with local floor area, 1.14 with ComStock's own. Gas would need 2.08 after large plants are removed (2.78 before), above the specification limit of 2. It is not applied.
+- **Good for:** a starting stock where nothing is measured; the structure of segments; a first split into end uses, which no DC data tests (U).
+- **Not good for:** picking or sizing projects; saying which type is above or below normal; shops, warehouses, small and federal buildings, gas; any claim of accuracy in another city.
 
-**Score against 2024 benchmarked buildings, electricity.** The score uses the measured floor area, so it tests intensity only.
+**Inputs.** ComStock 2025 release 3: 1,662 DC models, stock as of 2018, 2018 weather. Apartments: ResStock 2025 release 1, 675 homes in buildings of 5+ units, moved from in-home to gross floor area (0.75) with common areas as a visible line (600 kWh a flat, a placeholder). Shops under 10,000 sq ft: stand-alone shops, 18.1 kWh/sq ft; a share on `Assumptions` blends in strip malls (36.2). Colleges, worship, city buildings and assembly take the national survey (CBECS 2018). Federal buildings are treated as offices.
 
-| | Total error | Average segment error |
+**The same comparison, 2018 and 2024** (buildings of 50,000 sq ft and over, same screens)
+
+| Library error, electricity | 2018 | 2024 |
 |---|---|---|
-| *Types ComStock models (12 segments)* | | |
-| ComStock, before and after calibration | -2.8%, +7.6% | 6.4%, 8.4% |
-| National survey, before and after | +3.2%, +13.1% | 7.6%, 14.1% |
-| One citywide average | -8.3% | 13.2% |
-| *All 25 segments, with apartments and survey-filled types* | | |
-| Path B, before and after | -11.8%, -2.4% | 14.5%, 12.0% |
-| National survey, before and after | -8.8%, 0.0% | 15.1%, 15.2% |
-| One citywide average | +4.3% | 25.4% |
+| Types ComStock models, together | **-24%** | **-3%** |
+| Offices | -29% | -5% |
+| Schools | -2% | +1% |
+| Hospitals | -12% | -10% |
+| Hotels | -17% | -2% |
+| Retail | -14% | +35% |
+| Warehouses | -12% | +30% |
+| National survey, same types together | -19% | +4% |
 
-- **Does it beat the simple rivals?** Calibrated, yes: it beats the calibrated survey in every resample and the citywide average in 94%. Uncalibrated, it is close to a tie with the survey (62%), and the uncalibrated survey does slightly better than calibrated ComStock on the types ComStock models.
-- **Calibration** fixes the city total and makes the types ComStock gets right worse. One factor spreads the shortfall in apartments, colleges and city buildings over everything.
-- **By type, before and after:** hotels -1% and +9%, offices -5% and +5%; retail +37% and +52%, warehouses +36% and +51%.
-- **Gas.** The total for ComStock's types is right (0%), but the average segment error is 34%. Calibrating takes the total to +108%.
-- **Weather.** 2024 had 19% fewer heating degree days than 2018. Adjusting for that moves segment error from 6.4% to 7.2% for electricity and from 34% to 29% for gas.
-- **Hospitals and colleges.** Hospitals failed the survey check because the row used covers all health care. Against inpatient buildings their electricity matches (28.9 and 28.8 kWh/sq ft). ComStock hospitals run low. The middle college record matches the survey; a few very large campus records pull the average up. The benchmarking screens look sound (judgment).
+The library did not change; measured use fell. 321 offices with stable floor area used 25% less in 2024 than in 2018. How far use has fallen differs by city, so the 2024 match does not carry over.
 
-**Error to attach elsewhere** (DC's largest miss, widened by a judgment; one city). Divide and multiply the Path B electricity figure by: 1.25 for an uncalibrated city total, 1.15 for offices and hotels, 1.25 to 1.30 for hospitals, schools and apartments, 1.45 to 2.05 for the rest. By size: 1.25 at 50,000 sq ft and over, 1.35 at 25,000 to 50,000, 1.50 at 10,000 to 25,000, 1.85 below that (never scored). Gas bands are mostly 1.5 to 9: order of magnitude only.
+**Average segment error, types ComStock models, three weightings**
 
-**Why DC may not carry over.** Federal buildings are 22% of floor area outside apartments and none is measured. Large private offices are another 33%. A fifth of ComStock's DC area is on district steam. Climate is mild (zone 4A). Commercial sales fell 13% from 2018 to 2024; against 2018 sales the factor would be 1.24.
+| | 2018: energy | area | equal | 2024: energy | area | equal | 2024, no large offices: energy |
+|---|---|---|---|---|---|---|---|
+| ComStock, unscaled | 24% | 24% | 14% | 6.4% | 6.4% | 21% | 9.1% |
+| ComStock, scaled | 8.6% | 9.1% | 16% | 15% | 16% | 39% | 19% |
+| Survey, unscaled | 19% | 19% | 19% | 7.6% | 8.2% | 17% | 7.7% |
+| Survey, scaled | 5.6% | 5.1% | 11% | 18% | 20% | 26% | 10% |
+| One citywide average | 22% | 22% | 42% | 13% | 14% | 43% | 29% |
 
-**Another community.** `README` lists the national source for each input block. EIA reports sales by utility and state, not by city, so most places must ask their utilities for a community total.
+2018 covers six types at 50,000 sq ft and over; 2024 covers 12 segments. The energy-weighted average is 63% large offices, and ComStock beats the survey on large offices only.
+
+- **Apartments** read 29% low once floor area matches (version 1.2 showed about even).
+- **Scaling.** The factor to 2024 sales is 1.18, and 1.33 to 2018 sales. Applied to types it takes ComStock's own from -3% to +15%. So it is off, and the scaled total is quoted for the city only. A factor on ComStock's types alone would be 1.36 or 0.97, depending on what is assumed for the rest; a community without benchmarking cannot tell which.
+- **Never scored:** 26% of Path B's electricity.
+- **Gas.** The total for ComStock's types is right, but the average segment error is 34%. The factor to sales is 2.2, above the limit of 2, and is not applied. 60 million therms are left unexplained.
+- **Weather.** Adjusting for 2024 degree days moves segment error from 6.4% to 7.2% for electricity and from 34% to 29% for gas.
+- **Not purely national.** The overlap line uses Pepco class data. The national route (`README`, step 6) moves the citywide factor from 1.18 to 1.17 and leaves unscaled scores alone.
+
+**Error bands for other communities** (`PathB_Bands`). From one city (Washington, DC); not validated elsewhere. One rule for both workbooks: the largest like-for-like DC miss in any year from 2018 to 2024, scaled or not, as a ratio, to the power 1.5, rounded up to 0.05, never below 1.15.
+
+| Electricity | Divide and multiply by |
+|---|---|
+| City total, unscaled | 1.55 |
+| City total, scaled | no band: it is fitted |
+| Offices; schools; hospitals; hotels | 1.70; 1.50; 1.35; 1.45 |
+| Retail; warehouses | 2.30; 2.05 |
+| Apartments | 1.95 |
+| Colleges; worship; city buildings; other (survey) | 2.60; 3.95; 1.60; 2.05 |
+| Under 10,000 sq ft; food service; federal | 2.30, untested |
+
+Gas: order of magnitude only. Apartment gas: do not use. Several bands are wider than the check's table. Its city figure of 1.40 used version 1.2 factors; its own corrections 2 and 10 lower the unscaled stock and raise the 2018 factor to 1.33. The others are wider because every year from 2018 to 2024 counts here, scaled and unscaled, as the rule says.
+
+In the one city where we could check, this method missed by up to the amount shown, and we have widened that by half again. The true figure is probably between the estimate divided by the band and multiplied by it. One city cannot prove the band holds in yours.
+
+**Why DC may not carry over.** Federal buildings are 22% of floor area outside apartments and none is measured. Large private offices are another 33%. A fifth of ComStock's DC area is on district steam. Climate is mild (zone 4A). Commercial sales fell 13% from 2018 to 2024.
+
+**Another community.** `README` lists the national source for each input block. EIA reports sales by utility and state, not by city, so most places must ask their utilities for a community total. Without an assessor file, the fallback floor area holds no colleges, worship, city, federal or assembly buildings; `README` step 3 names where to look.
+
+**To validate elsewhere.** Unverified leads from the check, which could not open the data sites; confirm the fields first. Links are in `pathB-check.md`.
+
+- Seattle: records for 2015 to 2024 over 20,000 sq ft, covering 2018, one city-owned utility. Its territory is larger than the city.
+- New York City: Local Law 84 records over 25,000 sq ft; monthly utility use by ZIP code, 2016 to 2021.
+- Los Angeles: records over 20,000 sq ft, one city-owned utility. Utility figures not confirmed.
 
 ## Tests that flag
 
-Path B: the gas factor is above 2, and calibration raises the error on the types ComStock models. Path A: the size trial under 25,000 sq ft, for the rule used and for the regression alone; the flat count against the Census; college and hospital intensity above the survey quartiles. Unexplained gas is at 24.8% of sales, just inside a 25% limit that is a judgment.
+Path B: unscaled ComStock misses 2018 by more than 10%; the survey does better when every segment counts once; the gas factor is above 2; scaling raises the error on the types ComStock models; hospital intensity is outside the survey quartiles. Path A: the size trial under 25,000 sq ft, for the rule used and for the regression alone; the flat count against the Census; college and hospital intensity above the survey quartiles. Unexplained gas is at 24.8% of sales, just inside a 25% limit that is a judgment.
 
 ## Overlap with S1
 
-Rule: `analysis/S-combine/rule.txt`, printed in both workbooks. **The billing class decides.** `Combine` follows the path switch. On Path A it adds both for 2024: electricity 10,110 GWh against 10,110 billed (by construction), gas 216 million therms against 253 (36 short). Less circular electricity tests give +1.0% (before any S2 factor) and +1.2% (with S2's own estimate of use in flats; +1.3% in the check).
+Rule: `analysis/S-combine/rule.txt`, printed in both workbooks. **The billing class decides.** `Combine` follows the path switch, and `Checks` tests that S1's sheet shows the same totals; set the switch to the same path in both workbooks. On Path B it shows 10,143 GWh against 10,143 billed, with 1,270 not placed, and 192 million therms against 253. On Path A it adds both for 2024: electricity 10,110 GWh against 10,110 billed (by construction), gas 216 million therms against 253 (36 short). Less circular electricity tests give +1.0% (before any S2 factor) and +1.2% (with S2's own estimate of use in flats; +1.3% in the check).
 
 ## Rebuild
 
-`sh analysis/S-combine/rebuild.sh EIA_DIR WORK`, then `analysis/S-S2/4_verify.py`. `4_verify.py` also recomputes Path B's factors and scores with separate code (no differences). `aggregates.json` and `pathB.json` hold saved outputs, so the raw data is not needed; `5_pathB.py` remakes the second from the downloads named on `Sources`; the EIA files are listed on `Sources`. The delivered file is the LibreOffice-recalculated copy; it has not been opened in Excel.
+`sh analysis/S-combine/rebuild.sh EIA_DIR WORK`, then `analysis/S-S2/4_verify.py`. `4_verify.py` also recomputes Path B's factors, scores, 2018 comparison, weightings, city and building-type electricity bands and not placed line with separate code (no differences). `aggregates.json` and `pathB.json` hold saved outputs, so the raw data is not needed; `5_pathB.py` remakes the second from the downloads named on `Sources`; the EIA files are listed on `Sources`. The delivered file is the LibreOffice-recalculated copy; it has not been opened in Excel.

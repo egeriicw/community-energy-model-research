@@ -181,3 +181,25 @@ The averages follow from the workbook's test results: 17.6% and 21.0%, with riva
 - Scoring ResStock's apartments, or ComStock's gas, against 2018 benchmarking.
 - Following the README from scratch for a real second county.
 - Confirming the field lists for the three cities.
+
+## Response
+
+Version 1.3, 30 December 2026, by the editor of both workbooks. All 13 corrections are applied; none is refused. These changes have not been checked by a second person. Path A results are identical to version 1.2: every numeric row on the Path A sheets and on `Results` (switch on A) was compared.
+
+| No. | Outcome | What was done, and why where it differs |
+|---|---|---|
+| 1 | As written | S2 `PathB_Score` section 6 scores 2018 to 2024 with the same screens: -24% in 2018, -3% in 2024. All years feed the bands. 2025 energy records were not opened. |
+| 2 | As written | Apartments x 0.75, with common areas as a visible line. Apartments read -29%. The factor is 1.155 with this change alone, as you expected; with correction 10 it is 1.18. |
+| 3 | As written | Each workbook holds the other's totals for both paths and picks by its switch. Both show 10,110 GWh on A and 10,143 on B. Four agreement rows on each `Checks`. On B, S1's class total is EIA residential less master-metered apartments, which removes the 4.7 GWh gap. The 875 GWh overlap line is the same on both paths. |
+| 4 | As written | S2 `PathB_Score` section 7: three weightings, 2018 and 2024, each rival, with and without large offices. The 63% is stated. |
+| 5 | With change | The rule is applied exactly as worded, by formula, on `PathB_Bands` in both workbooks. It gives wider bands than your table in several rows. City electricity in S2 is 1.55, not 1.40, because corrections 2 and 10 lower the unscaled stock and the 2018 factor becomes 1.33. Schools 1.50, hospitals 1.35, hotels 1.45, retail 2.30, warehouses 2.05 and apartments 1.95 follow from counting every year from 2018 to 2024, unscaled and scaled. Offices (1.70) and all S1 rows in your table agree. |
+| 6 | As written | Test (d) is the first 400 kWh block for the whole class in 2022, with every rival rescored: +13% unscaled and +9% scaled (yours: +12% and +8%; the workbook uses the 2025 survey mix, not the library's own). The 2017-18 median is a memo; the lognormal median was not added. |
+| 7 | As written | Houses stay at library gas use by default; the rest is "apartment gas not placed". With group-metered gas removed the scaled error is +10%. |
+| 8 | As written | The DC sample is scored on tests (a) to (e): 14%, against 22% unscaled and 23% scaled on the same five. Fragility is live in part E: 16% without the weather adjustment. The four-electricity-test comparison is dropped. |
+| 9 | As written | Both sides of test (a) hold the same share of electric heat (28%): +12% unscaled, 0% scaled. |
+| 10 | As written | Stand-alone shops, 18.1 kWh/sq ft, with a visible strip-mall share (default 0). |
+| 11 | With change | Types are left unscaled and one "not placed" line (1,270 GWh) closes to sales. The factors on ComStock's types alone are 1.36 and 0.97, not 1.215 and 0.933: the lower apartment figure leaves more to place. |
+| 12 | As written | Flags, notes and ranges follow the path and the scored switch. S1 has a scored switch. |
+| 13 | As written | S2 `README` step 3 names the missing types and suggested sources, which are untested. Section 10 shows the national route: the factor moves from 1.18 to 1.17. |
+
+**The ResStock headline moved.** Your sentence gave 21% scaled, 18% unscaled and 20% for the scaled survey. Corrections 6 and 9 make these 20%, 20% and 19%. "No clear winner" still holds among those three. The DC survey sample is ahead of all of them on the tests it can take, and the workbook says so.
