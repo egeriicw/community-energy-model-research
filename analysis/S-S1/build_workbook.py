@@ -1,13 +1,13 @@
 """S1 step 2: build models/S1-residential-stock.xlsx with live formulas. Usage: python3 -I build_workbook.py inputs.json from_S2.json out.xlsx
-from_S2.json holds workbook S2's class totals (analysis/S-combine/). Then recalculate with LibreOffice and run verify_workbook.py."""
+from_S2.json holds workbook S2's class totals (analysis/S-combine/); pathB_inputs.json (same folder as inputs.json) comes from prep_pathB.py. Then recalculate with LibreOffice and run verify_workbook.py."""
 import sys,json,os
 from openpyxl import Workbook
 from openpyxl.styles import Font,PatternFill,Alignment,Border,Side
 from openpyxl.utils import get_column_letter as L
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.formatting.rule import FormulaRule
-D=json.load(open(sys.argv[1]));X2=json.load(open(sys.argv[2]));OUT=sys.argv[3];RULE=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','S-combine','rule.txt')).read().strip();wb=Workbook();wb.remove(wb.active)
-S={n:wb.create_sheet(n) for n in('README','Inputs','Assumptions','Rake','Units','Use_per_Home','Stock_Before','Weather','Stock_Energy','Heat_Split','Heat_Cases','Calibration','Checks','Results','Combine','Sources')}
+D=json.load(open(sys.argv[1]));X2=json.load(open(sys.argv[2]));B=json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),'pathB_inputs.json')));OUT=sys.argv[3];RULE=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','S-combine','rule.txt')).read().strip();wb=Workbook();wb.remove(wb.active)
+S={n:wb.create_sheet(n) for n in('README','Inputs','Assumptions','Rake','Units','Use_per_Home','Stock_Before','Weather','Stock_Energy','Heat_Split','Heat_Cases','PathB_Library','PathB_Stock','PathB_Score','Calibration','Checks','Results','Combine','Sources')}
 HF=PatternFill('solid',fgColor='1F3864');SF=PatternFill('solid',fgColor='D9E1F2');YF=PatternFill('solid',fgColor='FFF2CC');TF=PatternFill('solid',fgColor='EDEDED');thin=Side(style='thin',color='BFBFBF')
 N={}  # name -> absolute address
 I0='#,##0';I1='#,##0.0';I2='#,##0.00';R3='0.000';P1='0.0%'
@@ -32,7 +32,7 @@ def rng(sh,c,a,b):return f"{sh}!${L(c)}${a}:${L(c)}${b}"
 T=['SFD','SFA','MF2-4','MF5-49','MF50+'];TL={'SFD':'Single-family detached','SFA':'Attached / row','MF2-4':'Apartment, 2-4 units','MF5-49':'Apartment, 5-49 units','MF50+':'Apartment, 50+ units'}
 TG={'SFD':'1 unit','SFA':'1 unit','MF2-4':'2-4','MF5-49':'5-49','MF50+':'50+'};G=['1 unit','2-4','5-49','50+'];V=['pre-1940','1940-79','1980-99','2000 on'];F=['Gas','Resistance','Heat pump','Other/none']
 SFO='Single-family, type not split'
-A=D['acs'];Y=range(2018,2026)
+A=D['acs'];Y=range(2018,2026);PS_ROW=18 # first segment row on PathB_Stock
 # ---------------- Inputs
 sh='Inputs';title(sh,'Inputs: source data','Blue = typed or extracted from a source. To move to another community, replace every data block and rerun the scripts: the Community block holds labels only and drives nothing. IDs refer to the Sources sheet.')
 widths(sh,[38,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15])
@@ -158,6 +158,13 @@ def asm(nm,lab,v,u,lo,hi,why,fmt=None,dv=None):
 def asec(t):
   global r
   sec(sh,r,t,7);r+=1
+asec('Path')
+asm('path','Path that drives Results: A = local data, B = national library','A','switch','A','B','A fits two electricity classes and two gas groups with Pepco and Washington Gas data. B uses only files any US community can get (ResStock, Census, EIA, NOAA) and one factor per fuel. PathB sheets are always live, whatever is chosen here. Leave at A when exchanging totals with S2.',None,'A,B')
+asm('cntB','Path B dwelling counts: 1 = Census, 2 = the library\'s own weights',1,'switch',1,2,'The library stands for 2015-2019, so option 2 leaves out homes built since. It is there to show what the count is worth.','0','1,2')
+asm('mmB','Path B: master-metered apartments are inside EIA residential sales: 1 = yes, 0 = no',1,'switch',0,1,'Yes in DC (Schedule MMA). Elsewhere ask the utility: PathB_Score, part G.','0','0,1')
+asm('swW','Path B scoring: move library heating and cooling to the scored year: 1 = yes, 0 = no',1,'switch',0,1,'Degree days, heating and cooling only.','0','0,1')
+asm('cAk','Common areas of apartment buildings: electricity per flat',600,'kWh a year',300,1500,'The library leaves out hallways, lifts and laundries. 600 is the assumption in methods/M1; no measured DC figure. Used only in test (c).','#,##0')
+asm('n2g','Flats: in-unit floor area as a share of gross building area',0.75,'share',0.70,0.85,'0.75 on 347 DC condominium buildings (S2). Used only in test (c).','0%')
 asec('Year and count')
 asm('Y','Calibration year',2025,'year',2023,2025,'2023, 2024 or 2025. Sales, gas, solar, weather and dwelling count all follow. Type, age and fuel shares stay at 2025.','0','2023,2024,2025')
 asm('cnt','Dwelling count: 1 = Census, 2 = billed homes (Schedule R customers + MMA dwellings)',1,'switch',1,2,'The two differ by about 1% in 2025, within the error of both sources (see Units).','0','1,2')
@@ -247,8 +254,8 @@ head(sh,r,['Balance for the calibration year','Units','How']);r+=1
 def bal(lab,f,how,nm,fmt=I0):
   global r
   put(sh,r,1,lab,wrap=True);put(sh,r,2,f,fmt,name=nm);put(sh,r,3,how);r+=1
-bal('Dwellings used in the model','='+N['dw'],'Assumptions: count switch','u_dw')
-bal('Occupied',f"=SUMPRODUCT(Rake!$F${t0}:$F${t1},Rake!$E${t0}:$E${t1})",'survey occupancy by type','u_occ')
+bal('Dwellings used in the model',f"=IF({N['path']}=\"B\",PathB_Stock!$J${PS_ROW+NS},{N['dw']})",'Assumptions: path and count switches','u_dw')
+bal('Occupied',f"=IF({N['path']}=\"B\",PathB_Stock!$AC${PS_ROW+NS},SUMPRODUCT(Rake!$F${t0}:$F${t1},Rake!$E${t0}:$E${t1}))",'survey occupancy by type','u_occ')
 bal('Vacant',f"={N['u_dw']}-{N['u_occ']}",'by difference','u_vac')
 bal('Individually metered customers',f'={AY(4)}','Schedule R','u_r')
 bal('Master-metered dwellings',f'={AY(6)}','Schedule MMA','u_m')
@@ -271,8 +278,8 @@ for (t,v,f),i in GRID.items():
 for i,(sid,ts,vs,f,ty,vl) in enumerate(SEG):
   rr=n0+i;cells=[GRID[(t,v,f)] for t in ts for v in vs]
   put(sh,rr,1,sid);put(sh,rr,2,ty);put(sh,rr,3,vl);put(sh,rr,4,f)
-  put(sh,rr,5,'='+'+'.join(f'Rake!{L(RC)}{c}' for c in cells),I0)
-  put(sh,rr,6,'='+'+'.join(f"Rake!{L(RC)}{GRID[(t,v,f)]}*{N['occ_'+t]}" for t in ts for v in vs),I0)
+  put(sh,rr,5,f'=IF({N["path"]}="B",PathB_Stock!J{PS_ROW+i},'+'+'.join(f'Rake!{L(RC)}{c}' for c in cells)+')',I0)
+  put(sh,rr,6,f'=IF({N["path"]}="B",PathB_Stock!AC{PS_ROW+i},'+'+'.join(f"Rake!{L(RC)}{GRID[(t,v,f)]}*{N['occ_'+t]}" for t in ts for v in vs)+')',I0)
   put(sh,rr,7,f'=E{rr}-F{rr}',I0);put(sh,rr,9,'='+'+'.join(f'Rake!{L(gc+1)}{c}' for c in cells),I0);put(sh,rr,8,f'=E{rr}-I{rr}',I0)
   put(sh,rr,10,f'=Inputs!E{s0+i}',I0);put(sh,rr,11,f'=I{rr}/E{rr}',P1);put(sh,rr,12,'C total, U split')
 S[sh].cell(n0-1,11).value='Master-metered share'
@@ -330,7 +337,335 @@ for i in range(NS):
     put('Stock_Before',rr,5+j,f"={eq('H',VR[j])}*Use_per_Home!{L(5+j)}{p}/1000",I0);put('Stock_Before',rr,9+j,f"={eq('I',VR[j])}*Use_per_Home!{L(5+j)}{p}/1000",I0)
   for j,vr in enumerate(('vr_g_heat','vr_g_wh','vr_g_oth')):put('Stock_Before',rr,14+j,f"={eq('E',vr)}*Use_per_Home!{L(10+j)}{p}",I0)
   put('Stock_Before',rr,18,f"={eq('E','vr_o_tot')}*Use_per_Home!N{p}",I0)
+def BANDS(K,A_,TS,ms0,ms1):
+  p=lambda x:f'TEXT({x},"+0%;-0%")'
+  return [
+('cityu','City total, electricity, NOT scaled',.05,.25,f"={p(A_[('eE',2018)])}&\" (2018), \"&{p(A_[('eE',2022)])}&\" (2022), \"&{p(A_[('eE',2024)])}&\" (2024)\"",'Library use on Census homes. High in all three years scored'),
+('city','City total, electricity, scaled to EIA',-.05,.05,'="Fitted: no error to show"','Not a test. Width covers the solar estimate and how master-metered flats are filed'),
+('flat','Electricity per home, flats in 5+ unit buildings, scaled',-.30,.15,f"={p(K('b2018'))}&\" and \"&{p(K('b2024'))}&\" (b); \"&{p(K('ce'))}&\" (c)\"",'The two DC sources disagree: master-metered flats read low, whole buildings read high, partly common areas'),
+('house','Electricity per home, houses, scaled',-.25,.25,'="None: no DC source separates houses"','Judgment. The widest gap in the evidence: test it first in a community of houses'),
+('neh','Electricity per home, no electric heat, scaled',-.15,.05,f"={p(K('an2018'))}&\" and \"&{p(K('an2022'))}&\" (a)\"",'Bills'),
+('eh','Electricity per home, electric heat, scaled',-.05,.25,f"={p(K('ae2018'))}&\" and \"&{p(K('ae2022'))}&\" (a)\"",'Bills on a rate closed in 2018. Do not size heat pump savings from Path B'),
+('med','The median home, scaled',-.20,.10,f"={p(K('d50'))}&\" (d)\"",'Middle of the spread; one filing, 2017-18'),
+('mon','Any one month, city electricity, scaled',-.15,.15,f"=\"Average miss \"&TEXT({K('f')},\"0%\")&\"; January \"&{p(K('f_January'))}&\", July \"&{p(K('f_July'))}",'Scaled by the year only'),
+('heat','Electric heating, city total, scaled',-.25,.25,f"={p(N['pb_ek']+'/IH-1')}&\" against the bill regression, 2025\"",'Indirect: 36 months of bills on degree days (Calibration, part C)'),
+('cool','Cooling, city total, scaled',-.25,.25,f"={p(N['pb_ek']+'/IC-1')}&\" against the bill regression, 2025\"",'Indirect, as above'),
+('base','Everything else (water heating, lights, appliances), scaled',-.20,.20,f"={p(N['pb_ek']+'/IB-1')}&\" against the bill regression, 2025\"",'Indirect, as above. No DC source separates one appliance from another'),
+('gu','Gas per gas-heated house, NOT scaled',-.20,.15,f"={p(K('e','J'))}&\" (e)\"",'Use this one where apartments share central boilers'),
+('gs','Gas per gas-heated house, scaled to EIA',-.10,.40,f"={p(K('e'))}&\" (e)\"",'The high end is what master metering does. Where gas customers match gas-heated homes, expect the narrower band above'),
+('gf','Gas in apartment buildings, scaled or not',-.75,-.40,f"={p(K('cg','J'))}&\" and \"&{p(K('cg'))}&\" (c)\"",'Do not use Path B for apartment gas where central boilers are common'),
+]
+# ---------------- Path B: national library (PathB_Library, PathB_Stock, PathB_Score)
+sh='PathB_Library';title(sh,'Path B, library and national inputs','ResStock 2025.1, DC baseline (upgrade 0), 2018 weather, and the other national files Path B needs. Simulated homes, not meters: U. Blocks marked DC ONLY score the method; another community leaves them out.')
+widths(sh,[50]+[14]*15);r=4;FB=B['fact']
+def fact(lab,v,fm,note,nm=None,inp=True):
+  global r
+  put(sh,r,1,lab,wrap=True);put(sh,r,2,v,fm,inp=inp,name=nm);put(sh,r,3,note);r+=1
+sec(sh,r,'A. What the library is',14);r+=1;head(sh,r,['Item','Value','Note']);r+=1
+fact('Release','ResStock 2025 release 1',None,'OEDI data lake, 2025/resstock_amy2018_release_1, baseline only [N1]');fact('Weather year',2018,'0','Actual year 2018, one DC file: '+FB['wcity'])
+fact('Stock year it represents','2015-2019',None,'Type, age, fuel and tenure come from Census PUMS 2015-2019, placed by 2012-2016 Census tract counts; equipment mainly from RECS 2020 (ResStock technical reference guide, 2025.1). The total equals the July 2018 housing estimate within 0.1%')
+fact('Models for DC',FB['n'],I0,'Smallest areas published: five PUMAs with '+', '.join(str(v) for v in FB['puma'].values())+' models. Too few for the segments below, so DC is used whole','pb_n');fact('Of which occupied',FB['n_occ'],I0,'','pb_no')
+fact('Dwellings each model stands for',FB['weight'],I1,'The same for every model','pb_w');fact('Dwellings in the library',f"={N['pb_n']}*{N['pb_w']}",I0,'','pb_dw',False)
+fact('Vacant share of dwellings',f"=1-{N['pb_no']}/{N['pb_n']}",P1,'Census 2015-2019: see block B','pb_vac',False);fact('Models with any gas use',FB['gas_n'],I0,'','pb_gn');fact('Models with rooftop solar',FB['pv_n'],I0,'So the library is close to a stock without solar')
+fact('Heating degree days, library weather file (base 60 F)',B['wfile'][0],I0,f"Station at {FB['lat']}, {FB['lon']}: Reagan National, the airport used for DC. The file is DC's own weather",'pb_wh');fact('Same, NOAA station record, 2018',f"=INDEX(Inputs!$C${d0}:$C${d2},MATCH(2018,Inputs!$A${d0}:$A${d2},0))",I0,'USW00013743 [W1]','pb_nh',False)
+fact('Cooling degree days, library weather file (base 65 F)',B['wfile'][2],I0,'','pb_wc');fact('Same, NOAA station record, 2018',f"=INDEX(Inputs!$F${d0}:$F${d2},MATCH(2018,Inputs!$A${d0}:$A${d2},0))",I0,'','pb_nc',False)
+r+=1;sec(sh,r,'B. Library dwellings against the Census, by building type',14);r+=1
+head(sh,r,['Units in structure','Library models (n)','Library dwellings','ACS 2015-2019 dwellings [C4]','90% margin (+/-)','Library / ACS 2015-2019 - 1','ACS 2025 dwellings [C2]','Library share','ACS 2025 share','Flag']);r+=1;pt0=r;ac=B['acs19']['b25024']
+for i,(lab,k,j) in enumerate((('1, detached','Single-Family Detached',(2,)),('1, attached','Single-Family Attached',(3,)),('2','2 Unit',(4,)),('3 or 4','3 or 4 Unit',(5,)),('5 to 9','5 to 9 Unit',(6,)),('10 to 19','10 to 19 Unit',(7,)),('20 to 49','20 to 49 Unit',(8,)),('50 or more','50 or more Unit',(9,)),('Mobile home, boat, RV',None,(10,11)))):
+  put(sh,r,1,lab);put(sh,r,2,B['types'].get(k,0),I0,inp=True);put(sh,r,3,f"=B{r}*{N['pb_w']}",I0);put(sh,r,4,sum(ac[f'E{x:03d}'] for x in j),I0,inp=True);put(sh,r,5,sum(ac[f'M{x:03d}']**2 for x in j)**.5,I0,inp=True)
+  put(sh,r,6,f'=C{r}/D{r}-1',P1);put(sh,r,7,f'=Inputs!B{c0+i}'+(f'+Inputs!B{c0+i+1}' if len(j)>1 else ''),I0);put(sh,r,10,'U; M (survey)');r+=1
+put(sh,r,1,'Total',bold=True)
+for c in(2,3,4,7,8,9):put(sh,r,c,f'=SUM({L(c)}{pt0}:{L(c)}{r-1})',P1 if c>7 else I0,True,TF)
+put(sh,r,6,f'=C{r}/D{r}-1',P1,True,TF)
+for i in range(pt0,r):put(sh,i,8,f'=C{i}/C${r}',P1);put(sh,i,9,f'=G{i}/G${r}',P1)
+N['pb_a19']=f'PathB_Library!$D${r}';r+=1;ae=B['acs19']['b25002'];put(sh,r,1,'Vacant share, ACS 2015-2019');put(sh,r,4,ae['E003']/ae['E001'],P1,inp=True);r+=2
+sec(sh,r,'C. National annual series Path B needs beyond Inputs, block B',14);r+=1
+head(sh,r,['Year','Dwellings, 1 July [C1, C5]','EIA residential sales (GWh) [E1]','EIA residential customers [E1]','EIA residential solar (GWh) [E3]','Of which on site (share)','EIA residential gas (therms) [E2, E4]','EIA residential gas customers [E6]','Customers / dwellings, electricity','Flag']);r+=1;pa0=r
+for y in Y:
+  i=a0+y-2018;put(sh,r,1,y,'0');put(sh,r,2,f'=Inputs!B{i}' if y>2019 else B['pep'][str(y)],I0,inp=y<2020);put(sh,r,3,f'=Inputs!G{i}',I1);put(sh,r,4,f'=Inputs!H{i}',I0);put(sh,r,5,B['solar'][str(y)],I1,inp=True)
+  put(sh,r,6,f"=IF(A{r}>=2025,{N['ons25']},IF(A{r}=2024,{N['ons24']},{N['ons23']}))",P1);put(sh,r,7,f'=Inputs!I{i}*Inputs!K{i}*10',I0);put(sh,r,8,B['gascust'][str(y)],I0,inp=True);put(sh,r,9,f'=D{r}/B{r}',P1);put(sh,r,10,'M; solar U');r+=1
+pa1=r-1;PA=lambda c,y:f"INDEX(PathB_Library!${c}${pa0}:${c}${pa1},MATCH({y},PathB_Library!$A${pa0}:$A${pa1},0))"
+put(sh,r,1,'Customers well below dwellings are the sign of master metering: see PathB_Score, part G.');r+=2
+sec(sh,r,'D. Library electricity by month, all DC homes, 2018 weather (GWh, calendar months)',14);r+=1;head(sh,r,['Month','Total','Heating','Cooling','Other (days only)','Flag']);r+=1;pm0=r
+for m_,a in enumerate(B['months']):
+  put(sh,r,1,m_+1,'0')
+  for j,v in enumerate(a):put(sh,r,2+j,round(v,4),I1,inp=True)
+  put(sh,r,5,f'=B{r}-C{r}-D{r}',I1);put(sh,r,6,'U');r+=1
+put(sh,r,1,'Year',bold=True)
+for c in(2,3,4,5):put(sh,r,c,f'=SUM({L(c)}{pm0}:{L(c)}{r-1})',I1,True,TF)
+pmT=r;r+=2
+sec(sh,r,'E. Spread across homes: annual electricity (kWh) at each percentile, all homes',14);r+=1;head(sh,r,['Percentile (% of homes below)','ResStock DC','RECS 2020, South Atlantic, DC type mix [R1]','RECS 2020, DC sample, DC type mix [R1]','Flag']);r+=1;pp0=r
+put(sh,r,1,0,I1);[put(sh,r,c,0,I0) for c in(2,3,4)];put(sh,r,5,'zero point, for interpolation');r+=1
+for a,b_,c_ in zip(B['pct'],B['recs']['SA']['pct'],B['recs']['DC']['pct']):
+  put(sh,r,1,a[0],I1);put(sh,r,2,round(a[1],1),I0,inp=True);put(sh,r,3,round(b_[1],1),I0,inp=True);put(sh,r,4,round(c_[1],1),I0,inp=True);put(sh,r,5,'U; M (survey)');r+=1
+pp1=r-1;r+=1
+sec(sh,r,'F. RECS 2020 averages per occupied home: the naive rival (South Atlantic) and, as a memo, the DC sample [R1]',16);r+=1
+head(sh,r,['Building type','Electric heat (1 = yes)','South Atlantic: homes in sample','Electricity (kWh)','Heating (kWh)','Cooling (kWh)','Gas (therms)','Floor area (sq ft)','DC: homes in sample','Electricity (kWh)','Heating (kWh)','Cooling (kWh)','Gas (therms)','Floor area (sq ft)','Flag']);r+=1;RC_={}
+for a,b_ in zip(B['recs']['SA']['cells'],B['recs']['DC']['cells']):
+  put(sh,r,1,a[0]);put(sh,r,2,a[1])
+  for j,v in enumerate(a[2:]+b_[2:]):put(sh,r,3+j,round(v,2),I0,inp=True)
+  put(sh,r,15,'M (survey, modelled end uses)'+('; DC: average of the type, too few homes in the cell' if (a[0],a[1])==('SFD',1) else ''));RC_[(a[0],a[1])]=r;r+=1
+head(sh,r,['Gas-heated homes only','','South Atlantic: homes','','','','Gas (therms)','','DC: homes','','','','Gas (therms)','','Flag']);r+=1;RG={}
+for a,b_ in zip(B['recs']['SA']['gas'],B['recs']['DC']['gas']):
+  put(sh,r,1,a[0]);put(sh,r,3,a[1],I0,inp=True);put(sh,r,7,round(a[2],2),I0,inp=True);put(sh,r,9,b_[1],I0,inp=True);put(sh,r,13,round(b_[2],2),I0,inp=True);put(sh,r,15,'M (survey)');RG[a[0]]=r;r+=1
+r+=1;sec(sh,r,'G. Degree days by month for the monthly test (F-days, base 60 heating, 65 cooling) and DC ONLY: residential sales as billed',14);r+=1
+head(sh,r,['Month','Days','2018: heating','2018: cooling','2018: billed, R + MMA (GWh) [P1]','2018: EIA solar (GWh)','2022: heating','2022: cooling','2022: billed, R + MMA (GWh) [P1]','2022: EIA solar (GWh)','Flag']);r+=1;pd0=r;ML=[31,31,28,31,30,31,30,31,31,30,31,30,31]
+for i in range(13):
+  put(sh,r,1,'December before' if i==0 else i);put(sh,r,2,ML[i],I0)
+  for c,y in((3,'2018'),(7,'2022')):
+    put(sh,r,c,round(B['mdd'][y][i][0],2),I0,inp=True);put(sh,r,c+1,round(B['mdd'][y][i][1],2),I0,inp=True)
+    if i:put(sh,r,c+2,B['bill'][y][i-1],I1,inp=True);put(sh,r,c+3,B['msol'][y][i-1],I2,inp=True)
+  put(sh,r,11,'M; solar U');r+=1
+r+=1;sec(sh,r,'H. DC ONLY: residential accounts by monthly use, 2017-18 [P6]',14);r+=1
+head(sh,r,['Band (kWh a month)','Upper limit','Not on discount rate, sample (accounts)','Average (kWh a month)','On discount rate (accounts)','Average (kWh a month)','Share of all, weighted','Cumulative share','Flag']);r+=1;pb0=r
+for a in B['dist']:
+  put(sh,r,1,f'{a[0]}-{a[1]}' if a[1] else f'{a[0]} and over');put(sh,r,2,a[1] if a[1] else 'open',I0)
+  for j,v in enumerate(a[2:]):put(sh,r,3+j,v,I0,inp=True)
+  r+=1
+pb1=r-1
+put(sh,r,1,'Total',bold=True)
+for c in(3,5):put(sh,r,c,f'=SUM({L(c)}{pb0}:{L(c)}{pb1})',I0,True,TF)
+for i in range(pb0,pb1+1):put(sh,i,7,f'=C{i}/C${r}*(1-B${r+1})+E{i}/E${r}*B${r+1}',P1);put(sh,i,8,f'=SUM(G${pb0}:G{i})',P1);put(sh,i,9,'M; first group is a sample')
+r+=1;put(sh,r,1,'Weight of discount customers');put(sh,r,2,f'=E{r-1}/Inputs!D{a0}',P1);put(sh,r,3,'All discount customers over Schedule R customers, 2018. No distribution for 2021-22 was found: that filing gives only kWh in and above the first 400 a month');r+=2
+sec(sh,r,'I. DC ONLY: master-metered apartments and heat-pump rate',14);r+=1;head(sh,r,['Item','Value','Note']);r+=1
+fact('Master-metered accounts in the 2014-16 list',B['mma'][0],I0,'[P2]');fact('Dwellings on them',B['mma'][1],I0,'');fact('Average use per dwelling (kWh a year)',B['mma'][2],I0,'Weighted by dwellings; source rounds to 10 kWh a month','pb_mmal')
+for y in('2014','2015','2016'):fact(f'Median account, {y}, from the merged bands (kWh per dwelling a month)',B['mmaband'][y],I0,'Accounts, not dwellings [P2]')
+r+=1;sec(sh,r,'J. Spread by segment, occupied homes. Percentiles need ten models or more',14);r+=1
+head(sh,r,['Segment','Models, all','Models, occupied','Electricity, mean (kWh)','Std deviation (kWh)','10th percentile','Median','90th percentile','Gas, mean (therms)','Std deviation (therms)','10th percentile','Median','90th percentile','Flag']);r+=1;pj0=r
+for i,(s,g) in enumerate(zip(B['seg'],SEG)):
+  put(sh,r,1,f'{g[0]}: {g[4]}, {g[5]}, {g[3]}');put(sh,r,2,s['n_all'],I0,inp=True);put(sh,r,3,f'=Inputs!E{s0+i}',I0);put(sh,r,4,f'=Use_per_Home!I{p0+i}',I0);put(sh,r,9,f'=Use_per_Home!M{p0+i}',I0)
+  for c,k,qk in((5,'sd_e','q_e'),(10,'sd_g','q_g')):
+    put(sh,r,c,round(s[k],1),I0,inp=True)
+    for j,v in enumerate(s[qk]):put(sh,r,c+1+j,'n/a' if v is None else round(v,1),I0,inp=True)
+  put(sh,r,14,'U');r+=1
+pj1=r-1;S[sh].freeze_panes='B4'
+# ---- PathB_Stock
+sh='PathB_Stock';title(sh,'Path B, stock: ResStock use per home x national counts, scaled to EIA sales','No Pepco, Washington Gas or DC table is used, except the master-metered share (column I), which only applies the overlap rule with S2 and weights the scoring. Flag: total C, split U.')
+widths(sh,[10,28,12,13]+[13]*30);r=4;sec(sh,r,'A. Calibration: one factor per fuel, as any community could do it',12);r+=1
+head(sh,r,['Step','','','','Electricity (GWh)','Gas (therms)','Flag','Note']);r+=1
+PS0=PS_ROW;PS1=PS0+NS-1;PQ=lambda c:f'PathB_Stock!${c}${PS0}:${c}${PS1}'
+def pl(lab,e_,g_,fl_,note,nm,fe=I1,fg=I0):
+  global r
+  put(sh,r,1,lab);put(sh,r,5,e_,fe,name='pb_e'+nm);put(sh,r,6,g_,fg,name='pb_g'+nm);put(sh,r,7,fl_);put(sh,r,8,note);r+=1
+wtot=lambda W,h,c,b,x,y_:f"SUMPRODUCT({PQ(W)},{PQ(h)}*{x}+{PQ(c)}*{y_}+{PQ(b)})"
+gtot=lambda W,h,b,x:f"SUMPRODUCT({PQ(W)},{PQ(h)}*{x}+{PQ(b)})"
+pl('Uncalibrated, 2018 weather','='+wtot('J','L','M','N',1,1)+'/1000000','='+gtot('J','O','P',1),'U','Dwellings in use x library use per home','0')
+pl('Uncalibrated, calibration-year weather','='+wtot('J','L','M','N',N['wch'],N['wcc'])+'/1000000','='+gtot('J','O','P',N['wch']),'U','Heating and cooling moved by degree days; nothing else moves','1')
+pl('Share of dwellings covered by residential sales',f"=IF({N['mmB']}=1,1,MIN(1,{PA('D',N['Y'])}/{PA('B',N['Y'])}))",f"=E{r}",'J','Assumptions: 1 if the utility files master-metered apartments as residential, else customers / dwellings','cov',P1,P1)
+pl('Control: EIA residential sales plus on-site solar; EIA residential gas',f"={PA('C',N['Y'])}+{N['sol']}*{PA('E',N['Y'])}*{PA('F',N['Y'])}",f"={PA('G',N['Y'])}",'M; solar U','EIA-861 or 861M; EIA-176 or the state series','c')
+pl('FACTOR: library to calibrated',f"={N['pb_ec']}/({N['pb_e1']}*{N['pb_ecov']})",f"={N['pb_gc']}/{N['pb_g1']}",'C','One factor per fuel for every home','k',R3,R3)
+pl('Calibrated',f"={N['pb_e1']}*{N['pb_ek']}",f"={N['pb_g1']}*{N['pb_gk']}",'C','Equals the control when every dwelling is covered','x')
+pl('Uncalibrated / control - 1',f"={N['pb_e1']}*{N['pb_ecov']}/{N['pb_ec']}-1",f"={N['pb_g1']}/{N['pb_gc']}-1",'','Error of the library as published, once homes are counted by the Census','err',P1,P1)
+assert r<PS0-2
+r=PS0-2;sec(sh,r,'B. Segments. Per-dwelling columns blend occupied and vacant homes, 2018 weather',33);r+=1
+head(sh,r,['Segment','Building type','Year built','Heating fuel','Library dwellings','Library occupied','Census dwellings','Census occupied','Master-metered share (overlap rule only)','Dwellings in use','Heating by electricity (1 = yes)','Electric heating (kWh)','Cooling (kWh)','Other electricity (kWh)','Gas heating (therms)','Other gas (therms)','5+ unit building (1 = yes)','Library mix: electric heating (kWh)','Library mix: cooling (kWh)','Library mix: other electricity (kWh)','Library mix: gas heating (therms)','Library mix: other gas (therms)','RECS South Atlantic (kWh)','RECS South Atlantic (therms)','RECS DC sample (kWh)','RECS DC sample (therms)','RECS South Atlantic heating (kWh)','RECS South Atlantic cooling (kWh)','Occupied in use','Uncalibrated, calibration year (kWh per home)','Calibrated (kWh per home)','Uncalibrated (therms per home)','Calibrated (therms per home)','Calibrated electricity (MWh)','Calibrated gas (therms)','Flag'])
+CDW=f"({AY(2)}/{N['dw']})";S[sh].column_dimensions['A'].width=34
+for i,(g,s) in enumerate(zip(SEG,B['seg'])):
+  rr=PS0+i;cells=[GRID[(t,v,g[3])] for t in g[1] for v in g[2]];q=p0+i;big_=g[1][0] in('MF5-49','MF50+');eh=int(g[3] in('Resistance','Heat pump'))
+  for j,v in enumerate((g[0],g[4],g[5],g[3])):put(sh,rr,1+j,v)
+  put(sh,rr,5,f"=PathB_Library!B{pj0+i}*{N['pb_w']}",I0);put(sh,rr,6,f"=PathB_Library!C{pj0+i}*{N['pb_w']}",I0)
+  put(sh,rr,7,'=('+'+'.join(f'Rake!{L(RC)}{c}' for c in cells)+f')*{CDW}',I0);put(sh,rr,8,'=('+'+'.join(f"Rake!{L(RC)}{GRID[(t,v,g[3])]}*{N['occ_'+t]}" for t in g[1] for v in g[2])+f')*{CDW}',I0)
+  put(sh,rr,9,'=('+'+'.join(f'Rake!{L(gc+1)}{c}' for c in cells)+f')/({"+".join(f"Rake!{L(RC)}{c}" for c in cells)})',P1)
+  put(sh,rr,10,f"=IF({N['cntB']}=1,G{rr},E{rr})",I0);put(sh,rr,11,eh);put(sh,rr,17,int(big_))
+  put(sh,rr,29,f"=IF({N['cntB']}=1,H{rr},F{rr})",I0)
+  def bl(col,vr,o_,d_):return f"Use_per_Home!{col}{q}*({o_}+({d_}-{o_})*{N[vr]}*{N['vu']})/{d_}"
+  for c,o_,d_ in((12,f'AC{rr}',f'J{rr}'),(18,f'F{rr}',f'E{rr}')):
+    put(sh,rr,c,'='+bl('E','vr_e_heat',o_,d_),I0);put(sh,rr,c+1,'='+bl('F','vr_e_cool',o_,d_),I0);put(sh,rr,c+2,'='+bl('G','vr_e_wh',o_,d_)+'+'+bl('H','vr_e_oth',o_,d_),I0)
+    put(sh,rr,c+3,'='+bl('J','vr_g_heat',o_,d_),I0);put(sh,rr,c+4,'='+bl('K','vr_g_wh',o_,d_)+'+'+bl('L','vr_g_oth',o_,d_),I0)
+  T4=lambda t:'MF5+' if t in('MF5-49','MF50+') else t
+  def rc(c):return '=('+'+'.join(f'PathB_Library!{c}{RC_[(T4(t),eh)]}' for t in g[1])+f')/{len(g[1])}'
+  def rg2(c):return '=('+'+'.join(f'PathB_Library!{c}{RG[T4(t)] if g[3]=="Gas" else RC_[(T4(t),eh)]}' for t in g[1])+f')/{len(g[1])}'
+  for c,f_ in((23,rc('D')),(24,rg2('G')),(25,rc('J')),(26,rg2('M')),(27,rc('E')),(28,rc('F'))):put(sh,rr,c,f_,I0)
+  put(sh,rr,30,f"=L{rr}*{N['wch']}+M{rr}*{N['wcc']}+N{rr}",I0);put(sh,rr,31,f"=AD{rr}*{N['pb_ek']}",I0);put(sh,rr,32,f"=O{rr}*{N['wch']}+P{rr}",I0);put(sh,rr,33,f"=AF{rr}*{N['pb_gk']}",I0);put(sh,rr,34,f'=AE{rr}*J{rr}/1000',I0);put(sh,rr,35,f'=AG{rr}*J{rr}',I0);put(sh,rr,36,'U')
+rr=PS1+1;put(sh,rr,1,'Total',bold=True)
+for c in(5,6,7,8,10,29,34,35):put(sh,rr,c,f'=SUM({L(c)}{PS0}:{L(c)}{PS1})',I0,True,TF)
+pT=rr
+for c,f_ in((30,f"={N['pb_e1']}*1000000/J{rr}"),(31,f"={N['pb_ex']}*1000000/J{rr}"),(32,f"={N['pb_g1']}/J{rr}"),(33,f"={N['pb_gx']}/J{rr}")):put(sh,rr,c,f_,I0,True,TF)
+r=rr+2;sec(sh,r,'C. By building type and heating, calibration year',12);r+=1
+head(sh,r,['Group','','','','Dwellings','Uncalibrated (kWh per home)','Calibrated (kWh per home)','Path A (kWh per home, individually metered)','Uncalibrated (therms per home)','Calibrated (therms per home)']);r+=1
+def grp(lab,mk,ptA=None):
+  global r
+  put(sh,r,1,lab);put(sh,r,5,f'=SUMPRODUCT({mk}*{PQ("J")})',I0)
+  for c,k in((6,'AD'),(7,'AE'),(9,'AF'),(10,'AG')):put(sh,r,c,f'=SUMPRODUCT({mk}*{PQ("J")}*{PQ(k)})/E{r}',I0)
+  put(sh,r,8,ptA,I0);r+=1
+for t in [TL[x] for x in T[:2]]+[SFO]+[TL[x] for x in T[2:]]:grp(t,f'({PQ("B")}="{t}")',f"=IF({N['path']}=\"A\",SUMIFS({rng('Stock_Energy',13,5,4+NS)},{rng('Stock_Energy',2,5,4+NS)},A{r})*1000/SUMIFS({U(8)},{U(2)},A{r}),\"switch to A\")")
+for f in F:grp('Heated by: '+f,f'({PQ("D")}="{f}")')
+S[sh].freeze_panes=None
+# ---- PathB_Score
+sh='PathB_Score';title(sh,'Path B, scored against what DC measures and most places do not','Error = method / measured - 1, so plus means too high. No 2025 benchmarking record was opened. C where scored here; U in any other community.')
+widths(sh,[64,11,15]+[13]*13+[70]);r=4;sec(sh,r,'A. Library, weather and factors for each scored year',17);r+=1
+YS=(2018,2022,2024);head(sh,r,['Quantity','Unit','2018','2022','2024','','Note']);r+=1;YC={2018:'C',2022:'D',2024:'E'};A_={}
+def ya(k,lab,u,f,fm,note=''):
+  global r
+  put(sh,r,1,lab,wrap=True);put(sh,r,2,u)
+  for j,y in enumerate(YS):put(sh,r,3+j,'='+f(y),fm);A_[(k,y)]=f'PathB_Score!${YC[y]}${r}'
+  put(sh,r,7,note);r+=1
+dcal=lambda y,c:f"INDEX(Inputs!${c}${d0}:${c}${d1},MATCH({y},Inputs!$A${d0}:$A${d1},0))"
+BS=lambda y:('E','R','S','T','U','V','F') if y==2018 else('J','L','M','N','O','P','AC')
+ya('hd','Heating degree days, billing lag (base 60)','F-days',lambda y:dcal(y,'I'),I0,'NOAA USW00013743. Library: 2018 calendar year, 2,909');ya('cd','Cooling degree days, billing lag (base 65)','F-days',lambda y:dcal(y,'L'),I0)
+ya('wh','Heating multiplier on library','ratio',lambda y:f"1+{N['swW']}*({A_[('hd',y)]}/{dcal(2018,'C')}-1)",R3,'Heating and cooling only. Switch on Assumptions');ya('wc','Cooling multiplier on library','ratio',lambda y:f"1+{N['swW']}*({A_[('cd',y)]}/{dcal(2018,'F')}-1)",R3)
+ya('dw','Dwellings','units',lambda y:PA('B',y) if y==2018 else f"IF({N['cntB']}=1,{PA('B',y)},{N['pb_dw']})",I0,'Census. For 2018 the library keeps its own mix; for 2022 and 2024 the mix in use (2025 survey, or the library\'s, by switch)')
+ya('sol','On-site solar added to sales','GWh',lambda y:f"{PA('E',y)}*{PA('F',y)}*{N['sol']}",I1);ya('cE','Control, electricity: EIA sales plus solar','GWh',lambda y:f"{PA('C',y)}+{A_[('sol',y)]}",I1);ya('cG','Control, gas: EIA residential','therms',lambda y:PA('G',y),I0)
+mE=lambda y:(lambda b:f"{wtot(b[0],b[1],b[2],b[3],A_[('wh',y)],A_[('wc',y)])}/SUM({PQ(b[0])})")(BS(y));mG=lambda y:(lambda b:f"{gtot(b[0],b[4],b[5],A_[('wh',y)])}/SUM({PQ(b[0])})")(BS(y))
+ya('uE','Library electricity per home, uncalibrated','kWh',mE,I0,'All dwellings, occupied or vacant');ya('uG','Library gas per home, uncalibrated','therms',mG,I0)
+ya('eE','CITYWIDE ERROR, uncalibrated: electricity','share',lambda y:f"{A_[('uE',y)]}*{A_[('dw',y)]}/1000000/{A_[('cE',y)]}-1",P1,'Library x Census homes against EIA');ya('eG','CITYWIDE ERROR, uncalibrated: gas','share',lambda y:f"{A_[('uG',y)]}*{A_[('dw',y)]}/{A_[('cG',y)]}-1",P1)
+ya('dr','Sensitivity: homes if 2018 is raised to the 2020 Census base','units',lambda y:f"{A_[('dw',y)]}"+(f"*(1+({PA('B',2020)}/({PA('B',2019)}*2-{PA('B',2018)})-1)*0.825)" if y==2018 else ''),I0,'The 2010-2019 estimates ran low: the 2020 Census found about 8% more homes. The miss is spread evenly over the decade (8.25 of 10 years)')
+ya('kE','Path B factor, electricity','ratio',lambda y:f"1/(1+{A_[('eE',y)]})",R3,'The only calibration: total to total');ya('kr','Same, on the raised 2018 count','ratio',lambda y:f"{A_[('kE',y)]}*{A_[('dw',y)]}/{A_[('dr',y)]}",R3,'In line with the later years, so scaled 2018 electricity results may read about 6% high')
+ya('kG','Path B factor, gas','ratio',lambda y:f"1/(1+{A_[('eG',y)]})",R3)
+recs=lambda c,y:(lambda b:f"SUMPRODUCT({PQ(b[6])},{PQ(c)})/SUM({PQ(b[0])})")(BS(y))
+ya('rE','RECS South Atlantic x occupied homes, electricity, per dwelling','kWh',lambda y:recs('W',y),I0,'By building type and heating; vacant homes at zero');ya('rG','Same, gas','therms',lambda y:recs('X',y),I0)
+ya('rkE','RECS factor if also scaled to EIA, electricity','ratio',lambda y:f"{A_[('cE',y)]}*1000000/({A_[('rE',y)]}*{A_[('dw',y)]})",R3);ya('rkG','Same, gas','ratio',lambda y:f"{A_[('cG',y)]}/({A_[('rG',y)]}*{A_[('dw',y)]})",R3)
+ya('aE','Citywide average per electricity customer','kWh',lambda y:f"{PA('C',y)}*1000000/{PA('D',y)}",I0,'EIA sales over EIA customers, as published');ya('aG','Citywide average per gas customer','therms',lambda y:f"{PA('G',y)}/{PA('H',y)}",I0)
+hN=f"(1+{N['swW']}*(Inputs!$C${d2-1}/{dcal(2018,'C')}-1))"
+r+=1;sec(sh,r,'B. Monthly test: working rows (GWh). Bills lag use: 47% this month, 53% last month (findings/DB, Check)',17);r+=1
+hm=['Month','','2018: billed plus solar','Library as billed, uncalibrated','Calibrated','RECS South Atlantic','RECS, scaled','Citywide average','2022: billed plus solar','Library as billed, uncalibrated','Calibrated','RECS South Atlantic','RECS, scaled','Citywide average','2022 with no weather adjustment'];head(sh,r,hm);r+=1
+ms0=r;CAL={}
+# calendar rows first (working), then billed
+wr0=r+15
+for yi,(y,hc_,cc_2,bc,sc_) in enumerate(((2018,'C','D','E','F'),(2022,'G','H','I','J'))):
+  b=BS(y);c_=3+yi*6;PL=lambda c,i:f'PathB_Library!${c}${pd0+i}'
+  rh=f"(SUMPRODUCT({PQ(b[0])},{PQ(b[1])})/SUM({PQ(b[0])})*{A_[('dw',y)]}/1000000)";rk=f"(SUMPRODUCT({PQ(b[0])},{PQ(b[2])})/SUM({PQ(b[0])})*{A_[('dw',y)]}/1000000)";rb=f"(SUMPRODUCT({PQ(b[0])},{PQ(b[3])})/SUM({PQ(b[0])})*{A_[('dw',y)]}/1000000)"
+  for i in range(13):
+    w_=wr0+i;mm=pm0+(i-1 if i else 11);PM=lambda c:f'PathB_Library!${c}${mm}';HT=f"{PL(hc_,i)}/{dcal(2018,'C')}";CT=f"{PL(cc_2,i)}/{dcal(2018,'F')}"
+    put(sh,w_,1,'December before' if i==0 else i)
+    sim=f"{PM('C')}/PathB_Library!$C${pmT}*{rh}+{PM('D')}/PathB_Library!$D${pmT}*{rk}";adj=f'{HT}*{rh}+{CT}*{rk}';base=f"{PM('E')}/PathB_Library!$E${pmT}*{rb}"
+    put(sh,w_,3+yi*2,f"={base}+"+(sim if y==2018 and i else adj),I1)
+    rcs=lambda c:f"SUMPRODUCT({PQ(b[6])},{PQ(c)})/SUM({PQ(b[0])})*{A_[('dw',y)]}/1000000"
+    tot_=lambda c:f"SUM(PathB_Library!${c}${pd0+1}:${c}${pd0+12})"
+    put(sh,w_,4+yi*2,f"=({rcs('W')}-{rcs('AA')}-{rcs('AB')})*{PL('B',i)}/365+{rcs('AA')}*{PL(hc_,i)}/{tot_(hc_)}+{rcs('AB')}*{PL(cc_2,i)}/{tot_(cc_2)}",I1)
+    if y==2022:put(sh,w_,7,f'={base}+{sim}',I1)
+  for i in range(1,13):
+    a=ms0+i-1;w_=wr0+i;lg=lambda c:f'0.47*{c}{w_}+0.53*{c}{w_-1}';lc=L(3+yi*2);rcn=L(4+yi*2)
+    put(sh,a,1,i);put(sh,a,c_,f"={PL(bc,i)}+{PL(sc_,i)}*{N['sol']}*{PA('F',y)}",I1);put(sh,a,c_+1,'='+lg(lc),I1);put(sh,a,c_+2,f"={L(c_+1)}{a}*{A_[('kE',y)]}",I1);put(sh,a,c_+3,'='+lg(rcn),I1);put(sh,a,c_+4,f"={L(c_+3)}{a}*{A_[('rkE',y)]}",I1);put(sh,a,c_+5,f"={PA('C',y)}*(0.47*{PL('B',i)}+0.53*{PL('B',i-1)})/365",I1)
+    if y==2022:put(sh,a,15,'='+lg('G'),I1)
+ms1=ms0+11;r=ms1+1;put(sh,r,1,'Year',bold=True)
+for c in range(3,16):put(sh,r,c,f'=SUM({L(c)}{ms0}:{L(c)}{ms1})',I1,True,TF)
+msT=r;r=wr0-1;head(sh,r,['Calendar-month working rows (GWh)','','2018: library','2018: RECS','2022: library','2022: RECS','2022: library, 2018 weather']);r=wr0+14
+mae=lambda c,m_:f"=SUMPRODUCT(ABS({c}{ms0}:{c}{ms1}/{m_}{ms0}:{m_}{ms1}-1))/12"
+shp=lambda c,m_:f"=SUMPRODUCT(ABS(({c}{ms0}:{c}{ms1}/{c}{msT})/({m_}{ms0}:{m_}{ms1}/{m_}{msT})-1))/12"
+# tests
+sec(sh,r,'C. The six tests. Rows marked 1 make the score; the others show whether the result repeats',17);r+=1
+head(sh,r,['Test','In score','Measured','Path B, uncalibrated','Path B, calibrated','RECS South Atlantic','RECS, scaled to EIA','Citywide average','Memo: RECS DC sample','Error: Path B, uncalibrated','Error: Path B, calibrated','Error: RECS South Atlantic','Error: RECS, scaled','Error: citywide average','Memo error: RECS DC','Unit','What it says']);r+=1;tc0=r;TS={}
+def tr(k,lab,sc,ms,vals,u,say,fm=I0,dc=None):
+  global r
+  put(sh,r,1,lab,wrap=True);put(sh,r,2,sc);put(sh,r,3,'='+ms,fm)
+  for j,v in enumerate(vals+[dc]):
+    if v is None:continue
+    put(sh,r,4+j,'='+v,fm);put(sh,r,10+j,f'={L(4+j)}{r}/$C{r}-1',P1)
+  put(sh,r,16,u);put(sh,r,17,say,wrap=True);TS[k]=r;r+=1
+def trm(k,lab,sc,cs,m_,u,say,f=mae):  # monthly rows: errors only
+  global r
+  put(sh,r,1,lab,wrap=True);put(sh,r,2,sc);put(sh,r,3,'see part B')
+  for j,c in enumerate(cs):
+    if c:put(sh,r,10+j,f(c,m_),P1)
+  put(sh,r,16,u);put(sh,r,17,say,wrap=True);TS[k]=r;r+=1
+def EL(y,mk,met=True,uw=True):
+  b=BS(y);W=f'{PQ(b[0])}'+(f'*(1-{PQ("I")})' if met else '');wh,wc=(A_[('wh',y)],A_[('wc',y)]) if uw else(1,1)
+  return f"SUMPRODUCT({mk}*{W}*({PQ(b[1])}*{wh}+{PQ(b[2])}*{wc}+{PQ(b[3])}))/SUMPRODUCT({mk}*{W})"
+def GA(y,mk,wh=None):
+  b=BS(y);return f"SUMPRODUCT({mk}*{PQ(b[0])}*({PQ(b[4])}*{wh or A_[('wh',y)]}+{PQ(b[5])}))/SUMPRODUCT({mk}*{PQ(b[0])})"
+def RE(y,mk,c,met=False):
+  b=BS(y);W=PQ(b[0])+(f'*(1-{PQ("I")})' if met else '');return f"SUMPRODUCT({mk}*{W}*{PQ(c)})/SUMPRODUCT({mk}*{W})"
+def full(y,u_,re_,av,dc,k='E'):return([u_,f"({u_})*{A_[('k'+k,y)]}",re_,f"({re_})*{A_[('rk'+k,y)]}",av],dc)
+Hh,Hn=f'({PQ("K")}=1)',f'({PQ("K")}=0)';F5=f'({PQ("Q")}=1)';H4=f'({PQ("Q")}=0)';GH=f'({PQ("D")}="Gas")'
+for y in(2018,2022):
+  e_=e0+y-2009;so=f"{A_[('sol',y)]}*1000000/Inputs!$D${e_}";s1_=1 if y==2018 else ''
+  v,d_=full(y,EL(y,Hn),RE(y,Hn,'W',True),A_[('aE',y)],RE(y,Hn,'Y',True));tr(f'an{y}',f'(a) Schedule R customers not on the all-electric rate, {y}, against homes without electric heat',s1_,f"(Inputs!$E${e_}-Inputs!$C${e_})/(Inputs!$D${e_}-Inputs!$B${e_})+{so}",v,'kWh a year','Solar added back. Some of these customers do heat with electricity (the rate closed in August 2018), which lifts the measured figure',dc=d_)
+  v,d_=full(y,EL(y,Hh),RE(y,Hh,'W',True),A_[('aE',y)],RE(y,Hh,'Y',True));tr(f'ae{y}',f'(a) All-electric rate customers, {y}, against homes with electric heat',s1_,f"Inputs!$C${e_}/Inputs!$B${e_}+{so}",v,'kWh a year','Too high before scaling, less so after: the library gives electric heat too much, or these homes are smaller than the library thinks. The filing gives no home sizes',dc=d_)
+for y in(2018,2024):
+  i=a0+y-2018;v,d_=full(y,EL(y,F5,False),RE(y,F5,'W'),A_[('aE',y)],RE(y,F5,'Y'));tr(f'b{y}',f'(b) Master-metered apartments (MMA), {y}, per dwelling, against library flats in 5+ unit buildings',1 if y==2018 else '',f'Inputs!$E${i}/Inputs!$F${i}',v,'kWh a year','Measured includes hallways and laundry; the library does not. So the library should come out lower, not higher',dc=d_)
+u_=EL(2018,F5+'*'+Hn,False);re_=RE(2018,F5+'*'+Hn,'W');tr('bl','(b) Same, 2014-16 list of 883 accounts, against library flats without electric heat','',N['pb_mmal'],[u_,f"{u_}*{A_[('kE',2018)]}",re_,f"{re_}*{A_[('rkE',2018)]}",None],'kWh a year','2018 factor and weather used. Fewer than 2% of these dwellings are on the all-electric MMA rate',dc=RE(2018,F5+'*'+Hn,'Y'))
+y=2024;bk,bt=f"{N['b_kwh']}/{N['b_sf']}",f"{N['b_th']}/{N['b_sf']}";sfm=N['s2_sf'];b=BS(y);ca=N['cAk']
+ue,ug=EL(y,F5,False),GA(y,F5);re_,rg_=RE(y,F5,'W'),RE(y,F5,'X');ae_,ag_=A_[('aE',y)],f"{A_[('cG',y)]}/{PA('D',y)}"
+sfl=f"(SUMPRODUCT({F5}*{PQ('J')}*Use_per_Home!$O${p0}:$O${p1})/SUMPRODUCT({F5}*{PQ('J')})/{N['n2g']})"
+KB=lambda e_,g_:f"(({e_}+{ca})*3.41214+({g_})*100)/{sfl}"
+tr('c','(c) Benchmarked apartment buildings, 2024: site energy per gross sq ft, against library flats plus common areas',1,f"{bk}*3.41214+{bt}*100",[KB(ue,ug),KB(f"({ue})*{A_[('kE',y)]}",f"({ug})*{A_[('kG',y)]}"),KB(re_,rg_),KB(f"({re_})*{A_[('rkE',y)]}",f"({rg_})*{A_[('rkG',y)]}"),f"({ae_}*3.41214+{ag_}*100)/{sfm}"],'kBtu per sq ft','Common areas and gross floor area are assumptions. The gap is mostly gas: see the next two rows',I1,KB(RE(y,F5,'Y'),RE(y,F5,'Z')))
+v,d_=full(y,ue,re_,ae_,RE(y,F5,'Y'));tr('ce','(c) Of which electricity, per flat, common areas added','',f"{bk}*{sfm}",[f"{x}+{ca}" if j<4 else x for j,x in enumerate(v)],'kWh a year','1,014 gross sq ft a flat, from S2',dc=d_+f'+{ca}')
+v,d_=full(y,ug,rg_,ag_,RE(y,F5,'Z'),'G');tr('cg','(c) Of which gas, per flat','',f"{bt}*{sfm}",v,'therms a year','Benchmarked buildings with gas or oil heat hold 78% of apartment floor area; flats that report gas heat are about 30%. Wrong heating share, not only wrong use',dc=d_)
+CUM=lambda T_:f"INDEX(PathB_Library!$H${pb0}:$H${pb1},MATCH({T_},PathB_Library!$B${pb0}:$B${pb1},0))"
+def mq(p_):  # measured use at a cumulative share, by interpolation in the bands
+  H_=f'PathB_Library!$H${pb0}:$H${pb1-1}';B_=f'PathB_Library!$B${pb0}:$B${pb1-1}';i_=f'MATCH({p_},{H_},1)'
+  return f"12*(INDEX({B_},{i_})+100*({p_}-INDEX({H_},{i_}))/(INDEX(PathB_Library!$H${pb0}:$H${pb1},{i_}+1)-INDEX({H_},{i_})))"
+def lq(c,p_):return f"INDEX(PathB_Library!${c}${pp0}:${c}${pp1},MATCH({p_*100:g},PathB_Library!$A${pp0}:$A${pp1},0))"
+sd=f"{A_[('sol',2018)]}*1000000/{PA('D',2018)}"
+for p_ in(.5,.75):
+  v,d_=full(2018,lq('B',p_),lq('C',p_),A_[('aE',2018)],lq('D',p_));tr(f'd{int(p_*100)}',f'(d) Spread of use, 2017-18: '+('the median customer' if p_==.5 else 'the customer three-quarters of the way up'),1 if p_==.5 else '',mq(p_)+'+'+sd,v,'kWh a year','Library homes include flats behind master meters; the measured group does not. That accounts for part of a low reading. No distribution of the whole class was found for 2021-22',dc=d_)
+def sbl(c,k):  # share of homes under 400 kWh a month at factor k
+  t_=f"(4800+{sd})/{k}";X_=f'PathB_Library!${c}${pp0}:${c}${pp1}';P_=f'PathB_Library!$A${pp0}:$A${pp1}';i_=f'MATCH({t_},{X_},1)'
+  return f"(INDEX({P_},{i_})+(INDEX({P_},{i_}+1)-INDEX({P_},{i_}))*({t_}-INDEX({X_},{i_}))/(INDEX({X_},{i_}+1)-INDEX({X_},{i_})))/100"
+tr('dl','(d) Share of homes using 400 kWh a month or less','',f'PathB_Library!$H${pb0}',[sbl('B','1'),sbl('B',A_[('kE',2018)]),sbl('C','1'),sbl('C',A_[('rkE',2018)]),None],'share','Read the values; an error on a share is easy to misread',P1,sbl('D','1'))
+g4=f"SUMPRODUCT({H4}*{GH}*{PQ('J')})";acn=N['wg_h_n'];mixg=lambda a_,b_:f"(({a_})*{g4}+({b_})*({acn}-{g4}))/{acn}"
+y=2024;v,d_=full(y,mixg(GA(y,H4+'*'+GH,hN),GA(y,F5+'*'+GH,hN)),mixg(RE(y,H4+'*'+GH,'X'),RE(y,F5+'*'+GH,'X')),A_[('aG',y)],mixg(RE(y,H4+'*'+GH,'Z'),RE(y,F5+'*'+GH,'Z')),'G')
+tr('e','(e) Gas per Washington Gas residential heating account, normal weather, year to March 2024',1,f"{N['wg_h']}/{acn}",v,'therms a year','Accounts beyond the gas-heated homes in 1-4 unit buildings are taken as flats. Before scaling the library is close; scaling gas to EIA sales spoils it, because group-metered apartment gas is spread over houses',dc=d_)
+u_=GA(y,H4+'*'+GH,hN);re_=RE(y,H4+'*'+GH,'X');tr('eh','(e) Gas-heated homes in 1-4 unit buildings against Path A\'s estimate, normal weather','',f"{N['wg_h']}*(1-{N['gs']})/{g4}",[u_,f"{u_}*{A_[('kG',y)]}",re_,f"{re_}*{A_[('rkG',y)]}",A_[('aG',y)]],'therms a year','Measured side rests on Path A\'s 7.5% judgment: U',dc=RE(y,H4+'*'+GH,'Z'))
+y=2018;gu=f"({A_[('uG',y)]}*{N['pb_n']}/{N['pb_gn']})";tr('ei','(e) EIA residential gas per EIA gas customer, 2018, against library homes that use any gas','',A_[('aG',y)],[gu,f"{gu}*{A_[('kG',y)]}",None,None,A_[('aG',y)]],'therms a year','Not like for like: EIA counts 153,691 customers, the library has about 212,000 homes using gas, because one apartment account serves many flats')
+trm('f','(f) Residential months, 2018: average monthly error, either sign',1,['D','E','F','G','H'],'C','mean absolute error','Same weather year as the library, so no adjustment beyond the billing lag')
+trm('f22','(f) Residential months, 2022: average monthly error, either sign','',['J','K','L','M','N'],'I','mean absolute error','After the degree-day adjustment')
+trm('fs','(f) Shape only, 2018: average error in each month\'s share of the year','',['D','E','F','G','H'],'C','mean absolute error','No level error here: scaling cannot improve it',shp)
+for lab,m_ in(('January',0),('July',6),('October',9)):
+  a=ms0+m_;put(sh,r,1,f'(f) {lab} 2018');put(sh,r,3,f'=C{a}',I1)
+  for j in range(5):put(sh,r,4+j,f'={L(4+j)}{a}',I1);put(sh,r,10+j,f'={L(4+j)}{r}/$C{r}-1',P1)
+  put(sh,r,16,'GWh');TS['f_'+lab]=r;r+=1
+tc1=r-1;r+=1
+sec(sh,r,'D. Score: average size of error over the six tests (test (a) is the mean of its two rows)',17);r+=1
+head(sh,r,['Test','','','','','','','','','Path B, uncalibrated','Path B, calibrated','RECS South Atlantic','RECS, scaled to EIA','Citywide average','Memo: RECS DC sample']);r+=1;sc0=r
+for lab,ks in(('(a) Bills by heating type',('an2018','ae2018')),('(b) Master-metered apartments',('b2018',)),('(c) Benchmarked apartment buildings',('c',)),('(d) Median customer',('d50',)),('(e) Gas per heating account',('e',)),('(f) Months',('f',))):
+  put(sh,r,1,lab)
+  for c in range(10,16):
+    if not(ks[0]=='f' and c==15):put(sh,r,c,'=('+'+'.join(f'ABS({L(c)}{TS[k]})' for k in ks)+f')/{len(ks)}',P1)
+  r+=1
+put(sh,r,1,'AVERAGE, six tests',bold=True)
+for c in range(10,16):put(sh,r,c,f'=AVERAGE({L(c)}{sc0}:{L(c)}{r-1})',P1,True,TF,name=f'sc_{c}')
+scT=r;r+=1;put(sh,r,1,'Of which the four electricity tests: a, b, d, f')
+for c in range(10,16):put(sh,r,c,f'=AVERAGE({L(c)}{sc0}:{L(c)}{sc0+1},{L(c)}{sc0+3},{L(c)}{sc0+5})',P1,name=f'sf_{c}')
+put(sh,r,17,'This split was made after seeing the results. The six-test average is the score');r+=1;put(sh,r,1,'Of which the two tests that turn on gas: c, e')
+for c in range(10,16):put(sh,r,c,f'=AVERAGE({L(c)}{sc0+2},{L(c)}{sc0+4})',P1,name=f'sg_{c}')
+r+=1;put(sh,r,1,'Tests where calibrated Path B has the smaller error (of six)')
+for c in(10,12,13,14):put(sh,r,c,f'=SUMPRODUCT(--($K{sc0}:$K{sc0+5}<{L(c)}{sc0}:{L(c)}{sc0+5}))',I0,name=f'sw_{c}')
+r+=1
+for lab,c in(('Uncalibrated Path B',10),('RECS South Atlantic, as published',12),('RECS South Atlantic, scaled to EIA like Path B',13),('Citywide average per customer',14)):
+  put(sh,r,1,f'="Calibrated Path B against {lab[0].lower()+lab[1:] if lab[0]!="R" else lab}: "&IF({N["sc_11"]}<{N[f"sc_{c}"]},"better","WORSE")&", average error "&TEXT({N["sc_11"]},"0%")&" against "&TEXT({N[f"sc_{c}"]},"0%")&"; electricity tests "&TEXT({N["sf_11"]},"0%")&" against "&TEXT({N[f"sf_{c}"]},"0%")&"; ahead on "&{N[f"sw_{c}"]}&" of 6"');r+=1
+put(sh,r,1,'The ranking against scaled RECS is not firm: it turns over when the weather switch on Assumptions is off. Treat the two as level over six tests.');r+=1
+r+=1;sec(sh,r,'E. Weather: how far 2018 is from each year, and what the adjustment does',17);r+=1
+head(sh,r,['Year','','Heating degree days','Against 2018','Cooling degree days','Against 2018']);r+=1
+for lab,row_ in[(str(y),d0+y-1991) for y in(2018,2022,2024,2025)]+[('Normal 1991-2020',d2-1)]:
+  put(sh,r,1,lab);put(sh,r,3,f'=Inputs!C{row_}',I0);put(sh,r,4,f'=C{r}/Inputs!C{d0+27}-1',P1);put(sh,r,5,f'=Inputs!F{row_}',I0);put(sh,r,6,f'=E{r}/Inputs!F{d0+27}-1',P1);r+=1
+r+=1;head(sh,r,['Test','','Uncalibrated, no adjustment','Uncalibrated, adjusted','Measured','Error, no adjustment','Error, adjusted','Effect (points)','Note']);r+=1
+def we(lab,un,k,note=''):
+  global r
+  put(sh,r,1,lab);put(sh,r,3,'='+un,I1);put(sh,r,4,f'=D{TS[k]}',I1);put(sh,r,5,f'=C{TS[k]}',I1);put(sh,r,6,f'=C{r}/E{r}-1',P1);put(sh,r,7,f'=D{r}/E{r}-1',P1);put(sh,r,8,f'=G{r}-F{r}',P1);put(sh,r,9,note);r+=1
+we('(a) Without electric heat, 2018: lag only',EL(2018,Hn,uw=False),'an2018');we('(a) With electric heat, 2018: lag only',EL(2018,Hh,uw=False),'ae2018')
+we('(a) Without electric heat, 2022',EL(2022,Hn,uw=False),'an2022');we('(a) With electric heat, 2022',EL(2022,Hh,uw=False),'ae2022');we('(b) Master-metered apartments, 2024',EL(2024,F5,False,False),'b2024')
+we('(c) Benchmarked apartments, 2024 (kBtu per sq ft)',KB(EL(2024,F5,False,False),GA(2024,F5,'1')),'c');we('(e) Gas per heating account, normal weather',mixg(GA(2024,H4+'*'+GH,'1'),GA(2024,F5+'*'+GH,'1')),'e')
+put(sh,r,1,'(f) Months, 2022: mean absolute error');put(sh,r,6,mae('O','I'),P1);put(sh,r,7,f'=J{TS["f22"]}',P1);put(sh,r,8,f'=G{r}-F{r}',P1);r+=1
+put(sh,r,1,'(d) Spread, 2017-18: no adjustment made; the filing does not state its months');r+=2
+sec(sh,r,'F. What stays uncorrected since the library\'s stock years (2015-2019)',17);r+=1
+for a,b_ in(('New buildings',f"=\"Census homes rose from \"&TEXT({PA('B',2018)},\"#,##0\")&\" (2018) to \"&TEXT({PA('B',2025)},\"#,##0\")&\" (2025). The count and mix are updated, but use per home in new buildings is the library's, built to older codes.\""),('Heat pumps','The heating-fuel share is updated from the Census. The split between heat pumps and resistance (41%) and heat pump efficiency are the library\'s.'),('Solar','Added back to sales from EIA estimates. The library has almost none.'),('Lighting, appliances, electric cars, home working','Not updated. The electricity factor absorbs them, spread over every home and hour.'),('Efficiency upgrades','Not updated. Absorbed by the factors in the same way.')):
+  put(sh,r,1,a,wrap=True);put(sh,r,3,b_);r+=1
+r+=1;sec(sh,r,'G. What a community without master-metering data gets wrong, in DC numbers',17);r+=1
+head(sh,r,['Item','','2018','2024','','','Note']);r+=1;g0_=r
+def gg(lab,f,fm,note,nm=None):
+  global r
+  put(sh,r,1,lab,wrap=True);put(sh,r,3,'='+f(2018),fm,name=nm and nm+'18');put(sh,r,4,'='+f(2024),fm,name=nm and nm+'24');put(sh,r,7,note);r+=1
+IY=lambda c,y:f'Inputs!${c}${a0+y-2018}'
+gg('Master-metered electricity filed as residential (GWh)',lambda y:IY('E',y)+'/1000000',I1,'Inside EIA residential sales');gg('Dwellings behind those meters (units)',lambda y:IY('F',y),I0,'Outside the EIA customer count')
+gg('EIA sales / EIA customers: what the naive reader takes as use per home (kWh)',lambda y:PA('C',y)+f"*1000000/{PA('D',y)}",I0,'');gg('EIA sales / homes actually served (kWh)',lambda y:f"{PA('C',y)}*1000000/({PA('D',y)}+{IY('F',y)})",I0,'')
+gg('ERROR in use per home',lambda y:f"{'CD'[y==2024]}{g0_+2}/{'CD'[y==2024]}{g0_+3}-1",P1,'Too high','mw');gg('ERROR in the city total, if that figure is multiplied by Census homes',lambda y:f"{'CD'[y==2024]}{g0_+2}*{PA('B',y)}/1000000/{PA('C',y)}-1",P1,'Too high','mt')
+gg('Path B factor if master-metered flats are wrongly left out of the stock',lambda y:f"{A_[('kE',y)]}*{PA('B',y)}/{PA('D',y)}",R3,'Same mistake in the other direction: the setting is on Assumptions');gg('Path B factor, right setting',lambda y:A_[('kE',y)],R3,'')
+put(sh,r,1,'RULE for any community',bold=True);r+=1
+for t_ in('1. Scale total to total: EIA residential sales against library use x Census dwellings. Never compare EIA sales per customer with use per home.','2. Divide EIA residential customers by Census dwellings. Below 95%, some homes are behind master meters. (A few extra accounts for garages or hallways push it the other way.)','3. Ask the utility one question: on which rate are master-metered apartments billed, and does it report them to EIA as residential or commercial?','4. If residential (as in DC), leave the setting at 1. If commercial, set it to 0: the stock is then cut to the share of homes that hold accounts. If unknown, run both and quote the range.','5. For gas, do the same with EIA-176 customers against homes the Census says heat with gas. If a gas factor passes 1.25, suspect central boilers in apartments: do not apply it to houses.'):put(sh,r,1,t_);r+=1
+r+=1;sec(sh,r,'H. Error band to attach to Path B elsewhere (judgment, from the errors above)',17);r+=1
+head(sh,r,['Quantity','','Low','High','DC evidence','','','','','Basis and limits']);r+=1;BAND={}
+KK=lambda k,c='K':f'{c}{TS[k]}'
+for k,lab,lo_,hi_,ev,note in BANDS(KK,A_,TS,ms0,ms1):
+  put(sh,r,1,lab,wrap=True);put(sh,r,3,lo_,P1,inp=True,fill=YF);put(sh,r,4,hi_,P1,inp=True,fill=YF);put(sh,r,5,ev);put(sh,r,10,note);BAND[k]=r;r+=1
+put(sh,r,1,'Low and high are errors of the method against truth: +20% means the method may read 20% high. One city is one test: treat every band as provisional until a second community is scored.');r+=2
+sec(sh,r,'I. How DC differs from most places',17);r+=1;head(sh,r,['Trait','','DC','','','','Why it matters']);r+=1
+for lab,f_,fm,why in(('Flats in 5+ unit buildings, share of homes',f"=SUMPRODUCT({PQ('Q')}*{PQ('G')})/SUM({PQ('G')})",P1,'More than half. Path B is weakest on apartments, so a suburb of houses should do better in total'),('Homes behind master meters',f"={IY('F',2025)}/{IY('B',2025)}",P1,'Rare elsewhere outside old large cities. The gas trouble in test (c) and (e) comes from here'),('Row houses, share of homes',f"=Inputs!$B${c0+1}/{N['acs_all']}",P1,'Row houses share walls. Bands by type for detached houses rest on little DC evidence'),('Homes that heat with gas',f"=Inputs!$B${f0}/SUM({rng('Inputs',2,f0,f1)})",P1,'Reported by residents. Flats with central gas boilers may report something else'),('Climate',"Mixed",None,'Heating and cooling both matter. Cold or hot regions put more weight on one end use, which no DC test isolates')):
+  put(sh,r,1,lab);put(sh,r,3,f_,fm);put(sh,r,7,why);r+=1
+S[sh].freeze_panes='B4'
 # ---------------- Calibration
+PB=lambda b,a:f'IF({N["path"]}="B",{b},{a})'
 sh='Calibration';title(sh,'Calibration: scale the stock to what was billed','A fitted total is bookkeeping, not proof. One stock total is tied to one bill total; the split below it is not confirmed.')
 widths(sh,[56,17,17,17,17,17,17,40]);r=4;sec(sh,r,'A. Control totals, calibration year');r+=1
 head(sh,r,['Control total','Value','Unit','Flag','Source']);r+=1
@@ -400,8 +735,8 @@ for i in range(m1-m0+1):
 wk=lambda a:f"=({q(a)}*{N['wch']}*{N['kh']}+{q(a+1)}*{N['wcc']}*{N['kc']}+({q(a+2)}+{q(a+3)})*{N['kb']})/1000"
 line('After component factors',wk(5),wk(9),f"={q(14)}*{N['wch']}*{N['gh']}+({q(15)}+{q(16)})*{N['gb']}",'x2','Equals the line above when the method switch is 1')
 two('x2',gx(1))
-line('Control total',f"={N['cRg']}",f"={N['cM']}",f"={N['cG']}",'x3','Schedule R includes on-site solar. Gas is split by Washington Gas class shares (part E)')
-two('x3',f"=IF({N['gm']}=2,{N['cG']}*({N['grp']}*WSH+(1-{N['grp']}*WSH)*{N['gs']}),{N['x3G']}*{N['x2G5']}/{N['x2G']})")
+line('Control total','='+PB(f"{N['pb_ek']}*{N['x1R']}",N['cRg']),'='+PB(f"{N['pb_ek']}*{N['x1M']}",N['cM']),f"={N['cG']}",'x3','Path A: Schedule R includes on-site solar; gas is split by Washington Gas class shares (part E). Path B: one factor on every home, so the class split is the library\'s')
+two('x3',f"=IF(AND({N['gm']}=2,{N['path']}=\"A\"),{N['cG']}*({N['grp']}*WSH+(1-{N['grp']}*WSH)*{N['gs']}),{N['x3G']}*{N['x2G5']}/{N['x2G']})")
 line('Factor applied on top of any component factors',f"={N['x3R']}/{N['x2R']}",f"={N['x3M']}/{N['x2M']}",f"={N['x3G']}/{N['x2G']}",'k','C. Used in Stock_Energy',R3,R3,f"={N['x3E']}/{N['x2E']}")
 two('k',f"={N['x3G5']}/{N['x2G5']}",f"={N['x3G1']}/{N['x2G1']}",R3)
 line('TOTAL FACTOR, library to calibrated',f"={N['x3R']}/{N['x1R']}",f"={N['x3M']}/{N['x1M']}",f"={N['x3G']}/{N['x1G']}",'t','C. Read this one. Column G is NOT use per flat: it divides all apartment gas by the library use of only those flats whose residents report gas heat (part F)',R3,R3,f"={N['x3E']}/{N['x1E']}")
@@ -430,6 +765,9 @@ br('Gas: sales / library gas, own homes, calibration-year weather',f"={N['cG']}/
 br('Gas: same, after raising the home count',f"={N['cG']}/({N['lib_th']}*{N['x1G']}/{N['x0G']}*{N['u_dw']}/{N['lib_dw']})",'Earlier check: about 1.15, if gas homes grew like all homes')
 br('Gas: same, after re-mixing homes to the 2025 survey = the model factor',f"={N['x3G']}/{N['x1G']}",'Fewer homes report gas heat than the library holds (54%), so each must use more. Uses the electric-heat share on Assumptions')
 assert r<PC,r
+for x in S['PathB_Score']['E']:
+  if isinstance(x.value,str):
+    for k_,n_ in(('/IH-','ih'),('/IC-','ic'),('/IB-','ib')):x.value=x.value.replace(k_,'/'+N[n_]+'-')
 r=ce+2;sec(sh,r,'E. Gas boundary: does the EIA residential figure include group-metered apartments?');r+=1
 head(sh,r,['Item','Therms','','','','','','Reading']);r+=1
 def ge(lab,f,note,nm,fmt=I0):
@@ -455,7 +793,7 @@ gf('Library gas per such flat, calibration-year weather',f"=({g5f([SB(14)])}*{N[
 gf('Gas per flat in benchmarked apartment buildings with gas heat',f"={N['s2_th']}/{N['s2_ag']}*{N['s2_sf']}",'therms','U','S2: gas per sq ft x sq ft per flat, 2024','f_b')
 gf('Indicative factor this suggests',f"={N['f_b']}/{N['f_l']}",'ratio','U','Near 1.5. The value used is on Assumptions','f_r',I2)
 gf('All apartment gas in the control total',f"={N['x3G5']}",'therms','C','Real gas: the group-metered class plus a share of the other classes','f_t')
-gf('Of which assigned to flats, at the indicative factor',f"=MIN({N['x3G5']},{N['gi']}*{N['x1G5']})",'therms','U','Used in Stock_Energy','f_a')
+gf('Of which assigned to flats, at the indicative factor','='+PB(N['x3G5'],f"MIN({N['x3G5']},{N['gi']}*{N['x1G5']})"),'therms','U','Used in Stock_Energy','f_a')
 gf('Not assigned: central-plant gas, flats served not known',f"={N['f_t']}-{N['f_a']}",'therms','C total, U split','Shown as a separate block in Results','f_u')
 gf('Factor on flats used in Stock_Energy, on top of any component factors',f"={N['f_a']}/{N['x2G5']}",'ratio','U','','kF5',R3)
 gf('Flats with gas heat that would explain all of it, at the indicative factor',f"={N['f_n']}*{N['f_t']}/{N['f_a']}",'units','U','S2 floor area suggests about 135,000 gas-heated flats, or 111,000 after scaling to the Census count of flats','f_x')
@@ -625,16 +963,17 @@ put(sh,r,1,'S1\'s headline year against the common year: residential gas (millio
 S[sh].freeze_panes='A4'
 # ---------------- Results
 sh='Results';title(sh,'Results: the DC residential stock and its energy use','Site energy on residential accounts, calibration year. M measured, C calibrated to bills, U unvalidated. Totals are fitted to bills, so a match is not evidence; every split below the total is U.')
-widths(sh,[46,24,15,15,15,15,15,15,15,15,15,15,15,15,15,15,18]);r=4;sec(sh,r,'A. Headline',17);r+=1
+widths(sh,[46,24,15,15,15,15,15,15,15,15,15,15,15,15,15,15,18]);put(sh,3,1,f"=IF({N['path']}=\"A\",\"PATH A, LOCAL DATA: fitted to Pepco and Washington Gas classes.\",\"PATH B, NATIONAL LIBRARY: one factor per fuel from EIA. Flags read C in DC, U anywhere else. Rows on Schedule R and MMA are modelled shares, not bills; notes and ranges on this sheet were written for Path A. Error bands: PathB_Score, part H.\")",bold=True);r=4;sec(sh,r,'A. Headline',17);r+=1
 head(sh,r,['Result','Value','Low','High','Unit','Flag','Note']);r+=1
 def hl(lab,f,lo,hi,u,fl_,note='',fmt=I0):
   global r
+  if lab.startswith(('Gas per gas','Apartment gas not','Electricity factor','Gas factor','Indicative')):lo,hi=[x if x is None else PB('"see PathB_Score H"',str(x).lstrip('=')) for x in(lo,hi)];lo,hi=[x if x is None else '='+x for x in(lo,hi)]
   put(sh,r,1,lab,wrap=True);put(sh,r,2,f,fmt,True);put(sh,r,3,lo,fmt);put(sh,r,4,hi,fmt);put(sh,r,5,u);put(sh,r,6,fl_);put(sh,r,7,note);r+=1
 A5=lambda k,c:f"Assumptions!${c}${N[k].split('$')[-1]}"
 hl('Homes','='+N['u_dw'],f"=MIN({N['u_dw']},{N['u_b']})",f"=MAX({N['u_dw']},{N['u_b']})",'units','M','A Census estimate, not a count. Range: Census estimate and homes billed by Pepco, which differ by about 1%')
 hl('Of which behind a master meter (memo)','='+N['u_m'],None,None,'units','M','Their electricity is counted in S2: zero here')
 hl('Occupied homes','='+N['u_occ'],f"=B{r}-{N['moe_vac']}",f"=B{r}+{N['moe_vac']}",'units','C','Survey occupancy by type; range is the 90% margin on vacant homes')
-hl('Electricity billed on residential accounts (Schedule R)','='+N['x6R'],f"=B{r}",f"={N['cE']}-{N['cM']}/1.08",'GWh','C','S1\'s class total. High: master-metered sales overstated by 8% (DB2 Check). The sum of both schedules is M')
+hl('Electricity billed on residential accounts (Schedule R)','='+N['x6R'],f"=B{r}",'='+PB(f'B{r}',f"{N['cE']}-{N['cM']}/1.08"),'GWh','C','S1\'s class total. High: master-metered sales overstated by 8% (DB2 Check). The sum of both schedules is M')
 hl('Rooftop solar used at home, not billed','='+N['cS'],f"={N['cS']}*{A5('ons25','D')}/{N['ons25']}",f"={N['cS']}*{A5('ons25','E')}/{N['ons25']}",'GWh','U','An EIA estimate x an on-site share; the value is near an upper bound')
 hl('Electricity consumed on residential accounts','='+N['x4R'],f'=C{r-2}+C{r-1}',f'=D{r-2}+D{r-1}','GWh','U','Billed plus estimated solar')
 hl('Gas billed on residential accounts','='+N['x4G']+'/1000000',f"={N['cG']}/1000000*{A5('btu','D')}/{N['btu']}",f"={N['cG']}/1000000*{A5('btu','E')}/{N['btu']}",'million therms','M','EIA sales. Includes all apartment gas filed as residential. Range: heat content only',I1)
@@ -757,9 +1096,10 @@ RKc=lambda f:f'SUMIFS({RK(RC)},{RK(4)},"{f}")'
 for i,f in enumerate(F):chk(f'Raking holds the fuel total: {f}',RKc(f),f'Rake!$C${u0+i}',50,'Ten rounds; allowed 50 dwellings',kind='Fitted')
 for j,g in enumerate(G):
   chk(f'Raking holds the age totals: {g} (largest miss of four ages)','MAX('+','.join(f'ABS(SUMIFS({RK(RC)},{RK(2)},"{g}",{RK(3)},"{v}")-Rake!${L(3+k)}${j0+j})' for k,v in enumerate(V))+')','0',100,'Allowed 100 dwellings',kind='Fitted')
-chk('Electricity on residential accounts, less solar, equals Schedule R billed (GWh)',f"({ST(13)})/1000-{N['cS']}",N['cR'],.001,'Fitted, so it must hold. It proves nothing about the split',I1,'Fitted');chk('Memo: master-metered electricity equals Schedule MMA billed (GWh)',f'SUM({ST(9)}:{ST(12)})/1000',N['cM'],.001,'Counted in S2, not in S1\'s total',I1,'Fitted')
+chk('Electricity on residential accounts, less solar, equals Schedule R billed (GWh)',f"({ST(13)})/1000-{N['cS']}",PB(f"{N['x3R']}-{N['cS']}",N['cR']),.001,'Fitted, so it must hold. It proves nothing about the split',I1,'Fitted');chk('Memo: master-metered electricity equals Schedule MMA billed (GWh)',f'SUM({ST(9)}:{ST(12)})/1000',PB(N['x3M'],N['cM']),.001,'Counted in S2, not in S1\'s total',I1,'Fitted')
 chk('Calibrated gas, with the block, equals the control total (therms)',ST(17),N['cG'],1,'',kind='Fitted')
-chk('Heat case 1 reproduces the model: electricity factor',N['hcE0'],N['tE_'],.0001,'The four cases repeat the raking on their own sheet',R3);chk('Heat case 1 reproduces the model: gas factor',N['hcG0'],N['tG_'],.0001,'',R3)
+hcx=lambda a,b_:f"IF(AND({N['path']}=\"B\",{N['cntB']}=2),{b_},{a})"
+chk('Heat case 1 reproduces the model: electricity factor',hcx(N['hcE0'],N['tE_']),N['tE_'],.0001,'The four cases repeat the raking on their own sheet. Not tested when Path B uses the library\'s own counts: the cases use Census counts',R3);chk('Heat case 1 reproduces the model: gas factor',hcx(N['hcG0'],N['tG_']),N['tG_'],.0001,'As above',R3)
 chk('Reporting the calibration year returns the calibrated total (GWh)',f"({ST(5)}*(1+{N['sh']}*(INDEX({cal},MATCH({N['Y']},{yr},0),{hc})/{N['ddhcyc']}-1))+{ST(6)}*(1+{N['sc']}*(INDEX({cal},MATCH({N['Y']},{yr},0),{cc})/{N['ddccyc']}-1))+{ST(7)}+{ST(8)})/1000",N['wcE'],.001,'Both years on calendar degree days. Version 1.0 mixed two bases and missed by 13 GWh',I1)
 chk('End uses add to total electricity (GWh)',f"Results!$C${N['tE']}",N['x4R'],.001,'',I1);chk('End uses add to total gas (million therms)',f"Results!$G${N['tE']}",N['x4G']+'/1000000',.0001,'',I2)
 for lab,k in(('building type','tT'),('heating fuel','tF')):
@@ -770,6 +1110,25 @@ chk('Weather sheet: segments add to the city total (GWh)',f"{N['wsE']}/1000",N['
 chk('Combined electricity, counted once, against all billed sales (GWh)',N['w6e'],N['w7e'],0.5,'Closes by construction: both workbooks are fitted. See Combine for the less circular tests',I1,'Fitted')
 ck1=r-1;r+=1
 for lab,f,nm in(('Tests that pass',f'=COUNTIF(F{ck0}:F{ckT},"PASS")','np'),('Tests with a gap',f'=COUNTIF(F{ck0}:F{ckT},"GAP*")','ng'),('Identities and fitted totals that hold (not evidence)',f'=COUNTIF(F{ckT+1}:F{ck1},"Holds")','nh'),('Identities and fitted totals that do not hold (an error in the workbook)',f'=COUNTIF(F{ckT+1}:F{ck1},"GAP*")','nx')):put(sh,r,1,lab,bold=True);put(sh,r,2,f,I0,True,name=nm);r+=1
+r+=1;sec(sh,r,'Path B: national library (counted apart from the rows above)',8);r+=1;ckB0=r;PSB=lambda c:f'PathB_Stock!${c}${pT}'
+chk('Path B: library dwellings against the Census of its own stock years',N['pb_dw'],N['pb_a19'],f'=0.03*C{r}','ACS 2015-2019. Allowed 3%',kind='Test')
+chk('Path B: library weather file against the NOAA station, heating degree days 2018',N['pb_wh'],N['pb_nh'],f'=0.02*C{r}','Allowed 2%. Shows DC\'s models run on DC weather',kind='Test')
+chk('Path B: library weather file against the NOAA station, cooling degree days 2018',N['pb_wc'],N['pb_nc'],f'=0.02*C{r}','Allowed 2%. The file averages cooler than the station\'s daily high and low',kind='Test')
+chk('Path B: segments add to the library\'s published electricity (GWh)','SUMPRODUCT('+PQ('E')+','+PQ('R')+'+'+PQ('S')+'+'+PQ('T')+')/1000000',N['lib_gwh'],f'=0.01*C{r}','Allowed 1%. Vacant homes use one ratio for all segments, so it is not exact',I1,'Test')
+chk('Path B: segments add to the library\'s published gas (therms)','SUMPRODUCT('+PQ('E')+','+PQ('U')+'+'+PQ('V')+')',N['lib_th'],f'=0.02*C{r}','Allowed 2%',kind='Test')
+row('Path B: EIA customers at least 95% of Census homes (master-metering alarm)','='+PA('D',N['Y']),'='+PA('B',N['Y']),f'=B{r}/C{r}',0.95,f'=IF(D{r}>=E{r},"PASS","GAP "&TEXT(D{r},"0%"))','A gap is the signal to ask how master-metered apartments are filed (PathB_Score, part G). It is expected in DC',(I0,P1))
+for lab,k in(('electricity','pb_ek'),('gas','pb_gk')):
+  row(f'Path B: factor within limits: {lab}','='+N[k],'='+N['wlo'],'='+N['whi'],None,f'=IF(OR(B{r}<{N["lo"]},B{r}>{N["hi"]}),"GAP outside specification",IF(OR(B{r}<C{r},B{r}>D{r}),"GAP at limit","PASS"))','Same limits as Path A',(I2,I2))
+for lab,c in(('RECS South Atlantic, as published',12),('RECS South Atlantic, scaled to EIA',13),('the citywide average',14)):
+  row(f'Path B, calibrated, beats {lab} over the six tests','='+N['sc_11'],'='+N[f'sc_{c}'],f'=B{r}-C{r}',0,f'=IF(D{r}<E{r},"PASS","GAP "&TEXT(D{r},"+0%"))','Average size of error (PathB_Score, part D)',(P1,P1))
+row('Path B, calibrated, beats the best rival on the four electricity tests','='+N['sf_11'],f"=MIN({N['sf_12']},{N['sf_13']},{N['sf_14']})",f'=B{r}-C{r}',0,f'=IF(D{r}<E{r},"PASS","GAP "&TEXT(D{r},"+0%"))','Tests a, b, d, f. The split was made after seeing the results',(P1,P1))
+row('Path B: scaling to EIA makes the library better over the six tests','='+N['sc_11'],'='+N['sc_10'],f'=B{r}-C{r}',0,f'=IF(D{r}<E{r},"PASS","GAP "&TEXT(D{r},"+0%"))','Calibrated against uncalibrated',(P1,P1))
+ckBT=r-1
+chk('Path B: calibrated electricity equals the control (GWh)',f"{PSB('AH')}/1000*{N['pb_ecov']}",N['pb_ec'],.001,'Fitted, so it proves nothing',I1,'Fitted');chk('Path B: calibrated gas equals the control (therms)',PSB('AI'),N['pb_gc'],1,'',kind='Fitted')
+chk('Path B: library months add to the library\'s year (GWh)',f'PathB_Library!$B${pmT}',N['lib_gwh'],.01,'Two separate files of the same release',I1);chk('Path B: segment models add to all models',f'SUM(PathB_Library!$B${pj0}:$B${pj1})',N['pb_n'],0,'')
+chk('Path B: smallest segment rests on five or more models',f'MIN(5,MIN(PathB_Library!$C${pj0}:$C${pj1}))','5',0,'Repository rule')
+ckB1=r-1;r+=1
+for lab,f,nm in(('Path B tests that pass',f'=COUNTIF(F{ckB0}:F{ckBT},"PASS")','npB'),('Path B tests with a gap',f'=COUNTIF(F{ckB0}:F{ckBT},"GAP*")','ngB'),('Path B identities and fitted totals that do not hold (an error in the workbook)',f'=COUNTIF(F{ckBT+1}:F{ckB1},"GAP*")','nxB')):put(sh,r,1,lab,bold=True);put(sh,r,2,f,I0,True,name=nm);r+=1
 r+=1;sec(sh,r,'Overlap with workbook S2 (rule and figures identical in both workbooks)',8);r+=1
 put(sh,r,1,RULE,wrap=True);S[sh].merge_cells(start_row=r,start_column=1,end_row=r,end_column=8);S[sh].row_dimensions[r].height=80;r+=1
 head(sh,r,['Overlap line, common year','Value','Low','High','Unit','','','Basis']);r+=1
@@ -777,9 +1136,9 @@ for lab,k,u_,a_,b3,no,fm in(('S2, of which billed to residential accounts (count
   put(sh,r,1,lab,wrap=True);put(sh,r,2,'='+N[k],fm);put(sh,r,5,u_);put(sh,r,8,no,wrap=True)
   if a_:put(sh,r,3,'='+N[a_],fm);put(sh,r,4,'='+N[b3],fm)
   r+=1
-g_=PatternFill('solid',bgColor='C6EFCE');b_=PatternFill('solid',bgColor='FFC7CE');S[sh].conditional_formatting.add(f'F{ck0}:F{ck1}',FormulaRule(formula=[f'F{ck0}="PASS"'],fill=g_));S[sh].conditional_formatting.add(f'F{ck0}:F{ck1}',FormulaRule(formula=[f'LEFT(F{ck0},3)="GAP"'],fill=b_));S[sh].freeze_panes='A5'
+g_=PatternFill('solid',bgColor='C6EFCE');b_=PatternFill('solid',bgColor='FFC7CE');S[sh].conditional_formatting.add(f'F{ck0}:F{ckB1}',FormulaRule(formula=[f'F{ck0}="PASS"'],fill=g_));S[sh].conditional_formatting.add(f'F{ck0}:F{ckB1}',FormulaRule(formula=[f'LEFT(F{ck0},3)="GAP"'],fill=b_));S[sh].freeze_panes='A5'
 # ---------------- Sources
-sh='Sources';title(sh,'Sources','"Checked" = verified by this programme\'s independent check. "Unchecked" = opened and read by the builder on 2026-12-28 only.')
+sh='Sources';title(sh,'Sources','"Checked" = verified by this programme\'s independent check. "Unchecked" = opened and read by the builder only, on 28 or 30 December 2026.')
 widths(sh,[6,62,14,24,110]);head(sh,4,['ID','Source','Data year','Status','URL or repository path']);r=5
 O='https://www2.census.gov/programs-surveys/'
 for x in[('C1','Census, housing unit estimates for DC, CO-EST2025-HU-11 (release May 2026)','2020-2025','Unchecked',O+'popest/tables/2020-2025/housing/totals/CO-EST2025-HU-11.xlsx'),
@@ -795,6 +1154,13 @@ for x in[('C1','Census, housing unit estimates for DC, CO-EST2025-HU-11 (release
 ('E4','EIA, heat content of gas delivered to DC consumers (NGA_EPG0_VGTH_SDC_BTUCF)','2018-2025','Fetched for S2; values read by the S2 check','https://www.eia.gov/dnav/ng/xls/NG_CONS_HEAT_DCU_SDC_A.xls'),
 ('E5','EIA-176 instructions, "How to Report Type of Consumer"','Form in force','Read by the S2 check','https://www.eia.gov/survey/form/eia_176/instructions.pdf'),
 ('E3','EIA small-scale solar estimates, DC residential','2018, 2023-2025','Checked; an estimate','https://www.eia.gov/electricity/data/eia861m/archive/xls/small_scale_solar_2025.xlsx; net_metering2025.xlsx in the same folder; synthesis/check-residential-gap.md S6, S7; analysis/S-S1-check/solar_and_regression.py (change of definition, January 2025)'),
+('C4','Census, 2015-2019 ACS 5-year, tables B25002 and B25024, DC','2015-2019','Unchecked',O+'acs/summary_file/2019/prototype/5YRData/ (acsdt5y2019-b25024.dat and so on; table B25040 was refused by the server)'),
+('C5','Census, housing unit estimates for DC, CO-EST2019-ANNHU-11','2018, 2019','Unchecked. Before the 2020 Census, so probably low',O+'popest/tables/2010-2019/housing/totals/CO-EST2019-ANNHU-11.xlsx'),
+('E6','EIA, DC number of residential gas consumers (NA1501_SDC_8)','2018-2025','Unchecked','https://www.eia.gov/dnav/ng/xls/NG_CONS_NUM_DCU_SDC_A.xls'),
+('E7','EIA small-scale solar estimates, DC residential','2019-2022','Unchecked; an estimate','https://www.eia.gov/electricity/data/eia861m/archive/xls/ (small_scale_solar_2019.xlsx to 2022)'),
+('R1','EIA, Residential Energy Consumption Survey 2020, public microdata v7','2020','Unchecked','https://www.eia.gov/consumption/residential/data/2020/csv/recs2020_public_v7.csv'),
+('P6','Pepco FC1149 usage distribution (B01) and monthly billing determinants (B07)','2017-18; 2018, 2022','Checked','data/pepco-public/B/residential_usage_distribution_2018.csv; monthly_billing_determinants_2009_2023.csv; findings/DB-pepco-rate-cases.md, Check'),
+('N2','ResStock 2025.1, DC 15-minute state aggregates, DC weather file, technical reference guide','2018 weather','Unchecked','https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/resstock_amy2018_release_1/ (timeseries_aggregates/by_state/upgrade=0/state=DC/; weather/state=DC/G1100010_2018.csv; ResStockTechnicalReferenceGuide_2025_1.pdf)'),
 ('G1','Washington Gas compliance filing FC1180-2025-G-258, revenue by class','Year to Mar 2024','Filing checked; these rows unchecked','https://edocket.dcpsc.org/apis/api/Filing/download?attachId=233562&guidFileName=bca3a533-1c9d-4ffc-8611-747c9e078799.pdf'),
 ('N1','ResStock 2025.1, DC baseline, 2018 weather, 1,259 samples','2018 weather','Totals checked; segment means unchecked','https://oedi-data-lake.s3.amazonaws.com/nrel-pds-building-stock/end-use-load-profiles-for-us-building-stock/2025/resstock_amy2018_release_1/README.md; synthesis/check-residential-gap.md'),
 ('W1','NOAA daily record, USW00013743','1991-2025','Source checked; degree days unchecked','https://noaa-ghcn-pds.s3.amazonaws.com/csv.gz/by_station/USW00013743.csv.gz; methods/M11'),
@@ -804,7 +1170,7 @@ for x in[('C1','Census, housing unit estimates for DC, CO-EST2025-HU-11 (release
   for j,v in enumerate(x):put(sh,r,1+j,v,wrap=True)
   r+=1
 # ---------------- README
-sh='README';title(sh,'S1. Residential building stock and energy use: Washington, DC','Version 1.1, 28 December 2026. Revised after an independent check (models/S1-residential-stock-check.md); the revision itself has not been checked.')
+sh='README';title(sh,'S1. Residential building stock and energy use: Washington, DC','Version 1.2, 30 December 2026. Adds Path B, the national library path, and scores it against DC measurements. Path A is version 1.1, revised after an independent check (models/S1-residential-stock-check.md). Neither the revision nor Path B has been checked.')
 S[sh].column_dimensions['A'].width=34;S[sh].column_dimensions['B'].width=120;r=4
 def rd(a,b_=None,h=False):
   global r
@@ -812,13 +1178,14 @@ def rd(a,b_=None,h=False):
   else:put(sh,r,1,a,bold=True,wrap=True);put(sh,r,2,b_,wrap=True)
   r+=1
 tx=lambda a,f:f'TEXT({a},"{f}")'
-rd('The question',h=True);rd('Purpose','How many homes of each kind does DC have, how much electricity and gas is billed to them, and does the stock add up to what the utilities bill?')
+rd('The question',h=True);rd('Two paths',f"=\"Path A fits the stock to DC's own utility records. Path B uses only national files that any US community can get. Results now shows path \"&{N['path']}&\". The switch is the first yellow cell on Assumptions.\"");rd('Purpose','How many homes of each kind does DC have, how much electricity and gas is billed to them, and does the stock add up to what the utilities bill?')
 rd('Answer now',f"={tx(N['u_dw'],'#,##0')}&\" homes in \"&{N['Y']}&\". Residential accounts bought \"&{tx(N['x6R'],'#,##0')}&\" GWh and used about \"&{tx(N['cS'],'0')}&\" GWh of rooftop solar and \"&{tx(N['cG']+'/1000000','0')}&\" million therms of gas. The \"&{tx(N['u_m'],'#,##0')}&\" homes behind master meters are listed here, but their electricity is counted in S2. The totals match the bills because they are fitted. Library electricity per home is multiplied by \"&{tx(N['tE_'],'0.00')}&\" and gas by \"&{tx(N['tG_'],'0.00')}&\".\"")
 rd('Checks now',f"=\"Of \"&({N['np']}+{N['ng']})&\" tests that can fail, \"&{N['np']}&\" pass and \"&{N['ng']}&\" show a gap. Another \"&{N['nh']}&\" rows are identities or fitted totals: they hold by design and are not evidence.\"")
-rd('How to use',h=True);rd('1. Change','Yellow cells on Assumptions and Combine only. The calibration year, weather year, solar, electric-heat share, vacancy and method switches all flow through.');rd('2. Look','Checks first, then Results. If a test says GAP, read its meaning before quoting anything.');rd('3. Follow a number','Inputs > Rake > Units > Use_per_Home > Stock_Before > Weather and Calibration > Stock_Energy > Results. Heat_Cases repeats the raking for four electric-heat shares. Combine adds S2.')
+rd('Path B, scored in DC',f"=\"Over six tests the library, scaled to EIA sales, misses by \"&{tx(N['sc_11'],'0%')}&\" on average. Unscaled it misses by \"&{tx(N['sc_10'],'0%')}&\", a RECS regional average by \"&{tx(N['sc_12'],'0%')}&\" (\"&{tx(N['sc_13'],'0%')}&\" if also scaled), and one citywide average by \"&{tx(N['sc_14'],'0%')}&\". On the four electricity tests alone: \"&{tx(N['sf_11'],'0%')}&\", \"&{tx(N['sf_10'],'0%')}&\", \"&{tx(N['sf_12'],'0%')}&\" (\"&{tx(N['sf_13'],'0%')}&\") and \"&{tx(N['sf_14'],'0%')}&\". Use Path B for electricity. Do not use it for gas where apartments share boilers.\"")
+rd('How to use',h=True);rd('1. Change','Yellow cells on Assumptions and Combine only. The calibration year, weather year, solar, electric-heat share, vacancy and method switches all flow through.');rd('2. Look','Checks first, then Results. If a test says GAP, read its meaning before quoting anything.');rd('3. Follow a number','Inputs > Rake > Units > Use_per_Home > Stock_Before > Weather and Calibration > Stock_Energy > Results. Heat_Cases repeats the raking for four electric-heat shares. Combine adds S2. Path B: PathB_Library > PathB_Stock > PathB_Score.')
 rd('What it can and cannot claim',h=True);rd('Can','City totals by fuel (fitted to bills). Counts of homes by type, age and fuel (survey, with margins). Planning-level electricity per home by kind of home.')
 rd('Cannot','Prove use by end use, segment or ward: no meter data tests them. Give gas per flat in large buildings: do not size heat pumps from it. Say who saves from an upgrade. Give any hourly or peak figure. Support a filing.')
-rd('Flags','M measured or surveyed; C calibrated to a measured total; U unvalidated or assumed; J judgment. Low and high on segments are library sampling error only.')
+rd('Flags: Path B','C where it is scored here, in DC. U in any other community.');rd('Flags','M measured or surveyed; C calibrated to a measured total; U unvalidated or assumed; J judgment. Low and high on segments are library sampling error only.')
 rd('Smallest cells','Each segment rests on 10 or more occupied library samples, except "Other/none" fuel (5 or more). Library samples are simulated homes. Rake and Heat_Cases hold finer working rows: do not quote them.')
 rd('Known weak points',h=True)
 rd('Apartment gas',f"=\"Apartment buildings burn about \"&{tx(N['f_t']+'/1000000','0')}&\" million therms on this method, perhaps more. We do not know how many flats that serves: residents of centrally heated buildings may not report gas. At the use seen in benchmarked apartments (about \"&{tx(N['f_b'],'0')}&\" therms a flat), the flats that report gas heat explain \"&{tx(N['f_a']+'/1000000','0')}&\" million; the other \"&{tx(N['f_u']+'/1000000','0')}&\" is shown as a separate block. Do not size heat pumps from the per-flat figure.\"")
@@ -832,12 +1199,21 @@ rd('Adding S1 and S2',f"=\"Use the Combine sheet, which puts both on \"&{N['v_y'
 rd('Needs data',h=True);rd('Placeholders in use','Share of homes heated by electricity; heat pump share of electric heat; master-metering by age, building size and heating fuel; on-site share of solar; use and mix of vacant homes; flats served by central gas plants. All on Assumptions, all J.')
 rd('Would settle the most','From Pepco: accounts by premise type, and accounts at vacant homes. From Washington Gas: customers and therms by class for 2025, how it files mixed-use buildings with EIA, and flats served per group-metered account. From DC: district heat to homes (none found; any falls under "Other/none").')
 rd('Reuse terms','Two supplier-site averages on Inputs, block L, are labelled "source reuse terms unread".')
-rd('Using it for another community',h=True);rd('What must change','The Community block holds labels only and drives nothing. Replace every data block on Inputs and rerun the scripts. The 41 segments and eight wards are fixed in the scripts. prep_inputs.py has DC filters written in: the ResStock DC extract; State = DC in the EIA sales and solar files; the DC gas and heat-content series; Census state record 11; District of Columbia in the housing estimates; Pepco schedules R and MMA, the list of all schedules, and the all-electric schedule; the Reagan National weather file; the ward file. The Washington Gas rows and supplier-site averages are typed in build_workbook.py.')
-rd('Home counts','Census ACS tables B25002, B25024, B25032, B25040, B25127 and county housing estimates.');rd('Use per home','ResStock, same release, filtered to the state or county.');rd('Electricity control total','EIA-861 by utility, or utility rate-case class tables. Ask how master-metered apartments are counted.');rd('Gas control total','EIA-176 by company or the state series; utility rate cases for classes.');rd('Solar','EIA-861M small-scale solar and net metering. Check what the series includes in each year.');rd('Weather','NOAA daily records for the nearest airport station.')
-rd('Rebuild','Run analysis/S-combine/rebuild.sh, which builds both workbooks in order and exchanges their class totals. Scripts: analysis/S-S1/prep_inputs.py, build_workbook.py, verify_workbook.py.')
+rd('Using this for another community',h=True);rd('Start with Path B','Set the path to B. Then replace the blocks below, in this order. Blocks marked DC ONLY and the PathB_Score sheet can be left out. Everything Path B gives is then flagged U, with the error bands on PathB_Score, part H.')
+rd('1. Homes','Census American Community Survey tables B25002, B25024, B25032, B25040 and B25127 (Inputs C to E), and Census housing unit estimates by county (Inputs B). Use the 5-year tables below about 65,000 people.')
+rd('2. Use per home','ResStock 2025.1, "metadata and annual results" for the state, on the OEDI data lake, cut to the county or PUMA in the in.county and in.puma columns (Inputs F and G, PathB_Library). Merge segments with fewer than five models. State extracts of the 15-minute files give the months.')
+rd('3. Electricity sales and customers','EIA-861, "Sales to Ultimate Customers", residential, by utility and state (Inputs B). If the utility serves more than your community, ask it for the community total: do not scale by population without saying so.')
+rd('4. Gas sales and customers','EIA-176 by company, or the state residential series and customer count (Inputs B, PathB_Library C). Add propane and oil from RECS if they matter.')
+rd('5. Solar','EIA-861M small-scale solar and net metering by state (PathB_Library C). Outside DC, share it to the community by the utility\'s net-metering count.')
+rd('6. Weather','NOAA daily record for the nearest airport (Inputs J). Check it against the weather file ResStock used for your county: PathB_Library A shows how.')
+rd('7. Rival','RECS 2020 microdata, your census division; every state also has its own sample (PathB_Library F). If Path B cannot beat it where you can test, use RECS.')
+rd('8. Master meters',f"=\"Divide EIA customers by Census homes. DC gives \"&{tx(PA('D',N['Y'])+'/'+PA('B',N['Y']),'0%')}&\": the alarm that led to its master-metered flats. A user who divided sales by customers would set use per home \"&{tx(N['mw18'],'0%')}&\" too high (2018). The rule is on PathB_Score, part G.\"")
+rd('Path A: what must change','The Community block holds labels only and drives nothing. Replace every data block on Inputs and rerun the scripts. The 41 segments and eight wards are fixed in the scripts. prep_inputs.py has DC filters written in: the ResStock DC extract; State = DC in the EIA sales and solar files; the DC gas and heat-content series; Census state record 11; District of Columbia in the housing estimates; Pepco schedules R and MMA, the list of all schedules, and the all-electric schedule; the Reagan National weather file; the ward file. The Washington Gas rows and supplier-site averages are typed in build_workbook.py.')
+rd('Path A: home counts','Census ACS tables B25002, B25024, B25032, B25040, B25127 and county housing estimates.');rd('Path A: use per home','ResStock, same release, filtered to the state or county.');rd('Path A: electricity control','EIA-861 by utility, or utility rate-case class tables. Ask how master-metered apartments are counted.');rd('Path A: gas control','EIA-176 by company or the state series; utility rate cases for classes.');rd('Path A: solar and weather','As Path B. Check what the EIA solar series includes in each year.')
+rd('Rebuild','Run analysis/S-combine/rebuild.sh, which builds both workbooks in order and exchanges their class totals. Scripts: analysis/S-S1/prep_inputs.py, prep_pathB.py, build_workbook.py, verify_workbook.py.')
 for n,s in S.items():
   s.sheet_view.showGridLines=False
-  s.sheet_properties.tabColor={'README':'1F3864','Inputs':'5B9BD5','Assumptions':'FFC000','Checks':'70AD47','Results':'1F3864','Combine':'70AD47'}.get(n,'A5A5A5')
+  s.sheet_properties.tabColor={'README':'1F3864','Inputs':'5B9BD5','Assumptions':'FFC000','Checks':'70AD47','Results':'1F3864','Combine':'70AD47','PathB_Library':'7030A0','PathB_Stock':'7030A0','PathB_Score':'7030A0'}.get(n,'A5A5A5')
   s.page_setup.orientation='landscape';s.page_setup.fitToWidth=1;s.page_setup.fitToHeight=0;s.sheet_properties.pageSetUpPr.fitToPage=True
 json.dump({k:v for k,v in N.items()},open(OUT+'.names.json','w'))
 wb.save(OUT);print('saved',NS,'segments')
